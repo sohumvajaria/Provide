@@ -9,11 +9,10 @@
     } else {
       root.removeAttribute('data-theme');
     }
-    const toggle = document.getElementById('theme-toggle');
-    if (toggle) {
+    document.querySelectorAll('#theme-toggle').forEach((toggle) => {
       toggle.setAttribute('aria-pressed', theme === 'dark' ? 'true' : 'false');
       toggle.textContent = theme === 'dark' ? 'Light mode' : 'Dark mode';
-    }
+    });
   }
 
   function applyFontScale(scale) {
@@ -69,25 +68,26 @@
     }
   }
 
-  applyTheme(readStoredTheme());
-  applyFontScale(readStoredFontScale());
+  function bindPreferenceControls() {
+    document.addEventListener('click', (event) => {
+      const fontBtn = event.target.closest('[data-font-scale-btn]');
+      if (fontBtn) {
+        const scale = fontBtn.getAttribute('data-font-scale-btn') || 'normal';
+        setFontScale(scale);
+        return;
+      }
 
-  document.addEventListener('DOMContentLoaded', () => {
-    const themeToggle = document.getElementById('theme-toggle');
-    if (themeToggle) {
-      themeToggle.addEventListener('click', () => {
+      const themeToggle = event.target.closest('#theme-toggle');
+      if (themeToggle) {
         const next = readStoredTheme() === 'dark' ? 'light' : 'dark';
         setTheme(next);
-      });
-    }
-
-    document.querySelectorAll('[data-font-scale-btn]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const scale = btn.getAttribute('data-font-scale-btn') || 'normal';
-        setFontScale(scale);
-      });
+      }
     });
-  });
+  }
+
+  applyTheme(readStoredTheme());
+  applyFontScale(readStoredFontScale());
+  bindPreferenceControls();
 
   window.ProvidePreferences = {
     setTheme,
