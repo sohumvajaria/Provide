@@ -1,0 +1,230 @@
+(function initExplorerMobile() {
+  const MOBILE_MQ = window.matchMedia('(max-width: 640px)');
+  const ONBOARDING_KEY = 'provide-explorer-onboarding-v1';
+
+  function isMobile() {
+    return MOBILE_MQ.matches;
+  }
+
+  function setBodyClass(className, on) {
+    document.body.classList.toggle(className, on);
+  }
+
+  function getBackdrop() {
+    return document.getElementById('mobile-drawer-backdrop');
+  }
+
+  function updateBackdrop() {
+    const backdrop = getBackdrop();
+    if (!backdrop) return;
+    const open =
+      document.body.classList.contains('mobile-filters-open') ||
+      document.body.classList.contains('mobile-results-open');
+    backdrop.classList.toggle('hidden', !open);
+    backdrop.setAttribute('aria-hidden', open ? 'false' : 'true');
+  }
+
+  function closeDrawers() {
+    setBodyClass('mobile-filters-open', false);
+    setBodyClass('mobile-results-open', false);
+    document.getElementById('filters-drawer-panel')?.classList.remove('is-open');
+    document.getElementById('results-drawer-panel')?.classList.remove('is-open');
+    updateBackdrop();
+  }
+
+  function openFiltersDrawer() {
+    if (!isMobile()) return;
+    setBodyClass('mobile-results-open', false);
+    document.getElementById('results-drawer-panel')?.classList.remove('is-open');
+    setBodyClass('mobile-filters-open', true);
+    document.getElementById('filters-drawer-panel')?.classList.add('is-open');
+    updateBackdrop();
+  }
+
+  function openResultsDrawer() {
+    if (!isMobile()) return;
+    setBodyClass('mobile-filters-open', false);
+    document.getElementById('filters-drawer-panel')?.classList.remove('is-open');
+    setBodyClass('mobile-results-open', true);
+    document.getElementById('results-drawer-panel')?.classList.add('is-open');
+    updateBackdrop();
+  }
+
+  function setShowResultsVisible(visible) {
+    const btn = document.getElementById('mobile-show-results-btn');
+    if (!btn) return;
+    btn.classList.toggle('hidden', !visible || !isMobile());
+  }
+
+  function bindDrawerControls() {
+    const filtersBtn = document.getElementById('mobile-filters-btn');
+    const resultsBtn = document.getElementById('mobile-show-results-btn');
+    const backdrop = getBackdrop();
+
+    if (filtersBtn) {
+      filtersBtn.addEventListener('click', () => {
+        if (document.body.classList.contains('mobile-filters-open')) {
+          closeDrawers();
+        } else {
+          openFiltersDrawer();
+        }
+      });
+    }
+
+    if (resultsBtn) {
+      resultsBtn.addEventListener('click', openResultsDrawer);
+    }
+
+    if (backdrop) {
+      backdrop.addEventListener('click', closeDrawers);
+    }
+
+    document.querySelectorAll('[data-close-drawer]').forEach((btn) => {
+      btn.addEventListener('click', closeDrawers);
+    });
+  }
+
+  function bindDetailPanelSheet() {
+    const panel = document.getElementById('detail-panel');
+    if (!panel) return;
+
+    const observer = new MutationObserver(() => {
+      if (!isMobile()) return;
+      const isOpen = !panel.classList.contains('hidden');
+      panel.classList.toggle('detail-sheet-open', isOpen);
+    });
+
+    observer.observe(panel, { attributes: true, attributeFilter: ['class'] });
+  }
+
+  function createOnboardingOverlay() {
+    if (!isMobile()) return;
+    try {
+      if (localStorage.getItem(ONBOARDING_KEY) === 'dismissed') return;
+    } catch {
+      return;
+    }
+
+    const steps = [
+      {
+        target: '#search-section',
+        text: 'Enter an address or ZIP code, then tap Find.',
+      },
+      {
+        target: '#mobile-filters-btn',
+        text: 'Tap Filters to choose resource types and map layers.',
+      },
+      {
+        target: '#map-container',
+        text: 'Use two fingers to pan and zoom the map.',
+        revealHint: true,
+      },
+    ];
+
+    let stepIndex = 0;
+    const overlay = document.createElement('div');
+    overlay.id = 'mobile-onboarding';
+    overlay.className = 'mobile-onboarding';
+    overlay.setAttribute('role', 'dialog');
+    overlay.setAttribute('aria-label', 'Explorer tips');
+
+    const bubble = document.createElement('div');
+    bubble.className = 'mobile-onboarding-bubble';
+    overlay.appendChild(bubble);
+
+    const dismiss = document.createElement('p');
+    dismiss.className = 'mobile-onboarding-dismiss';
+    dismiss.textContent = 'Tap anywhere to continue';
+    overlay.appendChild(dismiss);
+
+    function positionBubble() {
+      const step = steps[stepIndex];
+      const target = document.querySelector(step.target);
+      const hint = document.getElementById('map-gesture-hint');
+
+      if (step.revealHint && hint) {
+        hint.classList.remove('hidden');
+        hint.setAttribute('aria-hidden', 'false');
+      } else if (hint) {
+        hint.classList.add('hidden');
+        hint.setAttribute('aria-hidden', 'true');
+      }
+
+      if (!target) {
+        bubble.textContent = step.text;
+        bubble.style.top = '40%';
+        bubble.style.left = '50%';
+        bubble.style.transform = 'translate(-50%, -50%)';
+        return;
+      }
+
+      const rect = target.getBoundingClientRect();
+      bubble.textContent = step.text;
+      const top = Math.min(rect.bottom + 12, window.innerHeight - 120);
+      const left = Math.max(16, Math.min(rect.left, window.innerWidth - 280));
+      bubble.style.top = `${top}px`;
+      bubble.style.left = `${left}px`;
+      bubble.style.transform = 'none';
+
+      target.classList.add('onboarding-highlight');
+      document.querySelectorAll('.onboarding-highlight').forEach((el) => {
+        if (el !== target) el.classList.remove('onboarding-highlight');
+      });
+    }
+
+    function finish() {
+      document.querySelectorAll('.onboarding-highlight').forEach((el) => {
+        el.classList.remove('onboarding-highlight');
+      });
+      overlay.remove();
+      try {
+        localStorage.setItem(ONBOARDING_KEY, 'dismissed');
+      } catch {
+        /* noop */
+      }
+    }
+
+    function nextStep() {
+      stepIndex += 1;
+      if (stepIndex >= steps.length) {
+        finish();
+        return;
+      }
+      positionBubble();
+    }
+
+    overlay.addEventListener('click', nextStep);
+    document.body.appendChild(overlay);
+
+    window.setTimeout(() => {
+      positionBubble();
+    }, 400);
+  }
+
+  function init() {
+    if (!document.body.classList.contains('page-explorer')) return;
+
+    bindDrawerControls();
+    bindDetailPanelSheet();
+
+    MOBILE_MQ.addEventListener('change', () => {
+      if (!isMobile()) closeDrawers();
+    });
+
+    window.setTimeout(createOnboardingOverlay, 800);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+
+  window.ProvideExplorerMobile = {
+    isMobile,
+    openResultsDrawer,
+    openFiltersDrawer,
+    closeDrawers,
+    setShowResultsVisible,
+  };
+})();

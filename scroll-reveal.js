@@ -5,8 +5,16 @@ function revealElement(el) {
   el.classList.add('is-revealed');
 }
 
+function revealHowToAboveFold() {
+  if (!document.body.classList.contains('page-how-to')) return;
+
+  document.querySelectorAll(
+    '.howto-nav[data-reveal], .howto-hero [data-reveal], .food-divider[data-reveal]'
+  ).forEach(revealElement);
+}
+
 function initScrollReveal() {
-  const revealEls = document.querySelectorAll('[data-reveal]');
+  const revealEls = document.querySelectorAll('[data-reveal], [data-reveal-group]');
   if (!revealEls.length) return;
 
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -16,6 +24,7 @@ function initScrollReveal() {
   }
 
   document.querySelectorAll('#hero [data-reveal]').forEach(revealElement);
+  revealHowToAboveFold();
 
   if (typeof IntersectionObserver === 'undefined') {
     revealEls.forEach(revealElement);
@@ -51,7 +60,10 @@ function initScrollReveal() {
     { threshold: REVEAL_THRESHOLD, rootMargin: REVEAL_ROOT_MARGIN }
   );
 
-  revealEls.forEach((el) => observer.observe(el));
+  revealEls.forEach((el) => {
+    if (el.classList.contains('is-revealed')) return;
+    observer.observe(el);
+  });
 }
 
 initScrollReveal();

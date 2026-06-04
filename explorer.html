@@ -23,6 +23,9 @@
 </head>
 <body class="page-explorer">
 
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" aria-hidden="true">↑ Top</button>
+  <a href="how-to.html" id="explorer-help-btn" class="explorer-help-btn" aria-label="How to use Provide">?</a>
+
   <div id="app">
 
     <aside id="sidebar">
@@ -47,6 +50,9 @@
             <span class="logo-sub">Food Access</span>
           </div>
         </a>
+        <nav class="sidebar-nav-links" aria-label="Explorer navigation">
+          <a href="how-to.html" class="sidebar-nav-link">User Guide</a>
+        </nav>
       </div>
 
       <div id="search-section">
@@ -83,6 +89,12 @@
           </div>
         </div>
       </div>
+
+      <div id="filters-drawer-panel" class="mobile-drawer-panel">
+        <div class="mobile-drawer-header mobile-only">
+          <span class="mobile-drawer-title">Filters &amp; layers</span>
+          <button type="button" class="mobile-drawer-close" data-close-drawer aria-label="Close filters">Done</button>
+        </div>
 
       <div id="filter-section">
         <label class="field-label">SHOW (Click circles to enable/disable)</label>
@@ -193,6 +205,13 @@
           <p class="scarcity-desc overlay-note">Loads on first use · stop markers appear at zoom 13+</p>
         </div>
       </section>
+      </div>
+
+      <div id="results-drawer-panel" class="mobile-drawer-panel">
+        <div class="mobile-drawer-header mobile-only">
+          <span class="mobile-drawer-title">Results</span>
+          <button type="button" class="mobile-drawer-close" data-close-drawer aria-label="Close results">Done</button>
+        </div>
 
       <div id="results-section">
         <div id="results-header">
@@ -223,10 +242,23 @@
           </div>
         </div>
       </div>
+      </div>
+
+      <footer id="sidebar-footer">
+        <div class="pref-controls">
+          <button type="button" id="theme-toggle" class="pref-btn" aria-pressed="false">Dark mode</button>
+          <div class="font-size-controls" role="group" aria-label="Font size">
+            <button type="button" class="pref-btn font-scale-btn" data-font-scale-btn="normal" aria-pressed="true">A</button>
+            <button type="button" class="pref-btn font-scale-btn" data-font-scale-btn="large" aria-pressed="false">A+</button>
+            <button type="button" class="pref-btn font-scale-btn" data-font-scale-btn="xlarge" aria-pressed="false">A++</button>
+          </div>
+        </div>
+      </footer>
     </aside>
 
     <div id="map-container">
       <div id="map" role="region" aria-label="Food resource map"></div>
+      <div id="map-gesture-hint" class="map-gesture-hint hidden" aria-hidden="true">Use two fingers to move the map</div>
 
       <div id="detail-panel" class="hidden" role="dialog" aria-modal="true" aria-labelledby="detail-name">
         <button id="detail-close" type="button" aria-label="Close details">&times;</button>
@@ -274,8 +306,18 @@
 
   </div>
 
+  <div id="mobile-fab-bar" class="mobile-only">
+    <button type="button" id="mobile-filters-btn" class="mobile-fab-pill">Filters</button>
+    <button type="button" id="mobile-show-results-btn" class="mobile-fab-pill hidden">Show results</button>
+  </div>
+
+  <div id="mobile-drawer-backdrop" class="mobile-drawer-backdrop hidden" aria-hidden="true"></div>
+
+  <script defer src="preferences.js"></script>
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script defer src="data-sources.js"></script>
   <script defer src="app.js"></script>
+  <script defer src="explorer-mobile.js"></script>
+  <script defer src="back-to-top.js"></script>
 </body>
 </html>

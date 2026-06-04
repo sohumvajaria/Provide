@@ -73,6 +73,82 @@ function lockMapForPreview() {
   map.getContainer().style.cursor = 'default';
 }
 
+function isTouchMobileDevice() {
+  return window.matchMedia('(max-width: 640px) and (pointer: coarse)').matches;
+}
+
+function initMobileMapGestures() {
+  if (!map || isExplorerPreviewEmbed() || !isTouchMobileDevice()) return;
+
+  const container = map.getContainer();
+  const hint = document.getElementById('map-gesture-hint');
+  let hintTimer = 0;
+  let mapInteractionEnabled = false;
+
+  map.dragging.disable();
+  map.touchZoom.disable();
+  container.style.touchAction = 'pan-y pinch-zoom';
+
+  function hideHint() {
+    if (!hint) return;
+    hint.classList.add('hidden');
+    hint.setAttribute('aria-hidden', 'true');
+  }
+
+  function showHint() {
+    if (!hint) return;
+    hint.classList.remove('hidden');
+    hint.setAttribute('aria-hidden', 'false');
+    window.clearTimeout(hintTimer);
+    hintTimer = window.setTimeout(hideHint, 2200);
+  }
+
+  function disableMapInteraction() {
+    mapInteractionEnabled = false;
+    map.dragging.disable();
+    map.touchZoom.disable();
+  }
+
+  function enableMapInteraction() {
+    mapInteractionEnabled = true;
+    hideHint();
+    map.dragging.enable();
+    map.touchZoom.enable();
+  }
+
+  container.addEventListener(
+    'touchstart',
+    (event) => {
+      if (event.touches.length === 1 && !mapInteractionEnabled) {
+        showHint();
+        return;
+      }
+      if (event.touches.length >= 2) {
+        enableMapInteraction();
+      }
+    },
+    { passive: true }
+  );
+
+  container.addEventListener(
+    'touchend',
+    (event) => {
+      if (event.touches.length === 0) {
+        disableMapInteraction();
+      }
+    },
+    { passive: true }
+  );
+
+  container.addEventListener(
+    'touchcancel',
+    () => {
+      disableMapInteraction();
+    },
+    { passive: true }
+  );
+}
+
 // ─── Init Map ─────────────────────────────────────────────────
 function initMap() {
   const isPreview = isExplorerPreviewEmbed();
@@ -95,6 +171,7 @@ function initMap() {
   } else {
     mapClickToSearchEnabled = true;
     map.on('click', handleMapClickToSearch);
+    initMobileMapGestures();
   }
 }
 
@@ -948,7 +1025,9 @@ async function doSearch() {
     setLoading(false);
     setCopyLinkVisible(false);
     clearHomeMarker();
-    showResultsMessage('<p>Address not found</p>');
+    showResultsMessage(buildResultsEmptyHtml('Address not found', 'Check the spelling or try a nearby ZIP code.'), {
+      hideStats: true,
+    });
     if (radiusCircle) {
       map.removeLayer(radiusCircle);
       radiusCircle = null;
@@ -956,6 +1035,7 @@ async function doSearch() {
     searchCenter = null;
     allResources = [];
     applyStatsCounts(countResourcesByCategory([]));
+    notifyMobileResultsAvailability(true);
     return;
   }
 
@@ -1267,6 +1347,7 @@ function showDetailPanelForResource(resource, marker) {
   detailActions.appendChild(copyBtn);
 
   detailPanel.classList.remove('hidden');
+  detailPanel.classList.add('detail-sheet-open');
 
   // Focus trap / keyboard close
   try {
@@ -1385,6 +1466,32 @@ function renderMarkers(activeCategories) {
   return visible;
 }
 
+function buildResultsLoadingHtml() {
+  return `
+    <div class="results-state results-loading-state" role="status" aria-live="polite">
+      <div class="results-state-spinner" aria-hidden="true"></div>
+      <p class="results-state-title">Searching nearby resources…</p>
+      <p class="results-state-hint">This may take a moment while we load SNAP, pantry, meal, and WIC locations.</p>
+    </div>
+  `;
+}
+
+function buildResultsEmptyHtml(message, hint) {
+  return `
+    <div class="results-state results-empty-state">
+      <div class="results-state-icon" aria-hidden="true">◎</div>
+      <p class="results-state-title">${message}</p>
+      <p class="results-state-hint">${hint}</p>
+    </div>
+  `;
+}
+
+function notifyMobileResultsAvailability(hasSearch) {
+  if (window.ProvideExplorerMobile?.setShowResultsVisible) {
+    window.ProvideExplorerMobile.setShowResultsVisible(Boolean(hasSearch && searchCenter));
+  }
+}
+
 const LIMITED_FOOD_RESULTS_HTML = `
   <div style="
     background: #1a1a1a;
@@ -1433,12 +1540,16 @@ function setSearchStatus(html) {
 function setResultsCountSearching() {
   const countEl = document.getElementById('results-count');
   if (countEl) countEl.textContent = 'Searching…';
+  showResultsMessage(buildResultsLoadingHtml(), { hideStats: true, isLoading: true });
 }
 
 function showResultsMessage(html, options = {}) {
   const hideStats = options.hideStats !== false;
+  const isLoading = options.isLoading === true;
   const list = document.getElementById('results-list');
   const statsBar = document.getElementById('stats-bar');
+
+  notifyMobileResultsAvailability(false);
 
   if (!list) {
     setSearchStatus(html);
@@ -1453,9 +1564,10 @@ function showResultsMessage(html, options = {}) {
   }
   placeholder.innerHTML = html;
   placeholder.style.display = 'block';
+  placeholder.classList.toggle('is-loading', isLoading);
   list.innerHTML = '';
   list.appendChild(placeholder);
-  document.getElementById('results-count').textContent = '—';
+  document.getElementById('results-count').textContent = isLoading ? 'Searching…' : '—';
   if (hideStats && statsBar) statsBar.classList.add('hidden');
   appendLimitedFoodResultsNotice();
 }
@@ -1475,11 +1587,19 @@ function renderResultsPanel(visibleEntries) {
 
   if (!visibleResources.length) {
     const emptyMsg = allResources.length
-      ? '<p>No resources match the selected filters.</p>'
-      : '<p>No resources found in this area. Try increasing the radius.</p>';
-    showResultsMessage(emptyMsg, { hideStats: allResources.length === 0 });
+      ? 'No resources match the selected filters'
+      : 'No results found in this area';
+    const emptyHint = allResources.length
+      ? 'Try enabling more resource types in Filters.'
+      : 'Try expanding your radius or searching a nearby ZIP code.';
+    showResultsMessage(buildResultsEmptyHtml(emptyMsg, emptyHint), {
+      hideStats: allResources.length === 0,
+    });
+    notifyMobileResultsAvailability(true);
     return;
   }
+
+  notifyMobileResultsAvailability(true);
 
   setSearchStatus('');
   if (placeholder) placeholder.style.display = 'none';
@@ -1524,6 +1644,7 @@ function renderResultsPanel(visibleEntries) {
 
   list.appendChild(fragment);
   appendLimitedFoodResultsNotice();
+  notifyMobileResultsAvailability(true);
 }
 
 function countResourcesByCategory(resources) {
@@ -1612,8 +1733,12 @@ async function loadResourcesAt(lat, lng) {
     allResources = [];
     applyStatsCounts(countResourcesByCategory([]));
     showResultsMessage(
-      '<p>Could not load map data. Please refresh and try again.</p>'
+      buildResultsEmptyHtml(
+        'Could not load map data',
+        'Please refresh the page and try again.'
+      )
     );
+    notifyMobileResultsAvailability(true);
   } finally {
     if (generation === searchGeneration) {
       setLoading(false);
@@ -1741,6 +1866,7 @@ document.getElementById('detail-close').addEventListener('click', () => {
   const panel = document.getElementById('detail-panel');
   if (panel) {
     panel.classList.add('hidden');
+    panel.classList.remove('detail-sheet-open');
     panel.dataset.open = 'false';
   }
   document.querySelectorAll('.result-card.active').forEach((el) => el.classList.remove('active'));
@@ -1852,22 +1978,6 @@ if (foodDesertToggle) {
       }
       if (label) label.textContent = SCARCITY_TRACKER_LABEL;
     }
-  });
-}
-
-const drawerToggle = document.getElementById('drawer-toggle');
-if (drawerToggle) {
-  const body = document.body;
-  const setCollapsed = (collapsed) => {
-    body.classList.toggle('drawer-collapsed', collapsed);
-    drawerToggle.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
-    drawerToggle.textContent = collapsed ? 'List' : 'Map';
-  };
-
-  setCollapsed(false);
-
-  drawerToggle.addEventListener('click', () => {
-    setCollapsed(body.classList.contains('drawer-collapsed') ? false : true);
   });
 }
 
