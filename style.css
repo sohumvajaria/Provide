@@ -192,6 +192,8 @@ body.page-home {
   align-items: start;
   padding: 156px 48px 48px;
   gap: 24px;
+  --hero-side-pad: 48px;
+  --hero-scroll-reserve: 88px;
 }
 
 #hero-copy {
@@ -201,6 +203,8 @@ body.page-home {
   display: flex;
   flex-direction: column;
   isolation: isolate;
+  overflow: visible;
+  --hero-stack-gap: 36px;
 }
 
 .hero-presenting {
@@ -414,7 +418,7 @@ html.is-scrolling .typewriter-cursor {
   line-height: 1.65;
   color: var(--ink-muted);
   max-width: 440px;
-  margin-bottom: 36px;
+  margin-bottom: var(--hero-stack-gap);
   font-weight: 400;
 }
 
@@ -437,7 +441,7 @@ html.is-scrolling .typewriter-cursor {
   align-items: center;
   gap: 6px;
   align-self: flex-start;
-  margin-bottom: 20px;
+  margin-bottom: var(--hero-stack-gap);
   font-size: 13px;
   font-weight: 600;
   color: var(--leaf);
@@ -457,6 +461,9 @@ html.is-scrolling .typewriter-cursor {
 .hero-quote {
   position: relative;
   z-index: 12;
+  width: calc(100vw - var(--hero-side-pad) - var(--hero-scroll-reserve));
+  max-width: none;
+  align-self: flex-start;
   margin: 0;
   padding: 0 0 0 18px;
   border: none;
@@ -471,7 +478,8 @@ html.is-scrolling .typewriter-cursor {
   font-style: italic;
   color: var(--ink-muted);
   font-weight: 400;
-  max-width: none;
+  width: 100%;
+  max-width: 100%;
 }
 
 #hero-map-wrap {
@@ -897,6 +905,11 @@ html.is-scrolling .typewriter-cursor {
 .hero-presenting.is-typewriter,
 .hero-quote-text.is-typewriter {
   position: relative;
+  width: 100%;
+}
+
+.hero-quote-text.is-typewriter .typewriter-spacer {
+  width: 100%;
 }
 
 .typewriter-spacer {
@@ -2623,10 +2636,12 @@ body.page-explorer .leaflet-control-attribution {
     grid-template-columns: 1fr;
     padding: 132px 24px 32px;
     text-align: left;
+    --hero-side-pad: 24px;
+    --hero-scroll-reserve: 72px;
   }
   #hero-copy { max-width: none; }
   .hero-quote {
-    padding-right: 0;
+    width: calc(100vw - var(--hero-side-pad) - var(--hero-scroll-reserve));
   }
   #hero-map-wrap {
     height: 48vh;
