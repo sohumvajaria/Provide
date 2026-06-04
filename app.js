@@ -77,75 +77,49 @@ function isTouchMobileDevice() {
   return window.matchMedia('(max-width: 640px) and (pointer: coarse)').matches;
 }
 
-function initMobileMapGestures() {
+function initMobileMapSearchGestures() {
   if (!map || isExplorerPreviewEmbed() || !isTouchMobileDevice()) return;
 
-  const container = map.getContainer();
-  const hint = document.getElementById('map-gesture-hint');
-  let hintTimer = 0;
-  let mapInteractionEnabled = false;
+  map.doubleClickZoom.disable();
 
-  map.dragging.disable();
-  map.touchZoom.disable();
-  container.style.touchAction = 'pan-y pinch-zoom';
+  let lastTapTime = 0;
+  let lastTapPoint = null;
+  const doubleTapMs = 350;
+  const doubleTapPx = 36;
 
-  function hideHint() {
-    if (!hint) return;
-    hint.classList.add('hidden');
-    hint.setAttribute('aria-hidden', 'true');
-  }
-
-  function showHint() {
-    if (!hint) return;
-    hint.classList.remove('hidden');
-    hint.setAttribute('aria-hidden', 'false');
-    window.clearTimeout(hintTimer);
-    hintTimer = window.setTimeout(hideHint, 2200);
-  }
-
-  function disableMapInteraction() {
-    mapInteractionEnabled = false;
-    map.dragging.disable();
-    map.touchZoom.disable();
-  }
-
-  function enableMapInteraction() {
-    mapInteractionEnabled = true;
-    hideHint();
-    map.dragging.enable();
-    map.touchZoom.enable();
-  }
-
-  container.addEventListener(
-    'touchstart',
-    (event) => {
-      if (event.touches.length === 1 && !mapInteractionEnabled) {
-        showHint();
-        return;
-      }
-      if (event.touches.length >= 2) {
-        enableMapInteraction();
-      }
-    },
-    { passive: true }
-  );
-
-  container.addEventListener(
+  map.getContainer().addEventListener(
     'touchend',
     (event) => {
-      if (event.touches.length === 0) {
-        disableMapInteraction();
-      }
-    },
-    { passive: true }
-  );
+      if (!mapClickToSearchEnabled) return;
+      if (event.touches.length > 0) return;
 
-  container.addEventListener(
-    'touchcancel',
-    () => {
-      disableMapInteraction();
+      const target = event.target;
+      if (target?.closest?.('.leaflet-marker-pane, .leaflet-popup')) return;
+
+      const touch = event.changedTouches[0];
+      if (!touch) return;
+
+      const now = Date.now();
+      const rect = map.getContainer().getBoundingClientRect();
+      const point = L.point(touch.clientX - rect.left, touch.clientY - rect.top);
+
+      if (
+        lastTapPoint &&
+        now - lastTapTime <= doubleTapMs &&
+        point.distanceTo(lastTapPoint) <= doubleTapPx
+      ) {
+        event.preventDefault();
+        const latlng = map.containerPointToLatLng(point);
+        handleMapClickToSearch({ latlng, originalEvent: event });
+        lastTapTime = 0;
+        lastTapPoint = null;
+        return;
+      }
+
+      lastTapTime = now;
+      lastTapPoint = point;
     },
-    { passive: true }
+    { passive: false }
   );
 }
 
@@ -170,8 +144,11 @@ function initMap() {
     lockMapForPreview();
   } else {
     mapClickToSearchEnabled = true;
-    map.on('click', handleMapClickToSearch);
-    initMobileMapGestures();
+    map.on('click', (event) => {
+      if (!mapClickToSearchEnabled || isTouchMobileDevice()) return;
+      handleMapClickToSearch(event);
+    });
+    initMobileMapSearchGestures();
   }
 }
 

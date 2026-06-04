@@ -116,8 +116,7 @@
       },
       {
         target: '#map-container',
-        text: 'Use two fingers to pan and zoom the map.',
-        revealHint: true,
+        text: 'Drag with one finger to move the map. Double-tap to search that spot.',
       },
     ];
 

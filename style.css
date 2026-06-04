@@ -489,6 +489,16 @@ html.is-scrolling .typewriter-cursor {
   cursor: default;
 }
 
+.hero-map-image {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
 #hero-map.is-map-loading {
   background: var(--leaf-lt);
 }

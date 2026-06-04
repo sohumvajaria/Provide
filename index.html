@@ -99,20 +99,16 @@
       </div>
 
       <div id="hero-map-wrap" data-reveal data-reveal-delay="1" data-motion-group>
-        <div id="hero-map" class="is-map-loading" aria-live="polite" aria-busy="true">
-          <div class="hero-map-placeholder" aria-hidden="true">
-            <svg
-              class="hero-map-placeholder-svg"
-              viewBox="0 0 960 520"
-              preserveAspectRatio="xMidYMid meet"
-              xmlns="http://www.w3.org/2000/svg"
-              role="presentation"
-            >
-              <g class="hero-map-placeholder-states"></g>
-            </svg>
-            <span class="hero-map-shimmer"></span>
-          </div>
-        </div>
+        <img
+          id="hero-map"
+          class="hero-map-image"
+          src="assets/hero-us-map.svg"
+          alt="Map of the United States showing where Provide offers food access resources"
+          width="960"
+          height="520"
+          decoding="async"
+          fetchpriority="high"
+        />
       </div>
     </div>
     </main>
@@ -351,7 +347,6 @@
   <script defer src="scroll-reveal.js"></script>
   <script defer src="typewriter.js"></script>
   <script defer src="cursive-text.js"></script>
-  <script defer src="hero-map-loader.js"></script>
   <script defer src="stat-tilt.js"></script>
   <script defer src="home-nearby.js"></script>
 </body>

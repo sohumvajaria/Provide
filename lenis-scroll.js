@@ -30,23 +30,6 @@
     });
   });
 
-  const heroMap = document.getElementById('hero-map');
-
-  function pauseLenisForMap() {
-    lenis.stop();
-  }
-
-  function resumeLenisForMap() {
-    lenis.start();
-  }
-
-  if (heroMap) {
-    heroMap.addEventListener('pointerdown', pauseLenisForMap);
-    heroMap.addEventListener('pointerup', resumeLenisForMap);
-    heroMap.addEventListener('pointercancel', resumeLenisForMap);
-    heroMap.addEventListener('pointerleave', resumeLenisForMap);
-  }
-
   function destroy() {
     cancelAnimationFrame(rafId);
     scrollCallbacks.clear();
