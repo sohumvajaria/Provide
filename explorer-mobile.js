@@ -59,6 +59,20 @@
     btn.classList.toggle('hidden', !hasResults);
   }
 
+  function bindResultsListScroll() {
+    const list = document.getElementById('results-list');
+    if (!list) return;
+
+    list.addEventListener(
+      'touchmove',
+      (event) => {
+        if (!isMobile() || !document.body.classList.contains('mobile-results-open')) return;
+        event.stopPropagation();
+      },
+      { passive: true }
+    );
+  }
+
   function bindResultsPeek() {
     const panel = document.getElementById('results-drawer-panel');
     if (!panel) return;
@@ -221,6 +235,7 @@
 
     bindDrawerControls();
     bindResultsPeek();
+    bindResultsListScroll();
     bindDetailPanelSheet();
 
     MOBILE_MQ.addEventListener('change', () => {

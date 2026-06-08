@@ -196,9 +196,14 @@ body.page-home {
   --hero-stack-gap: clamp(20px, 3.5vw, 36px);
   --hero-map-gap-top: clamp(0.875rem, 2vw, 1.65rem);
   --hero-footer-pad-x: clamp(24px, 8vw, 112px);
-  --hero-quote-max: min(400px, 54ch);
-  --hero-subtitle-max: min(920px, calc(100vw - var(--hero-pad-x) * 2));
-  --hero-map-max-width: min(100%, 1120px);
+  --hero-content-max: min(72rem, calc(100% - var(--hero-pad-x) * 2));
+  --hero-title-max: min(35rem, 100%);
+  --hero-map-max-width: min(70rem, 100%);
+  --hero-subtitle-max: min(57.5rem, 100%);
+  --hero-quote-max: min(25rem, 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   padding-top: var(--hero-pad-top);
   padding-bottom: 16px;
   padding-left: max(var(--hero-pad-x), env(safe-area-inset-left, 0px));
@@ -210,11 +215,11 @@ body.page-home {
   position: relative;
   z-index: 10;
   width: 100%;
-  max-width: 1200px;
+  max-width: var(--hero-content-max);
   margin-inline: auto;
   display: flex;
   flex-direction: column;
-  align-items: stretch;
+  align-items: center;
   isolation: isolate;
   overflow: visible;
 }
@@ -230,14 +235,20 @@ body.page-home {
   display: inline-flex;
   flex-direction: column;
   align-items: center;
-  width: min(100%, 560px);
+  width: var(--hero-title-max);
   max-width: 100%;
+  container-type: inline-size;
+}
+
+.hero-title .cursive-fallback,
+.hero-title .hero-title-fallback {
+  font-size: clamp(4.5rem, 34cqi, 9rem);
 }
 
 .hero-presenting {
   align-self: flex-start;
-  margin: 0 0 4px clamp(4px, 1vw, 12px);
-  font-size: 12px;
+  margin: 0 0 0.25rem 0.5rem;
+  font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.06em;
   color: var(--leaf);
@@ -253,11 +264,12 @@ body.page-home {
 }
 
 .hero-title.is-loading {
-  min-height: clamp(5.5rem, 14vw, 9.5rem);
+  min-height: clamp(5rem, 12vw, 9.5rem);
 }
 
 .hero-title .cursive-svg {
-  width: min(100%, 560px);
+  width: 100%;
+  max-width: var(--hero-title-max);
   margin-inline: auto;
 }
 
@@ -275,7 +287,8 @@ body.page-home {
 .cursive-svg,
 .hero-title-svg {
   display: block;
-  width: min(100%, 560px);
+  width: 100%;
+  max-width: var(--hero-title-max, 35rem);
   height: auto;
   overflow: visible;
   opacity: 1;
@@ -464,9 +477,10 @@ html.is-scrolling .typewriter-cursor {
 }
 
 .hero-subtitle {
-  font-size: clamp(0.9375rem, 1rem + 0.25vw, 1.15rem);
+  font-size: clamp(0.9375rem, 1rem + 0.15vw, 1.15rem);
   line-height: 1.65;
   color: var(--ink-muted);
+  width: 100%;
   max-width: var(--hero-subtitle-max);
   margin: 0 auto var(--hero-stack-gap);
   font-weight: 400;
@@ -492,12 +506,12 @@ html.is-scrolling .typewriter-cursor {
   flex-direction: row;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: flex-end;
+  justify-content: center;
   gap: clamp(12px, 2.5vw, 28px);
   width: 100%;
+  max-width: var(--hero-map-max-width);
   margin-inline: auto;
-  padding-left: var(--hero-footer-pad-x);
-  padding-right: calc(var(--hero-footer-pad-x) + var(--hero-scroll-reserve));
+  padding-inline: var(--hero-footer-pad-x);
   box-sizing: border-box;
 }
 
@@ -528,13 +542,10 @@ html.is-scrolling .typewriter-cursor {
 .hero-quote {
   position: relative;
   z-index: 12;
-  flex: 0 1 auto;
-  min-width: min(220px, 100%);
+  flex: 0 1 25rem;
+  min-width: 0;
   width: auto;
-  max-width: min(
-    var(--hero-quote-max),
-    calc(100% - 12rem)
-  );
+  max-width: var(--hero-quote-max);
   align-self: center;
   margin: 0;
   padding: 0 0 0 10px;
@@ -561,10 +572,10 @@ html.is-scrolling .typewriter-cursor {
   width: var(--hero-map-max-width);
   aspect-ratio: 838 / 498;
   height: auto;
-  max-height: min(58vh, 620px);
   margin: var(--hero-map-gap-top) auto var(--hero-stack-gap);
   display: flex;
   justify-content: center;
+  align-items: center;
 }
 
 #hero-map {
@@ -3746,30 +3757,52 @@ html[data-theme="dark"] .howto-resource-item:hover {
     z-index: 1100;
     transform: translateY(100%);
     transition: transform 0.28s ease;
-    overflow-y: auto;
-    -webkit-overflow-scrolling: touch;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
     padding-bottom: env(safe-area-inset-bottom);
   }
 
   body.page-explorer.mobile-filters-open #filters-drawer-panel,
   body.page-explorer #filters-drawer-panel.is-open {
-    transform: translateY(0);
+    transform: none;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
   }
 
   body.page-explorer.mobile-results-open #results-drawer-panel,
   body.page-explorer #results-drawer-panel.is-open {
     bottom: 0;
-    transform: translateY(0);
+    transform: none;
     left: 0;
     right: 0;
     width: auto;
     max-height: 78vh;
+    height: min(78vh, calc(100dvh - 72px));
     cursor: default;
   }
 
+  body.page-explorer.mobile-results-open #results-drawer-panel .mobile-drawer-header {
+    flex-shrink: 0;
+  }
+
+  body.page-explorer.mobile-results-open #results-section {
+    flex: 1 1 auto;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
   body.page-explorer.mobile-results-open #results-list {
+    flex: 1 1 auto;
+    min-height: 0;
     max-height: none;
     overflow-y: auto;
+    overflow-x: hidden;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+    touch-action: pan-y;
   }
 
   body.page-explorer.mobile-has-results:not(.mobile-results-open):not(.mobile-filters-open)
@@ -3847,7 +3880,7 @@ html[data-theme="dark"] .howto-resource-item:hover {
   }
 
   body.page-explorer #results-list {
-    min-height: 200px;
+    min-height: 0;
     max-height: none;
   }
 
