@@ -124,7 +124,99 @@ function initMobileMapSearchGestures() {
 }
 
 // ─── Init Map ─────────────────────────────────────────────────
+const MAP_TILE_PROVIDERS = [
+  {
+    url: 'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',
+    options: {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+      maxZoom: 19,
+      subdomains: 'abc',
+    },
+  },
+  {
+    url: 'https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png',
+    options: {
+      attribution: '&copy; OpenStreetMap &copy; <a href="https://carto.com/attributions">CARTO</a>',
+      maxZoom: 20,
+      subdomains: 'abcd',
+    },
+  },
+  {
+    url: 'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',
+    options: {
+      attribution: '&copy; OpenStreetMap &copy; <a href="https://carto.com/attributions">CARTO</a>',
+      maxZoom: 20,
+      subdomains: 'abcd',
+    },
+  },
+];
+
+function showMapBootError(message) {
+  const mapEl = document.getElementById('map');
+  if (!mapEl) return;
+  mapEl.innerHTML = `<div class="map-boot-error" role="alert">${message}</div>`;
+}
+
+function addResilientTileLayer(targetMap) {
+  let providerIndex = 0;
+  let activeLayer = null;
+  let errorCount = 0;
+  let loadedCount = 0;
+  let switchTimer = 0;
+
+  function tryProvider(index) {
+    if (activeLayer) {
+      targetMap.removeLayer(activeLayer);
+      activeLayer = null;
+    }
+
+    if (index >= MAP_TILE_PROVIDERS.length) {
+      showMapBootError(
+        'Map tiles could not be loaded. If you are in China or on a restricted network, try a VPN or check that tile servers are reachable.'
+      );
+      return;
+    }
+
+    providerIndex = index;
+    errorCount = 0;
+    loadedCount = 0;
+    const provider = MAP_TILE_PROVIDERS[index];
+    activeLayer = L.tileLayer(provider.url, provider.options);
+
+    activeLayer.on('tileload', () => {
+      loadedCount += 1;
+      if (switchTimer) {
+        window.clearTimeout(switchTimer);
+        switchTimer = 0;
+      }
+    });
+
+    activeLayer.on('tileerror', () => {
+      errorCount += 1;
+      if (loadedCount > 0 || providerIndex >= MAP_TILE_PROVIDERS.length - 1) return;
+      if (errorCount < 4) return;
+      if (switchTimer) return;
+      switchTimer = window.setTimeout(() => {
+        switchTimer = 0;
+        if (loadedCount > 0) return;
+        tryProvider(providerIndex + 1);
+      }, 1200);
+    });
+
+    activeLayer.addTo(targetMap);
+  }
+
+  tryProvider(0);
+}
+
 function initMap() {
+  if (typeof L === 'undefined') {
+    showMapBootError(
+      'Leaflet failed to load. Ensure <code>vendor/leaflet/leaflet.js</code> is present when running locally.'
+    );
+    return;
+  }
+
   const isPreview = isExplorerPreviewEmbed();
 
   map = L.map('map', {
@@ -133,10 +225,7 @@ function initMap() {
     zoomControl: !isPreview,
   });
 
-  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    attribution: '&copy; OpenStreetMap contributors',
-    maxZoom: 19,
-  }).addTo(map);
+  addResilientTileLayer(map);
 
   map.on('zoomend', updateTransitStopVisibility);
 

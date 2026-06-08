@@ -59,20 +59,6 @@
     btn.classList.toggle('hidden', !hasResults);
   }
 
-  function bindResultsListScroll() {
-    const list = document.getElementById('results-list');
-    if (!list) return;
-
-    list.addEventListener(
-      'touchmove',
-      (event) => {
-        if (!isMobile() || !document.body.classList.contains('mobile-results-open')) return;
-        event.stopPropagation();
-      },
-      { passive: true }
-    );
-  }
-
   function bindResultsPeek() {
     const panel = document.getElementById('results-drawer-panel');
     if (!panel) return;
@@ -81,7 +67,7 @@
       if (!isMobile()) return;
       if (!document.body.classList.contains('mobile-has-results')) return;
       if (document.body.classList.contains('mobile-results-open')) return;
-      if (event.target.closest('.result-card, [data-close-drawer], .mobile-drawer-close')) return;
+      if (event.target.closest('#results-list, [data-close-drawer], .mobile-drawer-close')) return;
       openResultsDrawer();
     });
   }
@@ -235,7 +221,6 @@
 
     bindDrawerControls();
     bindResultsPeek();
-    bindResultsListScroll();
     bindDetailPanelSheet();
 
     MOBILE_MQ.addEventListener('change', () => {
