@@ -24,9 +24,27 @@ const projection = geoAlbersUsa().translate([WIDTH / 2, HEIGHT / 2]).scale(1);
 const path = geoPath(projection);
 
 projection.fitExtent(
-  [[WIDTH * 0.06, HEIGHT * 0.1], [WIDTH * 0.94, HEIGHT * 0.9]],
+  [[WIDTH * 0.04, HEIGHT * 0.04], [WIDTH * 0.96, HEIGHT * 0.96]],
   { type: 'FeatureCollection', features: states }
 );
+
+const [[boundsX0, boundsY0], [boundsX1, boundsY1]] = states.reduce(
+  (acc, stateFeature) => {
+    const [[x0, y0], [x1, y1]] = path.bounds(stateFeature);
+    if (!Number.isFinite(x0)) return acc;
+    return [
+      [Math.min(acc[0][0], x0), Math.min(acc[0][1], y0)],
+      [Math.max(acc[1][0], x1), Math.max(acc[1][1], y1)],
+    ];
+  },
+  [[Infinity, Infinity], [-Infinity, -Infinity]]
+);
+
+const viewPad = 10;
+const viewBoxX = Math.max(0, boundsX0 - viewPad);
+const viewBoxY = Math.max(0, boundsY0 - viewPad);
+const viewBoxW = Math.min(WIDTH - viewBoxX, boundsX1 - boundsX0 + viewPad * 2);
+const viewBoxH = Math.min(HEIGHT - viewBoxY, boundsY1 - boundsY0 + viewPad * 2);
 
 const statePaths = states
   .map((stateFeature) => {
@@ -57,7 +75,7 @@ states.forEach((stateFeature) => {
 });
 
 const svg = `<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${WIDTH} ${HEIGHT}" role="img" aria-label="Map of the United States">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="${viewBoxX} ${viewBoxY} ${viewBoxW} ${viewBoxH}" role="img" aria-label="Map of the United States">
   <g fill="#d8f3dc" stroke="rgba(45, 106, 79, 0.35)" stroke-width="0.6">
     ${statePaths}
   </g>

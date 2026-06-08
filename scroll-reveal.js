@@ -1,5 +1,6 @@
 const REVEAL_THRESHOLD = 0.08;
 const REVEAL_ROOT_MARGIN = '0px 0px 8% 0px';
+const HERO_REVEAL_STEP_MS = 120;
 
 function revealElement(el) {
   el.classList.add('is-revealed');
@@ -13,6 +14,21 @@ function revealHowToAboveFold() {
   ).forEach(revealElement);
 }
 
+function revealHeroSequence() {
+  const heroReveals = [...document.querySelectorAll('#hero [data-reveal]')].sort((a, b) => {
+    const delayA = Number(a.getAttribute('data-reveal-delay') || 0);
+    const delayB = Number(b.getAttribute('data-reveal-delay') || 0);
+    return delayA - delayB;
+  });
+
+  requestAnimationFrame(() => {
+    heroReveals.forEach((el) => {
+      const step = Number(el.getAttribute('data-reveal-delay') || 0);
+      window.setTimeout(() => revealElement(el), step * HERO_REVEAL_STEP_MS);
+    });
+  });
+}
+
 function initScrollReveal() {
   const revealEls = document.querySelectorAll('[data-reveal], [data-reveal-group]');
   if (!revealEls.length) return;
@@ -23,7 +39,7 @@ function initScrollReveal() {
     return;
   }
 
-  document.querySelectorAll('#hero [data-reveal]').forEach(revealElement);
+  revealHeroSequence();
   revealHowToAboveFold();
 
   if (typeof IntersectionObserver === 'undefined') {
@@ -62,6 +78,7 @@ function initScrollReveal() {
 
   revealEls.forEach((el) => {
     if (el.classList.contains('is-revealed')) return;
+    if (el.closest('#hero')) return;
     observer.observe(el);
   });
 }

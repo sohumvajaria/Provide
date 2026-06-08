@@ -51,9 +51,25 @@
   }
 
   function setShowResultsVisible(visible) {
+    const hasResults = Boolean(visible && isMobile());
+    document.body.classList.toggle('mobile-has-results', hasResults);
+
     const btn = document.getElementById('mobile-show-results-btn');
     if (!btn) return;
-    btn.classList.toggle('hidden', !visible || !isMobile());
+    btn.classList.toggle('hidden', !hasResults);
+  }
+
+  function bindResultsPeek() {
+    const panel = document.getElementById('results-drawer-panel');
+    if (!panel) return;
+
+    panel.addEventListener('click', (event) => {
+      if (!isMobile()) return;
+      if (!document.body.classList.contains('mobile-has-results')) return;
+      if (document.body.classList.contains('mobile-results-open')) return;
+      if (event.target.closest('.result-card, [data-close-drawer], .mobile-drawer-close')) return;
+      openResultsDrawer();
+    });
   }
 
   function bindDrawerControls() {
@@ -204,6 +220,7 @@
     if (!document.body.classList.contains('page-explorer')) return;
 
     bindDrawerControls();
+    bindResultsPeek();
     bindDetailPanelSheet();
 
     MOBILE_MQ.addEventListener('change', () => {

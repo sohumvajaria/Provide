@@ -29,7 +29,7 @@
 <body class="page-home">
 
   <section id="hero" aria-label="Provide home">
-    <nav id="hero-nav">
+    <nav id="hero-nav" data-reveal>
       <a href="index.html" class="nav-logo">
         <svg class="nav-sprout" width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <path class="nav-beanstalk-soil" d="M8.5 27.6Q16 26.4 23.5 27.6"/>
@@ -57,63 +57,66 @@
     <main id="main-content">
     <div id="hero-inner">
       <div id="hero-copy">
-        <p
-          class="hero-presenting"
-          data-reveal
-          data-typewriter
-          data-typewriter-delay="0"
-        >
-          Presenting...
-        </p>
-        <h1
-          id="hero-title"
-          class="hero-title cursive-text is-loading"
-          data-cursive-text="Provide"
-          data-draw-on="load"
-          data-font-size="128"
-          aria-label="Provide"
-        >
-          <span class="cursive-fallback">Provide</span>
-          <svg class="cursive-svg" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
-            <g class="cursive-glyphs"></g>
-          </svg>
-        </h1>
-        <p
-          class="hero-subtitle"
-          data-reveal
-          data-reveal-delay="1"
-        >
+        <div class="hero-heading" data-reveal data-reveal-delay="1">
+          <div class="hero-title-cluster">
+            <p
+              class="hero-presenting"
+              data-typewriter
+              data-typewriter-delay="0"
+            >
+              Presenting...
+            </p>
+            <h1
+              id="hero-title"
+              class="hero-title cursive-text is-loading"
+              data-cursive-text="Provide"
+              data-draw-on="load"
+              data-font-size="128"
+              aria-label="Provide"
+            >
+              <span class="cursive-fallback">Provide</span>
+              <svg class="cursive-svg" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+                <g class="cursive-glyphs"></g>
+              </svg>
+            </h1>
+          </div>
+        </div>
+
+        <div id="hero-map-wrap" data-reveal data-reveal-delay="2" data-motion-group>
+          <img
+            id="hero-map"
+            class="hero-map-image"
+            src="assets/hero-us-map.svg"
+            alt="Map of the United States showing where Provide offers food access resources"
+            width="960"
+            height="520"
+            decoding="async"
+            fetchpriority="high"
+          />
+        </div>
+
+        <p class="hero-subtitle" data-reveal data-reveal-delay="3">
           Communities deserve to know what’s nearby. Find SNAP retailers, food pantries, free meals, and WIC: started in North Carolina, expanding nationwide.
         </p>
         <p id="hero-nearby-count" class="hero-nearby-count" role="status" aria-live="polite" hidden></p>
-        <a href="explorer.html" class="hero-cta" data-reveal data-reveal-delay="2">Explore the dashboard →</a>
-        <blockquote class="hero-quote" data-reveal data-reveal-delay="3" cite="https://www.farmingwhileblack.org/">
-          <p
-            class="hero-quote-text"
-            data-typewriter
-            data-typewriter-delay="0"
-          >
-            “Food sovereignty is the right of peoples to healthy and culturally appropriate food produced through ecologically sound and sustainable methods.” — Leah Penniman
-          </p>
-        </blockquote>
-      </div>
 
-      <div id="hero-map-wrap" data-reveal data-reveal-delay="1" data-motion-group>
-        <img
-          id="hero-map"
-          class="hero-map-image"
-          src="assets/hero-us-map.svg"
-          alt="Map of the United States showing where Provide offers food access resources"
-          width="960"
-          height="520"
-          decoding="async"
-          fetchpriority="high"
-        />
+        <div class="hero-footer" data-reveal data-reveal-delay="4">
+          <a href="explorer.html" class="hero-cta">Explore the dashboard →</a>
+          <blockquote class="hero-quote" cite="https://www.farmingwhileblack.org/">
+            <p
+              class="hero-quote-text"
+              data-typewriter
+              data-typewriter-delay="0"
+            >
+              “Food sovereignty is the right of peoples to healthy and culturally appropriate food produced through ecologically sound and sustainable methods.” — Leah Penniman
+            </p>
+          </blockquote>
+        </div>
       </div>
     </div>
     </main>
 
-    <a href="#stats" class="hero-scroll" aria-label="Scroll to statistics">
+    <a href="#stats" class="hero-scroll" data-reveal data-reveal-delay="5" aria-label="Scroll to statistics">
       <span class="hero-scroll-line"></span>
       <span class="hero-scroll-label">SCROLL</span>
     </a>
@@ -320,6 +323,7 @@
       <h2
         id="closing-title"
         class="hero-title hero-title--closing cursive-text is-loading"
+        data-reveal
         data-cursive-text="Provide"
         data-draw-on="scroll"
         data-font-size="152"
