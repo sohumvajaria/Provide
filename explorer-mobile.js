@@ -14,19 +14,35 @@
     return document.getElementById('mobile-drawer-backdrop');
   }
 
+  function updateExpandButton() {
+    const isExpanded = document.body.classList.contains('results-expanded');
+    document.querySelectorAll('.results-expand-btn').forEach((btn) => {
+      btn.setAttribute('aria-expanded', isExpanded ? 'true' : 'false');
+      btn.setAttribute('aria-label', isExpanded ? 'Minimize results' : 'Expand results');
+    });
+  }
+
   function updateBackdrop() {
     const backdrop = getBackdrop();
     if (!backdrop) return;
-    const open =
-      document.body.classList.contains('mobile-filters-open') ||
-      document.body.classList.contains('mobile-results-open');
+    const open = document.body.classList.contains('mobile-filters-open');
     backdrop.classList.toggle('hidden', !open);
     backdrop.setAttribute('aria-hidden', open ? 'false' : 'true');
   }
 
+  function collapseResults() {
+    setBodyClass('results-expanded', false);
+    const panel = document.getElementById('results-drawer-panel');
+    panel?.classList.remove('is-expanded');
+    if (isMobile()) {
+      panel?.classList.remove('is-open');
+    }
+    updateExpandButton();
+  }
+
   function closeDrawers() {
     setBodyClass('mobile-filters-open', false);
-    setBodyClass('mobile-results-open', false);
+    collapseResults();
     document.getElementById('filters-drawer-panel')?.classList.remove('is-open');
     document.getElementById('results-drawer-panel')?.classList.remove('is-open');
     updateBackdrop();
@@ -34,41 +50,62 @@
 
   function openFiltersDrawer() {
     if (!isMobile()) return;
-    setBodyClass('mobile-results-open', false);
+    collapseResults();
     document.getElementById('results-drawer-panel')?.classList.remove('is-open');
     setBodyClass('mobile-filters-open', true);
     document.getElementById('filters-drawer-panel')?.classList.add('is-open');
     updateBackdrop();
   }
 
-  function openResultsDrawer() {
-    if (!isMobile()) return;
+  function expandResults() {
+    if (!document.body.classList.contains('mobile-has-results')) return;
     setBodyClass('mobile-filters-open', false);
     document.getElementById('filters-drawer-panel')?.classList.remove('is-open');
-    setBodyClass('mobile-results-open', true);
-    document.getElementById('results-drawer-panel')?.classList.add('is-open');
+    setBodyClass('results-expanded', true);
+    const panel = document.getElementById('results-drawer-panel');
+    panel?.classList.add('is-expanded');
+    if (isMobile()) {
+      panel?.classList.add('is-open');
+    }
+    updateExpandButton();
     updateBackdrop();
   }
 
-  function setShowResultsVisible(visible) {
-    const hasResults = Boolean(visible && isMobile());
-    document.body.classList.toggle('mobile-has-results', hasResults);
-
-    const btn = document.getElementById('mobile-show-results-btn');
-    if (!btn) return;
-    btn.classList.toggle('hidden', !hasResults);
+  function openResultsDrawer() {
+    expandResults();
   }
 
-  function bindResultsPeek() {
-    const panel = document.getElementById('results-drawer-panel');
-    if (!panel) return;
+  function toggleResultsExpanded() {
+    if (!document.body.classList.contains('mobile-has-results')) return;
+    if (document.body.classList.contains('results-expanded')) {
+      collapseResults();
+      return;
+    }
+    expandResults();
+  }
 
-    panel.addEventListener('click', (event) => {
-      if (!isMobile()) return;
-      if (!document.body.classList.contains('mobile-has-results')) return;
-      if (document.body.classList.contains('mobile-results-open')) return;
-      if (event.target.closest('#results-list, [data-close-drawer], .mobile-drawer-close')) return;
-      openResultsDrawer();
+  function setShowResultsVisible(visible) {
+    const hasResults = Boolean(visible);
+    document.body.classList.toggle('mobile-has-results', hasResults);
+
+    if (!hasResults) {
+      collapseResults();
+    }
+
+    const btn = document.getElementById('mobile-show-results-btn');
+    if (btn) {
+      btn.classList.toggle('hidden', !hasResults);
+    }
+
+    updateExpandButton();
+  }
+
+  function bindResultsExpand() {
+    document.querySelectorAll('.results-expand-btn').forEach((btn) => {
+      btn.addEventListener('click', (event) => {
+        event.stopPropagation();
+        toggleResultsExpanded();
+      });
     });
   }
 
@@ -88,7 +125,7 @@
     }
 
     if (resultsBtn) {
-      resultsBtn.addEventListener('click', openResultsDrawer);
+      resultsBtn.addEventListener('click', expandResults);
     }
 
     if (backdrop) {
@@ -96,7 +133,13 @@
     }
 
     document.querySelectorAll('[data-close-drawer]').forEach((btn) => {
-      btn.addEventListener('click', closeDrawers);
+      btn.addEventListener('click', () => {
+        if (document.body.classList.contains('results-expanded')) {
+          collapseResults();
+          return;
+        }
+        closeDrawers();
+      });
     });
   }
 
@@ -220,11 +263,23 @@
     if (!document.body.classList.contains('page-explorer')) return;
 
     bindDrawerControls();
-    bindResultsPeek();
+    bindResultsExpand();
     bindDetailPanelSheet();
+    updateExpandButton();
 
     MOBILE_MQ.addEventListener('change', () => {
-      if (!isMobile()) closeDrawers();
+      if (!isMobile()) {
+        setBodyClass('mobile-filters-open', false);
+        document.getElementById('filters-drawer-panel')?.classList.remove('is-open');
+        document.getElementById('results-drawer-panel')?.classList.remove('is-open');
+        updateBackdrop();
+        return;
+      }
+      if (document.body.classList.contains('results-expanded')) {
+        document.getElementById('results-drawer-panel')?.classList.add('is-open', 'is-expanded');
+      } else {
+        closeDrawers();
+      }
     });
 
     window.setTimeout(createOnboardingOverlay, 800);
@@ -241,6 +296,8 @@
     openResultsDrawer,
     openFiltersDrawer,
     closeDrawers,
+    expandResults,
+    collapseResults,
     setShowResultsVisible,
   };
 })();

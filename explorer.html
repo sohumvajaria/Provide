@@ -209,14 +209,50 @@
       <div id="results-drawer-panel" class="mobile-drawer-panel">
         <div class="mobile-drawer-header mobile-only">
           <span class="mobile-drawer-title">Results</span>
-          <button type="button" class="mobile-drawer-close" data-close-drawer aria-label="Close results">Done</button>
+          <div class="mobile-drawer-actions">
+            <button
+              type="button"
+              id="mobile-results-expand-btn"
+              class="mobile-drawer-expand results-expand-btn"
+              aria-label="Expand results"
+              aria-expanded="false"
+            >
+              <svg class="results-expand-icon mobile-drawer-expand-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M8 4H4v4M16 4h4v4M4 16v4h4M16 16h4v4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M8 8L4 4M16 8l4-4M8 16l-4 4M16 16l4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+              <svg class="results-expand-collapse-icon mobile-drawer-collapse-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M4 8V4h4M20 8V4h-4M4 16v4h4M20 16v4h-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M8 8 4 4M16 8l4-4M8 16l-4 4M16 16l4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </button>
+            <button type="button" class="mobile-drawer-close" data-close-drawer aria-label="Close results">Done</button>
+          </div>
         </div>
 
       <div id="results-section">
         <div id="results-header">
           <div class="results-header-top">
             <span class="field-label">Results</span>
-            <span id="results-count">—</span>
+            <div class="results-header-actions">
+              <span id="results-count">—</span>
+              <button
+                type="button"
+                id="desktop-results-expand-btn"
+                class="results-expand-btn desktop-only"
+                aria-label="Expand results"
+                aria-expanded="false"
+              >
+                <svg class="results-expand-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M8 4H4v4M16 4h4v4M4 16v4h4M16 16h4v4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M8 8L4 4M16 8l4-4M8 16l-4 4M16 16l4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+                <svg class="results-expand-collapse-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M4 8V4h4M20 8V4h-4M4 16v4h4M20 16v4h-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M8 8 4 4M16 8l4-4M8 16l-4 4M16 16l4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </button>
+            </div>
           </div>
           <div class="results-utility-btns">
             <button type="button" id="copy-link-btn" class="copy-link-btn" style="display:none">
