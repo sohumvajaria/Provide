@@ -23,7 +23,6 @@
 <body class="page-explorer">
 
   <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" aria-hidden="true">↑ Top</button>
-  <a href="how-to.html" id="explorer-help-btn" class="explorer-help-btn" aria-label="How to use Provide">?</a>
 
   <div id="app">
 
@@ -50,7 +49,13 @@
           </div>
         </a>
         <nav class="sidebar-nav-links" aria-label="Explorer navigation">
-          <a href="how-to.html" class="sidebar-nav-link">User Guide</a>
+          <div class="sidebar-guide-row">
+            <span class="sidebar-questions-label">Questions?</span>
+            <svg class="sidebar-questions-arrow" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <a href="how-to.html" class="sidebar-nav-link" id="explorer-user-guide-link">User Guide</a>
+          </div>
         </nav>
       </div>
 
@@ -87,6 +92,9 @@
             <button class="radius-btn" type="button" data-miles="10">10 mi</button>
           </div>
         </div>
+        <button type="button" class="mobile-filters-trigger mobile-only" data-mobile-filters-open aria-expanded="false">
+          Filters &amp; map layers
+        </button>
       </div>
 
       <div id="filters-drawer-panel" class="mobile-drawer-panel">
@@ -337,12 +345,16 @@
           <span class="stat-label">WIC</span>
         </div>
       </div>
+
+      <div class="explorer-help-anchor">
+        <a href="how-to.html" id="explorer-help-btn" class="explorer-help-btn" aria-label="How to use Provide">?</a>
+      </div>
     </div>
 
   </div>
 
   <div id="mobile-fab-bar" class="mobile-only">
-    <button type="button" id="mobile-filters-btn" class="mobile-fab-pill">Filters</button>
+    <button type="button" id="mobile-filters-btn" class="mobile-fab-pill" data-mobile-filters-open aria-expanded="false">Filters</button>
     <button type="button" id="mobile-show-results-btn" class="mobile-fab-pill hidden">Show results</button>
   </div>
 

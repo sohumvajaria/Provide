@@ -22,6 +22,13 @@
     });
   }
 
+  function updateFiltersButtons() {
+    const isOpen = document.body.classList.contains('mobile-filters-open');
+    document.querySelectorAll('[data-mobile-filters-open]').forEach((btn) => {
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  }
+
   function updateBackdrop() {
     const backdrop = getBackdrop();
     if (!backdrop) return;
@@ -46,6 +53,7 @@
     document.getElementById('filters-drawer-panel')?.classList.remove('is-open');
     document.getElementById('results-drawer-panel')?.classList.remove('is-open');
     updateBackdrop();
+    updateFiltersButtons();
   }
 
   function openFiltersDrawer() {
@@ -55,6 +63,7 @@
     setBodyClass('mobile-filters-open', true);
     document.getElementById('filters-drawer-panel')?.classList.add('is-open');
     updateBackdrop();
+    updateFiltersButtons();
   }
 
   function expandResults() {
@@ -110,19 +119,18 @@
   }
 
   function bindDrawerControls() {
-    const filtersBtn = document.getElementById('mobile-filters-btn');
     const resultsBtn = document.getElementById('mobile-show-results-btn');
     const backdrop = getBackdrop();
 
-    if (filtersBtn) {
-      filtersBtn.addEventListener('click', () => {
+    document.querySelectorAll('[data-mobile-filters-open]').forEach((btn) => {
+      btn.addEventListener('click', () => {
         if (document.body.classList.contains('mobile-filters-open')) {
           closeDrawers();
         } else {
           openFiltersDrawer();
         }
       });
-    }
+    });
 
     if (resultsBtn) {
       resultsBtn.addEventListener('click', expandResults);
@@ -170,8 +178,8 @@
         text: 'Enter an address or ZIP code, then tap Find.',
       },
       {
-        target: '#mobile-filters-btn',
-        text: 'Tap Filters to choose resource types and map layers.',
+        target: '.mobile-filters-trigger',
+        text: 'Tap Filters & map layers to choose resource types, food scarcity, and bus routes.',
       },
       {
         target: '#map-container',
@@ -266,6 +274,7 @@
     bindResultsExpand();
     bindDetailPanelSheet();
     updateExpandButton();
+    updateFiltersButtons();
 
     MOBILE_MQ.addEventListener('change', () => {
       if (!isMobile()) {
