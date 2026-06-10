@@ -1,6 +1,7 @@
 (function initExplorerMobile() {
   const MOBILE_MQ = window.matchMedia('(max-width: 640px)');
   const ONBOARDING_KEY = 'provide-explorer-onboarding-v1';
+  const SWIPE_THRESHOLD = 50;
 
   function isMobile() {
     return MOBILE_MQ.matches;
@@ -32,9 +33,8 @@
   function updateBackdrop() {
     const backdrop = getBackdrop();
     if (!backdrop) return;
-    const open = document.body.classList.contains('mobile-filters-open');
-    backdrop.classList.toggle('hidden', !open);
-    backdrop.setAttribute('aria-hidden', open ? 'false' : 'true');
+    backdrop.classList.add('hidden');
+    backdrop.setAttribute('aria-hidden', 'true');
   }
 
   function collapseResults() {
@@ -45,6 +45,21 @@
       panel?.classList.remove('is-open');
     }
     updateExpandButton();
+    document.dispatchEvent(new CustomEvent('provide:mobile-results-changed'));
+  }
+
+  function collapseResultsBar() {
+    if (!document.body.classList.contains('mobile-has-results')) return;
+    collapseResults();
+    setBodyClass('mobile-results-collapsed', true);
+    document.dispatchEvent(new CustomEvent('provide:mobile-results-changed'));
+  }
+
+  function showResultsPeek() {
+    if (!document.body.classList.contains('mobile-has-results')) return;
+    setBodyClass('mobile-results-collapsed', false);
+    collapseResults();
+    document.dispatchEvent(new CustomEvent('provide:mobile-results-changed'));
   }
 
   function closeDrawers() {
@@ -56,9 +71,17 @@
     updateFiltersButtons();
   }
 
+  function closeFiltersDrawer() {
+    setBodyClass('mobile-filters-open', false);
+    document.getElementById('filters-drawer-panel')?.classList.remove('is-open');
+    updateBackdrop();
+    updateFiltersButtons();
+  }
+
   function openFiltersDrawer() {
     if (!isMobile()) return;
     collapseResults();
+    setBodyClass('mobile-results-collapsed', true);
     document.getElementById('results-drawer-panel')?.classList.remove('is-open');
     setBodyClass('mobile-filters-open', true);
     document.getElementById('filters-drawer-panel')?.classList.add('is-open');
@@ -70,6 +93,9 @@
     if (!document.body.classList.contains('mobile-has-results')) return;
     setBodyClass('mobile-filters-open', false);
     document.getElementById('filters-drawer-panel')?.classList.remove('is-open');
+    if (isMobile()) {
+      setBodyClass('mobile-results-collapsed', false);
+    }
     setBodyClass('results-expanded', true);
     const panel = document.getElementById('results-drawer-panel');
     panel?.classList.add('is-expanded');
@@ -78,16 +104,18 @@
     }
     updateExpandButton();
     updateBackdrop();
+    updateFiltersButtons();
+    document.dispatchEvent(new CustomEvent('provide:mobile-results-changed'));
   }
 
   function openResultsDrawer() {
-    expandResults();
+    showResultsPeek();
   }
 
   function toggleResultsExpanded() {
     if (!document.body.classList.contains('mobile-has-results')) return;
     if (document.body.classList.contains('results-expanded')) {
-      collapseResults();
+      showResultsPeek();
       return;
     }
     expandResults();
@@ -99,6 +127,10 @@
 
     if (!hasResults) {
       collapseResults();
+      setBodyClass('mobile-results-collapsed', false);
+    } else if (isMobile()) {
+      setBodyClass('mobile-results-collapsed', true);
+      collapseResults();
     }
 
     const btn = document.getElementById('mobile-show-results-btn');
@@ -107,6 +139,7 @@
     }
 
     updateExpandButton();
+    document.dispatchEvent(new CustomEvent('provide:mobile-results-changed'));
   }
 
   function bindResultsExpand() {
@@ -118,14 +151,96 @@
     });
   }
 
+  function bindResultsSwipe() {
+    const panel = document.getElementById('results-drawer-panel');
+    if (!panel) return;
+
+    let startY = 0;
+    let startX = 0;
+
+    panel.addEventListener('touchstart', (event) => {
+      if (!isMobile() || !document.body.classList.contains('mobile-has-results')) return;
+      if (document.body.classList.contains('mobile-filters-open')) return;
+      startY = event.touches[0].clientY;
+      startX = event.touches[0].clientX;
+    }, { passive: true });
+
+    panel.addEventListener('touchend', (event) => {
+      if (!isMobile() || !document.body.classList.contains('mobile-has-results')) return;
+      if (document.body.classList.contains('mobile-filters-open')) return;
+
+      const endY = event.changedTouches[0].clientY;
+      const endX = event.changedTouches[0].clientX;
+      const deltaY = endY - startY;
+      const deltaX = endX - startX;
+
+      if (Math.abs(deltaY) < SWIPE_THRESHOLD || Math.abs(deltaX) > Math.abs(deltaY)) return;
+
+      if (deltaY > 0) {
+        if (document.body.classList.contains('results-expanded')) {
+          showResultsPeek();
+          return;
+        }
+        collapseResultsBar();
+        return;
+      }
+
+      if (document.body.classList.contains('mobile-results-collapsed')) {
+        showResultsPeek();
+        return;
+      }
+
+      if (!document.body.classList.contains('results-expanded')) {
+        expandResults();
+      }
+    }, { passive: true });
+
+    const grab = panel.querySelector('.mobile-results-grab');
+    if (grab) {
+      grab.addEventListener('click', () => {
+        if (!isMobile() || !document.body.classList.contains('mobile-has-results')) return;
+        if (document.body.classList.contains('mobile-results-collapsed')) {
+          showResultsPeek();
+          return;
+        }
+        if (!document.body.classList.contains('results-expanded')) {
+          collapseResultsBar();
+        }
+      });
+    }
+
+    const header = panel.querySelector('.mobile-drawer-header');
+    if (header) {
+      header.addEventListener('click', (event) => {
+        if (!isMobile() || !document.body.classList.contains('mobile-has-results')) return;
+        if (!document.body.classList.contains('mobile-results-collapsed')) return;
+        if (event.target.closest('button')) return;
+        showResultsPeek();
+      });
+    }
+  }
+
+  function bindFiltersPanel() {
+    const panel = document.getElementById('filters-drawer-panel');
+    if (!panel) return;
+
+    panel.addEventListener('click', (event) => {
+      event.stopPropagation();
+    });
+
+    panel.addEventListener('touchstart', (event) => {
+      event.stopPropagation();
+    }, { passive: true });
+  }
+
   function bindDrawerControls() {
     const resultsBtn = document.getElementById('mobile-show-results-btn');
-    const backdrop = getBackdrop();
 
     document.querySelectorAll('[data-mobile-filters-open]').forEach((btn) => {
-      btn.addEventListener('click', () => {
+      btn.addEventListener('click', (event) => {
+        event.stopPropagation();
         if (document.body.classList.contains('mobile-filters-open')) {
-          closeDrawers();
+          closeFiltersDrawer();
         } else {
           openFiltersDrawer();
         }
@@ -133,20 +248,20 @@
     });
 
     if (resultsBtn) {
-      resultsBtn.addEventListener('click', expandResults);
-    }
-
-    if (backdrop) {
-      backdrop.addEventListener('click', closeDrawers);
+      resultsBtn.addEventListener('click', showResultsPeek);
     }
 
     document.querySelectorAll('[data-close-drawer]').forEach((btn) => {
       btn.addEventListener('click', () => {
-        if (document.body.classList.contains('results-expanded')) {
-          collapseResults();
+        if (btn.closest('#filters-drawer-panel')) {
+          closeFiltersDrawer();
           return;
         }
-        closeDrawers();
+        if (document.body.classList.contains('results-expanded')) {
+          showResultsPeek();
+          return;
+        }
+        collapseResultsBar();
       });
     });
   }
@@ -272,13 +387,17 @@
 
     bindDrawerControls();
     bindResultsExpand();
+    bindResultsSwipe();
+    bindFiltersPanel();
     bindDetailPanelSheet();
     updateExpandButton();
     updateFiltersButtons();
+    updateBackdrop();
 
     MOBILE_MQ.addEventListener('change', () => {
       if (!isMobile()) {
         setBodyClass('mobile-filters-open', false);
+        setBodyClass('mobile-results-collapsed', false);
         document.getElementById('filters-drawer-panel')?.classList.remove('is-open');
         document.getElementById('results-drawer-panel')?.classList.remove('is-open');
         updateBackdrop();
@@ -305,8 +424,11 @@
     openResultsDrawer,
     openFiltersDrawer,
     closeDrawers,
+    closeFiltersDrawer,
     expandResults,
     collapseResults,
+    collapseResultsBar,
+    showResultsPeek,
     setShowResultsVisible,
   };
 })();

@@ -1,6 +1,11 @@
 (function initBackToTop() {
   const SCROLL_THRESHOLD = 300;
 
+  function isMobileExplorer() {
+    return document.body.classList.contains('page-explorer')
+      && window.matchMedia('(max-width: 640px)').matches;
+  }
+
   function getScrollTop() {
     return (
       window.scrollY ||
@@ -12,12 +17,10 @@
 
   function scrollToTop() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
-    const scrollables = document.querySelectorAll(
-      '#results-list, .mobile-drawer-panel.is-open'
-    );
-    scrollables.forEach((el) => {
-      el.scrollTo({ top: 0, behavior: 'smooth' });
-    });
+    const resultsList = document.getElementById('results-list');
+    if (resultsList) {
+      resultsList.scrollTo({ top: 0, behavior: 'smooth' });
+    }
   }
 
   function init() {
@@ -25,16 +28,23 @@
     if (!btn) return;
 
     const updateVisibility = () => {
-      const scrollTop = getScrollTop();
       const resultsList = document.getElementById('results-list');
       const resultsScroll = resultsList ? resultsList.scrollTop : 0;
-      const isVisible = scrollTop > SCROLL_THRESHOLD || resultsScroll > SCROLL_THRESHOLD;
+      const mobileResultsOpen = isMobileExplorer()
+        && document.body.classList.contains('mobile-has-results')
+        && !document.body.classList.contains('mobile-results-collapsed');
+      const scrollTop = getScrollTop();
+      const isVisible = mobileResultsOpen
+        ? resultsScroll > SCROLL_THRESHOLD
+        : scrollTop > SCROLL_THRESHOLD || resultsScroll > SCROLL_THRESHOLD;
+
       btn.classList.toggle('is-visible', isVisible);
       btn.setAttribute('aria-hidden', isVisible ? 'false' : 'true');
     };
 
     btn.addEventListener('click', scrollToTop);
     window.addEventListener('scroll', updateVisibility, { passive: true });
+    document.addEventListener('provide:mobile-results-changed', updateVisibility);
 
     const resultsList = document.getElementById('results-list');
     if (resultsList) {
