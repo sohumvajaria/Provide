@@ -167,6 +167,9 @@
     let dragY = 0;
     let isDragging = false;
     let dragAllowed = false;
+    let touchStartedOnHandle = false;
+    let touchStartedInList = false;
+    let listDismissCandidate = false;
 
     function canInteract() {
       return isMobile()
@@ -296,26 +299,54 @@
       dragY = 0;
 
       const state = getState();
-      const fromHandle = isDragHandle(event.target);
       const resultsList = document.getElementById('results-list');
+      touchStartedOnHandle = isDragHandle(event.target);
+      touchStartedInList = Boolean(event.target.closest('#results-list'));
+      const listScrollTop = resultsList ? resultsList.scrollTop : 0;
 
-      if (fromHandle) {
-        dragAllowed = true;
-      } else if (state === 'expanded' && resultsList && resultsList.scrollTop <= 0) {
+      listDismissCandidate = !touchStartedOnHandle
+        && touchStartedInList
+        && state === 'expanded'
+        && listScrollTop <= 0;
+
+      if (touchStartedOnHandle) {
         dragAllowed = true;
       }
     }, { passive: true });
 
     panel.addEventListener('touchmove', (event) => {
-      if (!canInteract() || !dragAllowed || panel.dataset.resultsAnimating === 'true') return;
+      if (!canInteract() || panel.dataset.resultsAnimating === 'true') return;
 
       const touch = event.touches[0];
       const deltaY = touch.clientY - startY;
       const deltaX = touch.clientX - startX;
+      const resultsList = document.getElementById('results-list');
+      const state = getState();
+
+      if (touchStartedInList && !touchStartedOnHandle) {
+        if (resultsList && resultsList.scrollTop > 0) {
+          if (isDragging) {
+            isDragging = false;
+            dragAllowed = false;
+            dragY = 0;
+            animateOffset(0, null);
+          }
+          return;
+        }
+        if (deltaY <= 0) {
+          return;
+        }
+        if (listDismissCandidate && deltaY > 10) {
+          dragAllowed = true;
+        } else if (!listDismissCandidate) {
+          return;
+        }
+      }
+
+      if (!dragAllowed) return;
 
       if (!isDragging && Math.abs(deltaX) > Math.abs(deltaY)) return;
 
-      const state = getState();
       if (deltaY <= 0 || (state !== 'expanded' && state !== 'peek')) return;
 
       isDragging = true;
@@ -330,6 +361,16 @@
 
       if (isDragging) {
         releaseDrag();
+        touchStartedOnHandle = false;
+        touchStartedInList = false;
+        listDismissCandidate = false;
+        return;
+      }
+
+      if (!touchStartedOnHandle) {
+        touchStartedOnHandle = false;
+        touchStartedInList = false;
+        listDismissCandidate = false;
         return;
       }
 
@@ -338,6 +379,10 @@
       const deltaY = endY - startY;
       const deltaX = endX - startX;
       const state = getState();
+
+      touchStartedOnHandle = false;
+      touchStartedInList = false;
+      listDismissCandidate = false;
 
       if (Math.abs(deltaY) < SWIPE_THRESHOLD || Math.abs(deltaX) > Math.abs(deltaY)) return;
 
@@ -361,6 +406,9 @@
     panel.addEventListener('touchcancel', () => {
       if (!isDragging || panel.dataset.resultsAnimating === 'true') return;
       releaseDrag();
+      touchStartedOnHandle = false;
+      touchStartedInList = false;
+      listDismissCandidate = false;
     }, { passive: true });
 
     const grab = panel.querySelector('.mobile-results-grab');
