@@ -115,7 +115,11 @@
   function toggleResultsExpanded() {
     if (!document.body.classList.contains('mobile-has-results')) return;
     if (document.body.classList.contains('results-expanded')) {
-      showResultsPeek();
+      if (isMobile() && window.ProvideExplorerMobileDismiss) {
+        window.ProvideExplorerMobileDismiss();
+      } else {
+        showResultsPeek();
+      }
       return;
     }
     expandResults();
@@ -155,56 +159,220 @@
     const panel = document.getElementById('results-drawer-panel');
     if (!panel) return;
 
+    const ANIM_MS = 320;
+    const EASING = 'cubic-bezier(0.32, 0.72, 0, 1)';
+
     let startY = 0;
     let startX = 0;
+    let dragY = 0;
+    let isDragging = false;
+    let dragAllowed = false;
+
+    function canInteract() {
+      return isMobile()
+        && document.body.classList.contains('mobile-has-results')
+        && !document.body.classList.contains('mobile-filters-open');
+    }
+
+    function getState() {
+      if (document.body.classList.contains('results-expanded')) return 'expanded';
+      if (document.body.classList.contains('mobile-results-collapsed')) return 'collapsed';
+      return 'peek';
+    }
+
+    function readHeightVar(name, fallback) {
+      const value = parseFloat(getComputedStyle(document.body).getPropertyValue(name));
+      return Number.isFinite(value) ? value : fallback;
+    }
+
+    function getFabStackPx() {
+      const fabBar = document.querySelector('.mobile-fab-bar');
+      if (fabBar) {
+        const rect = fabBar.getBoundingClientRect();
+        if (rect.height > 0) {
+          return window.innerHeight - rect.top;
+        }
+      }
+      return readHeightVar('--mobile-fab-stack', 52);
+    }
+
+    function getTravelDownOneStep() {
+      const peek = readHeightVar('--mobile-results-peek-height', 132);
+      const collapsed = readHeightVar('--mobile-results-collapsed-height', 52);
+      const state = getState();
+
+      if (state === 'expanded') {
+        return Math.max(0, window.innerHeight - getFabStackPx() - peek);
+      }
+      if (state === 'peek') {
+        return Math.max(0, peek - collapsed);
+      }
+      return 0;
+    }
+
+    function isDragHandle(target) {
+      return Boolean(target.closest('.mobile-drawer-header, .mobile-results-grab'));
+    }
+
+    function resetDragStyles() {
+      panel.classList.remove('is-dragging');
+      panel.style.transition = '';
+      panel.style.transform = '';
+    }
+
+    function setDragOffset(y) {
+      dragY = Math.max(0, y);
+      panel.classList.add('is-dragging');
+      panel.style.transition = 'none';
+      panel.style.transform = dragY > 0 ? `translateY(${dragY}px)` : '';
+    }
+
+    function animateOffset(toY, then) {
+      panel.classList.remove('is-dragging');
+      panel.style.transition = `transform ${ANIM_MS}ms ${EASING}`;
+      panel.style.transform = toY > 0 ? `translateY(${toY}px)` : 'translateY(0)';
+
+      let settled = false;
+      const finish = () => {
+        if (settled) return;
+        settled = true;
+        panel.removeEventListener('transitionend', onEnd);
+        resetDragStyles();
+        then?.();
+      };
+
+      const onEnd = (event) => {
+        if (event.target !== panel || event.propertyName !== 'transform') return;
+        finish();
+      };
+
+      panel.addEventListener('transitionend', onEnd);
+      window.setTimeout(finish, ANIM_MS + 80);
+    }
+
+    function dismissOneStep() {
+      if (panel.dataset.resultsAnimating === 'true') return;
+      const state = getState();
+      const travel = getTravelDownOneStep();
+      if (travel <= 0 || state === 'collapsed') return;
+
+      panel.dataset.resultsAnimating = 'true';
+      const target = Math.max(travel, dragY);
+
+      animateOffset(target, () => {
+        if (state === 'expanded') {
+          showResultsPeek();
+        } else if (state === 'peek') {
+          collapseResultsBar();
+        }
+        delete panel.dataset.resultsAnimating;
+      });
+    }
+
+    window.ProvideExplorerMobileDismiss = dismissOneStep;
+
+    function releaseDrag() {
+      const travel = getTravelDownOneStep();
+      const shouldDismiss = dragY > SWIPE_THRESHOLD || dragY > travel * 0.2;
+
+      if (shouldDismiss && (getState() === 'expanded' || getState() === 'peek')) {
+        dismissOneStep();
+      } else {
+        animateOffset(0, null);
+      }
+
+      isDragging = false;
+      dragAllowed = false;
+      dragY = 0;
+    }
 
     panel.addEventListener('touchstart', (event) => {
-      if (!isMobile() || !document.body.classList.contains('mobile-has-results')) return;
-      if (document.body.classList.contains('mobile-filters-open')) return;
-      startY = event.touches[0].clientY;
-      startX = event.touches[0].clientX;
+      if (!canInteract() || panel.dataset.resultsAnimating === 'true') return;
+      const touch = event.touches[0];
+      startY = touch.clientY;
+      startX = touch.clientX;
+      isDragging = false;
+      dragAllowed = false;
+      dragY = 0;
+
+      const state = getState();
+      const fromHandle = isDragHandle(event.target);
+      const resultsList = document.getElementById('results-list');
+
+      if (fromHandle) {
+        dragAllowed = true;
+      } else if (state === 'expanded' && resultsList && resultsList.scrollTop <= 0) {
+        dragAllowed = true;
+      }
     }, { passive: true });
 
+    panel.addEventListener('touchmove', (event) => {
+      if (!canInteract() || !dragAllowed || panel.dataset.resultsAnimating === 'true') return;
+
+      const touch = event.touches[0];
+      const deltaY = touch.clientY - startY;
+      const deltaX = touch.clientX - startX;
+
+      if (!isDragging && Math.abs(deltaX) > Math.abs(deltaY)) return;
+
+      const state = getState();
+      if (deltaY <= 0 || (state !== 'expanded' && state !== 'peek')) return;
+
+      isDragging = true;
+      setDragOffset(deltaY);
+      if (event.cancelable) {
+        event.preventDefault();
+      }
+    }, { passive: false });
+
     panel.addEventListener('touchend', (event) => {
-      if (!isMobile() || !document.body.classList.contains('mobile-has-results')) return;
-      if (document.body.classList.contains('mobile-filters-open')) return;
+      if (!canInteract() || panel.dataset.resultsAnimating === 'true') return;
+
+      if (isDragging) {
+        releaseDrag();
+        return;
+      }
 
       const endY = event.changedTouches[0].clientY;
       const endX = event.changedTouches[0].clientX;
       const deltaY = endY - startY;
       const deltaX = endX - startX;
+      const state = getState();
 
       if (Math.abs(deltaY) < SWIPE_THRESHOLD || Math.abs(deltaX) > Math.abs(deltaY)) return;
 
       if (deltaY > 0) {
-        if (document.body.classList.contains('results-expanded')) {
-          showResultsPeek();
-          return;
+        if (state === 'expanded' || state === 'peek') {
+          dismissOneStep();
         }
-        collapseResultsBar();
         return;
       }
 
-      if (document.body.classList.contains('mobile-results-collapsed')) {
+      if (state === 'collapsed') {
         showResultsPeek();
         return;
       }
 
-      if (!document.body.classList.contains('results-expanded')) {
+      if (state === 'peek') {
         expandResults();
       }
+    }, { passive: true });
+
+    panel.addEventListener('touchcancel', () => {
+      if (!isDragging || panel.dataset.resultsAnimating === 'true') return;
+      releaseDrag();
     }, { passive: true });
 
     const grab = panel.querySelector('.mobile-results-grab');
     if (grab) {
       grab.addEventListener('click', () => {
-        if (!isMobile() || !document.body.classList.contains('mobile-has-results')) return;
+        if (!canInteract() || panel.dataset.resultsAnimating === 'true') return;
         if (document.body.classList.contains('mobile-results-collapsed')) {
           showResultsPeek();
           return;
         }
         if (!document.body.classList.contains('results-expanded')) {
-          collapseResultsBar();
+          dismissOneStep();
         }
       });
     }
@@ -212,7 +380,7 @@
     const header = panel.querySelector('.mobile-drawer-header');
     if (header) {
       header.addEventListener('click', (event) => {
-        if (!isMobile() || !document.body.classList.contains('mobile-has-results')) return;
+        if (!canInteract() || panel.dataset.resultsAnimating === 'true') return;
         if (!document.body.classList.contains('mobile-results-collapsed')) return;
         if (event.target.closest('button')) return;
         showResultsPeek();
@@ -258,7 +426,15 @@
           return;
         }
         if (document.body.classList.contains('results-expanded')) {
-          showResultsPeek();
+          if (isMobile() && window.ProvideExplorerMobileDismiss) {
+            window.ProvideExplorerMobileDismiss();
+          } else {
+            showResultsPeek();
+          }
+          return;
+        }
+        if (isMobile() && window.ProvideExplorerMobileDismiss) {
+          window.ProvideExplorerMobileDismiss();
           return;
         }
         collapseResultsBar();
