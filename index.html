@@ -8,9 +8,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="preload" href="https://cdn.jsdelivr.net/gh/google/fonts@main/ofl/allura/Allura-Regular.ttf" as="font" type="font/ttf" crossorigin />
-  <link rel="prefetch" href="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js" as="script" crossorigin />
-  <link rel="prefetch" href="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js" as="script" crossorigin />
-  <link rel="prefetch" href="https://cdn.jsdelivr.net/npm/us-atlas@3/states-10m.json" as="fetch" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Allura&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.23/dist/lenis.css" />
   <link rel="stylesheet" href="style.css" />
@@ -30,8 +27,8 @@
 
   <section id="hero" aria-label="Provide home">
     <nav id="hero-nav" data-reveal>
-      <a href="index.html" class="nav-logo">
-        <svg class="nav-sprout" width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <a href="index.html" class="nav-logo" aria-label="Provide home">
+        <svg class="nav-sprout" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <path class="nav-beanstalk-soil" d="M8.5 27.6Q16 26.4 23.5 27.6"/>
           <path class="nav-beanstalk-stem" d="M16 27.4C15.1 23.2 14.6 18.8 15.6 14.4C16.6 10.2 16.1 6.2 14.8 3.4"/>
           <path class="nav-beanstalk-vine" d="M16.3 27.2C18.8 24.2 20.2 19.6 18.6 15.2C17 10.6 14.4 7.2 12.2 4.2"/>
@@ -45,7 +42,10 @@
           <path class="nav-beanstalk-tendril" d="M14.8 3.4C12.2 1.6 9.6 3.4 10.4 6C11.2 8.2 13.6 7.6 14.6 5.6"/>
           <path class="nav-beanstalk-tendril" d="M14.6 5.6C15.8 4.2 17.4 4.8 17.2 6.4"/>
         </svg>
-        <span class="nav-logo-text">Provide</span>
+        <div id="logo-text" class="nav-logo-text-wrap">
+          <span class="logo-title">Provide</span>
+          <span class="logo-sub">Food Access</span>
+        </div>
       </a>
       <div class="nav-actions">
         <a href="index.html#hero" class="nav-link">Home</a>
@@ -54,115 +54,101 @@
       </div>
     </nav>
 
-    <main id="main-content">
-    <div id="hero-inner">
-      <div id="hero-copy">
-        <div class="hero-heading" data-reveal data-reveal-delay="1">
-          <div class="hero-title-cluster">
-            <p
-              class="hero-presenting"
-              data-typewriter
-              data-typewriter-delay="0"
-            >
-              Presenting...
-            </p>
-            <h1
-              id="hero-title"
-              class="hero-title cursive-text is-loading"
-              data-cursive-text="Provide"
-              data-draw-on="load"
-              data-font-size="128"
-              aria-label="Provide"
-            >
-              <span class="cursive-fallback">Provide</span>
-              <svg class="cursive-svg" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
-                <g class="cursive-glyphs"></g>
-              </svg>
-            </h1>
-          </div>
-        </div>
+    <div class="hero-title-stage">
+      <div class="hero-title-stage-inner">
+        <h1
+          id="hero-title"
+          class="hero-title cursive-text is-loading"
+          data-reveal
+          data-cursive-text="Provide"
+          data-draw-on="load"
+          data-font-size="152"
+          aria-label="Provide"
+        >
+          <span class="cursive-fallback">Provide</span>
+          <svg class="cursive-svg" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+            <g class="cursive-glyphs"></g>
+          </svg>
+        </h1>
 
-        <div id="hero-map-wrap" data-reveal data-reveal-delay="2" data-motion-group>
-          <img
-            id="hero-map"
-            class="hero-map-image"
-            src="assets/hero-us-map.svg"
-            alt="Map of the United States showing where Provide offers food access resources"
-            width="960"
-            height="520"
-            decoding="async"
-            fetchpriority="high"
-          />
-        </div>
-
-        <p class="hero-subtitle" data-reveal data-reveal-delay="3">
-          Communities deserve to know what’s nearby. Find SNAP retailers, food pantries, free meals, and WIC: started in North Carolina, expanding nationwide.
+        <p class="hero-subtitle" data-reveal data-reveal-delay="1">
+          Low-income communities deserve to have access to nutritious food. Find SNAP retailers, food pantries, free meals, and WIC: starting in North Carolina, expanding nationwide.
         </p>
         <p id="hero-nearby-count" class="hero-nearby-count" role="status" aria-live="polite" hidden></p>
 
-        <div class="hero-footer" data-reveal data-reveal-delay="4">
+        <div class="hero-footer" data-reveal data-reveal-delay="2">
           <a href="explorer.html" class="hero-cta">Explore the dashboard →</a>
-          <blockquote class="hero-quote" cite="https://www.farmingwhileblack.org/">
-            <p
-              class="hero-quote-text"
-              data-typewriter
-              data-typewriter-delay="0"
-            >
-              “Food sovereignty is the right of peoples to healthy and culturally appropriate food produced through ecologically sound and sustainable methods.” — Leah Penniman
-            </p>
-          </blockquote>
         </div>
       </div>
-    </div>
-    </main>
 
-    <a href="#stats" class="hero-scroll" data-reveal data-reveal-delay="5" aria-label="Scroll to statistics">
-      <span class="hero-scroll-line"></span>
-      <span class="hero-scroll-label">SCROLL</span>
-    </a>
+      <a href="#main-content" class="hero-scroll" data-reveal data-reveal-delay="3" aria-label="Scroll for more">
+        <span class="hero-scroll-line" aria-hidden="true"></span>
+        <span class="hero-scroll-label">SCROLL</span>
+      </a>
+    </div>
   </section>
 
   <div class="food-divider" data-reveal aria-hidden="true">
     <img src="food-divider.svg" alt="" class="food-divider-img" width="1200" height="96" loading="lazy" decoding="async" />
   </div>
 
-  <section id="stats" class="home-stats" data-cursive-section aria-label="Food access statistics">
+  <main id="main-content">
+  <section id="stats" class="home-stats" aria-labelledby="stats-title">
+    <header class="home-stats-header">
+      <h2 id="stats-title" class="home-stats-eyebrow">THE PROBLEM</h2>
+      <p class="home-stats-lead">
+        <span class="home-stats-lead-line">Food insecurity in the US affects</span>
+        <span class="home-stats-lead-line">almost 50 million people.</span>
+      </p>
+    </header>
     <div class="home-stats-inner">
-      <button type="button" class="stat-card" data-tilt-card data-reveal data-reveal-delay="1" aria-label="41 million plus Americans use SNAP monthly">
+      <a href="explorer.html" class="stat-card stat-card--photo" data-reveal data-reveal-delay="1" aria-label="41 million plus Americans use SNAP monthly">
+        <img
+          class="stat-card-photo"
+          src="assets/stat-snap-checkout.jpg"
+          alt="A shopper paying at a grocery checkout while citrus sits on the scale"
+          width="1024"
+          height="682"
+          loading="lazy"
+          decoding="async"
+        />
         <span class="stat-card-inner">
-          <span class="home-stat-value" aria-live="polite">
-            <span class="cursive-text cursive-text--stat is-loading" data-cursive-text="41M+" data-font-size="86" data-draw-ms="2400" data-cursive-delay="0">
-              <span class="cursive-fallback">41M+</span>
-              <svg class="cursive-svg" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><g class="cursive-glyphs"></g></svg>
-            </span>
-          </span>
+          <span class="home-stat-value">41M+</span>
           <span class="stat-card-caption">Americans who rely on SNAP each month to buy groceries</span>
         </span>
-      </button>
+      </a>
 
-      <button type="button" class="stat-card" data-tilt-card data-reveal data-reveal-delay="2" aria-label="13.5 percent of households food insecure">
+      <a href="explorer.html" class="stat-card stat-card--photo" data-reveal data-reveal-delay="2" aria-label="13.5 percent of households food insecure">
+        <img
+          class="stat-card-photo"
+          src="assets/stat-food-community.png"
+          alt="Volunteers and neighbors sharing boxed groceries and meals outdoors"
+          width="493"
+          height="740"
+          loading="lazy"
+          decoding="async"
+        />
         <span class="stat-card-inner">
-          <span class="home-stat-value" aria-live="polite">
-            <span class="cursive-text cursive-text--stat is-loading" data-cursive-text="13.5%" data-font-size="80" data-draw-ms="2400" data-cursive-delay="200">
-              <span class="cursive-fallback">13.5%</span>
-              <svg class="cursive-svg" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><g class="cursive-glyphs"></g></svg>
-            </span>
-          </span>
+          <span class="home-stat-value">13.5%</span>
           <span class="stat-card-caption">of U.S. households were food insecure in 2023</span>
         </span>
-      </button>
+      </a>
 
-      <button type="button" class="stat-card" data-tilt-card data-reveal data-reveal-delay="3" aria-label="23 million in low grocery access areas">
+      <a href="explorer.html" class="stat-card stat-card--photo" data-reveal data-reveal-delay="3" aria-label="23 million in low grocery access areas">
+        <img
+          class="stat-card-photo"
+          src="assets/stat-neighborhood-access.png"
+          alt="A quiet urban neighborhood street with row houses and utility lines"
+          width="612"
+          height="344"
+          loading="lazy"
+          decoding="async"
+        />
         <span class="stat-card-inner">
-          <span class="home-stat-value" aria-live="polite">
-            <span class="cursive-text cursive-text--stat is-loading" data-cursive-text="23M" data-font-size="86" data-draw-ms="2400" data-cursive-delay="400">
-              <span class="cursive-fallback">23M</span>
-              <svg class="cursive-svg" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><g class="cursive-glyphs"></g></svg>
-            </span>
-          </span>
+          <span class="home-stat-value">23M</span>
           <span class="stat-card-caption">people live in low-income areas with limited grocery access</span>
         </span>
-      </button>
+      </a>
     </div>
     <p class="home-stats-source" data-reveal data-reveal-delay="2">Sources: USDA Economic Research Service · USDA FNS</p>
   </section>
@@ -182,13 +168,6 @@
 
       <div class="home-how-grid">
         <article class="home-how-step" data-reveal data-reveal-delay="1">
-          <div class="home-how-icon" aria-hidden="true">
-            <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="12" cy="12" r="7" stroke="currentColor" stroke-width="1.5"/>
-              <path d="M17 17L24 24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-              <path d="M12 9V15M9 12H15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-            </svg>
-          </div>
           <p class="home-how-step-label">01 — Search</p>
           <h3 class="home-how-step-title">ZIP Discovery</h3>
           <p class="home-how-step-text">
@@ -197,14 +176,6 @@
         </article>
 
         <article class="home-how-step" data-reveal data-reveal-delay="2">
-          <div class="home-how-icon" aria-hidden="true">
-            <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M4 20L10 14L14 18L20 10L24 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <circle cx="9" cy="9" r="2.5" stroke="currentColor" stroke-width="1.5"/>
-              <circle cx="19" cy="7" r="2.5" stroke="currentColor" stroke-width="1.5"/>
-              <rect x="3" y="3" width="22" height="22" rx="2" stroke="currentColor" stroke-width="1.5"/>
-            </svg>
-          </div>
           <p class="home-how-step-label">02 — Explore</p>
           <h3 class="home-how-step-title">Live Resource Map</h3>
           <p class="home-how-step-text">
@@ -213,13 +184,6 @@
         </article>
 
         <article class="home-how-step" data-reveal data-reveal-delay="3">
-          <div class="home-how-icon" aria-hidden="true">
-            <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M6 22H22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-              <path d="M8 18L14 8L20 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <circle cx="14" cy="6" r="2" fill="currentColor"/>
-            </svg>
-          </div>
           <p class="home-how-step-label">03 — Act</p>
           <h3 class="home-how-step-title">Resources at Hand</h3>
           <p class="home-how-step-text">
@@ -240,7 +204,7 @@
       <header class="home-preview-header" data-reveal>
         <p class="home-preview-eyebrow">LIVE PREVIEW</p>
         <h2 id="map-preview-title" class="home-preview-title">
-          Every ZIP. Every site.<br />All in one view.
+          See your neighborhood’s<br />food resources.
         </h2>
         <p class="home-preview-sub">
           SNAP, pantries, meals, WIC · Food-access gradient · NC bus routes in your search radius
@@ -266,49 +230,38 @@
     <img src="food-divider.svg" alt="" class="food-divider-img" width="1200" height="96" loading="lazy" decoding="async" />
   </div>
 
-  <section id="reach" class="home-reach" data-cursive-section aria-label="Provide reach statistics">
+  <section id="reach" class="home-reach" aria-labelledby="reach-title">
     <div class="home-reach-inner">
-      <p class="home-reach-eyebrow" data-reveal>FOOD ACCESS REACH</p>
+      <header class="home-reach-header" data-reveal>
+        <p class="home-reach-eyebrow">OUR REACH</p>
+        <h2 id="reach-title" class="home-reach-title">
+          Spreading awareness about food access throughout NC.
+        </h2>
+      </header>
       <div class="home-reach-grid">
-        <button type="button" class="stat-card" data-tilt-card data-reveal data-reveal-delay="1" aria-label="1800 plus verified food access locations across North Carolina">
+        <a href="explorer.html" class="stat-card" data-reveal data-reveal-delay="1" aria-label="9226 transit stops mapped across North Carolina">
           <span class="stat-card-inner">
-            <span class="home-reach-value" aria-live="polite">
-              <span class="cursive-text cursive-text--stat is-loading" data-cursive-text="1800+" data-font-size="72" data-cursive-delay="0">
-                <span class="cursive-fallback">1800+</span>
-                <svg class="cursive-svg" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><g class="cursive-glyphs"></g></svg>
-              </span>
-            </span>
-            <span class="stat-card-caption">Verified food access locations mapped across North Carolina</span>
+            <span class="home-reach-value">9,226</span>
+            <span class="stat-card-caption">Transit stops mapped so people can reach food without a car</span>
           </span>
-        </button>
-        <button type="button" class="stat-card" data-tilt-card data-reveal data-reveal-delay="2" aria-label="693 SNAP retailers in Mecklenburg County">
+        </a>
+        <a href="explorer.html" class="stat-card" data-reveal data-reveal-delay="2" aria-label="2195 North Carolina census tracts with food access data">
           <span class="stat-card-inner">
-            <span class="home-reach-value" aria-live="polite">
-              <span class="cursive-text cursive-text--stat is-loading" data-cursive-text="693" data-font-size="88" data-cursive-delay="150">
-                <span class="cursive-fallback">693</span>
-                <svg class="cursive-svg" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><g class="cursive-glyphs"></g></svg>
-              </span>
-            </span>
-            <span class="stat-card-caption">SNAP retailers in Mecklenburg County alone</span>
+            <span class="home-reach-value">2,195</span>
+            <span class="stat-card-caption">NC census tracts covered by USDA food access data</span>
           </span>
-        </button>
-        <button type="button" class="stat-card" data-tilt-card data-reveal data-reveal-delay="3" aria-label="850 plus pantries meal sites and WIC clinics statewide">
+        </a>
+        <a href="explorer.html" class="stat-card" data-reveal data-reveal-delay="3" aria-label="1800 plus verified food access locations across North Carolina">
           <span class="stat-card-inner">
-            <span class="home-reach-value" aria-live="polite">
-              <span class="cursive-text cursive-text--stat is-loading" data-cursive-text="850+" data-font-size="80" data-cursive-delay="300">
-                <span class="cursive-fallback">850+</span>
-                <svg class="cursive-svg" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><g class="cursive-glyphs"></g></svg>
-              </span>
-            </span>
-            <span class="stat-card-caption">Food pantries, free meal sites &amp; WIC clinics statewide</span>
+            <span class="home-reach-value">1,800+</span>
+            <span class="stat-card-caption">Verified SNAP, pantry, meal, and WIC locations statewide</span>
           </span>
-        </button>
+        </a>
       </div>
-      <p class="home-stats-source home-reach-source" data-reveal data-reveal-delay="2">Sources: USDA FNS · NC 211 · Food Bank CENC · NC DHHS WIC · USDA ERS</p>
       <div class="home-reach-ticker" data-reveal data-reveal-delay="1" data-motion-group aria-hidden="true">
         <div class="home-reach-ticker-track">
-          <span>693 SNAP retailers</span><span>502 food pantries</span><span>188 meal sites</span><span>158 WIC clinics</span><span>2,195 NC tracts</span><span>Mecklenburg County</span><span>Charlotte, NC</span>
-          <span>693 SNAP retailers</span><span>502 food pantries</span><span>188 meal sites</span><span>158 WIC clinics</span><span>2,195 NC tracts</span><span>Mecklenburg County</span><span>Charlotte, NC</span>
+          <span>502 food pantries</span><span>188 meal sites</span><span>158 WIC clinics</span><span>820 bus routes</span><span>9,226 transit stops</span><span>Statewide SNAP coverage</span><span>2,195 NC census tracts</span><span>353 food deserts</span><span>549 Food Bank CENC sites</span><span>North Carolina</span>
+          <span>502 food pantries</span><span>188 meal sites</span><span>158 WIC clinics</span><span>820 bus routes</span><span>9,226 transit stops</span><span>Statewide SNAP coverage</span><span>2,195 NC census tracts</span><span>353 food deserts</span><span>549 Food Bank CENC sites</span><span>North Carolina</span>
         </div>
       </div>
     </div>
@@ -340,6 +293,8 @@
     </div>
   </section>
 
+  </main>
+
   <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" aria-hidden="true">↑ Top</button>
 
   <script defer src="preferences.js"></script>
@@ -349,9 +304,7 @@
   <script defer src="lenis-scroll.js"></script>
   <script defer src="smooth-motion.js"></script>
   <script defer src="scroll-reveal.js"></script>
-  <script defer src="typewriter.js"></script>
   <script defer src="cursive-text.js"></script>
-  <script defer src="stat-tilt.js"></script>
   <script defer src="home-nearby.js"></script>
 </body>
 </html>

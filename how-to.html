@@ -6,9 +6,7 @@
   <title>How to Use — Provide</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
-  <link rel="preload" href="https://cdn.jsdelivr.net/gh/google/fonts@main/ofl/allura/Allura-Regular.ttf" as="font" type="font/ttf" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Allura&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <link rel="icon" href="favicon.ico" type="image/x-icon">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-703D801SZX"></script>
@@ -21,56 +19,59 @@
 </head>
 <body class="page-how-to">
 
-  <header class="howto-nav" data-reveal>
-    <a href="index.html" class="howto-nav-logo">
-      <svg class="nav-sprout" width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <path class="nav-beanstalk-soil" d="M8.5 27.6Q16 26.4 23.5 27.6"/>
-        <path class="nav-beanstalk-stem" d="M16 27.4C15.1 23.2 14.6 18.8 15.6 14.4C16.6 10.2 16.1 6.2 14.8 3.4"/>
-        <path class="nav-beanstalk-vine" d="M16.3 27.2C18.8 24.2 20.2 19.6 18.6 15.2C17 10.6 14.4 7.2 12.2 4.2"/>
-        <ellipse class="nav-beanstalk-bean" cx="15.4" cy="19.2" rx="1.15" ry="1.65" transform="rotate(-12 15.4 19.2)"/>
-        <ellipse class="nav-beanstalk-bean" cx="16.8" cy="12.4" rx="1" ry="1.45" transform="rotate(8 16.8 12.4)"/>
-        <path class="nav-beanstalk-leaf" d="M15.7 21.4C11.4 20.9 9.4 18 10.8 15.4C12.6 17.1 14.4 19.6 15.7 21.4Z"/>
-        <path class="nav-beanstalk-leaf" d="M16.3 21.2C20.6 20.6 22.6 17.6 21 15.2C19.3 16.8 17.5 19.4 16.3 21.2Z"/>
-        <path class="nav-beanstalk-leaf" d="M15.4 14.6C10.6 14 8.8 10.8 10.4 8.2C12.2 10.2 14.1 13 15.4 14.6Z"/>
-        <path class="nav-beanstalk-leaf" d="M16.2 14.4C21 13.6 23 10.2 21.2 7.6C19.4 9.4 17.6 12.2 16.2 14.4Z"/>
-        <path class="nav-beanstalk-leaf" d="M15.1 9.8C12.8 9.4 11.6 7.2 12.6 5.6C13.6 7 14.6 8.6 15.1 9.8Z"/>
-        <path class="nav-beanstalk-tendril" d="M14.8 3.4C12.2 1.6 9.6 3.4 10.4 6C11.2 8.2 13.6 7.6 14.6 5.6"/>
-        <path class="nav-beanstalk-tendril" d="M14.6 5.6C15.8 4.2 17.4 4.8 17.2 6.4"/>
-      </svg>
-      <span class="nav-logo-text">Provide</span>
-    </a>
-    <div class="howto-nav-actions nav-actions">
-      <a href="index.html" class="nav-link">Home</a>
-      <a href="how-to.html" class="nav-link" aria-current="page">User Guide</a>
-      <a href="explorer.html" class="nav-btn">Explorer</a>
-    </div>
+  <header class="howto-top" aria-label="Provide user guide">
+    <nav id="hero-nav" data-reveal>
+      <a href="index.html" class="nav-logo" aria-label="Provide home">
+        <svg class="nav-sprout" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path class="nav-beanstalk-soil" d="M8.5 27.6Q16 26.4 23.5 27.6"/>
+          <path class="nav-beanstalk-stem" d="M16 27.4C15.1 23.2 14.6 18.8 15.6 14.4C16.6 10.2 16.1 6.2 14.8 3.4"/>
+          <path class="nav-beanstalk-vine" d="M16.3 27.2C18.8 24.2 20.2 19.6 18.6 15.2C17 10.6 14.4 7.2 12.2 4.2"/>
+          <ellipse class="nav-beanstalk-bean" cx="15.4" cy="19.2" rx="1.15" ry="1.65" transform="rotate(-12 15.4 19.2)"/>
+          <ellipse class="nav-beanstalk-bean" cx="16.8" cy="12.4" rx="1" ry="1.45" transform="rotate(8 16.8 12.4)"/>
+          <path class="nav-beanstalk-leaf" d="M15.7 21.4C11.4 20.9 9.4 18 10.8 15.4C12.6 17.1 14.4 19.6 15.7 21.4Z"/>
+          <path class="nav-beanstalk-leaf" d="M16.3 21.2C20.6 20.6 22.6 17.6 21 15.2C19.3 16.8 17.5 19.4 16.3 21.2Z"/>
+          <path class="nav-beanstalk-leaf" d="M15.4 14.6C10.6 14 8.8 10.8 10.4 8.2C12.2 10.2 14.1 13 15.4 14.6Z"/>
+          <path class="nav-beanstalk-leaf" d="M16.2 14.4C21 13.6 23 10.2 21.2 7.6C19.4 9.4 17.6 12.2 16.2 14.4Z"/>
+          <path class="nav-beanstalk-leaf" d="M15.1 9.8C12.8 9.4 11.6 7.2 12.6 5.6C13.6 7 14.6 8.6 15.1 9.8Z"/>
+          <path class="nav-beanstalk-tendril" d="M14.8 3.4C12.2 1.6 9.6 3.4 10.4 6C11.2 8.2 13.6 7.6 14.6 5.6"/>
+          <path class="nav-beanstalk-tendril" d="M14.6 5.6C15.8 4.2 17.4 4.8 17.2 6.4"/>
+        </svg>
+        <div class="nav-logo-text-wrap">
+          <span class="logo-title">Provide</span>
+          <span class="logo-sub">Food Access</span>
+        </div>
+      </a>
+      <div class="nav-actions">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="how-to.html" class="nav-link" aria-current="page">User Guide</a>
+        <a href="explorer.html" class="nav-btn">Explorer</a>
+      </div>
+    </nav>
   </header>
 
-  <section class="howto-hero" aria-labelledby="howto-page-title">
-    <div class="howto-hero-inner">
-      <p class="howto-eyebrow" data-reveal>HOW TO USE</p>
-      <h1
-        id="howto-page-title"
-        class="hero-title howto-hero-title cursive-text is-loading"
-        data-cursive-text="Provide"
-        data-draw-on="load"
-        data-font-size="128"
-        aria-label="Provide"
-      >
-        <span class="cursive-fallback">Provide</span>
-        <svg class="cursive-svg" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
-          <g class="cursive-glyphs"></g>
-        </svg>
-      </h1>
-    </div>
-  </section>
+  <main id="main-content" class="howto-main">
+    <h1 id="howto-page-title" class="howto-page-title" data-reveal>How to use <span class="howto-page-title-brand">Provide</span>:</h1>
 
-  <div class="food-divider" data-reveal aria-hidden="true">
-    <img src="food-divider.svg" alt="" class="food-divider-img" width="1200" height="96" loading="lazy" decoding="async" />
-  </div>
+    <div class="howto-carousel" data-howto-carousel>
+      <div class="howto-carousel-toolbar">
+        <p class="howto-carousel-status" data-howto-status aria-live="polite">Step 1 of 9</p>
+        <div class="howto-carousel-controls">
+          <button type="button" class="howto-carousel-btn" data-howto-prev aria-label="Previous step">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <button type="button" class="howto-carousel-btn" data-howto-next aria-label="Next step">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+      </div>
 
-  <main class="howto-main">
-    <section class="howto-section" aria-labelledby="howto-search-title" data-reveal-group>
+      <div class="howto-carousel-viewport">
+        <div class="howto-carousel-track" data-howto-track>
+    <section class="howto-section is-active" aria-labelledby="howto-search-title" data-howto-slide data-reveal-group>
       <p class="howto-step-num">Step 1</p>
       <h2 id="howto-search-title" class="howto-section-title">Search by address or ZIP code</h2>
       <p class="howto-section-text">
@@ -82,7 +83,7 @@
       </p>
     </section>
 
-    <section class="howto-section" aria-labelledby="howto-types-title" data-reveal-group>
+    <section class="howto-section" aria-labelledby="howto-types-title" data-howto-slide hidden data-reveal-group>
       <p class="howto-step-num">Step 2</p>
       <h2 id="howto-types-title" class="howto-section-title">Resource types &amp; color indicators</h2>
       <p class="howto-section-text">
@@ -93,7 +94,7 @@
           <span class="howto-resource-dot snap-dot"></span>
           <div>
             <p class="howto-resource-name">SNAP Retailers</p>
-            <p class="howto-resource-desc">Stores that accept SNAP/EBT — supermarkets, grocery stores, and some convenience stores.</p>
+            <p class="howto-resource-desc">Stores that accept SNAP/EBT: supermarkets, grocery stores, and some convenience stores.</p>
           </div>
         </div>
         <div class="howto-resource-item">
@@ -127,7 +128,7 @@
       </div>
     </section>
 
-    <section class="howto-section" aria-labelledby="howto-radius-title" data-reveal-group>
+    <section class="howto-section" aria-labelledby="howto-radius-title" data-howto-slide hidden data-reveal-group>
       <p class="howto-step-num">Step 3</p>
       <h2 id="howto-radius-title" class="howto-section-title">Radius filter</h2>
       <p class="howto-section-text">
@@ -136,7 +137,7 @@
       </p>
     </section>
 
-    <section class="howto-section" aria-labelledby="howto-transit-labels-title" data-reveal-group>
+    <section class="howto-section" aria-labelledby="howto-transit-labels-title" data-howto-slide hidden data-reveal-group>
       <p class="howto-step-num">Step 4</p>
       <h2 id="howto-transit-labels-title" class="howto-section-title">Walk vs Bus labels</h2>
       <p class="howto-section-text">
@@ -148,7 +149,7 @@
       </p>
     </section>
 
-    <section class="howto-section" aria-labelledby="howto-scarcity-title" data-reveal-group>
+    <section class="howto-section" aria-labelledby="howto-scarcity-title" data-howto-slide hidden data-reveal-group>
       <p class="howto-step-num">Step 5</p>
       <h2 id="howto-scarcity-title" class="howto-section-title">Food Scarcity heatmap</h2>
       <p class="howto-section-text">
@@ -159,7 +160,7 @@
       </p>
     </section>
 
-    <section class="howto-section" aria-labelledby="howto-bus-title" data-reveal-group>
+    <section class="howto-section" aria-labelledby="howto-bus-title" data-howto-slide hidden data-reveal-group>
       <p class="howto-step-num">Step 6</p>
       <h2 id="howto-bus-title" class="howto-section-title">NC Bus Routes layer</h2>
       <p class="howto-section-text">
@@ -170,7 +171,7 @@
       </p>
     </section>
 
-    <section class="howto-section" aria-labelledby="howto-share-title" data-reveal-group>
+    <section class="howto-section" aria-labelledby="howto-share-title" data-howto-slide hidden data-reveal-group>
       <p class="howto-step-num">Step 7</p>
       <h2 id="howto-share-title" class="howto-section-title">Share a search</h2>
       <p class="howto-section-text">
@@ -181,7 +182,7 @@
       </p>
     </section>
 
-    <section class="howto-section" aria-labelledby="howto-prefs-title" data-reveal-group>
+    <section class="howto-section" aria-labelledby="howto-prefs-title" data-howto-slide hidden data-reveal-group>
       <p class="howto-step-num">Step 8</p>
       <h2 id="howto-prefs-title" class="howto-section-title">Dark mode &amp; font size</h2>
       <p class="howto-section-text">
@@ -199,13 +200,18 @@
       </div>
     </section>
 
-    <section class="howto-section howto-section--last" aria-labelledby="howto-mobile-title" data-reveal-group>
+    <section class="howto-section howto-section--last" aria-labelledby="howto-mobile-title" data-howto-slide hidden data-reveal-group>
       <p class="howto-step-num">Mobile tips</p>
       <h2 id="howto-mobile-title" class="howto-section-title">Using Provide on a phone</h2>
       <p class="howto-section-text">
         On mobile, the search bar stays pinned at the top. Tap <strong>Filters &amp; map layers</strong> to choose SNAP, pantries, meals, WIC, the food scarcity tracker, and bus routes. After searching, swipe up on the results bar to peek at matches, or swipe down to tuck it away and see more map. Drag the map with one finger; <strong>double-tap</strong> a location to search there.
       </p>
     </section>
+        </div>
+      </div>
+
+      <div class="howto-carousel-dots" data-howto-dots role="tablist" aria-label="Guide steps"></div>
+    </div>
 
     <div class="howto-cta-wrap" data-reveal>
       <a href="explorer.html" class="howto-cta">Open the Explorer →</a>
@@ -215,9 +221,8 @@
   <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" aria-hidden="true">↑ Top</button>
 
   <script defer src="preferences.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/opentype.js@1.3.4/dist/opentype.min.js"></script>
-  <script defer src="cursive-text.js"></script>
   <script defer src="scroll-reveal.js"></script>
+  <script defer src="howto-carousel.js"></script>
   <script defer src="back-to-top.js"></script>
 </body>
 </html>

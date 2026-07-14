@@ -107,21 +107,29 @@ function buildHeroMap(container, us) {
   const mapG = svg.append('g').attr('class', 'hero-states');
   const dotsG = svg.append('g').attr('class', 'hero-dots');
 
-  const { path, states } = buildHeroMapProjection(us, width, height);
+  const { projection, path, states } = buildHeroMapProjection(us, width, height);
 
   const points = [];
   states.forEach((f) => {
-    const c = path.centroid(f);
-    if (!Number.isFinite(c[0])) return;
+    const bounds = path.bounds(f);
+    if (!Number.isFinite(bounds[0][0])) return;
+    const [[x0, y0], [x1, y1]] = bounds;
+    const boundW = x1 - x0;
+    const boundH = y1 - y0;
+    if (boundW <= 0 || boundH <= 0) return;
+
     const n = f.id === '06' || f.id === '48' ? 10 : 6;
     for (let i = 0; i < n; i++) {
-      const angle = Math.random() * Math.PI * 2;
-      const dist = Math.random() * 28 + 4;
-      points.push({
-        x: c[0] + Math.cos(angle) * dist,
-        y: c[1] + Math.sin(angle) * dist,
-        delay: Math.random() * 4,
-      });
+      let placed = null;
+      for (let attempt = 0; attempt < 80; attempt++) {
+        const x = x0 + Math.random() * boundW;
+        const y = y0 + Math.random() * boundH;
+        const lonLat = projection.invert([x, y]);
+        if (!lonLat || !d3.geoContains(f, lonLat)) continue;
+        placed = { x, y, delay: Math.random() * 4 };
+        break;
+      }
+      if (placed) points.push(placed);
     }
   });
 

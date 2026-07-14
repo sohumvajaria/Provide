@@ -94,7 +94,7 @@ function initMobileMapSearchGestures() {
       if (event.touches.length > 0) return;
 
       const target = event.target;
-      if (target?.closest?.('.leaflet-marker-pane, .leaflet-popup')) return;
+      if (target?.closest?.('.leaflet-marker-pane, .leaflet-popup-pane, .leaflet-overlay-pane .leaflet-interactive, .home-marker-wrap')) return;
 
       const touch = event.changedTouches[0];
       if (!touch) return;
@@ -457,36 +457,29 @@ function restoreSearchFromHash() {
 }
 
 async function reverseGeocodeZip(lat, lng) {
-  const url = `https://nominatim.openstreetmap.org/reverse?lat=${lat}&lon=${lng}&format=json&addressdetails=1`;
-  const res = await fetch(url, {
-    headers: {
-      'Accept-Language': 'en',
-      'User-Agent': 'ProvideApp/1.0',
-    },
-  });
-  if (!res.ok) return { zip: null, inNC: false };
-  const data = await res.json();
-  const postcode = data.address?.postcode;
-  const state = data.address?.state;
-
-  let inNC = state === 'North Carolina';
-  const displayName = data.display_name || '';
-  if (!inNC) {
-    inNC = displayName.includes('North Carolina') || displayName.includes(', NC');
+  try {
+    if (!window.ProvideDataSources?.reverseGeocode) {
+      return { zip: null, inNC: false };
+    }
+    const data = await window.ProvideDataSources.reverseGeocode(lat, lng);
+    if (!data) return { zip: null, inNC: false };
+    if (!data.inNC) return { zip: null, inNC: false };
+    return { zip: data.zip || null, inNC: true };
+  } catch {
+    return { zip: null, inNC: false };
   }
-
-  if (!inNC) return { zip: null, inNC: false };
-
-  if (postcode && /^\d{5}/.test(postcode)) {
-    return { zip: postcode.slice(0, 5), inNC: true };
-  }
-  return { zip: null, inNC: true };
 }
 
 async function handleMapClickToSearch(e) {
   if (!mapClickToSearchEnabled) return;
   const target = e.originalEvent?.target;
-  if (target?.closest?.('.leaflet-marker-pane')) return;
+  if (
+    target?.closest?.(
+      '.leaflet-marker-pane, .leaflet-popup-pane, .leaflet-overlay-pane .leaflet-interactive, .home-marker-wrap'
+    )
+  ) {
+    return;
+  }
 
   const lat = e.latlng?.lat;
   const lng = e.latlng?.lng;
@@ -1170,6 +1163,9 @@ function drawRadiusCircle(lat, lng, radiusMiles) {
   if (radiusCircle) {
     radiusCircle.setLatLng([lat, lng]);
     radiusCircle.setRadius(radiusMeters);
+    if (!map.hasLayer(radiusCircle)) {
+      radiusCircle.addTo(map);
+    }
     return;
   }
 
@@ -1255,7 +1251,6 @@ function showDetailPanelForResource(resource, marker) {
 
   if (marker) {
     map.setView([resource.lat, resource.lng], 15);
-    marker.openPopup();
   }
 
   // Active state for whichever card matches this resource.
@@ -1359,38 +1354,46 @@ function showDetailPanelForResource(resource, marker) {
   )}&destination=${resource.lat},${resource.lng}`;
 
   const directionsLink = document.createElement('a');
-  directionsLink.className = 'detail-btn btn-primary';
+  directionsLink.className = 'detail-btn detail-btn--primary';
   directionsLink.href = directionsHref;
   directionsLink.target = '_blank';
   directionsLink.rel = 'noopener noreferrer';
-  directionsLink.textContent = 'Directions';
+  directionsLink.innerHTML =
+    '<svg class="detail-btn-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Get directions</span>';
   detailActions.appendChild(directionsLink);
 
+  const secondaryRow = document.createElement('div');
+  secondaryRow.className = 'detail-actions-secondary';
+
   const callBtn = document.createElement('button');
-  callBtn.className = 'detail-btn btn-secondary';
+  callBtn.className = 'detail-btn detail-btn--ghost';
   callBtn.type = 'button';
-  callBtn.textContent = 'Call';
+  callBtn.innerHTML =
+    '<svg class="detail-btn-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.92v2.1a2 2 0 01-2.18 2 19.8 19.8 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.8 19.8 0 013 5.18 2 2 0 015 3h2.09a2 2 0 012 1.72c.12.9.33 1.78.62 2.63a2 2 0 01-.45 2.11L8.09 10.9a16 16 0 006 6l1.44-1.17a2 2 0 012.11-.45c.85.29 1.73.5 2.63.62a2 2 0 011.73 2.02z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Call</span>';
   if (phone) {
-    callBtn.onclick = () => {
+    callBtn.addEventListener('click', () => {
       window.location.href = `tel:${String(phone).replace(/[^\d+]/g, '')}`;
-    };
+    });
   } else {
     callBtn.disabled = true;
-    callBtn.style.opacity = '0.55';
-    callBtn.style.cursor = 'not-allowed';
+    callBtn.title = 'Phone number unavailable';
   }
-  detailActions.appendChild(callBtn);
+  secondaryRow.appendChild(callBtn);
 
   const copyBtn = document.createElement('button');
-  copyBtn.className = 'detail-btn btn-secondary';
+  copyBtn.className = 'detail-btn detail-btn--ghost';
   copyBtn.type = 'button';
-  copyBtn.textContent = 'Copy address';
+  const copyLabel = document.createElement('span');
+  copyLabel.textContent = 'Copy address';
+  copyBtn.innerHTML =
+    '<svg class="detail-btn-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.75"/><path d="M5 15V5a2 2 0 012-2h10" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  copyBtn.appendChild(copyLabel);
   copyBtn.addEventListener('click', async () => {
     try {
       await navigator.clipboard.writeText(resource.address || '');
-      copyBtn.textContent = 'Copied!';
+      copyLabel.textContent = 'Copied';
       setTimeout(() => {
-        copyBtn.textContent = 'Copy address';
+        copyLabel.textContent = 'Copy address';
       }, 2000);
     } catch {
       const ta = document.createElement('textarea');
@@ -1399,18 +1402,19 @@ function showDetailPanelForResource(resource, marker) {
       ta.select();
       try {
         document.execCommand('copy');
-        copyBtn.textContent = 'Copied!';
+        copyLabel.textContent = 'Copied';
       } catch {
-        copyBtn.textContent = 'Copy failed';
+        copyLabel.textContent = 'Copy failed';
       } finally {
         ta.remove();
         setTimeout(() => {
-          copyBtn.textContent = 'Copy address';
+          copyLabel.textContent = 'Copy address';
         }, 2000);
       }
     }
   });
-  detailActions.appendChild(copyBtn);
+  secondaryRow.appendChild(copyBtn);
+  detailActions.appendChild(secondaryRow);
 
   detailPanel.classList.remove('hidden');
   detailPanel.classList.add('detail-sheet-open');
@@ -1496,8 +1500,12 @@ function renderMarkers(activeCategories) {
       fillOpacity: 0.95,
     });
 
-    marker.bindPopup(buildPopupHtml(resource));
-    marker.on('click', () => {
+    marker.on('click', (e) => {
+      L.DomEvent.stopPropagation(e);
+      if (e.originalEvent) {
+        L.DomEvent.stopPropagation(e.originalEvent);
+        L.DomEvent.preventDefault(e.originalEvent);
+      }
       showDetailPanelForResource(resource, marker);
     });
     marker.on('add', () => {
@@ -1854,26 +1862,23 @@ if (locateBtn) {
     navigator.geolocation.getCurrentPosition(
       async (position) => {
         const { latitude, longitude } = position.coords;
-        const url =
-          `https://nominatim.openstreetmap.org/reverse?lat=${latitude}&lon=${longitude}&format=json&addressdetails=1`;
 
         try {
-          const res = await fetch(url, {
-            headers: {
-              'Accept-Language': 'en',
-              'User-Agent': 'ProvideApp/1.0',
-            },
-          });
-          const data = await res.json();
+          const reversed = await window.ProvideDataSources?.reverseGeocode?.(
+            latitude,
+            longitude
+          );
 
-          const inNC = data.address?.state === 'North Carolina';
-          if (!inNC) {
+          if (!reversed?.inNC) {
             showAddressError('Your current location is outside NC.');
             setLocateBtnLoading(false);
             return;
           }
 
-          const displayAddress = data.display_name || `${latitude}, ${longitude}`;
+          const displayAddress =
+            reversed.displayName ||
+            reversed.zip ||
+            `${latitude}, ${longitude}`;
           const addressInput = document.getElementById('address-input');
           if (addressInput) addressInput.value = displayAddress;
           hideAddressError();

@@ -340,17 +340,117 @@
     };
   }
 
-  async function resolveZipForCoords(centerLat, centerLng) {
-    const url =
-      `https://nominatim.openstreetmap.org/reverse?lat=${centerLat}&lon=${centerLng}&format=json`;
-    const res = await fetch(url, {
-      headers: { 'User-Agent': 'ProvideApp/1.0' },
-    });
+  function isNcState(state) {
+    if (!state) return false;
+    const normalized = String(state).trim().toLowerCase();
+    return (
+      normalized === 'north carolina' ||
+      normalized === 'nc' ||
+      normalized === 'n.c.'
+    );
+  }
+
+  async function geocodeZipCode(zip) {
+    const res = await fetch(`https://api.zippopotam.us/us/${zip}`);
     if (!res.ok) return null;
     const data = await res.json();
-    const postcode = data.address?.postcode;
-    if (postcode && /^\d{5}/.test(postcode)) return postcode.slice(0, 5);
-    return null;
+    const place = Array.isArray(data.places) ? data.places[0] : null;
+    if (!place) return null;
+
+    const lat = parseFloat(place.latitude);
+    const lng = parseFloat(place.longitude);
+    if (!Number.isFinite(lat) || !Number.isFinite(lng)) return null;
+
+    const state = place.state || place['state abbreviation'] || '';
+    const city = place['place name'] || '';
+    const displayName = [city, state, zip].filter(Boolean).join(', ');
+
+    return {
+      lat,
+      lng,
+      displayName: displayName || zip,
+      inNC: isNcState(state) || isNcState(place['state abbreviation']),
+    };
+  }
+
+  async function geocodeWithPhoton(query) {
+    const url = new URL('https://photon.komoot.io/api/');
+    url.searchParams.set('q', query);
+    url.searchParams.set('limit', '1');
+    url.searchParams.set('lang', 'en');
+
+    const res = await fetch(url.toString());
+    if (!res.ok) return null;
+
+    const data = await res.json();
+    const feature = Array.isArray(data.features) ? data.features[0] : null;
+    if (!feature?.geometry?.coordinates) return null;
+
+    const [lng, lat] = feature.geometry.coordinates;
+    if (!Number.isFinite(lat) || !Number.isFinite(lng)) return null;
+
+    const props = feature.properties || {};
+    const state = props.state || '';
+    const parts = [
+      props.name,
+      props.housenumber && props.street
+        ? `${props.housenumber} ${props.street}`
+        : props.street,
+      props.city,
+      state,
+      props.postcode,
+      props.country,
+    ].filter(Boolean);
+    const displayName = parts.join(', ') || query;
+
+    return {
+      lat,
+      lng,
+      displayName,
+      inNC: isNcState(state) || displayName.includes('North Carolina'),
+    };
+  }
+
+  async function reverseGeocodeWithPhoton(lat, lng) {
+    const url = new URL('https://photon.komoot.io/reverse');
+    url.searchParams.set('lat', String(lat));
+    url.searchParams.set('lon', String(lng));
+
+    const res = await fetch(url.toString());
+    if (!res.ok) return null;
+
+    const data = await res.json();
+    const feature = Array.isArray(data.features) ? data.features[0] : null;
+    if (!feature) return null;
+
+    const props = feature.properties || {};
+    const state = props.state || '';
+    const postcode = props.postcode ? String(props.postcode) : '';
+    const zip = /^\d{5}/.test(postcode) ? postcode.slice(0, 5) : null;
+    const parts = [
+      props.name,
+      props.housenumber && props.street
+        ? `${props.housenumber} ${props.street}`
+        : props.street,
+      props.city,
+      state,
+      zip,
+    ].filter(Boolean);
+
+    return {
+      zip,
+      inNC: isNcState(state),
+      displayName: parts.join(', '),
+    };
+  }
+
+  async function resolveZipForCoords(centerLat, centerLng) {
+    try {
+      const reversed = await reverseGeocodeWithPhoton(centerLat, centerLng);
+      return reversed?.zip || null;
+    } catch {
+      return null;
+    }
   }
 
   async function geocodeAddress(query) {
@@ -358,38 +458,17 @@
     if (!cleaned) return null;
 
     try {
-      const url = new URL('https://nominatim.openstreetmap.org/search');
-      url.searchParams.set('q', cleaned);
-      url.searchParams.set('countrycodes', 'us');
-      url.searchParams.set('format', 'json');
-      url.searchParams.set('limit', '1');
-      url.searchParams.set('addressdetails', '1');
-
-      const res = await fetch(url.toString(), {
-        headers: { 'User-Agent': 'ProvideApp/1.0' },
-      });
-      if (!res.ok) return null;
-
-      const data = await res.json();
-      if (!data.length) return null;
-
-      const result = data[0];
-      const lat = parseFloat(result.lat);
-      const lng = parseFloat(result.lon);
-      if (!Number.isFinite(lat) || !Number.isFinite(lng)) return null;
-
-      const displayName = result.display_name || cleaned;
-      let inNC = false;
-      if (result.address?.state === 'North Carolina') {
-        inNC = true;
-      } else if (
-        displayName.includes('North Carolina') ||
-        displayName.includes(', NC')
-      ) {
-        inNC = true;
+      if (/^\d{5}$/.test(cleaned)) {
+        const zipHit = await geocodeZipCode(cleaned);
+        if (zipHit) return zipHit;
       }
 
-      return { lat, lng, displayName, inNC };
+      const photonHit = await geocodeWithPhoton(
+        /north carolina|\bnc\b/i.test(cleaned) ? cleaned : `${cleaned}, North Carolina`
+      );
+      if (photonHit) return photonHit;
+
+      return null;
     } catch {
       return null;
     }
@@ -930,5 +1009,6 @@
     getFoodDesertColor,
     normalizeFoodAccessShare,
     geocodeAddress,
+    reverseGeocode: reverseGeocodeWithPhoton,
   };
 })(window);

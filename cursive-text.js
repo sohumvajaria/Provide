@@ -91,10 +91,6 @@ function fadeInCursive(el, font) {
 
   return new Promise((resolve) => {
     const startFade = () => {
-      if (el.closest('#hero')) {
-        emitHeroCursiveStart();
-      }
-
       requestAnimationFrame(() => {
         requestAnimationFrame(() => {
           svg.style.opacity = '1';
@@ -128,17 +124,10 @@ function showCursiveInstant(el, font) {
   }
 }
 
-function emitHeroCursiveStart() {
-  document.dispatchEvent(new CustomEvent('provide:hero-cursive-start'));
-}
-
 function runCursiveAnimation(el, font) {
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   if (prefersReducedMotion) {
-    if (el.closest('#hero')) {
-      emitHeroCursiveStart();
-    }
     showCursiveInstant(el, font);
     return Promise.resolve();
   }
@@ -253,9 +242,6 @@ function initCursiveText() {
   loadCursiveFont((err, font) => {
     if (err || !font) {
       cursiveEls.forEach(setCursiveFallback);
-      if (document.querySelector('#hero [data-cursive-text], #hero [data-provide-title]')) {
-        emitHeroCursiveStart();
-      }
       return;
     }
 
