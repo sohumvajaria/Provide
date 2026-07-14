@@ -3,11 +3,14 @@
  * Refresh local caches for NC 211 and Food Bank CENC FoodFinder (browser CORS fallback).
  * Usage: node scripts/refresh-food-sources.mjs
  */
-import { writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { persistFeedCache } from '../src/lib/feed-cache.js';
+
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+const HISTORY = join(ROOT, 'data', 'history');
 const NC211_API_KEY = '21ccc53661d64eddbf492cb4f0c4492c';
 const NC211_SEARCH_URL =
   'https://api.211.org/search/v1/api/search/keyword';
@@ -281,10 +284,57 @@ async function fetchNC211StatewideSoupKitchens() {
   return { deduped, hubKeywordCounts };
 }
 
+const FOOD_FINDER_DAY_NAMES = [
+  'Sun',
+  'Mon',
+  'Tue',
+  'Wed',
+  'Thu',
+  'Fri',
+  'Sat',
+];
+
+/**
+ * Flatten FoodFinder grouped_location_hours into a short display string.
+ * @param {unknown} grouped
+ * @returns {string | null}
+ */
+function formatFoodFinderHours(grouped) {
+  if (!Array.isArray(grouped) || grouped.length === 0) return null;
+  const parts = [];
+  for (const entry of grouped) {
+    if (!entry || typeof entry !== 'object') continue;
+    const days = Array.isArray(entry.days)
+      ? entry.days
+          .map((d) => FOOD_FINDER_DAY_NAMES[d] || String(d))
+          .filter(Boolean)
+          .join('/')
+      : '';
+    const open =
+      typeof entry.open_time === 'string' ? entry.open_time.slice(11, 16) : '';
+    const close =
+      typeof entry.close_time === 'string' ? entry.close_time.slice(11, 16) : '';
+    const window = open && close ? `${open}-${close}` : open || close || '';
+    const comment =
+      entry.comment && typeof entry.comment.en === 'string'
+        ? entry.comment.en.trim()
+        : '';
+    const line = [days, window, comment].filter(Boolean).join(' ');
+    if (line) parts.push(line);
+  }
+  return parts.length ? parts.join('; ') : null;
+}
+
 function mapFoodFinderLocation(loc) {
   const lat = parseFloat(loc.latitude);
   const lng = parseFloat(loc.longitude);
   if (!Number.isFinite(lat) || !Number.isFinite(lng)) return null;
+
+  const phone =
+    loc.phone != null && String(loc.phone).trim()
+      ? String(loc.phone).trim()
+      : '';
+  const hours = formatFoodFinderHours(loc.grouped_location_hours);
 
   return {
     name: String(loc.name || 'Food Assistance Site').trim(),
@@ -293,44 +343,81 @@ function mapFoodFinderLocation(loc) {
     address: String(loc.address || '')
       .replace(/\s+/g, ' ')
       .trim(),
-    phone: loc.phone ? String(loc.phone) : '',
+    phone,
+    hours,
     category: 'food_bank',
   };
 }
 
+/**
+ * Stable id for drift diffs. Does not invent location data.
+ * @param {object} row
+ * @param {string} prefix
+ * @param {number} index
+ */
+function withExternalId(row, prefix, index) {
+  if (typeof row.externalId === 'string' && row.externalId) return row;
+  if (typeof row.nc211LocationId === 'string' && row.nc211LocationId) {
+    return { ...row, externalId: `nc211:${row.nc211LocationId}` };
+  }
+  const basis = `${row.name || ''}|${row.lat}|${row.lng}|${row.address || ''}|${index}`;
+  const hash = createHash('sha256').update(basis).digest('hex').slice(0, 12);
+  return { ...row, externalId: `${prefix}:${hash}` };
+}
+
 async function main() {
   console.log('Fetching NC 211 food pantries (statewide ZIP hubs)...');
-  const nc211Rows = await fetchNC211StatewidePantry();
-
-  writeFileSync(
-    join(ROOT, 'data', 'nc211-food-pantries.json'),
-    JSON.stringify(nc211Rows, null, 2)
+  const nc211Rows = (await fetchNC211StatewidePantry()).map((r, i) =>
+    withExternalId(r, 'nc211', i)
   );
-  console.log(`Wrote ${nc211Rows.length} NC 211 food pantry rows`);
+
+  persistFeedCache({
+    feed: 'nc211_pantries',
+    path: join(ROOT, 'data', 'nc211-food-pantries.json'),
+    sites: nc211Rows,
+    historyRoot: HISTORY,
+    flat: true,
+  });
+  console.log(`NC 211 pantry rows: ${nc211Rows.length}`);
 
   console.log('\nFetching NC 211 soup kitchens / all-ages meals...');
-  const { deduped: soupRows } = await fetchNC211StatewideSoupKitchens();
+  const { deduped: soupRaw } = await fetchNC211StatewideSoupKitchens();
+  const soupRows = soupRaw.map((r, i) => withExternalId(r, 'nc211', i));
 
-  writeFileSync(
-    join(ROOT, 'data', 'nc211-soup-kitchens.json'),
-    JSON.stringify(soupRows, null, 2)
-  );
-  console.log(`Wrote ${soupRows.length} rows to data/nc211-soup-kitchens.json`);
+  persistFeedCache({
+    feed: 'nc211_meals',
+    path: join(ROOT, 'data', 'nc211-soup-kitchens.json'),
+    sites: soupRows,
+    historyRoot: HISTORY,
+    flat: true,
+  });
+  console.log(`NC 211 soup kitchen rows: ${soupRows.length}`);
 
   const ffRes = await fetch(FOOD_FINDER_LOCATIONS_URL, {
     headers: { Accept: 'application/json' },
   });
   if (!ffRes.ok) throw new Error(`FoodFinder API failed: ${ffRes.status}`);
   const ffData = await ffRes.json();
-  const ffRows = (ffData.locations || [])
+  const ffLocations = Array.isArray(ffData)
+    ? ffData
+    : ffData.locations || [];
+  const ffRows = ffLocations
     .map(mapFoodFinderLocation)
-    .filter(Boolean);
+    .filter(Boolean)
+    .map((r, i) => withExternalId(r, 'cenc', i));
+  const withPhone = ffRows.filter((r) => r.phone).length;
+  const withHours = ffRows.filter((r) => r.hours).length;
 
-  writeFileSync(
-    join(ROOT, 'data', 'foodbankcenc-locations.json'),
-    JSON.stringify(ffRows, null, 2)
+  persistFeedCache({
+    feed: 'cenc',
+    path: join(ROOT, 'data', 'foodbankcenc-locations.json'),
+    sites: ffRows,
+    historyRoot: HISTORY,
+    flat: true,
+  });
+  console.log(
+    `Food Bank CENC locations: ${ffRows.length} (phone=${withPhone}, hours=${withHours})`
   );
-  console.log(`Wrote ${ffRows.length} Food Bank CENC locations`);
 }
 
 main().catch((err) => {
