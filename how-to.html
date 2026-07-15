@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.23/dist/lenis.css" />
   <link rel="icon" href="favicon.ico" type="image/x-icon">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-703D801SZX"></script>
   <script>
@@ -22,20 +23,7 @@
   <header class="howto-top" aria-label="Provide user guide">
     <nav id="hero-nav" data-reveal>
       <a href="index.html" class="nav-logo" aria-label="Provide home">
-        <svg class="nav-sprout" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <path class="nav-beanstalk-soil" d="M8.5 27.6Q16 26.4 23.5 27.6"/>
-          <path class="nav-beanstalk-stem" d="M16 27.4C15.1 23.2 14.6 18.8 15.6 14.4C16.6 10.2 16.1 6.2 14.8 3.4"/>
-          <path class="nav-beanstalk-vine" d="M16.3 27.2C18.8 24.2 20.2 19.6 18.6 15.2C17 10.6 14.4 7.2 12.2 4.2"/>
-          <ellipse class="nav-beanstalk-bean" cx="15.4" cy="19.2" rx="1.15" ry="1.65" transform="rotate(-12 15.4 19.2)"/>
-          <ellipse class="nav-beanstalk-bean" cx="16.8" cy="12.4" rx="1" ry="1.45" transform="rotate(8 16.8 12.4)"/>
-          <path class="nav-beanstalk-leaf" d="M15.7 21.4C11.4 20.9 9.4 18 10.8 15.4C12.6 17.1 14.4 19.6 15.7 21.4Z"/>
-          <path class="nav-beanstalk-leaf" d="M16.3 21.2C20.6 20.6 22.6 17.6 21 15.2C19.3 16.8 17.5 19.4 16.3 21.2Z"/>
-          <path class="nav-beanstalk-leaf" d="M15.4 14.6C10.6 14 8.8 10.8 10.4 8.2C12.2 10.2 14.1 13 15.4 14.6Z"/>
-          <path class="nav-beanstalk-leaf" d="M16.2 14.4C21 13.6 23 10.2 21.2 7.6C19.4 9.4 17.6 12.2 16.2 14.4Z"/>
-          <path class="nav-beanstalk-leaf" d="M15.1 9.8C12.8 9.4 11.6 7.2 12.6 5.6C13.6 7 14.6 8.6 15.1 9.8Z"/>
-          <path class="nav-beanstalk-tendril" d="M14.8 3.4C12.2 1.6 9.6 3.4 10.4 6C11.2 8.2 13.6 7.6 14.6 5.6"/>
-          <path class="nav-beanstalk-tendril" d="M14.6 5.6C15.8 4.2 17.4 4.8 17.2 6.4"/>
-        </svg>
+        <img class="nav-sprout" src="assets/provide-logo.png" alt="" width="32" height="32" decoding="async" />
         <div class="nav-logo-text-wrap">
           <span class="logo-title">Provide</span>
           <span class="logo-sub">Food Access</span>
@@ -44,6 +32,27 @@
       <div class="nav-actions">
         <a href="index.html" class="nav-link">Home</a>
         <a href="how-to.html" class="nav-link" aria-current="page">User Guide</a>
+        <a href="volunteers.html" class="nav-link">Community Volunteering</a>
+        <div class="nav-dropdown" data-nav-dropdown>
+          <button
+            type="button"
+            class="nav-link nav-dropdown-toggle"
+            data-nav-dropdown-toggle
+            aria-expanded="false"
+            aria-haspopup="true"
+            aria-controls="nav-more-menu"
+          >
+            More
+            <svg class="nav-dropdown-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="nav-dropdown-menu" id="nav-more-menu" data-nav-dropdown-menu hidden>
+            <a href="join-us.html" class="nav-dropdown-item">Join Us</a>
+            <a href="contact-us.html" class="nav-dropdown-item">Contact Us</a>
+            <a href="about-us.html" class="nav-dropdown-item">About Us</a>
+          </div>
+        </div>
         <a href="explorer.html" class="nav-btn">Explorer</a>
       </div>
     </nav>
@@ -51,6 +60,10 @@
 
   <main id="main-content" class="howto-main">
     <h1 id="howto-page-title" class="howto-page-title" data-reveal>How to use <span class="howto-page-title-brand">Provide</span>:</h1>
+    <div class="vol-rule howto-title-rule" aria-hidden="true"></div>
+    <p class="howto-guide-lead" data-reveal>
+      Follow each step in order. Use the arrows to move forward or back, or tap the dots below to jump to any step.
+    </p>
 
     <div class="howto-carousel" data-howto-carousel>
       <div class="howto-carousel-toolbar">
@@ -218,11 +231,17 @@
     </div>
   </main>
 
+  <div data-site-footer></div>
+
   <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" aria-hidden="true">↑ Top</button>
 
+  <script defer src="site-footer.js"></script>
   <script defer src="preferences.js"></script>
+  <script defer src="nav-menu.js"></script>
   <script defer src="scroll-reveal.js"></script>
   <script defer src="howto-carousel.js"></script>
   <script defer src="back-to-top.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.23/dist/lenis.min.js"></script>
+  <script defer src="lenis-scroll.js"></script>
 </body>
 </html>

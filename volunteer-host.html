@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en" class="page-how-to page-volunteers page-vol-host">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>List a Volunteer Opportunity - Provide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.23/dist/lenis.css" />
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-703D801SZX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-703D801SZX');
+  </script>
+</head>
+<body class="page-how-to page-volunteers page-vol-host">
+
+  <header class="howto-top" aria-label="List a volunteer opportunity">
+    <nav id="hero-nav" data-reveal>
+      <a href="index.html" class="nav-logo" aria-label="Provide home">
+        <img class="nav-sprout" src="assets/provide-logo.png" alt="" width="32" height="32" decoding="async" />
+        <div class="nav-logo-text-wrap">
+          <span class="logo-title">Provide</span>
+          <span class="logo-sub">Food Access</span>
+        </div>
+      </a>
+      <div class="nav-actions">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="how-to.html" class="nav-link">User Guide</a>
+        <a href="volunteers.html" class="nav-link" aria-current="page">Community Volunteering</a>
+        <div class="nav-dropdown" data-nav-dropdown>
+          <button type="button" class="nav-link nav-dropdown-toggle" data-nav-dropdown-toggle aria-expanded="false" aria-haspopup="true" aria-controls="nav-more-menu">
+            More
+            <svg class="nav-dropdown-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="nav-dropdown-menu" id="nav-more-menu" data-nav-dropdown-menu hidden>
+            <a href="join-us.html" class="nav-dropdown-item">Join Us</a>
+            <a href="contact-us.html" class="nav-dropdown-item">Contact Us</a>
+            <a href="about-us.html" class="nav-dropdown-item">About Us</a>
+          </div>
+        </div>
+        <a href="explorer.html" class="nav-btn">Explorer</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" class="howto-main join-main">
+    <p class="vol-back"><a href="volunteers.html">← Back to Volunteers</a></p>
+    <h1 class="howto-page-title join-page-title" data-reveal>List your <span class="howto-page-title-brand">opportunity</span>:</h1>
+    <div class="vol-rule howto-title-rule" aria-hidden="true"></div>
+    <p class="howto-guide-lead" data-reveal>
+      Fill out the form below with your event details. Our team verifies each submission before it appears in volunteer search, so nearby helpers can trust what they find.
+    </p>
+
+    <form id="vol-host-form" class="join-form" data-reveal novalidate>
+      <div class="join-field">
+        <label class="join-label" for="host-name">Location / event name <span class="join-required">*</span></label>
+        <input class="join-input" id="host-name" name="name" type="text" required placeholder="e.g. Mallard Creek Food Drive" />
+      </div>
+
+      <div class="join-field">
+        <label class="join-label" for="host-type">Type <span class="join-required">*</span></label>
+        <select class="join-input join-select" id="host-type" name="type" required>
+          <option value="">Select a type</option>
+          <option value="food-drive">Food drive</option>
+          <option value="pantry">Pantry shift</option>
+          <option value="meal-service">Meal service</option>
+          <option value="packing">Packing / warehouse</option>
+          <option value="delivery">Delivery / transport</option>
+          <option value="outreach">Outreach</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+
+      <div class="join-field">
+        <label class="join-label" for="host-description">What you’re looking for <span class="join-required">*</span></label>
+        <textarea class="join-input join-textarea" id="host-description" name="description" rows="4" required placeholder="Describe the volunteer roles, what helpers will do, and any skills that help…"></textarea>
+        <p class="join-hint">Be specific so nearby volunteers know if they’re a good fit.</p>
+      </div>
+
+      <div class="join-field">
+        <label class="join-label" for="host-address">Address <span class="join-required">*</span></label>
+        <input class="join-input" id="host-address" name="address" type="text" required autocomplete="street-address" placeholder="Street address, city, NC ZIP" />
+      </div>
+
+      <div class="join-field">
+        <label class="join-label" for="host-schedule">When it’s happening <span class="join-required">*</span></label>
+        <input class="join-input" id="host-schedule" name="schedule" type="text" required placeholder="e.g. Saturday, July 19 · 9:00 AM – 1:00 PM" />
+      </div>
+
+      <div class="join-field-row">
+        <div class="join-field">
+          <label class="join-label" for="host-time">Time of day <span class="join-required">*</span></label>
+          <select class="join-input join-select" id="host-time" name="timeOfDay" required>
+            <option value="">Select</option>
+            <option value="morning">Morning</option>
+            <option value="afternoon">Afternoon</option>
+            <option value="evening">Evening</option>
+            <option value="flexible">Flexible</option>
+          </select>
+        </div>
+        <div class="join-field">
+          <label class="join-label" for="host-day">Day type <span class="join-required">*</span></label>
+          <select class="join-input join-select" id="host-day" name="dayType" required>
+            <option value="">Select</option>
+            <option value="weekday">Weekday</option>
+            <option value="weekend">Weekend</option>
+            <option value="both">Both / flexible</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="join-field">
+        <label class="join-label" for="host-contact-name">Contact name <span class="join-required">*</span></label>
+        <input class="join-input" id="host-contact-name" name="contactName" type="text" required placeholder="Organizer name" />
+      </div>
+
+      <div class="join-field-row">
+        <div class="join-field">
+          <label class="join-label" for="host-contact-email">Contact email <span class="join-required">*</span></label>
+          <input class="join-input" id="host-contact-email" name="contactEmail" type="email" required placeholder="you@example.org" />
+        </div>
+        <div class="join-field">
+          <label class="join-label" for="host-contact-phone">Contact phone</label>
+          <input class="join-input" id="host-contact-phone" name="contactPhone" type="tel" placeholder="Optional" />
+        </div>
+      </div>
+
+      <div class="join-field">
+        <label class="join-label" for="host-website">Website</label>
+        <input class="join-input" id="host-website" name="website" type="url" placeholder="https://…" />
+      </div>
+
+      <div class="join-field">
+        <label class="join-label" for="host-notes">Anything else?</label>
+        <textarea class="join-input join-textarea" id="host-notes" name="notes" rows="3" placeholder="Parking tips, age requirements, what to bring…"></textarea>
+      </div>
+
+      <p class="join-form-error" id="vol-host-error" role="alert" hidden></p>
+
+      <div class="join-actions">
+        <button type="submit" class="join-submit">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Submit for review
+        </button>
+      </div>
+    </form>
+
+    <div class="join-success" id="vol-host-success" hidden>
+      <h2 class="join-success-title">Request received</h2>
+      <p class="site-page-copy">Thanks. We’ll verify your listing details and add it to volunteer search if approved. You’ll hear from us at the contact email you provided.</p>
+      <a class="join-success-link" href="volunteer-find.html">Browse current opportunities →</a>
+    </div>
+  </main>
+
+  <div data-site-footer></div>
+
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" aria-hidden="true">↑ Top</button>
+
+  <script defer src="site-footer.js"></script>
+  <script defer src="preferences.js"></script>
+  <script defer src="nav-menu.js"></script>
+  <script defer src="form-email-config.js"></script>
+  <script defer src="volunteer-host.js"></script>
+  <script defer src="scroll-reveal.js"></script>
+  <script defer src="back-to-top.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.23/dist/lenis.min.js"></script>
+  <script defer src="lenis-scroll.js"></script>
+</body>
+</html>

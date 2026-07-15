@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" class="page-how-to page-about">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — Provide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.23/dist/lenis.css" />
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-703D801SZX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-703D801SZX');
+  </script>
+</head>
+<body class="page-how-to page-about">
+
+  <header class="howto-top" aria-label="About Us">
+    <nav id="hero-nav" data-reveal>
+      <a href="index.html" class="nav-logo" aria-label="Provide home">
+        <img class="nav-sprout" src="assets/provide-logo.png" alt="" width="32" height="32" decoding="async" />
+        <div class="nav-logo-text-wrap">
+          <span class="logo-title">Provide</span>
+          <span class="logo-sub">Food Access</span>
+        </div>
+      </a>
+      <div class="nav-actions">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="how-to.html" class="nav-link">User Guide</a>
+        <a href="volunteers.html" class="nav-link">Community Volunteering</a>
+        <div class="nav-dropdown" data-nav-dropdown>
+          <button
+            type="button"
+            class="nav-link nav-dropdown-toggle"
+            data-nav-dropdown-toggle
+            aria-expanded="false"
+            aria-haspopup="true"
+            aria-controls="nav-more-menu"
+          >
+            More
+            <svg class="nav-dropdown-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="nav-dropdown-menu" id="nav-more-menu" data-nav-dropdown-menu hidden>
+            <a href="join-us.html" class="nav-dropdown-item">Join Us</a>
+            <a href="contact-us.html" class="nav-dropdown-item">Contact Us</a>
+            <a href="about-us.html" class="nav-dropdown-item" aria-current="page">About Us</a>
+          </div>
+        </div>
+        <a href="explorer.html" class="nav-btn">Explorer</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" class="about-main">
+    <header class="about-hero" data-reveal>
+      <h1 class="about-hero-title">About <span class="howto-page-title-brand">Provide</span></h1>
+      <p class="about-hero-lead">
+        We're on a mission to make nutritious food easier to find for low-income communities across North Carolina, and eventually nationwide.
+      </p>
+    </header>
+
+    <section class="about-panel about-story" aria-labelledby="about-story-title" data-reveal>
+      <div class="about-story-copy">
+        <h2 id="about-story-title" class="about-panel-title">Our Story</h2>
+        <p>
+          Hi! We're Alan, Matthew, and Sohum; full-stack developers driven by a mission to use technology to help people on the local and global scale. Provide was our answer to increasing food accessibility for low-income families in NC!
+        </p>
+        <blockquote class="about-story-quote">
+          <p>
+            “Food is a basic human right; it shouldn’t be a privilege, and everyone deserves to have access to organic and good food.”
+          </p>
+          <cite>Leah Penniman</cite>
+        </blockquote>
+      </div>
+      <figure class="about-story-media about-story-media--logo">
+        <img
+          src="assets/provide-logo.png"
+          alt=""
+          width="2048"
+          height="2048"
+          loading="lazy"
+          decoding="async"
+        />
+        <figcaption class="about-story-brand-title">Provide</figcaption>
+      </figure>
+    </section>
+
+    <div class="vol-rule howto-title-rule" aria-hidden="true"></div>
+
+    <section class="about-panel about-method" aria-labelledby="about-method-title" data-reveal>
+      <header class="about-method-header">
+        <h2 id="about-method-title" class="about-panel-title about-panel-title--center">Methodology</h2>
+        <p class="about-method-sub">A look behind the scenes at how Provide gathers food-access data, puts it on a map, and shares it with the public.</p>
+      </header>
+
+      <div class="about-tabs" role="tablist" aria-label="Methodology">
+        <button type="button" class="about-tab is-active" role="tab" id="about-tab-ingest" aria-selected="true" aria-controls="about-panel-ingest" data-about-tab="ingest">
+          Collect
+        </button>
+        <button type="button" class="about-tab" role="tab" id="about-tab-spatial" aria-selected="false" aria-controls="about-panel-spatial" data-about-tab="spatial" tabindex="-1">
+          Map
+        </button>
+        <button type="button" class="about-tab" role="tab" id="about-tab-delivery" aria-selected="false" aria-controls="about-panel-delivery" data-about-tab="delivery" tabindex="-1">
+          Publish
+        </button>
+      </div>
+
+      <div class="about-tab-panels">
+        <div class="about-tab-panel is-active" role="tabpanel" id="about-panel-ingest" aria-labelledby="about-tab-ingest" data-about-panel="ingest">
+          <p class="about-tab-lead">
+            We pull listings from trusted public sources, clean them into a shared format, and combine them into one list. If a phone number or address is missing, we leave it blank. We never invent a place that isn’t in the source data.
+          </p>
+          <div class="about-feature-grid">
+            <article class="about-feature">
+              <div class="about-feature-logos" aria-hidden="true">
+                <img src="assets/tech/nodedotjs.svg" alt="" width="28" height="28" />
+                <img src="assets/tech/javascript.svg" alt="" width="28" height="28" />
+              </div>
+              <h3 class="about-feature-title">Partner feeds</h3>
+              <p class="about-feature-text">Separate scripts gather sites from NC 211, food banks, and related programs across the state.</p>
+            </article>
+            <article class="about-feature">
+              <div class="about-feature-logos" aria-hidden="true">
+                <img src="assets/tech/excel.svg" alt="" width="28" height="28" />
+                <img src="assets/tech/pdf.svg" alt="" width="28" height="28" />
+              </div>
+              <h3 class="about-feature-title">Spreadsheets &amp; PDFs</h3>
+              <p class="about-feature-text">School meal lists and the NC WIC directory often arrive as spreadsheets or PDFs, so we parse those too.</p>
+            </article>
+            <article class="about-feature">
+              <div class="about-feature-logos" aria-hidden="true">
+                <img src="assets/tech/esri.svg" alt="" width="28" height="28" />
+                <img src="assets/partners/snap.png" alt="" width="36" height="36" class="about-feature-logo-partner" />
+              </div>
+              <h3 class="about-feature-title">USDA SNAP</h3>
+              <p class="about-feature-text">SNAP store data is stored in smaller regional files so the map can load nearby retailers quickly.</p>
+            </article>
+            <article class="about-feature">
+              <div class="about-feature-logos" aria-hidden="true">
+                <img src="assets/tech/json.svg" alt="" width="28" height="28" />
+                <img src="assets/tech/nodedotjs.svg" alt="" width="28" height="28" />
+              </div>
+              <h3 class="about-feature-title">Merge</h3>
+              <p class="about-feature-text">We remove duplicates, keep a trail of where each listing came from, and note what changed when data refreshes.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="about-tab-panel" role="tabpanel" id="about-panel-spatial" aria-labelledby="about-tab-spatial" data-about-panel="spatial" hidden>
+          <p class="about-tab-lead">
+            Searches stay inside North Carolina. We place each site on the map, match it to a county when we can, and let people explore nearby help. Optional layers show transit lines and areas with less grocery access.
+          </p>
+          <div class="about-feature-grid">
+            <article class="about-feature">
+              <div class="about-feature-logos" aria-hidden="true">
+                <img src="assets/tech/leaflet.svg" alt="" width="28" height="28" />
+              </div>
+              <h3 class="about-feature-title">Interactive map</h3>
+              <p class="about-feature-text">The Explorer shows pins, filters, and overlays right in your browser.</p>
+            </article>
+            <article class="about-feature">
+              <div class="about-feature-logos" aria-hidden="true">
+                <img src="assets/tech/openstreetmap.svg" alt="" width="28" height="28" />
+              </div>
+              <h3 class="about-feature-title">Address search</h3>
+              <p class="about-feature-text">OpenStreetMap powers address and ZIP lookup, limited to North Carolina.</p>
+            </article>
+            <article class="about-feature">
+              <div class="about-feature-logos" aria-hidden="true">
+                <img src="assets/tech/javascript.svg" alt="" width="28" height="28" />
+                <img src="assets/tech/json.svg" alt="" width="28" height="28" />
+              </div>
+              <h3 class="about-feature-title">County matching</h3>
+              <p class="about-feature-text">We check each pin against county boundaries so coverage and location details stay accurate.</p>
+            </article>
+            <article class="about-feature">
+              <div class="about-feature-logos" aria-hidden="true">
+                <img src="assets/tech/nodedotjs.svg" alt="" width="28" height="28" />
+              </div>
+              <h3 class="about-feature-title">Nearby loads &amp; transit</h3>
+              <p class="about-feature-text">SNAP data loads by area so pages stay fast, and bus routes or stops can appear as an optional layer.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="about-tab-panel" role="tabpanel" id="about-panel-delivery" aria-labelledby="about-tab-delivery" data-about-panel="delivery" hidden>
+          <p class="about-tab-lead">
+            Provide runs as a simple website: HTML, CSS, and JavaScript, with no heavy app server for the map itself. Forms email our team, and we use light analytics to understand visits.
+          </p>
+          <div class="about-feature-grid">
+            <article class="about-feature">
+              <div class="about-feature-logos" aria-hidden="true">
+                <img src="assets/tech/html5.svg" alt="" width="28" height="28" />
+                <img src="assets/tech/css3.svg" alt="" width="28" height="28" />
+                <img src="assets/tech/javascript.svg" alt="" width="28" height="28" />
+              </div>
+              <h3 class="about-feature-title">Simple website</h3>
+              <p class="about-feature-text">Home, Explorer, and volunteering pages load without a complex build step for visitors.</p>
+            </article>
+            <article class="about-feature">
+              <div class="about-feature-logos" aria-hidden="true">
+                <img src="assets/tech/github.svg" alt="" width="28" height="28" />
+              </div>
+              <h3 class="about-feature-title">GitHub</h3>
+              <p class="about-feature-text">Where we keep the code, the data files, and the path to publishing provide-nc.org.</p>
+            </article>
+            <article class="about-feature">
+              <div class="about-feature-logos" aria-hidden="true">
+                <img src="assets/tech/json.svg" alt="" width="28" height="28" />
+              </div>
+              <h3 class="about-feature-title">Form email</h3>
+              <p class="about-feature-text">Contact, Join Us, and listing forms send messages to the team without a custom email server.</p>
+            </article>
+            <article class="about-feature">
+              <div class="about-feature-logos" aria-hidden="true">
+                <img src="assets/tech/googleanalytics.svg" alt="" width="28" height="28" />
+              </div>
+              <h3 class="about-feature-title">Google Analytics</h3>
+              <p class="about-feature-text">Basic traffic measurement. See our Privacy Policy for what we collect.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="vol-rule howto-title-rule" aria-hidden="true"></div>
+
+    <section class="about-panel about-cta" aria-labelledby="about-cta-title" data-reveal>
+      <h2 id="about-cta-title" class="about-cta-title">Want to get in touch?</h2>
+      <p class="about-cta-copy">
+        We'd love to hear from you, whether you have questions, feedback, or a data correction.
+      </p>
+      <a class="about-cta-btn" href="contact-us.html">Contact Us</a>
+    </section>
+  </main>
+
+  <div data-site-footer></div>
+
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" aria-hidden="true">↑ Top</button>
+
+  <script defer src="site-footer.js"></script>
+  <script defer src="preferences.js"></script>
+  <script defer src="nav-menu.js"></script>
+  <script defer src="about.js"></script>
+  <script defer src="scroll-reveal.js"></script>
+  <script defer src="back-to-top.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.23/dist/lenis.min.js"></script>
+  <script defer src="lenis-scroll.js"></script>
+</body>
+</html>

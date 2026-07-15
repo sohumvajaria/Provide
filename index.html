@@ -28,20 +28,7 @@
   <section id="hero" aria-label="Provide home">
     <nav id="hero-nav" data-reveal>
       <a href="index.html" class="nav-logo" aria-label="Provide home">
-        <svg class="nav-sprout" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <path class="nav-beanstalk-soil" d="M8.5 27.6Q16 26.4 23.5 27.6"/>
-          <path class="nav-beanstalk-stem" d="M16 27.4C15.1 23.2 14.6 18.8 15.6 14.4C16.6 10.2 16.1 6.2 14.8 3.4"/>
-          <path class="nav-beanstalk-vine" d="M16.3 27.2C18.8 24.2 20.2 19.6 18.6 15.2C17 10.6 14.4 7.2 12.2 4.2"/>
-          <ellipse class="nav-beanstalk-bean" cx="15.4" cy="19.2" rx="1.15" ry="1.65" transform="rotate(-12 15.4 19.2)"/>
-          <ellipse class="nav-beanstalk-bean" cx="16.8" cy="12.4" rx="1" ry="1.45" transform="rotate(8 16.8 12.4)"/>
-          <path class="nav-beanstalk-leaf" d="M15.7 21.4C11.4 20.9 9.4 18 10.8 15.4C12.6 17.1 14.4 19.6 15.7 21.4Z"/>
-          <path class="nav-beanstalk-leaf" d="M16.3 21.2C20.6 20.6 22.6 17.6 21 15.2C19.3 16.8 17.5 19.4 16.3 21.2Z"/>
-          <path class="nav-beanstalk-leaf" d="M15.4 14.6C10.6 14 8.8 10.8 10.4 8.2C12.2 10.2 14.1 13 15.4 14.6Z"/>
-          <path class="nav-beanstalk-leaf" d="M16.2 14.4C21 13.6 23 10.2 21.2 7.6C19.4 9.4 17.6 12.2 16.2 14.4Z"/>
-          <path class="nav-beanstalk-leaf" d="M15.1 9.8C12.8 9.4 11.6 7.2 12.6 5.6C13.6 7 14.6 8.6 15.1 9.8Z"/>
-          <path class="nav-beanstalk-tendril" d="M14.8 3.4C12.2 1.6 9.6 3.4 10.4 6C11.2 8.2 13.6 7.6 14.6 5.6"/>
-          <path class="nav-beanstalk-tendril" d="M14.6 5.6C15.8 4.2 17.4 4.8 17.2 6.4"/>
-        </svg>
+        <img class="nav-sprout" src="assets/provide-logo.png" alt="" width="32" height="32" decoding="async" />
         <div id="logo-text" class="nav-logo-text-wrap">
           <span class="logo-title">Provide</span>
           <span class="logo-sub">Food Access</span>
@@ -50,6 +37,27 @@
       <div class="nav-actions">
         <a href="index.html#hero" class="nav-link">Home</a>
         <a href="how-to.html" class="nav-link">User Guide</a>
+        <a href="volunteers.html" class="nav-link">Community Volunteering</a>
+        <div class="nav-dropdown" data-nav-dropdown>
+          <button
+            type="button"
+            class="nav-link nav-dropdown-toggle"
+            data-nav-dropdown-toggle
+            aria-expanded="false"
+            aria-haspopup="true"
+            aria-controls="nav-more-menu"
+          >
+            More
+            <svg class="nav-dropdown-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="nav-dropdown-menu" id="nav-more-menu" data-nav-dropdown-menu hidden>
+            <a href="join-us.html" class="nav-dropdown-item">Join Us</a>
+            <a href="contact-us.html" class="nav-dropdown-item">Contact Us</a>
+            <a href="about-us.html" class="nav-dropdown-item">About Us</a>
+          </div>
+        </div>
         <a href="explorer.html" class="nav-btn">Explorer</a>
       </div>
     </nav>
@@ -93,6 +101,58 @@
   </div>
 
   <main id="main-content">
+  <section id="get-involved" class="home-involve" aria-labelledby="involve-title">
+    <div class="home-involve-inner" data-reveal>
+      <p class="home-involve-eyebrow">Attention</p>
+      <h2 id="involve-title" class="home-involve-title">
+        Provide is looking for organizations and neighbors to get involved.
+      </h2>
+      <p class="home-involve-text">
+        Running a pantry shift, food drive, or meal service? Need a place to help nearby? List an opening or find a volunteer opportunity in your community.
+      </p>
+      <div class="home-involve-actions">
+        <a href="volunteers.html" class="home-involve-cta">Get involved →</a>
+        <a href="volunteer-host.html" class="home-involve-secondary">List an opening</a>
+      </div>
+    </div>
+    <div class="home-involve-photos" data-reveal data-reveal-delay="1">
+      <figure class="home-involve-photo">
+        <img
+          src="assets/volunteers/home-involve-clipboard.png"
+          alt="Volunteers sorting donated goods and checking inventory"
+          width="1024"
+          height="683"
+          loading="lazy"
+          decoding="async"
+        />
+      </figure>
+      <figure class="home-involve-photo">
+        <img
+          src="assets/volunteers/home-involve-packing-green.png"
+          alt="Volunteers packing canned food and pasta into donation boxes"
+          width="1024"
+          height="683"
+          loading="lazy"
+          decoding="async"
+        />
+      </figure>
+      <figure class="home-involve-photo">
+        <img
+          src="assets/volunteers/home-involve-donation-boxes.png"
+          alt="Hands filling boxes labeled donation with food and supplies"
+          width="1024"
+          height="683"
+          loading="lazy"
+          decoding="async"
+        />
+      </figure>
+    </div>
+  </section>
+
+  <div class="food-divider" data-reveal aria-hidden="true">
+    <img src="food-divider.svg" alt="" class="food-divider-img" width="1200" height="96" loading="lazy" decoding="async" />
+  </div>
+
   <section id="stats" class="home-stats" aria-labelledby="stats-title">
     <header class="home-stats-header">
       <h2 id="stats-title" class="home-stats-eyebrow">THE PROBLEM</h2>
@@ -187,7 +247,7 @@
           <p class="home-how-step-label">03 — Act</p>
           <h3 class="home-how-step-title">Resources at Hand</h3>
           <p class="home-how-step-text">
-            Compare distance, hours, and contact details for each location, then open directions or call directly from the dashboard.
+            Compare distance, hours, and contact details, overlay public transit routes and stops in your search radius, then open directions or call directly from the dashboard.
           </p>
         </article>
       </div>
@@ -233,35 +293,56 @@
   <section id="reach" class="home-reach" aria-labelledby="reach-title">
     <div class="home-reach-inner">
       <header class="home-reach-header" data-reveal>
-        <p class="home-reach-eyebrow">OUR REACH</p>
-        <h2 id="reach-title" class="home-reach-title">
-          Spreading awareness about food access throughout NC.
-        </h2>
+        <div class="home-reach-header-copy">
+          <p class="home-reach-eyebrow">OUR REACH</p>
+          <h2 id="reach-title" class="home-reach-title">
+            Increasing food<br />
+            accessibility across<br />
+            North Carolina.
+          </h2>
+        </div>
+        <div class="home-reach-logos-wrap">
+          <div class="home-reach-logos" aria-label="Programs and networks mapped on Provide">
+            <div class="home-reach-logos-row">
+              <img class="home-reach-logo-img home-reach-logo-img--snap" src="assets/partners/snap.png" alt="SNAP" width="200" height="200" loading="lazy" decoding="async" />
+              <img class="home-reach-logo-img home-reach-logo-img--wic" src="assets/partners/wic.png" alt="WIC" width="200" height="200" loading="lazy" decoding="async" />
+              <img class="home-reach-logo-img home-reach-logo-img--sun" src="assets/partners/sun-meals.png" alt="SUN Meals" width="280" height="160" loading="lazy" decoding="async" />
+              <img class="home-reach-logo-img home-reach-logo-img--fa" src="assets/partners/feeding-america.png" alt="Feeding America" width="280" height="120" loading="lazy" decoding="async" />
+            </div>
+            <div class="home-reach-logos-row home-reach-logos-row--second">
+              <img class="home-reach-logo-img home-reach-logo-img--cenc" src="assets/partners/food-bank-cenc.png" alt="Food Bank of Central and Eastern North Carolina" width="280" height="160" loading="lazy" decoding="async" />
+              <img class="home-reach-logo-img home-reach-logo-img--mow" src="assets/partners/meals-on-wheels.png" alt="Meals on Wheels" width="200" height="240" loading="lazy" decoding="async" />
+              <img class="home-reach-logo-img home-reach-logo-img--211" src="assets/partners/nc-211.png" alt="North Carolina 2-1-1" width="280" height="140" loading="lazy" decoding="async" />
+              <img class="home-reach-logo-img home-reach-logo-img--sh" src="assets/partners/second-harvest-metrolina.png" alt="Second Harvest Food Bank of Metrolina" width="280" height="160" loading="lazy" decoding="async" />
+            </div>
+          </div>
+          <p class="home-reach-logos-note">Resources from these programs and networks are included on our map.</p>
+        </div>
       </header>
       <div class="home-reach-grid">
-        <a href="explorer.html" class="stat-card" data-reveal data-reveal-delay="1" aria-label="9226 transit stops mapped across North Carolina">
+        <a href="explorer.html" class="stat-card" data-reveal data-reveal-delay="1" aria-label="13000 plus food access locations mapped across North Carolina">
           <span class="stat-card-inner">
-            <span class="home-reach-value">9,226</span>
-            <span class="stat-card-caption">Transit stops mapped so people can reach food without a car</span>
+            <span class="home-reach-value">13,000+</span>
+            <span class="stat-card-caption">Food access locations mapped statewide: SNAP, pantries, meals, WIC, and kids meal sites</span>
           </span>
         </a>
-        <a href="explorer.html" class="stat-card" data-reveal data-reveal-delay="2" aria-label="2195 North Carolina census tracts with food access data">
+        <a href="explorer.html" class="stat-card" data-reveal data-reveal-delay="2" aria-label="100 NC counties mapped with food resources">
           <span class="stat-card-inner">
-            <span class="home-reach-value">2,195</span>
-            <span class="stat-card-caption">NC census tracts covered by USDA food access data</span>
+            <span class="home-reach-value">100</span>
+            <span class="stat-card-caption">All 100 NC counties mapped with food resources people can reach today</span>
           </span>
         </a>
-        <a href="explorer.html" class="stat-card" data-reveal data-reveal-delay="3" aria-label="1800 plus verified food access locations across North Carolina">
+        <a href="explorer.html" class="stat-card" data-reveal data-reveal-delay="3" aria-label="9000 plus transit stops mapped across North Carolina for public transit routes">
           <span class="stat-card-inner">
-            <span class="home-reach-value">1,800+</span>
-            <span class="stat-card-caption">Verified SNAP, pantry, meal, and WIC locations statewide</span>
+            <span class="home-reach-value">9,000+</span>
+            <span class="stat-card-caption">Transit stops on public routes you can overlay to reach food without a car</span>
           </span>
         </a>
       </div>
       <div class="home-reach-ticker" data-reveal data-reveal-delay="1" data-motion-group aria-hidden="true">
         <div class="home-reach-ticker-track">
-          <span>502 food pantries</span><span>188 meal sites</span><span>158 WIC clinics</span><span>820 bus routes</span><span>9,226 transit stops</span><span>Statewide SNAP coverage</span><span>2,195 NC census tracts</span><span>353 food deserts</span><span>549 Food Bank CENC sites</span><span>North Carolina</span>
-          <span>502 food pantries</span><span>188 meal sites</span><span>158 WIC clinics</span><span>820 bus routes</span><span>9,226 transit stops</span><span>Statewide SNAP coverage</span><span>2,195 NC census tracts</span><span>353 food deserts</span><span>549 Food Bank CENC sites</span><span>North Carolina</span>
+          <span>13,000+ locations statewide</span><span>8,969 SNAP retailers</span><span>1,761 pantry and meal sites</span><span>1,118 summer meal sites</span><span>1,886 CEP schools</span><span>158 WIC clinics</span><span>100 NC counties</span><span>820 bus routes</span><span>9,226 transit stops</span><span>353 food deserts</span><span>North Carolina</span>
+          <span>13,000+ locations statewide</span><span>8,969 SNAP retailers</span><span>1,761 pantry and meal sites</span><span>1,118 summer meal sites</span><span>1,886 CEP schools</span><span>158 WIC clinics</span><span>100 NC counties</span><span>820 bus routes</span><span>9,226 transit stops</span><span>353 food deserts</span><span>North Carolina</span>
         </div>
       </div>
     </div>
@@ -295,9 +376,13 @@
 
   </main>
 
+  <div data-site-footer></div>
+
   <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" aria-hidden="true">↑ Top</button>
 
+  <script defer src="site-footer.js"></script>
   <script defer src="preferences.js"></script>
+  <script defer src="nav-menu.js"></script>
   <script defer src="back-to-top.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/opentype.js@1.3.4/dist/opentype.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.23/dist/lenis.min.js"></script>

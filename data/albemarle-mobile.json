@@ -1,0 +1,964 @@
+{
+  "fetchedAt": "2026-07-14T22:13:14.884Z",
+  "source": {
+    "id": "albemarle_mobile",
+    "name": "Food Bank of the Albemarle Mobile Pantries",
+    "url": "https://afoodbank.org/get-help/mobile-food-pantries/",
+    "category": "food_bank"
+  },
+  "count": 28,
+  "sites": [
+    {
+      "externalId": "albemarle_mobile:pantego-mobile-food-pantry-pantego",
+      "name": "Pantego Mobile Food Pantry",
+      "address": "150 Swamp Road",
+      "city": "Pantego",
+      "state": "NC",
+      "zip": "27860",
+      "lat": 35.5857837,
+      "lng": -76.6673751,
+      "countyFips": "37013",
+      "county": "Beaufort",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=1WE",
+        "startTime": "11:00",
+        "endTime": "13:00",
+        "timezone": "America/New_York",
+        "raw": "1st Wednesday of every month, 11:00 a.m. - 1:00 p.m."
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "programType": "Mobile Food Pantry",
+      "sources": [
+        {
+          "id": "albemarle_mobile",
+          "name": "Food Bank of the Albemarle Mobile Pantries",
+          "url": "https://afoodbank.org/get-help/mobile-food-pantries/",
+          "fetchedAt": "2026-07-14T22:13:14.884Z"
+        }
+      ]
+    },
+    {
+      "externalId": "albemarle_mobile:bath-mobile-food-pantry-bath",
+      "name": "Bath Mobile Food Pantry",
+      "address": "35 Delia Wallace Road",
+      "city": "Bath",
+      "state": "NC",
+      "zip": null,
+      "lat": 35.491591414848,
+      "lng": -76.849909814688,
+      "countyFips": "37013",
+      "county": "Beaufort",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=1SA",
+        "startTime": "10:00",
+        "endTime": "12:00",
+        "timezone": "America/New_York",
+        "raw": "1st Saturday every month, 10:00 a.m. -Noon"
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "programType": "Mobile Food Pantry",
+      "sources": [
+        {
+          "id": "albemarle_mobile",
+          "name": "Food Bank of the Albemarle Mobile Pantries",
+          "url": "https://afoodbank.org/get-help/mobile-food-pantries/",
+          "fetchedAt": "2026-07-14T22:13:14.884Z"
+        }
+      ]
+    },
+    {
+      "externalId": "albemarle_mobile:first-church-of-christ-mobile-food-pantry-washington",
+      "name": "First Church of Christ Mobile Food Pantry",
+      "address": "N. Brown St & 520 E 10th Street",
+      "city": "Washington",
+      "state": "NC",
+      "zip": "27889",
+      "lat": 35.5482749,
+      "lng": -77.041932,
+      "countyFips": "37013",
+      "county": "Beaufort",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=2SA",
+        "startTime": "11:00",
+        "endTime": "12:30",
+        "timezone": "America/New_York",
+        "raw": "2nd Saturday every month, 11:00 a.m. - 12:30 p.m."
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "programType": "Mobile Food Pantry",
+      "sources": [
+        {
+          "id": "albemarle_mobile",
+          "name": "Food Bank of the Albemarle Mobile Pantries",
+          "url": "https://afoodbank.org/get-help/mobile-food-pantries/",
+          "fetchedAt": "2026-07-14T22:13:14.884Z"
+        }
+      ]
+    },
+    {
+      "externalId": "albemarle_mobile:eagles-wings-snowden-mobile-food-pantry-aurora",
+      "name": "Eagles Wings Snowden Mobile Food Pantry",
+      "address": "693 7th St",
+      "city": "Aurora",
+      "state": "NC",
+      "zip": "27806",
+      "lat": 35.3062287,
+      "lng": -76.7929298,
+      "countyFips": "37013",
+      "county": "Beaufort",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=3SA",
+        "startTime": "09:30",
+        "endTime": "22:30",
+        "timezone": "America/New_York",
+        "raw": "3rd Saturday every month, 9:30 a.m. - 10:30 p.m."
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "programType": "Mobile Food Pantry",
+      "sources": [
+        {
+          "id": "albemarle_mobile",
+          "name": "Food Bank of the Albemarle Mobile Pantries",
+          "url": "https://afoodbank.org/get-help/mobile-food-pantries/",
+          "fetchedAt": "2026-07-14T22:13:14.884Z"
+        }
+      ]
+    },
+    {
+      "externalId": "albemarle_mobile:eagles-wings-haw-branch-mobile-food-pantry-chocowinity",
+      "name": "Eagles Wings Haw Branch Mobile Food Pantry",
+      "address": "1501 Mile (or Haw Branch) Road",
+      "city": "Chocowinity",
+      "state": "NC",
+      "zip": "27817",
+      "lat": 35.4229125,
+      "lng": -77.0789318,
+      "countyFips": "37013",
+      "county": "Beaufort",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=3SA",
+        "startTime": "11:45",
+        "endTime": "12:25",
+        "timezone": "America/New_York",
+        "raw": "3rd Saturday every month, 11:45 a.m. - 12:25 p.m."
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "programType": "Mobile Food Pantry",
+      "sources": [
+        {
+          "id": "albemarle_mobile",
+          "name": "Food Bank of the Albemarle Mobile Pantries",
+          "url": "https://afoodbank.org/get-help/mobile-food-pantries/",
+          "fetchedAt": "2026-07-14T22:13:14.884Z"
+        }
+      ]
+    },
+    {
+      "externalId": "albemarle_mobile:first-baptist-church-kelford-kelford",
+      "name": "First Baptist Church-Kelford",
+      "address": "408 East Church Street",
+      "city": "Kelford",
+      "state": "NC",
+      "zip": "27847",
+      "lat": 36.1815838,
+      "lng": -77.2182158,
+      "countyFips": "37015",
+      "county": "Bertie",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=3MO",
+        "startTime": "15:30",
+        "endTime": "16:30",
+        "timezone": "America/New_York",
+        "raw": "3rd Monday every month, 3:30 p.m. - 4:30 p.m."
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "programType": "Mobile Food Pantry",
+      "sources": [
+        {
+          "id": "albemarle_mobile",
+          "name": "Food Bank of the Albemarle Mobile Pantries",
+          "url": "https://afoodbank.org/get-help/mobile-food-pantries/",
+          "fetchedAt": "2026-07-14T22:13:14.884Z"
+        }
+      ]
+    },
+    {
+      "externalId": "albemarle_mobile:south-mills-mobile-food-pantry-south-mills",
+      "name": "South Mills Mobile Food Pantry",
+      "address": "394 Main Street",
+      "city": "South Mills",
+      "state": "NC",
+      "zip": "27976",
+      "lat": 36.444961927399,
+      "lng": -76.330500372459,
+      "countyFips": "37029",
+      "county": "Camden",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=1TH",
+        "startTime": "17:00",
+        "endTime": "19:00",
+        "timezone": "America/New_York",
+        "raw": "1st Thursday every month, 5:00 p.m.-7:00 p.m."
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "programType": "Mobile Food Pantry",
+      "sources": [
+        {
+          "id": "albemarle_mobile",
+          "name": "Food Bank of the Albemarle Mobile Pantries",
+          "url": "https://afoodbank.org/get-help/mobile-food-pantries/",
+          "fetchedAt": "2026-07-14T22:13:14.884Z"
+        }
+      ]
+    },
+    {
+      "externalId": "albemarle_mobile:chowan-mobile-food-pantry-edenton",
+      "name": "Chowan Mobile Food Pantry",
+      "address": "1255 Haughton Road",
+      "city": "Edenton",
+      "state": "NC",
+      "zip": "27932",
+      "lat": 36.094951,
+      "lng": -76.534807,
+      "countyFips": "37041",
+      "county": "Chowan",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=4TH",
+        "startTime": "17:30",
+        "endTime": "18:30",
+        "timezone": "America/New_York",
+        "raw": "4th Thursday every month, 5:30 p.m. - 6:30 p.m."
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "programType": "Mobile Food Pantry",
+      "sources": [
+        {
+          "id": "albemarle_mobile",
+          "name": "Food Bank of the Albemarle Mobile Pantries",
+          "url": "https://afoodbank.org/get-help/mobile-food-pantries/",
+          "fetchedAt": "2026-07-14T22:13:14.884Z"
+        }
+      ]
+    },
+    {
+      "externalId": "albemarle_mobile:ymca-currituck-unknown",
+      "name": "YMCA Currituck",
+      "address": "130 Community Way Barco",
+      "city": null,
+      "state": "NC",
+      "zip": null,
+      "lat": 36.391229670049,
+      "lng": -76.01171871831,
+      "countyFips": "37053",
+      "county": "Currituck",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=4SA",
+        "startTime": "09:30",
+        "endTime": "10:30",
+        "timezone": "America/New_York",
+        "raw": "4th Saturday every month, 9:30 am - 10:30 am"
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "programType": "Mobile Food Pantry",
+      "sources": [
+        {
+          "id": "albemarle_mobile",
+          "name": "Food Bank of the Albemarle Mobile Pantries",
+          "url": "https://afoodbank.org/get-help/mobile-food-pantries/",
+          "fetchedAt": "2026-07-14T22:13:14.884Z"
+        }
+      ]
+    },
+    {
+      "externalId": "albemarle_mobile:powells-point-powells-point",
+      "name": "Powells Point",
+      "address": "8387 Caratoke Hwy",
+      "city": "Powells Point",
+      "state": "NC",
+      "zip": null,
+      "lat": 36.1195988,
+      "lng": -75.8315512,
+      "countyFips": "37053",
+      "county": "Currituck",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=1FR",
+        "startTime": "09:00",
+        "endTime": "10:30",
+        "timezone": "America/New_York",
+        "raw": "1st Friday every month, 9:00 am - 10:30 am"
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "programType": "Mobile Food Pantry",
+      "sources": [
+        {
+          "id": "albemarle_mobile",
+          "name": "Food Bank of the Albemarle Mobile Pantries",
+          "url": "https://afoodbank.org/get-help/mobile-food-pantries/",
+          "fetchedAt": "2026-07-14T22:13:14.884Z"
+        }
+      ]
+    },
+    {
+      "externalId": "albemarle_mobile:wedgewood-lakes-unknown",
+      "name": "Wedgewood Lakes",
+      "address": "121 Wedgewood Dr. Moyock",
+      "city": null,
+      "state": "NC",
+      "zip": null,
+      "lat": 36.476311636285,
+      "lng": -76.037208281049,
+      "countyFips": "37053",
+      "county": "Currituck",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=1FR",
+        "startTime": "14:30",
+        "endTime": "16:00",
+        "timezone": "America/New_York",
+        "raw": "1st Friday every month, 2:30 pm - 4:00 pm"
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "programType": "Mobile Food Pantry",
+      "sources": [
+        {
+          "id": "albemarle_mobile",
+          "name": "Food Bank of the Albemarle Mobile Pantries",
+          "url": "https://afoodbank.org/get-help/mobile-food-pantries/",
+          "fetchedAt": "2026-07-14T22:13:14.884Z"
+        }
+      ]
+    },
+    {
+      "externalId": "albemarle_mobile:mann-s-harbor-mobile-drop-harbor",
+      "name": "Mann’s Harbor Mobile Drop",
+      "address": "6658 W Hwy 64 Manns",
+      "city": "Harbor",
+      "state": "NC",
+      "zip": "27953",
+      "lat": 35.8920526,
+      "lng": -75.7691035,
+      "countyFips": "37055",
+      "county": "Dare",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=2TH",
+        "startTime": null,
+        "endTime": null,
+        "timezone": "America/New_York",
+        "raw": "2nd Thursday of every month"
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "programType": "Mobile Food Pantry",
+      "sources": [
+        {
+          "id": "albemarle_mobile",
+          "name": "Food Bank of the Albemarle Mobile Pantries",
+          "url": "https://afoodbank.org/get-help/mobile-food-pantries/",
+          "fetchedAt": "2026-07-14T22:13:14.884Z"
+        }
+      ]
+    },
+    {
+      "externalId": "albemarle_mobile:community-clinic-of-dare-nags-head",
+      "name": "Community Clinic of Dare",
+      "address": "425 Health Center Dr",
+      "city": "Nags Head",
+      "state": "NC",
+      "zip": "27959",
+      "lat": 35.9770826,
+      "lng": -75.6486468,
+      "countyFips": "37055",
+      "county": "Dare",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": null,
+        "startTime": null,
+        "endTime": null,
+        "timezone": "America/New_York",
+        "raw": "1st & 3rd Mondays (excluding holidays)"
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "programType": "Mobile Food Pantry",
+      "sources": [
+        {
+          "id": "albemarle_mobile",
+          "name": "Food Bank of the Albemarle Mobile Pantries",
+          "url": "https://afoodbank.org/get-help/mobile-food-pantries/",
+          "fetchedAt": "2026-07-14T22:13:14.884Z"
+        }
+      ]
+    },
+    {
+      "externalId": "albemarle_mobile:obx-family-ymca-nags-head",
+      "name": "OBX Family YMCA",
+      "address": "3000 S Croatan Hwy",
+      "city": "Nags Head",
+      "state": "NC",
+      "zip": "27959",
+      "lat": 35.9768021,
+      "lng": -75.6421896,
+      "countyFips": "37055",
+      "county": "Dare",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=3WE",
+        "startTime": null,
+        "endTime": null,
+        "timezone": "America/New_York",
+        "raw": "3rd Wednesday of every month"
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "programType": "Mobile Food Pantry",
+      "sources": [
+        {
+          "id": "albemarle_mobile",
+          "name": "Food Bank of the Albemarle Mobile Pantries",
+          "url": "https://afoodbank.org/get-help/mobile-food-pantries/",
+          "fetchedAt": "2026-07-14T22:13:14.884Z"
+        }
+      ]
+    },
+    {
+      "externalId": "albemarle_mobile:mobile-food-pantry-manteo-dare-county-tefap-manteo",
+      "name": "Mobile Food Pantry Manteo (Dare County TEFAP)",
+      "address": "406 US-64",
+      "city": "Manteo",
+      "state": "NC",
+      "zip": "27954",
+      "lat": 35.901767224901,
+      "lng": -75.671251264645,
+      "countyFips": "37055",
+      "county": "Dare",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=2TH",
+        "startTime": "11:00",
+        "endTime": "13:15",
+        "timezone": "America/New_York",
+        "raw": "2nd Thursday of every month, 11 a.m.-1:15 p.m."
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "programType": "Mobile Food Pantry",
+      "sources": [
+        {
+          "id": "albemarle_mobile",
+          "name": "Food Bank of the Albemarle Mobile Pantries",
+          "url": "https://afoodbank.org/get-help/mobile-food-pantries/",
+          "fetchedAt": "2026-07-14T22:13:14.884Z"
+        }
+      ]
+    },
+    {
+      "externalId": "albemarle_mobile:colington-mobile-food-pantry-hills",
+      "name": "Colington Mobile Food Pantry",
+      "address": "107 Veterans Drive Kill Devil",
+      "city": "Hills",
+      "state": "NC",
+      "zip": "27948",
+      "lat": 36.0070106,
+      "lng": -75.6644243,
+      "countyFips": "37055",
+      "county": "Dare",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=2TH",
+        "startTime": "16:00",
+        "endTime": "18:00",
+        "timezone": "America/New_York",
+        "raw": "2nd Thursday of every month, 4:00 p.m. - 6:00 p.m."
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "programType": "Mobile Food Pantry",
+      "sources": [
+        {
+          "id": "albemarle_mobile",
+          "name": "Food Bank of the Albemarle Mobile Pantries",
+          "url": "https://afoodbank.org/get-help/mobile-food-pantries/",
+          "fetchedAt": "2026-07-14T22:13:14.884Z"
+        }
+      ]
+    },
+    {
+      "externalId": "albemarle_mobile:hertford-county-mobile-food-pantry-murfreesboro",
+      "name": "Hertford County Mobile Food Pantry",
+      "address": "200 W. Main St.",
+      "city": "Murfreesboro",
+      "state": "NC",
+      "zip": "27855",
+      "lat": 36.442833,
+      "lng": -77.1023358,
+      "countyFips": "37091",
+      "county": "Hertford",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=3TU",
+        "startTime": "13:00",
+        "endTime": "14:30",
+        "timezone": "America/New_York",
+        "raw": "3rd Tues every month, 1:00 p.m. - 2:30 p.m."
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "programType": "Mobile Food Pantry",
+      "sources": [
+        {
+          "id": "albemarle_mobile",
+          "name": "Food Bank of the Albemarle Mobile Pantries",
+          "url": "https://afoodbank.org/get-help/mobile-food-pantries/",
+          "fetchedAt": "2026-07-14T22:13:14.884Z"
+        }
+      ]
+    },
+    {
+      "externalId": "albemarle_mobile:cultivator-inc-unknown",
+      "name": "Cultivator, Inc.",
+      "address": "913 W Main St. Murfreesboro",
+      "city": null,
+      "state": "NC",
+      "zip": null,
+      "lat": 36.442073,
+      "lng": -77.1126028,
+      "countyFips": "37091",
+      "county": "Hertford",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": null,
+        "startTime": null,
+        "endTime": null,
+        "timezone": "America/New_York",
+        "raw": ": 1st Thursday of every Month, 8:00 a.m. - 10:00 a.m."
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "programType": "Mobile Food Pantry",
+      "sources": [
+        {
+          "id": "albemarle_mobile",
+          "name": "Food Bank of the Albemarle Mobile Pantries",
+          "url": "https://afoodbank.org/get-help/mobile-food-pantries/",
+          "fetchedAt": "2026-07-14T22:13:14.884Z"
+        }
+      ]
+    },
+    {
+      "externalId": "albemarle_mobile:swan-quarter-mobile-food-pantry-unknown",
+      "name": "Swan Quarter Mobile Food Pantry",
+      "address": "1430 Main St. Swan Quarter",
+      "city": null,
+      "state": "NC",
+      "zip": null,
+      "lat": 35.423008,
+      "lng": -76.3144622,
+      "countyFips": "37095",
+      "county": "Hyde",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": null,
+        "startTime": null,
+        "endTime": null,
+        "timezone": "America/New_York",
+        "raw": "4th Wed every month, 11:45/Noon - 1:15 p.m."
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "programType": "Mobile Food Pantry",
+      "sources": [
+        {
+          "id": "albemarle_mobile",
+          "name": "Food Bank of the Albemarle Mobile Pantries",
+          "url": "https://afoodbank.org/get-help/mobile-food-pantries/",
+          "fetchedAt": "2026-07-14T22:13:14.884Z"
+        }
+      ]
+    },
+    {
+      "externalId": "albemarle_mobile:englehard-mobile-food-pantry-englehard",
+      "name": "Englehard Mobile Food Pantry",
+      "address": "34545 US 264",
+      "city": "Englehard",
+      "state": "NC",
+      "zip": "27824",
+      "lat": 35.509935300053,
+      "lng": -76.007782543602,
+      "countyFips": "37095",
+      "county": "Hyde",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=4WE",
+        "startTime": "13:30",
+        "endTime": "15:30",
+        "timezone": "America/New_York",
+        "raw": "4th Wed every month, 1:30 p.m. - 3:30 p.m."
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "programType": "Mobile Food Pantry",
+      "sources": [
+        {
+          "id": "albemarle_mobile",
+          "name": "Food Bank of the Albemarle Mobile Pantries",
+          "url": "https://afoodbank.org/get-help/mobile-food-pantries/",
+          "fetchedAt": "2026-07-14T22:13:14.884Z"
+        }
+      ]
+    },
+    {
+      "externalId": "albemarle_mobile:northampton-mobile-food-pantry-rich-square",
+      "name": "Northampton Mobile Food Pantry",
+      "address": "120 Sessoms Drive",
+      "city": "Rich Square",
+      "state": "NC",
+      "zip": "27869",
+      "lat": 36.284090061779,
+      "lng": -77.281113199842,
+      "countyFips": "37131",
+      "county": "Northampton",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=4MO",
+        "startTime": "12:00",
+        "endTime": "13:00",
+        "timezone": "America/New_York",
+        "raw": "4th Monday every month, 12:00 p.m. - 1:00 p.m."
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "programType": "Mobile Food Pantry",
+      "sources": [
+        {
+          "id": "albemarle_mobile",
+          "name": "Food Bank of the Albemarle Mobile Pantries",
+          "url": "https://afoodbank.org/get-help/mobile-food-pantries/",
+          "fetchedAt": "2026-07-14T22:13:14.884Z"
+        }
+      ]
+    },
+    {
+      "externalId": "albemarle_mobile:jackson-mobile-food-pantry-jackson",
+      "name": "Jackson Mobile Food Pantry",
+      "address": "206 Thomas Bragg Drive",
+      "city": "Jackson",
+      "state": "NC",
+      "zip": "27845",
+      "lat": 36.3919087,
+      "lng": -77.4200027,
+      "countyFips": "37131",
+      "county": "Northampton",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=4MO",
+        "startTime": "15:45",
+        "endTime": "16:45",
+        "timezone": "America/New_York",
+        "raw": "4th Monday every month, 3:45 p.m. -4:45 p.m."
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "programType": "Mobile Food Pantry",
+      "sources": [
+        {
+          "id": "albemarle_mobile",
+          "name": "Food Bank of the Albemarle Mobile Pantries",
+          "url": "https://afoodbank.org/get-help/mobile-food-pantries/",
+          "fetchedAt": "2026-07-14T22:13:14.884Z"
+        }
+      ]
+    },
+    {
+      "externalId": "albemarle_mobile:seaboard-mobile-food-pantry-unknown",
+      "name": "Seaboard Mobile Food Pantry",
+      "address": "100 Washington Street Seaboard",
+      "city": null,
+      "state": "NC",
+      "zip": null,
+      "lat": 36.4890289,
+      "lng": -77.4451427,
+      "countyFips": "37131",
+      "county": "Northampton",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=3FR",
+        "startTime": "12:00",
+        "endTime": "14:30",
+        "timezone": "America/New_York",
+        "raw": "3rd Friday every month, 12:00 p.m. - 2:30 p.m."
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "programType": "Mobile Food Pantry",
+      "sources": [
+        {
+          "id": "albemarle_mobile",
+          "name": "Food Bank of the Albemarle Mobile Pantries",
+          "url": "https://afoodbank.org/get-help/mobile-food-pantries/",
+          "fetchedAt": "2026-07-14T22:13:14.884Z"
+        }
+      ]
+    },
+    {
+      "externalId": "albemarle_mobile:gaston-missionary-baptist-church-unknown",
+      "name": "Gaston Missionary Baptist Church",
+      "address": "962 NC Hwy 46 Gaston",
+      "city": null,
+      "state": "NC",
+      "zip": null,
+      "lat": 36.5275172,
+      "lng": -77.7811404,
+      "countyFips": "37131",
+      "county": "Northampton",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=-1WE",
+        "startTime": "12:30",
+        "endTime": "15:00",
+        "timezone": "America/New_York",
+        "raw": "Last Wednesday every month, 12:30 p.m. - 3:00 p.m."
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "programType": "Mobile Food Pantry",
+      "sources": [
+        {
+          "id": "albemarle_mobile",
+          "name": "Food Bank of the Albemarle Mobile Pantries",
+          "url": "https://afoodbank.org/get-help/mobile-food-pantries/",
+          "fetchedAt": "2026-07-14T22:13:14.884Z"
+        }
+      ]
+    },
+    {
+      "externalId": "albemarle_mobile:perquimans-county-mobile-food-pantry-hertford",
+      "name": "Perquimans County Mobile Food Pantry",
+      "address": "310 Granby Street",
+      "city": "Hertford",
+      "state": "NC",
+      "zip": "27944",
+      "lat": 36.1720863,
+      "lng": -76.4423165,
+      "countyFips": "37143",
+      "county": "Perquimans",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=2FR",
+        "startTime": "10:00",
+        "endTime": "12:00",
+        "timezone": "America/New_York",
+        "raw": "2nd Friday of every month, 10:00 a.m. - 12:00 p.m."
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "programType": "Mobile Food Pantry",
+      "sources": [
+        {
+          "id": "albemarle_mobile",
+          "name": "Food Bank of the Albemarle Mobile Pantries",
+          "url": "https://afoodbank.org/get-help/mobile-food-pantries/",
+          "fetchedAt": "2026-07-14T22:13:14.884Z"
+        }
+      ]
+    },
+    {
+      "externalId": "albemarle_mobile:washington-county-mobile-food-pantry-creswell",
+      "name": "Washington County Mobile Food Pantry",
+      "address": "11424 Newland Road",
+      "city": "Creswell",
+      "state": "NC",
+      "zip": "27928",
+      "lat": 35.834353538605,
+      "lng": -76.436266232006,
+      "countyFips": "37187",
+      "county": "Washington",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=4TU",
+        "startTime": "15:00",
+        "endTime": "16:30",
+        "timezone": "America/New_York",
+        "raw": "4th Tuesday every month, 3:00 p.m.-4:30 p.m."
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "programType": "Mobile Food Pantry",
+      "sources": [
+        {
+          "id": "albemarle_mobile",
+          "name": "Food Bank of the Albemarle Mobile Pantries",
+          "url": "https://afoodbank.org/get-help/mobile-food-pantries/",
+          "fetchedAt": "2026-07-14T22:13:14.884Z"
+        }
+      ]
+    },
+    {
+      "externalId": "albemarle_mobile:tyrrell-county-mobile-food-pantry-columbia",
+      "name": "Tyrrell County Mobile Food Pantry",
+      "address": "832 US Hwy 64 East",
+      "city": "Columbia",
+      "state": "NC",
+      "zip": "27925",
+      "lat": 35.918633856374,
+      "lng": -76.238565843551,
+      "countyFips": "37177",
+      "county": "Tyrrell",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=4TU",
+        "startTime": "16:30",
+        "endTime": "18:30",
+        "timezone": "America/New_York",
+        "raw": "4th Tuesday every month, 4:30 p.m.- 6:30 p.m."
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "programType": "Mobile Food Pantry",
+      "sources": [
+        {
+          "id": "albemarle_mobile",
+          "name": "Food Bank of the Albemarle Mobile Pantries",
+          "url": "https://afoodbank.org/get-help/mobile-food-pantries/",
+          "fetchedAt": "2026-07-14T22:13:14.884Z"
+        }
+      ]
+    },
+    {
+      "externalId": "albemarle_mobile:iglesia-baptist-church-unknown",
+      "name": "Iglesia Baptist Church",
+      "address": "920 Main St. Columbia",
+      "city": null,
+      "state": "NC",
+      "zip": null,
+      "lat": 35.9191664,
+      "lng": -76.2492356,
+      "countyFips": "37177",
+      "county": "Tyrrell",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=3SA",
+        "startTime": "09:00",
+        "endTime": "12:00",
+        "timezone": "America/New_York",
+        "raw": "3rd Saturday every month, 9:00 a.m. - 12:00 p.m."
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "programType": "Mobile Food Pantry",
+      "sources": [
+        {
+          "id": "albemarle_mobile",
+          "name": "Food Bank of the Albemarle Mobile Pantries",
+          "url": "https://afoodbank.org/get-help/mobile-food-pantries/",
+          "fetchedAt": "2026-07-14T22:13:14.884Z"
+        }
+      ]
+    }
+  ]
+}

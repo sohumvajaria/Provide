@@ -1,0 +1,38 @@
+---
+description: NC food access map project rules
+alwaysApply: true
+---
+
+# Project
+NC-first food access map. Aggregates public data. NOT a system of record
+for eligibility or referrals. Search limited to North Carolina.
+
+# Data layers and categories
+- snap                  USDA EBT retailers
+- food_bank             pantries (NC 211, CENC FoodFinder, Feeding America)
+- free_meals_all_ages   soup kitchens (NC 211)
+- free_meals_under_18   USDA summer / kids meals
+- wic                   NC DHHS WIC clinics
+- overlays              food desert tracts (USDA FARA 2019), GTFS transit
+
+# Existing data files (data/)
+nc211-food-pantries.json     502 records, 0 phone numbers filled
+nc211-soup-kitchens.json     188 records, 0 phone numbers filled
+wic-nc.json                  158 records
+foodbankcenc-locations.json  549 records
+nc-food-desert.geojson       2195 tracts, 353 deserts
+gtfs-nc-routes.geojson       820 routes, 9226 stops
+volunteer-opportunities.json 5 samples
+snap-nc.json                 REFERENCED BUT MISSING. Statewide SNAP
+                             currently depends on live USDA ArcGIS.
+
+# Hard rules
+1. Never invent a location, phone number, or address. If a field is
+   unknown, set it to null. Do not fill gaps with plausible values.
+2. Every site record must carry a sources[] array. Never drop provenance
+   when merging.
+3. Never fabricate a count in a summary or commit message. Print the real
+   number from the data.
+4. Do not add a dependency without asking.
+5. Prefer plain Node scripts in scripts/ over new frameworks.
+6. No em dashes in any generated copy or comments.

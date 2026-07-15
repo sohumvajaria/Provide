@@ -1,0 +1,3468 @@
+{
+  "fetchedAt": "2026-07-14T21:00:48.171Z",
+  "count": 128,
+  "source": {
+    "id": "senc",
+    "name": "Second Harvest Food Bank of Southeast NC",
+    "url": "https://hungercantwait.org/find-help/find-food/",
+    "category": "food_bank"
+  },
+  "sites": [
+    {
+      "externalId": "senc:8797",
+      "name": "Global Covenant, INC. (E. Russell St. COG)",
+      "address": "742 E. RUSSELL STREET",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28301",
+      "lat": 35.0448067,
+      "lng": -78.8634952,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:39",
+      "raw": {
+        "sl_store": "GLOBAL COVENANT, INC. (E. RUSSELL ST. COG)"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8822",
+      "name": "Second Missionary Baptist Church",
+      "address": "522 OLD WILMINGTON ROAD",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28301",
+      "lat": 35.0410781,
+      "lng": -78.873891,
+      "countyFips": "37051",
+      "county": "CUMBERLAND",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:44",
+      "raw": {
+        "sl_store": "SECOND MISSIONARY BAPTIST CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8836",
+      "name": "St. Paul Full Gospel Baptist Church",
+      "address": "602 MANN STREET",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28301",
+      "lat": 35.0402858,
+      "lng": -78.8759912,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:48",
+      "raw": {
+        "sl_store": "ST. PAUL FULL GOSPEL BAPTIST CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8839",
+      "name": "The Household Of Faith",
+      "address": "468 N. PLYMOUTH STREET",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28312",
+      "lat": 35.0529513,
+      "lng": -78.8406646,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:49",
+      "raw": {
+        "sl_store": "THE HOUSEHOLD OF FAITH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8780",
+      "name": "Catholic Charities",
+      "address": "726 RAMSEY ST., SUITE #10 & 11",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28301",
+      "lat": 35.0649036,
+      "lng": -78.8771343,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:35",
+      "raw": {
+        "sl_store": "CATHOLIC CHARITIES"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8835",
+      "name": "St Luke AME Church",
+      "address": "522 HILLSBORO ST.",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28301",
+      "lat": 35.0631544,
+      "lng": -78.8836874,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:47",
+      "raw": {
+        "sl_store": "St Luke AME Church"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8791",
+      "name": "Fayetteville Urban Ministry",
+      "address": "701 WHITFIELD ST",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28306",
+      "lat": 35.0365944,
+      "lng": -78.8950952,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:38",
+      "raw": {
+        "sl_store": "FAYETTEVILLE URBAN MINISTRY"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8928",
+      "name": "Fayetteville Operation In As Much",
+      "address": "531 Hillsboro Street",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28301",
+      "lat": 35.0633581,
+      "lng": -78.884484,
+      "countyFips": "37051",
+      "county": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2025-10-29 08:44:35",
+      "raw": {
+        "sl_store": "FAYETTEVILLE OPERATION IN AS MUCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8788",
+      "name": "Emmanuel Church",
+      "address": "1061-A SOUTHERN AVE (PHYSICAL)",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28306",
+      "lat": 35.0311057,
+      "lng": -78.8939788,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:37",
+      "raw": {
+        "sl_store": "EMMANUEL CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8806",
+      "name": "Lighthouse Harvest Church",
+      "address": "1076 TRADE STREET",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28306",
+      "lat": 35.0290413,
+      "lng": -78.8940562,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:40",
+      "raw": {
+        "sl_store": "LIGHTHOUSE HARVEST CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8781",
+      "name": "Charity Church",
+      "address": "431 NEVILLE STREET",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28301",
+      "lat": 35.0742394,
+      "lng": -78.869448,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:35",
+      "raw": {
+        "sl_store": "CHARITY CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8803",
+      "name": "Highland Presbyterian Church",
+      "address": "111 HIGHLAND AVENUE",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28305",
+      "lat": 35.0552193,
+      "lng": -78.8984996,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:40",
+      "raw": {
+        "sl_store": "HIGHLAND PRESBYTERIAN CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8816",
+      "name": "New Testament Church Of God",
+      "address": "2206 PROGRESS STREET",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28306",
+      "lat": 35.0219562,
+      "lng": -78.9004007,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:43",
+      "raw": {
+        "sl_store": "NEW TESTAMENT CHURCH OF GOD"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8929",
+      "name": "Holy Trinity Episcopal Church",
+      "address": "1601 RAEFORD ROAD",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28305",
+      "lat": 35.0534757,
+      "lng": -78.9074722,
+      "countyFips": "37051",
+      "county": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2025-10-29 08:53:10",
+      "raw": {
+        "sl_store": "HOLY TRINITY EPISCOPAL CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8779",
+      "name": "Blessed Solutions",
+      "address": "1205 MURCHISON RD.",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28302",
+      "lat": 35.0716646,
+      "lng": -78.8951123,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:35",
+      "raw": {
+        "sl_store": "BLESSED SOLUTIONS"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8933",
+      "name": "Rapha Ministries Family Center",
+      "address": "2604 SOUTHERN AVE",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28306",
+      "lat": 35.0162632,
+      "lng": -78.9061115,
+      "countyFips": "37051",
+      "county": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2025-10-29 09:13:08",
+      "raw": {
+        "sl_store": "RAPHA MINISTRIES FAMILY CENTER"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8849",
+      "name": "Vines Keepers INC",
+      "address": "1503 MURCHISON RD",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28301",
+      "lat": 35.0766172,
+      "lng": -78.8985375,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:52",
+      "raw": {
+        "sl_store": "VINES KEEPERS INC"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8818",
+      "name": "North Ramsey Street COG",
+      "address": "113 CIRCLE COURT",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28301",
+      "lat": 35.0943505,
+      "lng": -78.8759268,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:43",
+      "raw": {
+        "sl_store": "NORTH RAMSEY STREET COG"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8776",
+      "name": "Balm In Gilead Family Counseling, INC",
+      "address": "3110 DOC BENNETT RD",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28306",
+      "lat": 34.9910255,
+      "lng": -78.8917791,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:34",
+      "raw": {
+        "sl_store": "BALM IN GILEAD FAMILY COUNSELING, INC"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8927",
+      "name": "Epicenter Church",
+      "address": "2512 FT BRAGG ROAD",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28303",
+      "lat": 35.0682471,
+      "lng": -78.9183754,
+      "countyFips": "37051",
+      "county": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2025-10-29 08:42:39",
+      "raw": {
+        "sl_store": "EPICENTER CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8810",
+      "name": "Mission Fields Ministries",
+      "address": "3429 BLACK & DECKER ROAD",
+      "city": "Hope Mills",
+      "state": "NC",
+      "zip": "28348",
+      "lat": 35.0036216,
+      "lng": -78.9108339,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:41",
+      "raw": {
+        "sl_store": "MISSION FIELDS MINISTRIES"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8786",
+      "name": "Combined Unified Services",
+      "address": "868 AMYE ST.",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28301",
+      "lat": 35.087945,
+      "lng": -78.903781,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:37",
+      "raw": {
+        "sl_store": "COMBINED UNIFIED SERVICES"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8778",
+      "name": "Bible Center Oahc",
+      "address": "2330 MURCHISON ROAD",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28301",
+      "lat": 35.0874425,
+      "lng": -78.9065626,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:35",
+      "raw": {
+        "sl_store": "BIBLE CENTER OAHC"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8772",
+      "name": "2 Fish & 5 Loaves Food Outreach /Lwif",
+      "address": "811 STAMPER DRIVE",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28303",
+      "lat": 35.0735572,
+      "lng": -78.9229736,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:33",
+      "raw": {
+        "sl_store": "2 FISH & 5 LOAVES FOOD OUTREACH /LWIF"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8827",
+      "name": "Shiloh United Coc",
+      "address": "4150 HUMMINGBIRD PLACE",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28312",
+      "lat": 35.0543815,
+      "lng": -78.7772971,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:45",
+      "raw": {
+        "sl_store": "SHILOH UNITED COC"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8773",
+      "name": "Abney Chapel 7TH Day Adventist",
+      "address": "2996 ROSEHILL ROAD",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28301",
+      "lat": 35.098355,
+      "lng": -78.89284,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:33",
+      "raw": {
+        "sl_store": "ABNEY CHAPEL 7TH DAY ADVENTIST"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8789",
+      "name": "Falling Run Missionary Baptist Church",
+      "address": "2852 CEDAR CREEK RD.",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28312",
+      "lat": 34.9929372,
+      "lng": -78.7982318,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:37",
+      "raw": {
+        "sl_store": "FALLING RUN MISSIONARY BAPTIST CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8809",
+      "name": "Masjid Omar Ibn Sayyid",
+      "address": "2700 MURCHISON ROAD",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28301",
+      "lat": 35.0918739,
+      "lng": -78.9094894,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:41",
+      "raw": {
+        "sl_store": "MASJID OMAR IBN SAYYID"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8782",
+      "name": "Church Of Christ @ Country Club Dr.",
+      "address": "651 COUNTRY CLUB DRIVE",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28301",
+      "lat": 35.1024478,
+      "lng": -78.8954789,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:36",
+      "raw": {
+        "sl_store": "CHURCH OF CHRIST @ COUNTRY CLUB DR."
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8824",
+      "name": "Serving With Accountability & Teamwork",
+      "address": "408 Waddell Dr",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28301",
+      "lat": 35.0906786,
+      "lng": -78.9176594,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:45",
+      "raw": {
+        "sl_store": "SERVING WITH ACCOUNTABILITY & TEAMWORK"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8792",
+      "name": "Faymont Baptist Church",
+      "address": "3663 CUMBERLAND ROAD",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28306",
+      "lat": 35.0131833,
+      "lng": -78.9368981,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:38",
+      "raw": {
+        "sl_store": "FAYMONT BAPTIST CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8805",
+      "name": "Kingdom Builder Ministry",
+      "address": "3420 ROSEHILL ROAD",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28311",
+      "lat": 35.1048451,
+      "lng": -78.9001354,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:40",
+      "raw": {
+        "sl_store": "KINGDOM BUILDER MINISTRY"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8842",
+      "name": "Trinity Christian Church",
+      "address": "3727 ROSEHILL ROAD",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28311",
+      "lat": 35.1116922,
+      "lng": -78.9048659,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:50",
+      "raw": {
+        "sl_store": "TRINITY CHRISTIAN CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8783",
+      "name": "Clearview Missionary Baptist",
+      "address": "4436 CUMBERLAND ROAD",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28306",
+      "lat": 35.0097454,
+      "lng": -78.9573183,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:36",
+      "raw": {
+        "sl_store": "CLEARVIEW MISSIONARY BAPTIST"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8826",
+      "name": "Shepherd's Bread - Ffwc",
+      "address": "1014 DANBURY ROAD",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28311",
+      "lat": 35.110174,
+      "lng": -78.927561,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:45",
+      "raw": {
+        "sl_store": "SHEPHERD'S BREAD - FFWC"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8848",
+      "name": "Village Presbyterian Church",
+      "address": "5303 SPRUCE DRIVE",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28304",
+      "lat": 35.0369475,
+      "lng": -78.9673041,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:52",
+      "raw": {
+        "sl_store": "VILLAGE PRESBYTERIAN CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8807",
+      "name": "Loaves & Fishes-Feeding The Multitudes",
+      "address": "220 JOHNSON STREET",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28303",
+      "lat": 35.0943614,
+      "lng": -78.9511896,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:41",
+      "raw": {
+        "sl_store": "LOAVES & FISHES-FEEDING THE MULTITUDES"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8811",
+      "name": "Mt. Olive Missionary Baptist",
+      "address": "5006 PATTON STREET",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28303",
+      "lat": 35.0953528,
+      "lng": -78.9513207,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:41",
+      "raw": {
+        "sl_store": "MT. OLIVE MISSIONARY BAPTIST"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8804",
+      "name": "House Of Prayer Christian Church",
+      "address": "5204 HODGE STREET",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28303",
+      "lat": 35.0978429,
+      "lng": -78.9535053,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:40",
+      "raw": {
+        "sl_store": "HOUSE OF PRAYER CHRISTIAN CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8930",
+      "name": "Hope Mills Methodist Church",
+      "address": "4955 Legion Road",
+      "city": "Hope Mills",
+      "state": "NC",
+      "zip": "28348",
+      "lat": 34.9689921,
+      "lng": -78.9389257,
+      "countyFips": "37051",
+      "county": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2025-10-29 08:54:16",
+      "raw": {
+        "sl_store": "HOPE MILLS METHODIST CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8845",
+      "name": "True Vine Ministries",
+      "address": "5315 MORGANTON ROAD",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28314",
+      "lat": 35.0720472,
+      "lng": -78.9706266,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:51",
+      "raw": {
+        "sl_store": "TRUE VINE MINISTRIES"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8825",
+      "name": "Shaw Heights Baptist Church",
+      "address": "5946 GREGORY STREET",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28311",
+      "lat": 35.1142753,
+      "lng": -78.9379728,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:45",
+      "raw": {
+        "sl_store": "SHAW HEIGHTS BAPTIST CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8774",
+      "name": "Anointed Word",
+      "address": "5303 BRAGG BLVD.",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28303",
+      "lat": 35.0965122,
+      "lng": -78.9567914,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:33",
+      "raw": {
+        "sl_store": "ANOINTED WORD"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8814",
+      "name": "New Jerusalem Cooljc",
+      "address": "2836 JAMES DIAL ROAD",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28312",
+      "lat": 35.0968362,
+      "lng": -78.7518273,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:42",
+      "raw": {
+        "sl_store": "NEW JERUSALEM COOLJC"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8846",
+      "name": "Unchain Cumberland County",
+      "address": "2674 George Owen Rd",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28306",
+      "lat": 34.9940734,
+      "lng": -78.9662017,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:51",
+      "raw": {
+        "sl_store": "UNCHAIN CUMBERLAND COUNTY"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8843",
+      "name": "Trinity Full Gospel Non-Denom. Church",
+      "address": "6120 RAMSEY STREET",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28311",
+      "lat": 35.1476215,
+      "lng": -78.8706863,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:50",
+      "raw": {
+        "sl_store": "TRINITY FULL GOSPEL NON-DENOM. CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8934",
+      "name": "Sandhills Family Heritage Assoc. (Kingdom Encounters Ministries)",
+      "address": "6430 WILSON AVE",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28314",
+      "lat": 35.044484,
+      "lng": -78.9896346,
+      "countyFips": "37051",
+      "county": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2025-10-29 09:17:20",
+      "raw": {
+        "sl_store": "SANDHILLS FAMILY HERITAGE ASSOC. (Kingdom Encounters Ministries)"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8771",
+      "name": "1st Start Child Development Center",
+      "address": "1425 McARTHUR ROAD",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28311",
+      "lat": 35.145461,
+      "lng": -78.9109,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:32",
+      "raw": {
+        "sl_store": "1st START CHILD DEVELOPMENT CENTER"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8784",
+      "name": "Cliffdale Christian Ctr-Gto",
+      "address": "6427 CLIFFDALE ROAD",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28314",
+      "lat": 35.0566931,
+      "lng": -78.9935197,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:36",
+      "raw": {
+        "sl_store": "CLIFFDALE CHRISTIAN CTR-GTO"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8831",
+      "name": "Solid Rock Bible Church",
+      "address": "5464 MUSCAT ROAD",
+      "city": "Hope Mills",
+      "state": "NC",
+      "zip": "28348",
+      "lat": 34.9557118,
+      "lng": -78.9505348,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:46",
+      "raw": {
+        "sl_store": "SOLID ROCK BIBLE CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8790",
+      "name": "Fayetteville Hispanic Sda Church",
+      "address": "1044 STRICKLAND BRIDGE RD",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28304",
+      "lat": 35.0383044,
+      "lng": -78.9976837,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:37",
+      "raw": {
+        "sl_store": "FAYETTEVILLE HISPANIC SDA CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8828",
+      "name": "Simon Temple Amez",
+      "address": "441 DON RAY ROAD",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28303",
+      "lat": 35.0942099,
+      "lng": -78.9823555,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:46",
+      "raw": {
+        "sl_store": "SIMON TEMPLE AMEZ"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8800",
+      "name": "Harry Hosier United Methodist Church",
+      "address": "6201 MILFORD ROAD",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28303",
+      "lat": 35.0987095,
+      "lng": -78.9883629,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:39",
+      "raw": {
+        "sl_store": "HARRY HOSIER UNITED METHODIST CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8837",
+      "name": "Strickland Bridge COG",
+      "address": "1850 STRICKLAND BRIDGE ROAD",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28304",
+      "lat": 35.0190412,
+      "lng": -79.0047665,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:48",
+      "raw": {
+        "sl_store": "STRICKLAND BRIDGE COG"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8844",
+      "name": "Trinity United Methodist Church",
+      "address": "6974 RAEFORD ROAD",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28304",
+      "lat": 35.0376906,
+      "lng": -79.0144865,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:50",
+      "raw": {
+        "sl_store": "TRINITY UNITED METHODIST CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8794",
+      "name": "Food4dasoul Cdc",
+      "address": "6829 Fillyaw Rd",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28301",
+      "lat": 35.1044208,
+      "lng": -78.9953196,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:38",
+      "raw": {
+        "sl_store": "FOOD4DASOUL CDC"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8813",
+      "name": "New Destiny Community Development",
+      "address": "4453 BLACK BRIDGE RD",
+      "city": "Hope Mills",
+      "state": "NC",
+      "zip": "28348",
+      "lat": 34.9489078,
+      "lng": -78.978181,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:42",
+      "raw": {
+        "sl_store": "NEW DESTINY COMMUNITY DEVELOPMENT"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8785",
+      "name": "Cokesbury United Methodist Church",
+      "address": "7536 CLINTON ROAD",
+      "city": "Stedman",
+      "state": "NC",
+      "zip": "28391",
+      "lat": 35.0121031,
+      "lng": -78.6922998,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:36",
+      "raw": {
+        "sl_store": "COKESBURY UNITED METHODIST CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8819",
+      "name": "Oasis Bethany COG Of Prophecy",
+      "address": "7350 MAXWELL RD",
+      "city": "Stedman",
+      "state": "NC",
+      "zip": "28391",
+      "lat": 35.0677891,
+      "lng": -78.6910593,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:43",
+      "raw": {
+        "sl_store": "OASIS BETHANY CoG OF PROPHECY"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8821",
+      "name": "Piney Grove Fwb Food Closet",
+      "address": "244 SLOCOMB ROAD",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28311",
+      "lat": 35.1779133,
+      "lng": -78.8542334,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:44",
+      "raw": {
+        "sl_store": "PINEY GROVE FWB FOOD CLOSET"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8841",
+      "name": "The Village Baptist Church At Reilly Road",
+      "address": "555 NORTH REILLY RD.",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28303",
+      "lat": 35.095587,
+      "lng": -79.011685,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:49",
+      "raw": {
+        "sl_store": "THE VILLAGE BAPTIST CHURCH at REILLY ROAD"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8812",
+      "name": "New Bethel Amez",
+      "address": "6767 AMARILLO DR.",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28314",
+      "lat": 35.0388933,
+      "lng": -79.0260108,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:42",
+      "raw": {
+        "sl_store": "NEW BETHEL AMEZ"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8777",
+      "name": "Beauty Spot Missionary Baptist",
+      "address": "7572 Old Raeford RD",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28314",
+      "lat": 35.0331242,
+      "lng": -79.0342485,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:34",
+      "raw": {
+        "sl_store": "BEAUTY SPOT MISSIONARY BAPTIST"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8802",
+      "name": "Healing Touch Ministries",
+      "address": "1411 RIM ROAD",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28314",
+      "lat": 35.0522744,
+      "lng": -79.043009,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:40",
+      "raw": {
+        "sl_store": "HEALING TOUCH MINISTRIES"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8787",
+      "name": "Cruciform Church Of Christ",
+      "address": "360 PINE TREE LANE",
+      "city": "Spring Lake",
+      "state": "NC",
+      "zip": "28390",
+      "lat": 35.174145,
+      "lng": -78.9638,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:37",
+      "raw": {
+        "sl_store": "CRUCIFORM CHURCH OF CHRIST"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8840",
+      "name": "The Soul Harvest Apostolic",
+      "address": "135 NORTH MAIN STREET",
+      "city": "Spring Lake",
+      "state": "NC",
+      "zip": "28390",
+      "lat": 35.1678829,
+      "lng": -78.9773021,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:49",
+      "raw": {
+        "sl_store": "THE SOUL HARVEST APOSTOLIC"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8847",
+      "name": "Upper Room Prayer House",
+      "address": "7035 DOE HILL ROAD",
+      "city": "Autryville",
+      "state": "NC",
+      "zip": "28318",
+      "lat": 34.9517759,
+      "lng": -78.686385,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:51",
+      "raw": {
+        "sl_store": "UPPER ROOM PRAYER HOUSE"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8926",
+      "name": "Eb Lyfe Community Services",
+      "address": "854 CHAPEL HILL RD",
+      "city": "Spring Lake",
+      "state": "NC",
+      "zip": "28390",
+      "lat": 35.1811386,
+      "lng": -78.9659211,
+      "countyFips": "37051",
+      "county": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2025-10-29 08:39:47",
+      "raw": {
+        "sl_store": "EB LYFE COMMUNITY SERVICES"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8833",
+      "name": "South River Community Church",
+      "address": "6092 GOLDSBORO  ROAD",
+      "city": "Wade",
+      "state": "NC",
+      "zip": "28395",
+      "lat": 35.1374885,
+      "lng": -78.6883345,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:47",
+      "raw": {
+        "sl_store": "SOUTH RIVER COMMUNITY CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8796",
+      "name": "Galatia Presbyterian Church  374",
+      "address": "8800 GALATIA CHURCH ROAD",
+      "city": "Fayetteville",
+      "state": "NC",
+      "zip": "28304",
+      "lat": 35.0165779,
+      "lng": -79.0598715,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:38",
+      "raw": {
+        "sl_store": "GALATIA PRESBYTERIAN CHURCH  374"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8775",
+      "name": "Armed Services Ymca - Ft. Bragg",
+      "address": "BLDG. 2-2411 RODNEY TRAIL",
+      "city": "Ft. Bragg",
+      "state": "NC",
+      "zip": "28307",
+      "lat": 35.1277336,
+      "lng": -79.0362544,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:34",
+      "raw": {
+        "sl_store": "ARMED SERVICES YMCA - FT. BRAGG"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8850",
+      "name": "Williams Chapel Fwb",
+      "address": "1230 N. BRAGG BOULEVARD",
+      "city": "Spring Lake",
+      "state": "NC",
+      "zip": "28390",
+      "lat": 35.18362,
+      "lng": -78.9817662,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:52",
+      "raw": {
+        "sl_store": "WILLIAMS CHAPEL FWB"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8888",
+      "name": "Malloy Grove F.W.B. Church",
+      "address": "2010 EAST PARKTON TOBEMORY ROAD",
+      "city": "Parkton",
+      "state": "NC",
+      "zip": "28371",
+      "lat": 34.86459,
+      "lng": -78.9341454,
+      "countyFips": "37155",
+      "county": "Robeson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:54:07",
+      "raw": {
+        "sl_store": "MALLOY GROVE F.W.B. CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8868",
+      "name": "Sandy Grove UMC - Hoke",
+      "address": "6800 ARABIA ROAD",
+      "city": "Lumber Bridge",
+      "state": "NC",
+      "zip": "28357",
+      "lat": 34.946761,
+      "lng": -79.0920866,
+      "countyFips": "37093",
+      "county": "Hoke",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:57",
+      "raw": {
+        "sl_store": "SANDY GROVE UMC - HOKE"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8863",
+      "name": "Mount Pisgah Missionary Baptist Church",
+      "address": "414 PITTMAN GROVE CHURCH ROAD",
+      "city": "Raeford",
+      "state": "NC",
+      "zip": "28376",
+      "lat": 35.0269863,
+      "lng": -79.1194391,
+      "countyFips": "37093",
+      "county": "Hoke",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:56",
+      "raw": {
+        "sl_store": "MOUNT PISGAH MISSIONARY BAPTIST CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8862",
+      "name": "Food Pantry Of Raeford",
+      "address": "196 PITTMAN GROVE CHURCH ROAD",
+      "city": "Raeford",
+      "state": "NC",
+      "zip": "28376",
+      "lat": 35.0299809,
+      "lng": -79.1205859,
+      "countyFips": "37093",
+      "county": "Hoke",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:56",
+      "raw": {
+        "sl_store": "FOOD PANTRY OF RAEFORD"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8855",
+      "name": "Anderson Creek Community Church",
+      "address": "2123  RAY ROAD",
+      "city": "Spring Lake",
+      "state": "NC",
+      "zip": "28390",
+      "lat": 35.2380652,
+      "lng": -78.9686165,
+      "countyFips": "37085",
+      "county": "Harnett",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:54",
+      "raw": {
+        "sl_store": "ANDERSON CREEK COMMUNITY CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8852",
+      "name": "Zion Wall Free Will Baptist",
+      "address": "4944 WALL STREET",
+      "city": "Linden",
+      "state": "NC",
+      "zip": "28356",
+      "lat": 35.2485459,
+      "lng": -78.7407572,
+      "countyFips": "37051",
+      "county": "Cumberland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:53",
+      "raw": {
+        "sl_store": "ZION WALL FREE WILL BAPTIST"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8890",
+      "name": "New Bethel Mbc",
+      "address": "170 NEW BETHEL CHURCH ROAD",
+      "city": "Rex",
+      "state": "NC",
+      "zip": "28378",
+      "lat": 34.8496242,
+      "lng": -79.0469599,
+      "countyFips": "37155",
+      "county": "Robeson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:54:08",
+      "raw": {
+        "sl_store": "NEW BETHEL MBC"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8932",
+      "name": "Pena De Horeb Church Of God",
+      "address": "215 S. MCGOOGAN STREET",
+      "city": "St. Pauls",
+      "state": "NC",
+      "zip": "28388",
+      "lat": 34.8024576,
+      "lng": -78.9592537,
+      "countyFips": "37155",
+      "county": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2025-10-29 09:11:57",
+      "raw": {
+        "sl_store": "PENA DE HOREB CHURCH OF GOD"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8931",
+      "name": "Joy Fellowship Outreach Services",
+      "address": "18336 NC HWY 87 W",
+      "city": "Tar Heel",
+      "state": "NC",
+      "zip": "28392",
+      "lat": 34.7827346,
+      "lng": -78.8103143,
+      "countyFips": "37017",
+      "county": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2025-10-29 08:57:33",
+      "raw": {
+        "sl_store": "JOY FELLOWSHIP OUTREACH SERVICES"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8859",
+      "name": "Sharing Hope Food Pantry (Union UMC)",
+      "address": "2212 NURSERY ROAD",
+      "city": "Lillington",
+      "state": "NC",
+      "zip": "27546",
+      "lat": 35.3125749,
+      "lng": -78.9731448,
+      "countyFips": "37085",
+      "county": "Harnett",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:55",
+      "raw": {
+        "sl_store": "SHARING HOPE FOOD PANTRY (UNION UMC)"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8906",
+      "name": "The Friendly Temple Church",
+      "address": "203 LYNDSEY LANE",
+      "city": "Shannon",
+      "state": "NC",
+      "zip": "28386",
+      "lat": 34.818213,
+      "lng": -79.0940608,
+      "countyFips": "37155",
+      "county": "Robeson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:54:54",
+      "raw": {
+        "sl_store": "THE FRIENDLY TEMPLE CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8872",
+      "name": "Word Of Life Temple Pantry",
+      "address": "1988 FAYETTEVILLE ROAD",
+      "city": "Raeford",
+      "state": "NC",
+      "zip": "28376",
+      "lat": 34.9985722,
+      "lng": -79.2177547,
+      "countyFips": "37093",
+      "county": "Hoke",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:59",
+      "raw": {
+        "sl_store": "WORD OF LIFE TEMPLE PANTRY"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8866",
+      "name": "Raeford Christian Food Bank",
+      "address": "308 N. MAIN STREET",
+      "city": "Raeford",
+      "state": "NC",
+      "zip": "28376",
+      "lat": 34.9816418,
+      "lng": -79.2234829,
+      "countyFips": "37093",
+      "county": "Hoke",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:57",
+      "raw": {
+        "sl_store": "RAEFORD CHRISTIAN FOOD BANK"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8871",
+      "name": "Tia Hart Community Recovery",
+      "address": "116 E. ELWOOD AVENUE",
+      "city": "Raeford",
+      "state": "NC",
+      "zip": "28376",
+      "lat": 34.9799254,
+      "lng": -79.2236976,
+      "countyFips": "37093",
+      "county": "Hoke",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:58",
+      "raw": {
+        "sl_store": "TIA HART COMMUNITY RECOVERY"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8870",
+      "name": "The Revive Project, INC.",
+      "address": "126 N. MAIN STREET",
+      "city": "Raeford",
+      "state": "NC",
+      "zip": "28376",
+      "lat": 34.9795902,
+      "lng": -79.2237363,
+      "countyFips": "37093",
+      "county": "Hoke",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:58",
+      "raw": {
+        "sl_store": "THE REVIVE PROJECT, INC."
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8873",
+      "name": "Worldwide Watch Ministries",
+      "address": "225 S. Main Street",
+      "city": "Raeford",
+      "state": "NC",
+      "zip": "28376",
+      "lat": 34.9762037,
+      "lng": -79.2237065,
+      "countyFips": "37093",
+      "county": "Hoke",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:59",
+      "raw": {
+        "sl_store": "WORLDWIDE WATCH MINISTRIES"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8867",
+      "name": "Raeford Evangelical Methodist Church",
+      "address": "379 WEST PALMER STREET",
+      "city": "Raeford",
+      "state": "NC",
+      "zip": "28376",
+      "lat": 34.980718,
+      "lng": -79.247963,
+      "countyFips": "37093",
+      "county": "Hoke",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:57",
+      "raw": {
+        "sl_store": "RAEFORD EVANGELICAL METHODIST CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8854",
+      "name": "5n2 Food Pantry  680",
+      "address": "17247 NC-27 W",
+      "city": "Sanford",
+      "state": "NC",
+      "zip": "27332",
+      "lat": 35.310976,
+      "lng": -79.0823694,
+      "countyFips": "37085",
+      "county": "Harnett",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:54",
+      "raw": {
+        "sl_store": "5n2 FOOD PANTRY  680"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8769",
+      "name": "Windsor United Methodist Church",
+      "address": "12863 NC HWY 242 N (AMMONS)",
+      "city": "Elizabethtown",
+      "state": "NC",
+      "zip": "28337",
+      "lat": 34.7974198,
+      "lng": -78.5841382,
+      "countyFips": "37017",
+      "county": "Bladen",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:32",
+      "raw": {
+        "sl_store": "WINDSOR UNITED METHODIST CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8864",
+      "name": "Mt. Elim Baptist Church",
+      "address": "921 WILSON ROAD",
+      "city": "Red Springs",
+      "state": "NC",
+      "zip": "28377",
+      "lat": 34.8741116,
+      "lng": -79.2274484,
+      "countyFips": "37093",
+      "county": "Hoke",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:56",
+      "raw": {
+        "sl_store": "MT. ELIM BAPTIST CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8857",
+      "name": "Grace Chapel Food Program",
+      "address": "1359 RED HILL CHURCH RD.",
+      "city": "Dunn",
+      "state": "NC",
+      "zip": "28334",
+      "lat": 35.3429391,
+      "lng": -78.6444439,
+      "countyFips": "37085",
+      "county": "Harnett",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:54",
+      "raw": {
+        "sl_store": "GRACE CHAPEL FOOD PROGRAM"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8882",
+      "name": "God Did It Food Ministry",
+      "address": "76 ROZIER CHURCH ROAD",
+      "city": "Lumberton",
+      "state": "NC",
+      "zip": "28360",
+      "lat": 34.7126989,
+      "lng": -79.0049477,
+      "countyFips": "37155",
+      "county": "Robeson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:54:04",
+      "raw": {
+        "sl_store": "GOD DID IT FOOD MINISTRY"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8919",
+      "name": "Mt. Carmel Pfwb Church",
+      "address": "2425 BENSON HIGHWAY",
+      "city": "Dunn",
+      "state": "NC",
+      "zip": "28334",
+      "lat": 35.2435894,
+      "lng": -78.4938852,
+      "countyFips": "37163",
+      "county": "Sampson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:54:56",
+      "raw": {
+        "sl_store": "MT. CARMEL PFWB CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8925",
+      "name": "Coharie Intra-Tribal Council INC",
+      "address": "7531 N. US 421 HWY",
+      "city": "Clinton",
+      "state": "NC",
+      "zip": "28328",
+      "lat": 35.0920069,
+      "lng": -78.3911772,
+      "countyFips": "37163",
+      "county": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2025-10-29 08:28:55",
+      "raw": {
+        "sl_store": "COHARIE INTRA-TRIBAL COUNCIL INC"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8858",
+      "name": "Sandhills Family Heritage Assoc. (Dist-Spr.Lk.)",
+      "address": "796 Love Grove Church Road",
+      "city": "Sanford",
+      "state": "NC",
+      "zip": "27332",
+      "lat": 35.3901853,
+      "lng": -79.0883802,
+      "countyFips": "37085",
+      "county": "Harnett",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:55",
+      "raw": {
+        "sl_store": "SANDHILLS FAMILY HERITAGE ASSOC. (DIST-SPR.LK.)"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8912",
+      "name": "Union Chapel Harvest Ministries",
+      "address": "3546 EVERGREEN CHURCH ROAD",
+      "city": "Pembroke",
+      "state": "NC",
+      "zip": "28372",
+      "lat": 34.7122862,
+      "lng": -79.1338807,
+      "countyFips": "37155",
+      "county": "Robeson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:54:55",
+      "raw": {
+        "sl_store": "UNION CHAPEL HARVEST MINISTRIES"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8896",
+      "name": "The Revive Project, INC.",
+      "address": "4719 FAYETTEVILLE ROAD",
+      "city": "Lumberton",
+      "state": "NC",
+      "zip": "28358",
+      "lat": 34.65839,
+      "lng": -78.999334,
+      "countyFips": "37155",
+      "county": "Robeson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:54:10",
+      "raw": {
+        "sl_store": "THE REVIVE PROJECT, INC."
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8915",
+      "name": "Camp Agape",
+      "address": "494 HANSON RD",
+      "city": "Clinton",
+      "state": "NC",
+      "zip": "28328",
+      "lat": 35.0360439,
+      "lng": -78.3659507,
+      "countyFips": "37163",
+      "county": "Sampson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:54:56",
+      "raw": {
+        "sl_store": "CAMP AGAPE"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8881",
+      "name": "Friendly Pentecostal Holiness",
+      "address": "987 OXENDINE SCHOOL ROAD",
+      "city": "Maxton",
+      "state": "NC",
+      "zip": "28364",
+      "lat": 34.8056146,
+      "lng": -79.2582072,
+      "countyFips": "37155",
+      "county": "Robeson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:54:03",
+      "raw": {
+        "sl_store": "FRIENDLY PENTECOSTAL HOLINESS"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8909",
+      "name": "The Rock Church Of God",
+      "address": "2208 WEST CARTHAGE ROAD",
+      "city": "Lumberton",
+      "state": "NC",
+      "zip": "28360",
+      "lat": 34.65896,
+      "lng": -79.034612,
+      "countyFips": "37155",
+      "county": "Robeson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:54:55",
+      "raw": {
+        "sl_store": "THE ROCK CHURCH of GOD"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8895",
+      "name": "Refuge Pentecostal COG",
+      "address": "1390 LINKHAW ROAD",
+      "city": "Lumberton",
+      "state": "NC",
+      "zip": "28358",
+      "lat": 34.6438307,
+      "lng": -78.9816266,
+      "countyFips": "37155",
+      "county": "Robeson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:54:10",
+      "raw": {
+        "sl_store": "REFUGE PENTECOSTAL COG"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8886",
+      "name": "Island Grove Baptist",
+      "address": "6045 NC HWY 710 N.",
+      "city": "Pembroke",
+      "state": "NC",
+      "zip": "28364",
+      "lat": 34.7528432,
+      "lng": -79.2148634,
+      "countyFips": "37155",
+      "county": "Robeson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:54:06",
+      "raw": {
+        "sl_store": "ISLAND GROVE BAPTIST"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8885",
+      "name": "Heaven Bound New Vision",
+      "address": "218  HARRILL ROAD",
+      "city": "Lumberton",
+      "state": "NC",
+      "zip": "28358",
+      "lat": 34.6240283,
+      "lng": -78.974691,
+      "countyFips": "37155",
+      "county": "Robeson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:54:06",
+      "raw": {
+        "sl_store": "HEAVEN BOUND NEW VISION"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8865",
+      "name": "Pathway Holiness Church",
+      "address": "3055 SPRING HILL ROAD",
+      "city": "Red Springs",
+      "state": "NC",
+      "zip": "28377",
+      "lat": 34.869054,
+      "lng": -79.336472,
+      "countyFips": "37093",
+      "county": "Hoke",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:56",
+      "raw": {
+        "sl_store": "PATHWAY HOLINESS CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8894",
+      "name": "Prospect United Methodist",
+      "address": "3929 MISSOURI RD",
+      "city": "Maxton",
+      "state": "NC",
+      "zip": "28364",
+      "lat": 34.733574,
+      "lng": -79.233834,
+      "countyFips": "37155",
+      "county": "Robeson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:54:09",
+      "raw": {
+        "sl_store": "PROSPECT UNITED METHODIST"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8897",
+      "name": "Robeson Co Church & Community",
+      "address": "600 W. 5TH STREET",
+      "city": "Lumberton",
+      "state": "NC",
+      "zip": "28358",
+      "lat": 34.621766,
+      "lng": -79.0174451,
+      "countyFips": "37155",
+      "county": "Robeson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:54:11",
+      "raw": {
+        "sl_store": "ROBESON CO CHURCH & COMMUNITY"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8884",
+      "name": "Greater Restoration Ministries",
+      "address": "708 E. FIRST STREET",
+      "city": "Lumberton",
+      "state": "NC",
+      "zip": "28358",
+      "lat": 34.6166728,
+      "lng": -79.0001558,
+      "countyFips": "37155",
+      "county": "Robeson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:54:06",
+      "raw": {
+        "sl_store": "GREATER RESTORATION MINISTRIES"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8880",
+      "name": "East Lumberton Baptist Church",
+      "address": "201 WHITEVILLE AVENUE",
+      "city": "Lumberton",
+      "state": "NC",
+      "zip": "28358",
+      "lat": 34.6182199,
+      "lng": -79.0086424,
+      "countyFips": "37155",
+      "county": "Robeson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:54:02",
+      "raw": {
+        "sl_store": "EAST LUMBERTON BAPTIST CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8887",
+      "name": "Lumberton Christian Care",
+      "address": "220 E 2ND STREET",
+      "city": "Lumberton",
+      "state": "NC",
+      "zip": "28358",
+      "lat": 34.6174874,
+      "lng": -79.0065375,
+      "countyFips": "37155",
+      "county": "Robeson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:54:07",
+      "raw": {
+        "sl_store": "LUMBERTON CHRISTIAN CARE"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8917",
+      "name": "First Baptist Church Clinton",
+      "address": "900 COLLEGE ST",
+      "city": "Clinton",
+      "state": "NC",
+      "zip": "28328",
+      "lat": 35.0047166,
+      "lng": -78.3146515,
+      "countyFips": "37163",
+      "county": "Sampson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:54:56",
+      "raw": {
+        "sl_store": "FIRST BAPTIST CHURCH CLINTON"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8875",
+      "name": "B.A.R.T.",
+      "address": "415 COUNTRY CLUB ROAD",
+      "city": "Lumberton",
+      "state": "NC",
+      "zip": "28360",
+      "lat": 34.6269966,
+      "lng": -79.0589761,
+      "countyFips": "37155",
+      "county": "Robeson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:59",
+      "raw": {
+        "sl_store": "B.A.R.T."
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8900",
+      "name": "Smyrna Baptist-Lumberton",
+      "address": "8003 HWY 211 EAST",
+      "city": "Lumberton",
+      "state": "NC",
+      "zip": "28358",
+      "lat": 34.5886312,
+      "lng": -78.9031614,
+      "countyFips": "37155",
+      "county": "Robeson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:54:12",
+      "raw": {
+        "sl_store": "SMYRNA BAPTIST-LUMBERTON"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8768",
+      "name": "Our Lady Of The Snows Church",
+      "address": "701 W. BROAD STREET",
+      "city": "Elizabethtown",
+      "state": "NC",
+      "zip": "28337",
+      "lat": 34.6307145,
+      "lng": -78.613074,
+      "countyFips": "37017",
+      "county": "Bladen",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:32",
+      "raw": {
+        "sl_store": "OUR LADY OF THE SNOWS CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8763",
+      "name": "Bladen Crisis Financial Assisance INC",
+      "address": "208 MOREHEAD ST",
+      "city": "Elizabethtown",
+      "state": "NC",
+      "zip": "28337",
+      "lat": 34.6293289,
+      "lng": -78.6146702,
+      "countyFips": "37017",
+      "county": "Bladen",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:31",
+      "raw": {
+        "sl_store": "BLADEN CRISIS FINANCIAL ASSISANCE INC"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8913",
+      "name": "White Oak Christian Fellowship Ctr.",
+      "address": "1596 MC GIRT RD.",
+      "city": "Maxton",
+      "state": "NC",
+      "zip": "28364",
+      "lat": 34.79655,
+      "lng": -79.33604,
+      "countyFips": "37155",
+      "county": "Robeson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:54:55",
+      "raw": {
+        "sl_store": "WHITE OAK CHRISTIAN FELLOWSHIP CTR."
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8874",
+      "name": "Antioch Baptist Church Food Pantry",
+      "address": "5089 OLD WHITEVILLE ROAD",
+      "city": "Lumberton",
+      "state": "NC",
+      "zip": "28358",
+      "lat": 34.5753272,
+      "lng": -78.9178402,
+      "countyFips": "37155",
+      "county": "Robeson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:59",
+      "raw": {
+        "sl_store": "ANTIOCH BAPTIST CHURCH FOOD PANTRY"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8877",
+      "name": "Caring Touch Outreach Services",
+      "address": "12002 DEEP BRANCH ROAD",
+      "city": "Maxton",
+      "state": "NC",
+      "zip": "28364",
+      "lat": 34.6966395,
+      "lng": -79.2522275,
+      "countyFips": "37155",
+      "county": "Robeson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:54:00",
+      "raw": {
+        "sl_store": "CARING TOUCH OUTREACH SERVICES"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8910",
+      "name": "Tuscarora Nation Of NC",
+      "address": "288 TUSCARORA NATION ROAD",
+      "city": "Maxton",
+      "state": "NC",
+      "zip": "28364",
+      "lat": 34.7539732,
+      "lng": -79.3184218,
+      "countyFips": "37155",
+      "county": "Robeson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:54:55",
+      "raw": {
+        "sl_store": "TUSCARORA NATION OF NC"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8883",
+      "name": "Grace Missionary Baptist Church",
+      "address": "1127 ROWAN ROAD",
+      "city": "Lumberton",
+      "state": "NC",
+      "zip": "28358",
+      "lat": 34.5581596,
+      "lng": -79.0427661,
+      "countyFips": "37155",
+      "county": "Robeson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:54:05",
+      "raw": {
+        "sl_store": "GRACE MISSIONARY BAPTIST CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8918",
+      "name": "Ingold Baptist Church/Union District",
+      "address": "455 RIVER ROAD",
+      "city": "Clinton",
+      "state": "NC",
+      "zip": "28328",
+      "lat": 34.8676137,
+      "lng": -78.2552902,
+      "countyFips": "37163",
+      "county": "Sampson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:54:56",
+      "raw": {
+        "sl_store": "INGOLD BAPTIST CHURCH/UNION DISTRICT"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8923",
+      "name": "Gray Pond Baptist Church",
+      "address": "9901 STEWARTSVILLE CEMETARY RD",
+      "city": "Laurinburg",
+      "state": "NC",
+      "zip": "28352",
+      "lat": 34.716207,
+      "lng": -79.417929,
+      "countyFips": "37165",
+      "county": "Scotland",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:54:57",
+      "raw": {
+        "sl_store": "GRAY POND BAPTIST CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8904",
+      "name": "Straightway Outreach Center",
+      "address": "716 N WALNUT",
+      "city": "Fairmont",
+      "state": "NC",
+      "zip": "28340",
+      "lat": 34.5068403,
+      "lng": -79.1104621,
+      "countyFips": "37155",
+      "county": "Robeson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:54:54",
+      "raw": {
+        "sl_store": "STRAIGHTWAY OUTREACH CENTER"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8901",
+      "name": "Southeastern Community Action",
+      "address": "4443 FAIRLEY ROAD",
+      "city": "Maxton",
+      "state": "NC",
+      "zip": "28364",
+      "lat": 34.6621948,
+      "lng": -79.3831269,
+      "countyFips": "37155",
+      "county": "Robeson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:54:12",
+      "raw": {
+        "sl_store": "SOUTHEASTERN COMMUNITY ACTION"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8899",
+      "name": "Secs/Divine Christian Attitude Church",
+      "address": "4494 ATKINSON ROAD",
+      "city": "Orrum",
+      "state": "NC",
+      "zip": "28369",
+      "lat": 34.474949,
+      "lng": -79.0181737,
+      "countyFips": "37155",
+      "county": "Robeson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:54:12",
+      "raw": {
+        "sl_store": "SECS/DIVINE CHRISTIAN ATTITUDE CHURCH"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8765",
+      "name": "E & G Development Corporation",
+      "address": "818 FARMERS UNION ROAD",
+      "city": "Clarkton",
+      "state": "NC",
+      "zip": "28433",
+      "lat": 34.412766,
+      "lng": -78.623061,
+      "countyFips": "37047",
+      "county": "Bladen",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:31",
+      "raw": {
+        "sl_store": "E & G DEVELOPMENT CORPORATION"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    },
+    {
+      "externalId": "senc:8770",
+      "name": "Zara Betterment/Carvers Creek Citiz Assoc",
+      "address": "2104 S. ELWELL FERRY  ROAD",
+      "city": "Council",
+      "state": "NC",
+      "zip": "28434",
+      "lat": 34.4397622,
+      "lng": -78.4385578,
+      "countyFips": "37017",
+      "county": "Bladen",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "lastUpdated": "2023-04-25 12:53:32",
+      "raw": {
+        "sl_store": "ZARA BETTERMENT/CARVERS CREEK CITIZ ASSOC"
+      },
+      "sources": [
+        {
+          "id": "senc",
+          "name": "Second Harvest Food Bank of Southeast NC",
+          "url": "https://hungercantwait.org/find-help/find-food/",
+          "fetchedAt": "2026-07-14T21:00:48.171Z"
+        }
+      ]
+    }
+  ]
+}

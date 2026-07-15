@@ -1,0 +1,4542 @@
+{
+  "fetchedAt": "2026-07-14T22:06:57.935Z",
+  "source": {
+    "id": "manna_mobile",
+    "name": "MANNA FoodBank Mobile Markets",
+    "url": "https://mannafoodbank.org/mobile-markets/",
+    "category": "food_bank"
+  },
+  "count": 28,
+  "sites": [
+    {
+      "externalId": "manna_mobile:venue:518",
+      "name": "Bartlett Arms Apartments",
+      "address": "121 Bartlett St",
+      "city": "Asheville",
+      "state": "NC",
+      "zip": "28801",
+      "lat": 35.582057044404,
+      "lng": -82.56222244104,
+      "countyFips": "37021",
+      "county": "Buncombe",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": null,
+        "startTime": null,
+        "endTime": "16:30",
+        "timezone": "America/New_York",
+        "raw": "Bartlett Arms Apartments @ 2026-07-14 14:30-16:30; Bartlett Arms Apartments @ 2026-07-28 15:00-16:30; Bartlett Arms Apartments @ 2026-08-11 14:30-16:30; Bartlett Arms Apartments @ 2026-08-25 15:00-16:30; Bartlett Arms Apartments @ 2026-09-08 14:30-16:30; Bartlett Arms Apartments @ 2026-09-22 15:00-16:30; Bartlett Arms Apartments @ 2026-10-13 14:30-16:30; Bartlett Arms Apartments @ 2026-10-27 15:00-16:30; Bartlett Arms Apartments @ 2026-11-10 14:30-16:30; Bartlett Arms Apartments @ 2026-11-24 15:00-16:30; Bartlett Arms Apartments @ 2026-12-08 14:30-16:30; Bartlett Arms Apartments @ 2026-12-22 15:00-16:30; Bartlett Arms Apartments @ 2027-01-12 14:30-16:30; Bartlett Arms Apartments @ 2027-01-26 15:00-16:30; Bartlett Arms Apartments @ 2027-02-09 14:30-16:30; Bartlett Arms Apartments @ 2027-02-23 15:00-16:30; Bartlett Arms Apartments @ 2027-03-09 14:30-16:30; Bartlett Arms Apartments @ 2027-03-23 15:00-16:30; Bartlett Arms Apartments @ 2027-04-13 14:30-16:30; Bartlett Arms Apartments @ 2027-04-27 15:00-16:30; Bartlett Arms Apartments @ 2027-05-11 14:30-16:30; Bartlett Arms Apartments @ 2027-05-25 15:00-16:30; Bartlett Arms Apartments @ 2027-06-08 14:30-16:30; Bartlett Arms Apartments @ 2027-06-22 15:00-16:30; Bartlett Arms Apartments @ 2027-07-13 14:30-16:30; Bartlett Arms Apartments @ 2027-07-27 15:00-16:30; Bartlett Arms Apartments @ 2027-08-10 14:30-16:30; Bartlett Arms Apartments @ 2027-08-24 15:00-16:30; Bartlett Arms Apartments @ 2027-09-14 14:30-16:30; Bartlett Arms Apartments @ 2027-09-28 15:00-16:30; Bartlett Arms Apartments @ 2027-10-12 14:30-16:30; Bartlett Arms Apartments @ 2027-10-26 15:00-16:30; Bartlett Arms Apartments @ 2027-11-09 14:30-16:30; Bartlett Arms Apartments @ 2027-11-23 15:00-16:30; Bartlett Arms Apartments @ 2027-12-14 14:30-16:30; Bartlett Arms Apartments @ 2027-12-28 15:00-16:30; Bartlett Arms Apartments @ 2028-01-11 14:30-16:30; Bartlett Arms Apartments @ 2028-01-25 15:00-16:30; Bartlett Arms Apartments @ 2028-02-08 14:30-16:30; Bartlett Arms Apartments @ 2028-02-22 15:00-16:30; Bartlett Arms Apartments @ 2028-03-14 14:30-16:30; Bartlett Arms Apartments @ 2028-03-28 15:00-16:30; Bartlett Arms Apartments @ 2028-04-11 14:30-16:30; Bartlett Arms Apartments @ 2028-04-25 15:00-16:30; Bartlett Arms Apartments @ 2028-05-09 14:30-16:30; Bartlett Arms Apartments @ 2028-05-23 15:00-16:30; Bartlett Arms Apartments @ 2028-06-13 14:30-16:30; Bartlett Arms Apartments @ 2028-06-27 15:00-16:30; Bartlett Arms Apartments @ 2028-07-11 14:30-16:30",
+        "explicitDates": [
+          {
+            "date": "2026-07-14",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-07-28",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-08-11",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-08-25",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-09-08",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-09-22",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-10-13",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-10-27",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-11-10",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-11-24",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-12-08",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-12-22",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-01-12",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-01-26",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-02-09",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-02-23",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-03-09",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-03-23",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-04-13",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-04-27",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-05-11",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-05-25",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-06-08",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-06-22",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-07-13",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-07-27",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-08-10",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-08-24",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-09-14",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-09-28",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-10-12",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-10-26",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-11-09",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-11-23",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-12-14",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-12-28",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-01-11",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-01-25",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-02-08",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-02-22",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-03-14",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-03-28",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-04-11",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-04-25",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-05-09",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-05-23",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-06-13",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-06-27",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-07-11",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          }
+        ]
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "sources": [
+        {
+          "id": "manna_mobile",
+          "name": "MANNA FoodBank Mobile Markets",
+          "url": "https://mannafoodbank.org/mobile-markets/",
+          "fetchedAt": "2026-07-14T22:06:57.935Z"
+        }
+      ]
+    },
+    {
+      "externalId": "manna_mobile:venue:520",
+      "name": "Woodfin Newbridge Baptist Church",
+      "address": "199 Elkwood Ave.",
+      "city": "Woodfin",
+      "state": "NC",
+      "zip": "28804",
+      "lat": 35.636129704227,
+      "lng": -82.575244130777,
+      "countyFips": "37021",
+      "county": "Buncombe",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=2TU",
+        "startTime": "15:00",
+        "endTime": "16:30",
+        "timezone": "America/New_York",
+        "raw": "Woodfin Newbridge Baptist Church @ 2026-07-14 15:00-16:30; Woodfin Newbridge Baptist Church @ 2026-08-11 15:00-16:30; Woodfin Newbridge Baptist Church @ 2026-09-08 15:00-16:30; Woodfin Newbridge Baptist Church @ 2026-10-13 15:00-16:30; Woodfin Newbridge Baptist Church @ 2026-11-10 15:00-16:30; Woodfin Newbridge Baptist Church @ 2026-12-08 15:00-16:30; Woodfin Newbridge Baptist Church @ 2027-01-12 15:00-16:30; Woodfin Newbridge Baptist Church @ 2027-02-09 15:00-16:30; Woodfin Newbridge Baptist Church @ 2027-03-09 15:00-16:30; Woodfin Newbridge Baptist Church @ 2027-04-13 15:00-16:30; Woodfin Newbridge Baptist Church @ 2027-05-11 15:00-16:30; Woodfin Newbridge Baptist Church @ 2027-06-08 15:00-16:30; Woodfin Newbridge Baptist Church @ 2027-07-13 15:00-16:30; Woodfin Newbridge Baptist Church @ 2027-08-10 15:00-16:30; Woodfin Newbridge Baptist Church @ 2027-09-14 15:00-16:30; Woodfin Newbridge Baptist Church @ 2027-10-12 15:00-16:30; Woodfin Newbridge Baptist Church @ 2027-11-09 15:00-16:30; Woodfin Newbridge Baptist Church @ 2027-12-14 15:00-16:30; Woodfin Newbridge Baptist Church @ 2028-01-11 15:00-16:30; Woodfin Newbridge Baptist Church @ 2028-02-08 15:00-16:30; Woodfin Newbridge Baptist Church @ 2028-03-14 15:00-16:30; Woodfin Newbridge Baptist Church @ 2028-04-11 15:00-16:30; Woodfin Newbridge Baptist Church @ 2028-05-09 15:00-16:30; Woodfin Newbridge Baptist Church @ 2028-06-13 15:00-16:30; Woodfin Newbridge Baptist Church @ 2028-07-11 15:00-16:30",
+        "explicitDates": [
+          {
+            "date": "2026-07-14",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-08-11",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-09-08",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-10-13",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-11-10",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-12-08",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-01-12",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-02-09",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-03-09",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-04-13",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-05-11",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-06-08",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-07-13",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-08-10",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-09-14",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-10-12",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-11-09",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-12-14",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-01-11",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-02-08",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-03-14",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-04-11",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-05-09",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-06-13",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-07-11",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          }
+        ]
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "sources": [
+        {
+          "id": "manna_mobile",
+          "name": "MANNA FoodBank Mobile Markets",
+          "url": "https://mannafoodbank.org/mobile-markets/",
+          "fetchedAt": "2026-07-14T22:06:57.935Z"
+        }
+      ]
+    },
+    {
+      "externalId": "manna_mobile:venue:1433",
+      "name": "Hiwassee Dam Community Building",
+      "address": "7829 NC-294",
+      "city": "Murphy",
+      "state": "NC",
+      "zip": "28906",
+      "lat": 35.106169779256,
+      "lng": -84.223861369579,
+      "countyFips": "37039",
+      "county": "Cherokee",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=3WE",
+        "startTime": "11:30",
+        "endTime": "12:30",
+        "timezone": "America/New_York",
+        "raw": "Hiwassee Dam Community Building @ 2026-07-15 11:30-12:30; Hiwassee Dam Community Building @ 2026-08-19 11:30-12:30; Hiwassee Dam Community Building @ 2026-09-16 11:30-12:30; Hiwassee Dam Community Building @ 2026-10-21 11:30-12:30; Hiwassee Dam Community Building @ 2026-11-18 11:30-12:30; Hiwassee Dam Community Building @ 2026-12-16 11:30-12:30; Hiwassee Dam Community Building @ 2027-01-20 11:30-12:30; Hiwassee Dam Community Building @ 2027-02-17 11:30-12:30; Hiwassee Dam Community Building @ 2027-03-17 11:30-12:30; Hiwassee Dam Community Building @ 2027-04-21 11:30-12:30; Hiwassee Dam Community Building @ 2027-05-19 11:30-12:30; Hiwassee Dam Community Building @ 2027-06-16 11:30-12:30; Hiwassee Dam Community Building @ 2027-07-21 11:30-12:30; Hiwassee Dam Community Building @ 2027-08-18 11:30-12:30; Hiwassee Dam Community Building @ 2027-09-15 11:30-12:30; Hiwassee Dam Community Building @ 2027-10-20 11:30-12:30; Hiwassee Dam Community Building @ 2027-11-17 11:30-12:30; Hiwassee Dam Community Building @ 2027-12-15 11:30-12:30; Hiwassee Dam Community Building @ 2028-01-19 11:30-12:30; Hiwassee Dam Community Building @ 2028-02-16 11:30-12:30; Hiwassee Dam Community Building @ 2028-03-15 11:30-12:30; Hiwassee Dam Community Building @ 2028-04-19 11:30-12:30; Hiwassee Dam Community Building @ 2028-05-17 11:30-12:30; Hiwassee Dam Community Building @ 2028-06-21 11:30-12:30",
+        "explicitDates": [
+          {
+            "date": "2026-07-15",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2026-08-19",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2026-09-16",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2026-10-21",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2026-11-18",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2026-12-16",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-01-20",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-02-17",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-03-17",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-04-21",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-05-19",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-06-16",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-07-21",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-08-18",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-09-15",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-10-20",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-11-17",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-12-15",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2028-01-19",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2028-02-16",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2028-03-15",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2028-04-19",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2028-05-17",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2028-06-21",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          }
+        ]
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "sources": [
+        {
+          "id": "manna_mobile",
+          "name": "MANNA FoodBank Mobile Markets",
+          "url": "https://mannafoodbank.org/mobile-markets/",
+          "fetchedAt": "2026-07-14T22:06:57.935Z"
+        }
+      ]
+    },
+    {
+      "externalId": "manna_mobile:venue:1435",
+      "name": "Rock Hill Baptist Church &#8211; Shiloh",
+      "address": "486 Caribou Rd.",
+      "city": "Asheville",
+      "state": "NC",
+      "zip": "28803",
+      "lat": 35.547293940813,
+      "lng": -82.525490022284,
+      "countyFips": "37021",
+      "county": "Buncombe",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=3WE",
+        "startTime": "15:00",
+        "endTime": "17:00",
+        "timezone": "America/New_York",
+        "raw": "Rock Hill Baptist Church &#8211; Shiloh @ 2026-07-15 15:00-17:00; Rock Hill Baptist Church &#8211; Shiloh @ 2026-08-19 15:00-17:00; Rock Hill Baptist Church &#8211; Shiloh @ 2026-09-16 15:00-17:00; Rock Hill Baptist Church &#8211; Shiloh @ 2026-10-21 15:00-17:00; Rock Hill Baptist Church &#8211; Shiloh @ 2026-11-18 15:00-17:00; Rock Hill Baptist Church &#8211; Shiloh @ 2026-12-16 15:00-17:00; Rock Hill Baptist Church &#8211; Shiloh @ 2027-01-20 15:00-17:00; Rock Hill Baptist Church &#8211; Shiloh @ 2027-02-17 15:00-17:00; Rock Hill Baptist Church &#8211; Shiloh @ 2027-03-17 15:00-17:00; Rock Hill Baptist Church &#8211; Shiloh @ 2027-04-21 15:00-17:00; Rock Hill Baptist Church &#8211; Shiloh @ 2027-05-19 15:00-17:00; Rock Hill Baptist Church &#8211; Shiloh @ 2027-06-16 15:00-17:00; Rock Hill Baptist Church &#8211; Shiloh @ 2027-07-21 15:00-17:00; Rock Hill Baptist Church &#8211; Shiloh @ 2027-08-18 15:00-17:00; Rock Hill Baptist Church &#8211; Shiloh @ 2027-09-15 15:00-17:00; Rock Hill Baptist Church &#8211; Shiloh @ 2027-10-20 15:00-17:00; Rock Hill Baptist Church &#8211; Shiloh @ 2027-11-17 15:00-17:00; Rock Hill Baptist Church &#8211; Shiloh @ 2027-12-15 15:00-17:00; Rock Hill Baptist Church &#8211; Shiloh @ 2028-01-19 15:00-17:00; Rock Hill Baptist Church &#8211; Shiloh @ 2028-02-16 15:00-17:00; Rock Hill Baptist Church &#8211; Shiloh @ 2028-03-15 15:00-17:00; Rock Hill Baptist Church &#8211; Shiloh @ 2028-04-19 15:00-17:00; Rock Hill Baptist Church &#8211; Shiloh @ 2028-05-17 15:00-17:00; Rock Hill Baptist Church &#8211; Shiloh @ 2028-06-21 15:00-17:00",
+        "explicitDates": [
+          {
+            "date": "2026-07-15",
+            "startTime": "15:00",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2026-08-19",
+            "startTime": "15:00",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2026-09-16",
+            "startTime": "15:00",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2026-10-21",
+            "startTime": "15:00",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2026-11-18",
+            "startTime": "15:00",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2026-12-16",
+            "startTime": "15:00",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2027-01-20",
+            "startTime": "15:00",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2027-02-17",
+            "startTime": "15:00",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2027-03-17",
+            "startTime": "15:00",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2027-04-21",
+            "startTime": "15:00",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2027-05-19",
+            "startTime": "15:00",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2027-06-16",
+            "startTime": "15:00",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2027-07-21",
+            "startTime": "15:00",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2027-08-18",
+            "startTime": "15:00",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2027-09-15",
+            "startTime": "15:00",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2027-10-20",
+            "startTime": "15:00",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2027-11-17",
+            "startTime": "15:00",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2027-12-15",
+            "startTime": "15:00",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2028-01-19",
+            "startTime": "15:00",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2028-02-16",
+            "startTime": "15:00",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2028-03-15",
+            "startTime": "15:00",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2028-04-19",
+            "startTime": "15:00",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2028-05-17",
+            "startTime": "15:00",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2028-06-21",
+            "startTime": "15:00",
+            "endTime": "17:00"
+          }
+        ]
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "sources": [
+        {
+          "id": "manna_mobile",
+          "name": "MANNA FoodBank Mobile Markets",
+          "url": "https://mannafoodbank.org/mobile-markets/",
+          "fetchedAt": "2026-07-14T22:06:57.935Z"
+        }
+      ]
+    },
+    {
+      "externalId": "manna_mobile:venue:3503",
+      "name": "Wolftown Gym",
+      "address": "27 Long Branch Road",
+      "city": "Cherokee",
+      "state": "NC",
+      "zip": null,
+      "lat": null,
+      "lng": null,
+      "countyFips": null,
+      "county": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=3TH",
+        "startTime": "11:30",
+        "endTime": "13:30",
+        "timezone": "America/New_York",
+        "raw": "Eastern Band of Cherokees (EBCI) @ 2026-07-16 11:30-13:30; Eastern Band of Cherokees (EBCI) @ 2026-08-20 11:30-13:30; Eastern Band of Cherokees (EBCI) @ 2026-09-17 11:30-13:30; Eastern Band of Cherokees (EBCI) @ 2026-10-15 11:30-13:30; Eastern Band of Cherokees (EBCI) @ 2026-11-19 11:30-13:30; Eastern Band of Cherokees (EBCI) @ 2026-12-17 11:30-13:30; Eastern Band of Cherokees (EBCI) @ 2027-01-21 11:30-13:30; Eastern Band of Cherokees (EBCI) @ 2027-02-18 11:30-13:30; Eastern Band of Cherokees (EBCI) @ 2027-03-18 11:30-13:30; Eastern Band of Cherokees (EBCI) @ 2027-04-15 11:30-13:30; Eastern Band of Cherokees (EBCI) @ 2027-05-20 11:30-13:30; Eastern Band of Cherokees (EBCI) @ 2027-06-17 11:30-13:30; Eastern Band of Cherokees (EBCI) @ 2027-07-15 11:30-13:30; Eastern Band of Cherokees (EBCI) @ 2027-08-19 11:30-13:30; Eastern Band of Cherokees (EBCI) @ 2027-09-16 11:30-13:30; Eastern Band of Cherokees (EBCI) @ 2027-10-21 11:30-13:30; Eastern Band of Cherokees (EBCI) @ 2027-11-18 11:30-13:30; Eastern Band of Cherokees (EBCI) @ 2027-12-16 11:30-13:30; Eastern Band of Cherokees (EBCI) @ 2028-01-20 11:30-13:30; Eastern Band of Cherokees (EBCI) @ 2028-02-17 11:30-13:30; Eastern Band of Cherokees (EBCI) @ 2028-03-16 11:30-13:30; Eastern Band of Cherokees (EBCI) @ 2028-04-20 11:30-13:30; Eastern Band of Cherokees (EBCI) @ 2028-05-18 11:30-13:30; Eastern Band of Cherokees (EBCI) @ 2028-06-15 11:30-13:30",
+        "explicitDates": [
+          {
+            "date": "2026-07-16",
+            "startTime": "11:30",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2026-08-20",
+            "startTime": "11:30",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2026-09-17",
+            "startTime": "11:30",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2026-10-15",
+            "startTime": "11:30",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2026-11-19",
+            "startTime": "11:30",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2026-12-17",
+            "startTime": "11:30",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-01-21",
+            "startTime": "11:30",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-02-18",
+            "startTime": "11:30",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-03-18",
+            "startTime": "11:30",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-04-15",
+            "startTime": "11:30",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-05-20",
+            "startTime": "11:30",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-06-17",
+            "startTime": "11:30",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-07-15",
+            "startTime": "11:30",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-08-19",
+            "startTime": "11:30",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-09-16",
+            "startTime": "11:30",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-10-21",
+            "startTime": "11:30",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-11-18",
+            "startTime": "11:30",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-12-16",
+            "startTime": "11:30",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2028-01-20",
+            "startTime": "11:30",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2028-02-17",
+            "startTime": "11:30",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2028-03-16",
+            "startTime": "11:30",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2028-04-20",
+            "startTime": "11:30",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2028-05-18",
+            "startTime": "11:30",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2028-06-15",
+            "startTime": "11:30",
+            "endTime": "13:30"
+          }
+        ]
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": true,
+      "sources": [
+        {
+          "id": "manna_mobile",
+          "name": "MANNA FoodBank Mobile Markets",
+          "url": "https://mannafoodbank.org/mobile-markets/",
+          "fetchedAt": "2026-07-14T22:06:57.935Z"
+        }
+      ]
+    },
+    {
+      "externalId": "manna_mobile:venue:3582",
+      "name": "Klondyke Homes",
+      "address": "500 Montford Ave",
+      "city": "Asheville",
+      "state": "NC",
+      "zip": "28801",
+      "lat": 35.608835923736,
+      "lng": -82.572035040609,
+      "countyFips": "37021",
+      "county": "Buncombe",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=3TH",
+        "startTime": "14:30",
+        "endTime": "16:30",
+        "timezone": "America/New_York",
+        "raw": "Klondyke Homes @ 2026-07-16 14:30-16:30; Klondyke Homes @ 2026-08-20 14:30-16:30; Klondyke Homes @ 2026-09-17 14:30-16:30; Klondyke Homes @ 2026-10-15 14:30-16:30; Klondyke Homes @ 2026-11-19 14:30-16:30; Klondyke Homes @ 2026-12-17 14:30-16:30; Klondyke Homes @ 2027-01-21 14:30-16:30; Klondyke Homes @ 2027-02-18 14:30-16:30; Klondyke Homes @ 2027-03-18 14:30-16:30; Klondyke Homes @ 2027-04-15 14:30-16:30; Klondyke Homes @ 2027-05-20 14:30-16:30; Klondyke Homes @ 2027-06-17 14:30-16:30; Klondyke Homes @ 2027-07-15 14:30-16:30; Klondyke Homes @ 2027-08-19 14:30-16:30; Klondyke Homes @ 2027-09-16 14:30-16:30; Klondyke Homes @ 2027-10-21 14:30-16:30; Klondyke Homes @ 2027-11-18 14:30-16:30; Klondyke Homes @ 2027-12-16 14:30-16:30; Klondyke Homes @ 2028-01-20 14:30-16:30; Klondyke Homes @ 2028-02-17 14:30-16:30; Klondyke Homes @ 2028-03-16 14:30-16:30; Klondyke Homes @ 2028-04-20 14:30-16:30; Klondyke Homes @ 2028-05-18 14:30-16:30; Klondyke Homes @ 2028-06-15 14:30-16:30",
+        "explicitDates": [
+          {
+            "date": "2026-07-16",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-08-20",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-09-17",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-10-15",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-11-19",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-12-17",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-01-21",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-02-18",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-03-18",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-04-15",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-05-20",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-06-17",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-07-15",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-08-19",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-09-16",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-10-21",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-11-18",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-12-16",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-01-20",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-02-17",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-03-16",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-04-20",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-05-18",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-06-15",
+            "startTime": "14:30",
+            "endTime": "16:30"
+          }
+        ]
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "sources": [
+        {
+          "id": "manna_mobile",
+          "name": "MANNA FoodBank Mobile Markets",
+          "url": "https://mannafoodbank.org/mobile-markets/",
+          "fetchedAt": "2026-07-14T22:06:57.935Z"
+        }
+      ]
+    },
+    {
+      "externalId": "manna_mobile:venue:3581",
+      "name": "Deaverview Apartments",
+      "address": "275 Deaverview Rd",
+      "city": "Asheville",
+      "state": "NC",
+      "zip": "28806",
+      "lat": 35.580905973033,
+      "lng": -82.618382721702,
+      "countyFips": "37021",
+      "county": "Buncombe",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=3MO",
+        "startTime": "15:00",
+        "endTime": "16:30",
+        "timezone": "America/New_York",
+        "raw": "Deaverview Apartments @ 2026-07-20 15:00-16:30; Deaverview Apartments @ 2026-08-17 15:00-16:30; Deaverview Apartments @ 2026-09-21 15:00-16:30; Deaverview Apartments @ 2026-10-19 15:00-16:30; Deaverview Apartments @ 2026-11-16 15:00-16:30; Deaverview Apartments @ 2026-12-21 15:00-16:30; Deaverview Apartments @ 2027-01-18 15:00-16:30; Deaverview Apartments @ 2027-02-15 15:00-16:30; Deaverview Apartments @ 2027-03-15 15:00-16:30; Deaverview Apartments @ 2027-04-19 15:00-16:30; Deaverview Apartments @ 2027-05-17 15:00-16:30; Deaverview Apartments @ 2027-06-21 15:00-16:30; Deaverview Apartments @ 2027-07-19 15:00-16:30; Deaverview Apartments @ 2027-08-16 15:00-16:30; Deaverview Apartments @ 2027-09-20 15:00-16:30; Deaverview Apartments @ 2027-10-18 15:00-16:30; Deaverview Apartments @ 2027-11-15 15:00-16:30; Deaverview Apartments @ 2027-12-20 15:00-16:30; Deaverview Apartments @ 2028-01-17 15:00-16:30; Deaverview Apartments @ 2028-02-21 15:00-16:30; Deaverview Apartments @ 2028-03-20 15:00-16:30; Deaverview Apartments @ 2028-04-17 15:00-16:30; Deaverview Apartments @ 2028-05-15 15:00-16:30; Deaverview Apartments @ 2028-06-19 15:00-16:30",
+        "explicitDates": [
+          {
+            "date": "2026-07-20",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-08-17",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-09-21",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-10-19",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-11-16",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-12-21",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-01-18",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-02-15",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-03-15",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-04-19",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-05-17",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-06-21",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-07-19",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-08-16",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-09-20",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-10-18",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-11-15",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-12-20",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-01-17",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-02-21",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-03-20",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-04-17",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-05-15",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-06-19",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          }
+        ]
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "sources": [
+        {
+          "id": "manna_mobile",
+          "name": "MANNA FoodBank Mobile Markets",
+          "url": "https://mannafoodbank.org/mobile-markets/",
+          "fetchedAt": "2026-07-14T22:06:57.935Z"
+        }
+      ]
+    },
+    {
+      "externalId": "manna_mobile:venue:1429",
+      "name": "Skyland United Methodist Church",
+      "address": "1984 Hendersonville Rd.",
+      "city": "Asheville",
+      "state": "NC",
+      "zip": "28803",
+      "lat": 35.489305640681,
+      "lng": -82.523934799844,
+      "countyFips": "37021",
+      "county": "Buncombe",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=3MO",
+        "startTime": "15:30",
+        "endTime": "16:30",
+        "timezone": "America/New_York",
+        "raw": "Skyland UMC @ 2026-07-20 15:30-16:30; Skyland UMC @ 2026-08-17 15:30-16:30; Skyland UMC @ 2026-09-21 15:30-16:30; Skyland UMC @ 2026-10-19 15:30-16:30; Skyland UMC @ 2026-11-16 15:30-16:30; Skyland UMC @ 2026-12-21 15:30-16:30; Skyland UMC @ 2027-01-18 15:30-16:30; Skyland UMC @ 2027-02-15 15:30-16:30; Skyland UMC @ 2027-03-15 15:30-16:30; Skyland UMC @ 2027-04-19 15:30-16:30; Skyland UMC @ 2027-05-17 15:30-16:30; Skyland UMC @ 2027-06-21 15:30-16:30; Skyland UMC @ 2027-07-19 15:30-16:30; Skyland UMC @ 2027-08-16 15:30-16:30; Skyland UMC @ 2027-09-20 15:30-16:30; Skyland UMC @ 2027-10-18 15:30-16:30; Skyland UMC @ 2027-11-15 15:30-16:30; Skyland UMC @ 2027-12-20 15:30-16:30; Skyland UMC @ 2028-01-17 15:30-16:30; Skyland UMC @ 2028-02-21 15:30-16:30; Skyland UMC @ 2028-03-20 15:30-16:30; Skyland UMC @ 2028-04-17 15:30-16:30; Skyland UMC @ 2028-05-15 15:30-16:30; Skyland UMC @ 2028-06-19 15:30-16:30",
+        "explicitDates": [
+          {
+            "date": "2026-07-20",
+            "startTime": "15:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-08-17",
+            "startTime": "15:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-09-21",
+            "startTime": "15:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-10-19",
+            "startTime": "15:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-11-16",
+            "startTime": "15:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-12-21",
+            "startTime": "15:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-01-18",
+            "startTime": "15:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-02-15",
+            "startTime": "15:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-03-15",
+            "startTime": "15:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-04-19",
+            "startTime": "15:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-05-17",
+            "startTime": "15:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-06-21",
+            "startTime": "15:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-07-19",
+            "startTime": "15:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-08-16",
+            "startTime": "15:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-09-20",
+            "startTime": "15:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-10-18",
+            "startTime": "15:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-11-15",
+            "startTime": "15:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-12-20",
+            "startTime": "15:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-01-17",
+            "startTime": "15:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-02-21",
+            "startTime": "15:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-03-20",
+            "startTime": "15:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-04-17",
+            "startTime": "15:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-05-15",
+            "startTime": "15:30",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-06-19",
+            "startTime": "15:30",
+            "endTime": "16:30"
+          }
+        ]
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "sources": [
+        {
+          "id": "manna_mobile",
+          "name": "MANNA FoodBank Mobile Markets",
+          "url": "https://mannafoodbank.org/mobile-markets/",
+          "fetchedAt": "2026-07-14T22:06:57.935Z"
+        }
+      ]
+    },
+    {
+      "externalId": "manna_mobile:venue:3498",
+      "name": "WNCCHS",
+      "address": "71 Fernihurst Drive",
+      "city": "Asheville",
+      "state": "NC",
+      "zip": "28801",
+      "lat": null,
+      "lng": null,
+      "countyFips": null,
+      "county": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=4WE",
+        "startTime": "11:00",
+        "endTime": "12:30",
+        "timezone": "America/New_York",
+        "raw": "WNCCHS @ 2026-07-22 11:00-12:30; WNCCHS @ 2026-08-26 11:00-12:30; WNCCHS @ 2026-09-23 11:00-12:30; WNCCHS @ 2026-10-28 11:00-12:30; WNCCHS @ 2026-11-25 11:00-12:30; WNCCHS @ 2026-12-23 11:00-12:30; WNCCHS @ 2027-01-27 11:00-12:30; WNCCHS @ 2027-02-24 11:00-12:30; WNCCHS @ 2027-03-24 11:00-12:30; WNCCHS @ 2027-04-28 11:00-12:30; WNCCHS @ 2027-05-26 11:00-12:30; WNCCHS @ 2027-06-23 11:00-12:30; WNCCHS @ 2027-07-28 11:00-12:30; WNCCHS @ 2027-08-25 11:00-12:30; WNCCHS @ 2027-09-22 11:00-12:30; WNCCHS @ 2027-10-27 11:00-12:30; WNCCHS @ 2027-11-24 11:00-12:30; WNCCHS @ 2027-12-22 11:00-12:30; WNCCHS @ 2028-01-26 11:00-12:30; WNCCHS @ 2028-02-23 11:00-12:30; WNCCHS @ 2028-03-22 11:00-12:30; WNCCHS @ 2028-04-26 11:00-12:30; WNCCHS @ 2028-05-24 11:00-12:30; WNCCHS @ 2028-06-28 11:00-12:30",
+        "explicitDates": [
+          {
+            "date": "2026-07-22",
+            "startTime": "11:00",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2026-08-26",
+            "startTime": "11:00",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2026-09-23",
+            "startTime": "11:00",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2026-10-28",
+            "startTime": "11:00",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2026-11-25",
+            "startTime": "11:00",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2026-12-23",
+            "startTime": "11:00",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-01-27",
+            "startTime": "11:00",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-02-24",
+            "startTime": "11:00",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-03-24",
+            "startTime": "11:00",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-04-28",
+            "startTime": "11:00",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-05-26",
+            "startTime": "11:00",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-06-23",
+            "startTime": "11:00",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-07-28",
+            "startTime": "11:00",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-08-25",
+            "startTime": "11:00",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-09-22",
+            "startTime": "11:00",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-10-27",
+            "startTime": "11:00",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-11-24",
+            "startTime": "11:00",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-12-22",
+            "startTime": "11:00",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2028-01-26",
+            "startTime": "11:00",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2028-02-23",
+            "startTime": "11:00",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2028-03-22",
+            "startTime": "11:00",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2028-04-26",
+            "startTime": "11:00",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2028-05-24",
+            "startTime": "11:00",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2028-06-28",
+            "startTime": "11:00",
+            "endTime": "12:30"
+          }
+        ]
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": true,
+      "sources": [
+        {
+          "id": "manna_mobile",
+          "name": "MANNA FoodBank Mobile Markets",
+          "url": "https://mannafoodbank.org/mobile-markets/",
+          "fetchedAt": "2026-07-14T22:06:57.935Z"
+        }
+      ]
+    },
+    {
+      "externalId": "manna_mobile:venue:525",
+      "name": "Pisgah View Apartments",
+      "address": "1 Granada St.",
+      "city": "Asheville",
+      "state": "NC",
+      "zip": "28806",
+      "lat": 35.569408859746,
+      "lng": -82.583017928482,
+      "countyFips": "37021",
+      "county": "Buncombe",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": null,
+        "startTime": "13:00",
+        "endTime": "15:00",
+        "timezone": "America/New_York",
+        "raw": "Pisgah View Apartments @ 2026-07-22 13:00-15:00; Pisgah View Apartments @ 2026-08-12 13:00-15:00; Pisgah View Apartments @ 2026-08-26 13:00-15:00; Pisgah View Apartments @ 2026-09-09 13:00-15:00; Pisgah View Apartments @ 2026-09-23 13:00-15:00; Pisgah View Apartments @ 2026-10-14 13:00-15:00; Pisgah View Apartments @ 2026-10-28 13:00-15:00; Pisgah View Apartments @ 2026-11-11 13:00-15:00; Pisgah View Apartments @ 2026-11-25 13:00-15:00; Pisgah View Apartments @ 2026-12-09 13:00-15:00; Pisgah View Apartments @ 2026-12-23 13:00-15:00; Pisgah View Apartments @ 2027-01-13 13:00-15:00; Pisgah View Apartments @ 2027-01-27 13:00-15:00; Pisgah View Apartments @ 2027-02-10 13:00-15:00; Pisgah View Apartments @ 2027-02-24 13:00-15:00; Pisgah View Apartments @ 2027-03-10 13:00-15:00; Pisgah View Apartments @ 2027-03-24 13:00-15:00; Pisgah View Apartments @ 2027-04-14 13:00-15:00; Pisgah View Apartments @ 2027-04-28 13:00-15:00; Pisgah View Apartments @ 2027-05-12 13:00-15:00; Pisgah View Apartments @ 2027-05-26 13:00-15:00; Pisgah View Apartments @ 2027-06-09 13:00-15:00; Pisgah View Apartments @ 2027-06-23 13:00-15:00; Pisgah View Apartments @ 2027-07-14 13:00-15:00; Pisgah View Apartments @ 2027-07-28 13:00-15:00; Pisgah View Apartments @ 2027-08-11 13:00-15:00; Pisgah View Apartments @ 2027-08-25 13:00-15:00; Pisgah View Apartments @ 2027-09-08 13:00-15:00; Pisgah View Apartments @ 2027-09-22 13:00-15:00; Pisgah View Apartments @ 2027-10-13 13:00-15:00; Pisgah View Apartments @ 2027-10-27 13:00-15:00; Pisgah View Apartments @ 2027-11-10 13:00-15:00; Pisgah View Apartments @ 2027-11-24 13:00-15:00; Pisgah View Apartments @ 2027-12-08 13:00-15:00; Pisgah View Apartments @ 2027-12-22 13:00-15:00; Pisgah View Apartments @ 2028-01-12 13:00-15:00; Pisgah View Apartments @ 2028-01-26 13:00-15:00; Pisgah View Apartments @ 2028-02-09 13:00-15:00; Pisgah View Apartments @ 2028-02-23 13:00-15:00; Pisgah View Apartments @ 2028-03-08 13:00-15:00; Pisgah View Apartments @ 2028-03-22 13:00-15:00; Pisgah View Apartments @ 2028-04-12 13:00-15:00; Pisgah View Apartments @ 2028-04-26 13:00-15:00; Pisgah View Apartments @ 2028-05-10 13:00-15:00; Pisgah View Apartments @ 2028-05-24 13:00-15:00; Pisgah View Apartments @ 2028-06-14 13:00-15:00; Pisgah View Apartments @ 2028-06-28 13:00-15:00; Pisgah View Apartments @ 2028-07-12 13:00-15:00",
+        "explicitDates": [
+          {
+            "date": "2026-07-22",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2026-08-12",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2026-08-26",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2026-09-09",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2026-09-23",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2026-10-14",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2026-10-28",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2026-11-11",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2026-11-25",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2026-12-09",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2026-12-23",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-01-13",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-01-27",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-02-10",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-02-24",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-03-10",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-03-24",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-04-14",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-04-28",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-05-12",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-05-26",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-06-09",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-06-23",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-07-14",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-07-28",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-08-11",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-08-25",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-09-08",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-09-22",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-10-13",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-10-27",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-11-10",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-11-24",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-12-08",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-12-22",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2028-01-12",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2028-01-26",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2028-02-09",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2028-02-23",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2028-03-08",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2028-03-22",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2028-04-12",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2028-04-26",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2028-05-10",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2028-05-24",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2028-06-14",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2028-06-28",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2028-07-12",
+            "startTime": "13:00",
+            "endTime": "15:00"
+          }
+        ]
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "sources": [
+        {
+          "id": "manna_mobile",
+          "name": "MANNA FoodBank Mobile Markets",
+          "url": "https://mannafoodbank.org/mobile-markets/",
+          "fetchedAt": "2026-07-14T22:06:57.935Z"
+        }
+      ]
+    },
+    {
+      "externalId": "manna_mobile:venue:1439",
+      "name": "West Marion Market (at Addie&#8217;s Chapel)",
+      "address": "201 Ridley St.",
+      "city": "Marion",
+      "state": "NC",
+      "zip": "28752",
+      "lat": 35.671937364297,
+      "lng": -82.019653458691,
+      "countyFips": "37111",
+      "county": "McDowell",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=4TH",
+        "startTime": "15:30",
+        "endTime": "17:00",
+        "timezone": "America/New_York",
+        "raw": "West Marion Market (at Addie&#8217;s Chapel) @ 2026-07-23 15:30-17:00; West Marion Market (at Addie&#8217;s Chapel) @ 2026-08-27 15:30-17:00; West Marion Market (at Addie&#8217;s Chapel) @ 2026-09-24 15:30-17:00; West Marion Market (at Addie&#8217;s Chapel) @ 2026-10-22 15:30-17:00; West Marion Market (at Addie&#8217;s Chapel) @ 2026-11-26 15:30-17:00; West Marion Market (at Addie&#8217;s Chapel) @ 2026-12-24 15:30-17:00; West Marion Market (at Addie&#8217;s Chapel) @ 2027-01-28 15:30-17:00; West Marion Market (at Addie&#8217;s Chapel) @ 2027-02-25 15:30-17:00; West Marion Market (at Addie&#8217;s Chapel) @ 2027-03-25 15:30-17:00; West Marion Market (at Addie&#8217;s Chapel) @ 2027-04-22 15:30-17:00; West Marion Market (at Addie&#8217;s Chapel) @ 2027-05-27 15:30-17:00; West Marion Market (at Addie&#8217;s Chapel) @ 2027-06-24 15:30-17:00; West Marion Market (at Addie&#8217;s Chapel) @ 2027-07-22 15:30-17:00; West Marion Market (at Addie&#8217;s Chapel) @ 2027-08-26 15:30-17:00; West Marion Market (at Addie&#8217;s Chapel) @ 2027-09-23 15:30-17:00; West Marion Market (at Addie&#8217;s Chapel) @ 2027-10-28 15:30-17:00; West Marion Market (at Addie&#8217;s Chapel) @ 2027-11-25 15:30-17:00; West Marion Market (at Addie&#8217;s Chapel) @ 2027-12-23 15:30-17:00; West Marion Market (at Addie&#8217;s Chapel) @ 2028-01-27 15:30-17:00; West Marion Market (at Addie&#8217;s Chapel) @ 2028-02-24 15:30-17:00; West Marion Market (at Addie&#8217;s Chapel) @ 2028-03-23 15:30-17:00; West Marion Market (at Addie&#8217;s Chapel) @ 2028-04-27 15:30-17:00; West Marion Market (at Addie&#8217;s Chapel) @ 2028-05-25 15:30-17:00; West Marion Market (at Addie&#8217;s Chapel) @ 2028-06-22 15:30-17:00",
+        "explicitDates": [
+          {
+            "date": "2026-07-23",
+            "startTime": "15:30",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2026-08-27",
+            "startTime": "15:30",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2026-09-24",
+            "startTime": "15:30",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2026-10-22",
+            "startTime": "15:30",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2026-11-26",
+            "startTime": "15:30",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2026-12-24",
+            "startTime": "15:30",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2027-01-28",
+            "startTime": "15:30",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2027-02-25",
+            "startTime": "15:30",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2027-03-25",
+            "startTime": "15:30",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2027-04-22",
+            "startTime": "15:30",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2027-05-27",
+            "startTime": "15:30",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2027-06-24",
+            "startTime": "15:30",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2027-07-22",
+            "startTime": "15:30",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2027-08-26",
+            "startTime": "15:30",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2027-09-23",
+            "startTime": "15:30",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2027-10-28",
+            "startTime": "15:30",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2027-11-25",
+            "startTime": "15:30",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2027-12-23",
+            "startTime": "15:30",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2028-01-27",
+            "startTime": "15:30",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2028-02-24",
+            "startTime": "15:30",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2028-03-23",
+            "startTime": "15:30",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2028-04-27",
+            "startTime": "15:30",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2028-05-25",
+            "startTime": "15:30",
+            "endTime": "17:00"
+          },
+          {
+            "date": "2028-06-22",
+            "startTime": "15:30",
+            "endTime": "17:00"
+          }
+        ]
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "sources": [
+        {
+          "id": "manna_mobile",
+          "name": "MANNA FoodBank Mobile Markets",
+          "url": "https://mannafoodbank.org/mobile-markets/",
+          "fetchedAt": "2026-07-14T22:06:57.935Z"
+        }
+      ]
+    },
+    {
+      "externalId": "manna_mobile:venue:1445",
+      "name": "ABCCM West",
+      "address": "1914 Smokey Park Hwy",
+      "city": "Candler",
+      "state": "NC",
+      "zip": "28715",
+      "lat": 35.544330311472,
+      "lng": -82.707615491438,
+      "countyFips": "37021",
+      "county": "Buncombe",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=4FR",
+        "startTime": "14:00",
+        "endTime": "16:00",
+        "timezone": "America/New_York",
+        "raw": "ABCCM West @ 2026-07-24 14:00-16:00; ABCCM West @ 2026-08-28 14:00-16:00; ABCCM West @ 2026-09-25 14:00-16:00; ABCCM West @ 2026-10-23 14:00-16:00; ABCCM West @ 2026-11-27 14:00-16:00; ABCCM West @ 2026-12-25 14:00-16:00; ABCCM West @ 2027-01-22 14:00-16:00; ABCCM West @ 2027-02-26 14:00-16:00; ABCCM West @ 2027-03-26 14:00-16:00; ABCCM West @ 2027-04-23 14:00-16:00; ABCCM West @ 2027-05-28 14:00-16:00; ABCCM West @ 2027-06-25 14:00-16:00; ABCCM West @ 2027-07-23 14:00-16:00; ABCCM West @ 2027-08-27 14:00-16:00; ABCCM West @ 2027-09-24 14:00-16:00; ABCCM West @ 2027-10-22 14:00-16:00; ABCCM West @ 2027-11-26 14:00-16:00; ABCCM West @ 2027-12-24 14:00-16:00; ABCCM West @ 2028-01-28 14:00-16:00; ABCCM West @ 2028-02-25 14:00-16:00; ABCCM West @ 2028-03-24 14:00-16:00; ABCCM West @ 2028-04-28 14:00-16:00; ABCCM West @ 2028-05-26 14:00-16:00; ABCCM West @ 2028-06-23 14:00-16:00",
+        "explicitDates": [
+          {
+            "date": "2026-07-24",
+            "startTime": "14:00",
+            "endTime": "16:00"
+          },
+          {
+            "date": "2026-08-28",
+            "startTime": "14:00",
+            "endTime": "16:00"
+          },
+          {
+            "date": "2026-09-25",
+            "startTime": "14:00",
+            "endTime": "16:00"
+          },
+          {
+            "date": "2026-10-23",
+            "startTime": "14:00",
+            "endTime": "16:00"
+          },
+          {
+            "date": "2026-11-27",
+            "startTime": "14:00",
+            "endTime": "16:00"
+          },
+          {
+            "date": "2026-12-25",
+            "startTime": "14:00",
+            "endTime": "16:00"
+          },
+          {
+            "date": "2027-01-22",
+            "startTime": "14:00",
+            "endTime": "16:00"
+          },
+          {
+            "date": "2027-02-26",
+            "startTime": "14:00",
+            "endTime": "16:00"
+          },
+          {
+            "date": "2027-03-26",
+            "startTime": "14:00",
+            "endTime": "16:00"
+          },
+          {
+            "date": "2027-04-23",
+            "startTime": "14:00",
+            "endTime": "16:00"
+          },
+          {
+            "date": "2027-05-28",
+            "startTime": "14:00",
+            "endTime": "16:00"
+          },
+          {
+            "date": "2027-06-25",
+            "startTime": "14:00",
+            "endTime": "16:00"
+          },
+          {
+            "date": "2027-07-23",
+            "startTime": "14:00",
+            "endTime": "16:00"
+          },
+          {
+            "date": "2027-08-27",
+            "startTime": "14:00",
+            "endTime": "16:00"
+          },
+          {
+            "date": "2027-09-24",
+            "startTime": "14:00",
+            "endTime": "16:00"
+          },
+          {
+            "date": "2027-10-22",
+            "startTime": "14:00",
+            "endTime": "16:00"
+          },
+          {
+            "date": "2027-11-26",
+            "startTime": "14:00",
+            "endTime": "16:00"
+          },
+          {
+            "date": "2027-12-24",
+            "startTime": "14:00",
+            "endTime": "16:00"
+          },
+          {
+            "date": "2028-01-28",
+            "startTime": "14:00",
+            "endTime": "16:00"
+          },
+          {
+            "date": "2028-02-25",
+            "startTime": "14:00",
+            "endTime": "16:00"
+          },
+          {
+            "date": "2028-03-24",
+            "startTime": "14:00",
+            "endTime": "16:00"
+          },
+          {
+            "date": "2028-04-28",
+            "startTime": "14:00",
+            "endTime": "16:00"
+          },
+          {
+            "date": "2028-05-26",
+            "startTime": "14:00",
+            "endTime": "16:00"
+          },
+          {
+            "date": "2028-06-23",
+            "startTime": "14:00",
+            "endTime": "16:00"
+          }
+        ]
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "sources": [
+        {
+          "id": "manna_mobile",
+          "name": "MANNA FoodBank Mobile Markets",
+          "url": "https://mannafoodbank.org/mobile-markets/",
+          "fetchedAt": "2026-07-14T22:06:57.935Z"
+        }
+      ]
+    },
+    {
+      "externalId": "manna_mobile:venue:3507",
+      "name": "Macon County Program for Progress (Macon City Fairgrounds)",
+      "address": "1436 Georgia Rd.",
+      "city": "Franklin",
+      "state": "NC",
+      "zip": "28734",
+      "lat": null,
+      "lng": null,
+      "countyFips": null,
+      "county": null,
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=4MO",
+        "startTime": "13:30",
+        "endTime": "15:00",
+        "timezone": "America/New_York",
+        "raw": "Macon County Program for Progress (Macon City Fairgrounds) @ 2026-07-27 13:30-15:00; Macon County Program for Progress (Macon City Fairgrounds) @ 2026-08-24 13:30-15:00; Macon County Program for Progress (Macon City Fairgrounds) @ 2026-09-28 13:30-15:00; Macon County Program for Progress (Macon City Fairgrounds) @ 2026-10-26 13:30-15:00; Macon County Program for Progress (Macon City Fairgrounds) @ 2026-11-23 13:30-15:00; Macon County Program for Progress (Macon City Fairgrounds) @ 2026-12-28 13:30-15:00; Macon County Program for Progress (Macon City Fairgrounds) @ 2027-01-25 13:30-15:00; Macon County Program for Progress (Macon City Fairgrounds) @ 2027-02-22 13:30-15:00; Macon County Program for Progress (Macon City Fairgrounds) @ 2027-03-22 13:30-15:00; Macon County Program for Progress (Macon City Fairgrounds) @ 2027-04-26 13:30-15:00; Macon County Program for Progress (Macon City Fairgrounds) @ 2027-05-24 13:30-15:00; Macon County Program for Progress (Macon City Fairgrounds) @ 2027-06-28 13:30-15:00; Macon County Program for Progress (Macon City Fairgrounds) @ 2027-07-26 13:30-15:00; Macon County Program for Progress (Macon City Fairgrounds) @ 2027-08-23 13:30-15:00; Macon County Program for Progress (Macon City Fairgrounds) @ 2027-09-27 13:30-15:00; Macon County Program for Progress (Macon City Fairgrounds) @ 2027-10-25 13:30-15:00; Macon County Program for Progress (Macon City Fairgrounds) @ 2027-11-22 13:30-15:00; Macon County Program for Progress (Macon City Fairgrounds) @ 2027-12-27 13:30-15:00; Macon County Program for Progress (Macon City Fairgrounds) @ 2028-01-24 13:30-15:00; Macon County Program for Progress (Macon City Fairgrounds) @ 2028-02-28 13:30-15:00; Macon County Program for Progress (Macon City Fairgrounds) @ 2028-03-27 13:30-15:00; Macon County Program for Progress (Macon City Fairgrounds) @ 2028-04-24 13:30-15:00; Macon County Program for Progress (Macon City Fairgrounds) @ 2028-05-22 13:30-15:00; Macon County Program for Progress (Macon City Fairgrounds) @ 2028-06-26 13:30-15:00",
+        "explicitDates": [
+          {
+            "date": "2026-07-27",
+            "startTime": "13:30",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2026-08-24",
+            "startTime": "13:30",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2026-09-28",
+            "startTime": "13:30",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2026-10-26",
+            "startTime": "13:30",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2026-11-23",
+            "startTime": "13:30",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2026-12-28",
+            "startTime": "13:30",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-01-25",
+            "startTime": "13:30",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-02-22",
+            "startTime": "13:30",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-03-22",
+            "startTime": "13:30",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-04-26",
+            "startTime": "13:30",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-05-24",
+            "startTime": "13:30",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-06-28",
+            "startTime": "13:30",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-07-26",
+            "startTime": "13:30",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-08-23",
+            "startTime": "13:30",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-09-27",
+            "startTime": "13:30",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-10-25",
+            "startTime": "13:30",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-11-22",
+            "startTime": "13:30",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2027-12-27",
+            "startTime": "13:30",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2028-01-24",
+            "startTime": "13:30",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2028-02-28",
+            "startTime": "13:30",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2028-03-27",
+            "startTime": "13:30",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2028-04-24",
+            "startTime": "13:30",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2028-05-22",
+            "startTime": "13:30",
+            "endTime": "15:00"
+          },
+          {
+            "date": "2028-06-26",
+            "startTime": "13:30",
+            "endTime": "15:00"
+          }
+        ]
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": true,
+      "sources": [
+        {
+          "id": "manna_mobile",
+          "name": "MANNA FoodBank Mobile Markets",
+          "url": "https://mannafoodbank.org/mobile-markets/",
+          "fetchedAt": "2026-07-14T22:06:57.935Z"
+        }
+      ]
+    },
+    {
+      "externalId": "manna_mobile:venue:3493",
+      "name": "Grant Center",
+      "address": "133 Livingston St.",
+      "city": "Asheville",
+      "state": "NC",
+      "zip": "28801",
+      "lat": 35.577500333162,
+      "lng": -82.557352320448,
+      "countyFips": "37021",
+      "county": "Buncombe",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=4MO",
+        "startTime": "15:00",
+        "endTime": "16:30",
+        "timezone": "America/New_York",
+        "raw": "Grant Center @ 2026-07-27 15:00-16:30; Grant Center @ 2026-08-24 15:00-16:30; Grant Center @ 2026-09-28 15:00-16:30; Grant Center @ 2026-10-26 15:00-16:30; Grant Center @ 2026-11-23 15:00-16:30; Grant Center @ 2026-12-28 15:00-16:30; Grant Center @ 2027-01-25 15:00-16:30; Grant Center @ 2027-02-22 15:00-16:30; Grant Center @ 2027-03-22 15:00-16:30; Grant Center @ 2027-04-26 15:00-16:30; Grant Center @ 2027-05-24 15:00-16:30; Grant Center @ 2027-06-28 15:00-16:30; Grant Center @ 2027-07-26 15:00-16:30; Grant Center @ 2027-08-23 15:00-16:30; Grant Center @ 2027-09-27 15:00-16:30; Grant Center @ 2027-10-25 15:00-16:30; Grant Center @ 2027-11-22 15:00-16:30; Grant Center @ 2027-12-27 15:00-16:30; Grant Center @ 2028-01-24 15:00-16:30; Grant Center @ 2028-02-28 15:00-16:30; Grant Center @ 2028-03-27 15:00-16:30; Grant Center @ 2028-04-24 15:00-16:30; Grant Center @ 2028-05-22 15:00-16:30; Grant Center @ 2028-06-26 15:00-16:30",
+        "explicitDates": [
+          {
+            "date": "2026-07-27",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-08-24",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-09-28",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-10-26",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-11-23",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-12-28",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-01-25",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-02-22",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-03-22",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-04-26",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-05-24",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-06-28",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-07-26",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-08-23",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-09-27",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-10-25",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-11-22",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-12-27",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-01-24",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-02-28",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-03-27",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-04-24",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-05-22",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-06-26",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          }
+        ]
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "sources": [
+        {
+          "id": "manna_mobile",
+          "name": "MANNA FoodBank Mobile Markets",
+          "url": "https://mannafoodbank.org/mobile-markets/",
+          "fetchedAt": "2026-07-14T22:06:57.935Z"
+        }
+      ]
+    },
+    {
+      "externalId": "manna_mobile:venue:494",
+      "name": "Asheville Christian Academy",
+      "address": "71 Riverwood Rd",
+      "city": "Swannanoa, NC 28778",
+      "state": "NC",
+      "zip": null,
+      "lat": 35.604183172545,
+      "lng": -82.407738763554,
+      "countyFips": "37021",
+      "county": "Buncombe",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=1MO",
+        "startTime": "16:30",
+        "endTime": "18:00",
+        "timezone": "America/New_York",
+        "raw": "Asheville Christian Academy @ 2026-08-03 16:30-18:00; Asheville Christian Academy @ 2026-09-07 16:30-18:00; Asheville Christian Academy @ 2026-10-05 16:30-18:00; Asheville Christian Academy @ 2026-11-02 16:30-18:00; Asheville Christian Academy @ 2026-12-07 16:30-18:00; Asheville Christian Academy @ 2027-01-04 16:30-18:00; Asheville Christian Academy @ 2027-02-01 16:30-18:00; Asheville Christian Academy @ 2027-03-01 16:30-18:00; Asheville Christian Academy @ 2027-04-05 16:30-18:00; Asheville Christian Academy @ 2027-05-03 16:30-18:00; Asheville Christian Academy @ 2027-06-07 16:30-18:00; Asheville Christian Academy @ 2027-07-05 16:30-18:00; Asheville Christian Academy @ 2027-08-02 16:30-18:00; Asheville Christian Academy @ 2027-09-06 16:30-18:00; Asheville Christian Academy @ 2027-10-04 16:30-18:00; Asheville Christian Academy @ 2027-11-01 16:30-18:00; Asheville Christian Academy @ 2027-12-06 16:30-18:00; Asheville Christian Academy @ 2028-01-03 16:30-18:00; Asheville Christian Academy @ 2028-02-07 16:30-18:00; Asheville Christian Academy @ 2028-03-06 16:30-18:00; Asheville Christian Academy @ 2028-04-03 16:30-18:00; Asheville Christian Academy @ 2028-05-01 16:30-18:00; Asheville Christian Academy @ 2028-06-05 16:30-18:00; Asheville Christian Academy @ 2028-07-03 16:30-18:00",
+        "explicitDates": [
+          {
+            "date": "2026-08-03",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2026-09-07",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2026-10-05",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2026-11-02",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2026-12-07",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2027-01-04",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2027-02-01",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2027-03-01",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2027-04-05",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2027-05-03",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2027-06-07",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2027-07-05",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2027-08-02",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2027-09-06",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2027-10-04",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2027-11-01",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2027-12-06",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2028-01-03",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2028-02-07",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2028-03-06",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2028-04-03",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2028-05-01",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2028-06-05",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2028-07-03",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          }
+        ]
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "sources": [
+        {
+          "id": "manna_mobile",
+          "name": "MANNA FoodBank Mobile Markets",
+          "url": "https://mannafoodbank.org/mobile-markets/",
+          "fetchedAt": "2026-07-14T22:06:57.935Z"
+        }
+      ]
+    },
+    {
+      "externalId": "manna_mobile:venue:497",
+      "name": "Nantahala (at Aquone Baptist Church)",
+      "address": "71 Old School Rd",
+      "city": "Topton",
+      "state": "NC",
+      "zip": "28781",
+      "lat": 35.210513166194,
+      "lng": -83.624510724215,
+      "countyFips": "37113",
+      "county": "Macon",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=1TU",
+        "startTime": "13:30",
+        "endTime": "15:30",
+        "timezone": "America/New_York",
+        "raw": "Nantahala (at Aquone Baptist Church) @ 2026-08-04 13:30-15:30; Nantahala (at Aquone Baptist Church) @ 2026-09-01 13:30-15:30; Nantahala (at Aquone Baptist Church) @ 2026-10-06 13:30-15:30; Nantahala (at Aquone Baptist Church) @ 2026-11-03 13:30-15:30; Nantahala (at Aquone Baptist Church) @ 2026-12-01 13:30-15:30; Nantahala (at Aquone Baptist Church) @ 2027-01-05 13:30-15:30; Nantahala (at Aquone Baptist Church) @ 2027-02-02 13:30-15:30; Nantahala (at Aquone Baptist Church) @ 2027-03-02 13:30-15:30; Nantahala (at Aquone Baptist Church) @ 2027-04-06 13:30-15:30; Nantahala (at Aquone Baptist Church) @ 2027-05-04 13:30-15:30; Nantahala (at Aquone Baptist Church) @ 2027-06-01 13:30-15:30; Nantahala (at Aquone Baptist Church) @ 2027-07-06 13:30-15:30; Nantahala (at Aquone Baptist Church) @ 2027-08-03 13:30-15:30; Nantahala (at Aquone Baptist Church) @ 2027-09-07 13:30-15:30; Nantahala (at Aquone Baptist Church) @ 2027-10-05 13:30-15:30; Nantahala (at Aquone Baptist Church) @ 2027-11-02 13:30-15:30; Nantahala (at Aquone Baptist Church) @ 2027-12-07 13:30-15:30; Nantahala (at Aquone Baptist Church) @ 2028-01-04 13:30-15:30; Nantahala (at Aquone Baptist Church) @ 2028-02-01 13:30-15:30; Nantahala (at Aquone Baptist Church) @ 2028-03-07 13:30-15:30; Nantahala (at Aquone Baptist Church) @ 2028-04-04 13:30-15:30; Nantahala (at Aquone Baptist Church) @ 2028-05-02 13:30-15:30; Nantahala (at Aquone Baptist Church) @ 2028-06-06 13:30-15:30; Nantahala (at Aquone Baptist Church) @ 2028-07-04 13:30-15:30",
+        "explicitDates": [
+          {
+            "date": "2026-08-04",
+            "startTime": "13:30",
+            "endTime": "15:30"
+          },
+          {
+            "date": "2026-09-01",
+            "startTime": "13:30",
+            "endTime": "15:30"
+          },
+          {
+            "date": "2026-10-06",
+            "startTime": "13:30",
+            "endTime": "15:30"
+          },
+          {
+            "date": "2026-11-03",
+            "startTime": "13:30",
+            "endTime": "15:30"
+          },
+          {
+            "date": "2026-12-01",
+            "startTime": "13:30",
+            "endTime": "15:30"
+          },
+          {
+            "date": "2027-01-05",
+            "startTime": "13:30",
+            "endTime": "15:30"
+          },
+          {
+            "date": "2027-02-02",
+            "startTime": "13:30",
+            "endTime": "15:30"
+          },
+          {
+            "date": "2027-03-02",
+            "startTime": "13:30",
+            "endTime": "15:30"
+          },
+          {
+            "date": "2027-04-06",
+            "startTime": "13:30",
+            "endTime": "15:30"
+          },
+          {
+            "date": "2027-05-04",
+            "startTime": "13:30",
+            "endTime": "15:30"
+          },
+          {
+            "date": "2027-06-01",
+            "startTime": "13:30",
+            "endTime": "15:30"
+          },
+          {
+            "date": "2027-07-06",
+            "startTime": "13:30",
+            "endTime": "15:30"
+          },
+          {
+            "date": "2027-08-03",
+            "startTime": "13:30",
+            "endTime": "15:30"
+          },
+          {
+            "date": "2027-09-07",
+            "startTime": "13:30",
+            "endTime": "15:30"
+          },
+          {
+            "date": "2027-10-05",
+            "startTime": "13:30",
+            "endTime": "15:30"
+          },
+          {
+            "date": "2027-11-02",
+            "startTime": "13:30",
+            "endTime": "15:30"
+          },
+          {
+            "date": "2027-12-07",
+            "startTime": "13:30",
+            "endTime": "15:30"
+          },
+          {
+            "date": "2028-01-04",
+            "startTime": "13:30",
+            "endTime": "15:30"
+          },
+          {
+            "date": "2028-02-01",
+            "startTime": "13:30",
+            "endTime": "15:30"
+          },
+          {
+            "date": "2028-03-07",
+            "startTime": "13:30",
+            "endTime": "15:30"
+          },
+          {
+            "date": "2028-04-04",
+            "startTime": "13:30",
+            "endTime": "15:30"
+          },
+          {
+            "date": "2028-05-02",
+            "startTime": "13:30",
+            "endTime": "15:30"
+          },
+          {
+            "date": "2028-06-06",
+            "startTime": "13:30",
+            "endTime": "15:30"
+          },
+          {
+            "date": "2028-07-04",
+            "startTime": "13:30",
+            "endTime": "15:30"
+          }
+        ]
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "sources": [
+        {
+          "id": "manna_mobile",
+          "name": "MANNA FoodBank Mobile Markets",
+          "url": "https://mannafoodbank.org/mobile-markets/",
+          "fetchedAt": "2026-07-14T22:06:57.935Z"
+        }
+      ]
+    },
+    {
+      "externalId": "manna_mobile:venue:500",
+      "name": "Enka Middle School",
+      "address": "390 Asbury Rd.",
+      "city": "Candler",
+      "state": "NC",
+      "zip": "28715",
+      "lat": 35.550407069141,
+      "lng": -82.663758573084,
+      "countyFips": "37021",
+      "county": "Buncombe",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=1TU",
+        "startTime": "16:30",
+        "endTime": "18:00",
+        "timezone": "America/New_York",
+        "raw": "Enka Middle School @ 2026-08-04 16:30-18:00; Enka Middle School @ 2026-09-01 16:30-18:00; Enka Middle School @ 2026-10-06 16:30-18:00; Enka Middle School @ 2026-11-03 16:30-18:00; Enka Middle School @ 2026-12-01 16:30-18:00; Enka Middle School @ 2027-01-05 16:30-18:00; Enka Middle School @ 2027-02-02 16:30-18:00; Enka Middle School @ 2027-03-02 16:30-18:00; Enka Middle School @ 2027-04-06 16:30-18:00; Enka Middle School @ 2027-05-04 16:30-18:00; Enka Middle School @ 2027-06-01 16:30-18:00; Enka Middle School @ 2027-07-06 16:30-18:00; Enka Middle School @ 2027-08-03 16:30-18:00; Enka Middle School @ 2027-09-07 16:30-18:00; Enka Middle School @ 2027-10-05 16:30-18:00; Enka Middle School @ 2027-11-02 16:30-18:00; Enka Middle School @ 2027-12-07 16:30-18:00; Enka Middle School @ 2028-01-04 16:30-18:00; Enka Middle School @ 2028-02-01 16:30-18:00; Enka Middle School @ 2028-03-07 16:30-18:00; Enka Middle School @ 2028-04-04 16:30-18:00; Enka Middle School @ 2028-05-02 16:30-18:00; Enka Middle School @ 2028-06-06 16:30-18:00; Enka Middle School @ 2028-07-04 16:30-18:00",
+        "explicitDates": [
+          {
+            "date": "2026-08-04",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2026-09-01",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2026-10-06",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2026-11-03",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2026-12-01",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2027-01-05",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2027-02-02",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2027-03-02",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2027-04-06",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2027-05-04",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2027-06-01",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2027-07-06",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2027-08-03",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2027-09-07",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2027-10-05",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2027-11-02",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2027-12-07",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2028-01-04",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2028-02-01",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2028-03-07",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2028-04-04",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2028-05-02",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2028-06-06",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          },
+          {
+            "date": "2028-07-04",
+            "startTime": "16:30",
+            "endTime": "18:00"
+          }
+        ]
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "sources": [
+        {
+          "id": "manna_mobile",
+          "name": "MANNA FoodBank Mobile Markets",
+          "url": "https://mannafoodbank.org/mobile-markets/",
+          "fetchedAt": "2026-07-14T22:06:57.935Z"
+        }
+      ]
+    },
+    {
+      "externalId": "manna_mobile:venue:503",
+      "name": "Southwestern Community College &#8211; Swain Campus",
+      "address": "60 Almond School Rd",
+      "city": "Bryson City",
+      "state": "NC",
+      "zip": "28713",
+      "lat": 35.373132227675,
+      "lng": -83.506975582089,
+      "countyFips": "37173",
+      "county": "Swain",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=1WE",
+        "startTime": "10:00",
+        "endTime": "12:00",
+        "timezone": "America/New_York",
+        "raw": "Southwestern Community College &#8211; Swain Campus @ 2026-08-05 10:00-12:00; Southwestern Community College &#8211; Swain Campus @ 2026-09-02 10:00-12:00; Southwestern Community College &#8211; Swain Campus @ 2026-10-07 10:00-12:00; Southwestern Community College &#8211; Swain Campus @ 2026-11-04 10:00-12:00; Southwestern Community College &#8211; Swain Campus @ 2026-12-02 10:00-12:00; Southwestern Community College &#8211; Swain Campus @ 2027-01-06 10:00-12:00; Southwestern Community College &#8211; Swain Campus @ 2027-02-03 10:00-12:00; Southwestern Community College &#8211; Swain Campus @ 2027-03-03 10:00-12:00; Southwestern Community College &#8211; Swain Campus @ 2027-04-07 10:00-12:00; Southwestern Community College &#8211; Swain Campus @ 2027-05-05 10:00-12:00; Southwestern Community College &#8211; Swain Campus @ 2027-06-02 10:00-12:00; Southwestern Community College &#8211; Swain Campus @ 2027-07-07 10:00-12:00; Southwestern Community College &#8211; Swain Campus @ 2027-08-04 10:00-12:00; Southwestern Community College &#8211; Swain Campus @ 2027-09-01 10:00-12:00; Southwestern Community College &#8211; Swain Campus @ 2027-10-06 10:00-12:00; Southwestern Community College &#8211; Swain Campus @ 2027-11-03 10:00-12:00; Southwestern Community College &#8211; Swain Campus @ 2027-12-01 10:00-12:00; Southwestern Community College &#8211; Swain Campus @ 2028-01-05 10:00-12:00; Southwestern Community College &#8211; Swain Campus @ 2028-02-02 10:00-12:00; Southwestern Community College &#8211; Swain Campus @ 2028-03-01 10:00-12:00; Southwestern Community College &#8211; Swain Campus @ 2028-04-05 10:00-12:00; Southwestern Community College &#8211; Swain Campus @ 2028-05-03 10:00-12:00; Southwestern Community College &#8211; Swain Campus @ 2028-06-07 10:00-12:00; Southwestern Community College &#8211; Swain Campus @ 2028-07-05 10:00-12:00",
+        "explicitDates": [
+          {
+            "date": "2026-08-05",
+            "startTime": "10:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2026-09-02",
+            "startTime": "10:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2026-10-07",
+            "startTime": "10:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2026-11-04",
+            "startTime": "10:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2026-12-02",
+            "startTime": "10:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2027-01-06",
+            "startTime": "10:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2027-02-03",
+            "startTime": "10:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2027-03-03",
+            "startTime": "10:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2027-04-07",
+            "startTime": "10:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2027-05-05",
+            "startTime": "10:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2027-06-02",
+            "startTime": "10:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2027-07-07",
+            "startTime": "10:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2027-08-04",
+            "startTime": "10:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2027-09-01",
+            "startTime": "10:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2027-10-06",
+            "startTime": "10:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2027-11-03",
+            "startTime": "10:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2027-12-01",
+            "startTime": "10:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2028-01-05",
+            "startTime": "10:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2028-02-02",
+            "startTime": "10:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2028-03-01",
+            "startTime": "10:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2028-04-05",
+            "startTime": "10:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2028-05-03",
+            "startTime": "10:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2028-06-07",
+            "startTime": "10:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2028-07-05",
+            "startTime": "10:00",
+            "endTime": "12:00"
+          }
+        ]
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "sources": [
+        {
+          "id": "manna_mobile",
+          "name": "MANNA FoodBank Mobile Markets",
+          "url": "https://mannafoodbank.org/mobile-markets/",
+          "fetchedAt": "2026-07-14T22:06:57.935Z"
+        }
+      ]
+    },
+    {
+      "externalId": "manna_mobile:venue:506",
+      "name": "Aston Park Towers",
+      "address": "165 S French Broad Ave",
+      "city": "Asheville",
+      "state": "NC",
+      "zip": "28801",
+      "lat": 35.590055316279,
+      "lng": -82.559162829757,
+      "countyFips": "37021",
+      "county": "Buncombe",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=1WE",
+        "startTime": "15:00",
+        "endTime": "16:30",
+        "timezone": "America/New_York",
+        "raw": "Aston Park Towers @ 2026-08-05 15:00-16:30; Aston Park Towers @ 2026-09-02 15:00-16:30; Aston Park Towers @ 2026-10-07 15:00-16:30; Aston Park Towers @ 2026-11-04 15:00-16:30; Aston Park Towers @ 2026-12-02 15:00-16:30; Aston Park Towers @ 2027-01-06 15:00-16:30; Aston Park Towers @ 2027-02-03 15:00-16:30; Aston Park Towers @ 2027-03-03 15:00-16:30; Aston Park Towers @ 2027-04-07 15:00-16:30; Aston Park Towers @ 2027-05-05 15:00-16:30; Aston Park Towers @ 2027-06-02 15:00-16:30; Aston Park Towers @ 2027-07-07 15:00-16:30; Aston Park Towers @ 2027-08-04 15:00-16:30; Aston Park Towers @ 2027-09-01 15:00-16:30; Aston Park Towers @ 2027-10-06 15:00-16:30; Aston Park Towers @ 2027-11-03 15:00-16:30; Aston Park Towers @ 2027-12-01 15:00-16:30; Aston Park Towers @ 2028-01-05 15:00-16:30; Aston Park Towers @ 2028-02-02 15:00-16:30; Aston Park Towers @ 2028-03-01 15:00-16:30; Aston Park Towers @ 2028-04-05 15:00-16:30; Aston Park Towers @ 2028-05-03 15:00-16:30; Aston Park Towers @ 2028-06-07 15:00-16:30; Aston Park Towers @ 2028-07-05 15:00-16:30",
+        "explicitDates": [
+          {
+            "date": "2026-08-05",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-09-02",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-10-07",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-11-04",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-12-02",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-01-06",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-02-03",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-03-03",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-04-07",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-05-05",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-06-02",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-07-07",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-08-04",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-09-01",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-10-06",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-11-03",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-12-01",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-01-05",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-02-02",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-03-01",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-04-05",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-05-03",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-06-07",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-07-05",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          }
+        ]
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "sources": [
+        {
+          "id": "manna_mobile",
+          "name": "MANNA FoodBank Mobile Markets",
+          "url": "https://mannafoodbank.org/mobile-markets/",
+          "fetchedAt": "2026-07-14T22:06:57.935Z"
+        }
+      ]
+    },
+    {
+      "externalId": "manna_mobile:venue:508",
+      "name": "Harrah&#8217;s Casino &#8211; Cherokee",
+      "address": "777 Casino Drive",
+      "city": "Cherokee",
+      "state": "NC",
+      "zip": "28719",
+      "lat": 35.469547281745,
+      "lng": -83.299900618776,
+      "countyFips": "37099",
+      "county": "Jackson",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=1TH",
+        "startTime": "13:30",
+        "endTime": "14:30",
+        "timezone": "America/New_York",
+        "raw": "Harrah&#8217;s Casino &#8211; Cherokee @ 2026-08-06 13:30-14:30; Harrah&#8217;s Casino &#8211; Cherokee @ 2026-09-03 13:30-14:30; Harrah&#8217;s Casino &#8211; Cherokee @ 2026-10-01 13:30-14:30; Harrah&#8217;s Casino &#8211; Cherokee @ 2026-11-05 13:30-14:30; Harrah&#8217;s Casino &#8211; Cherokee @ 2026-12-03 13:30-14:30; Harrah&#8217;s Casino &#8211; Cherokee @ 2027-01-07 13:30-14:30; Harrah&#8217;s Casino &#8211; Cherokee @ 2027-02-04 13:30-14:30; Harrah&#8217;s Casino &#8211; Cherokee @ 2027-03-04 13:30-14:30; Harrah&#8217;s Casino &#8211; Cherokee @ 2027-04-01 13:30-14:30; Harrah&#8217;s Casino &#8211; Cherokee @ 2027-05-06 13:30-14:30; Harrah&#8217;s Casino &#8211; Cherokee @ 2027-06-03 13:30-14:30; Harrah&#8217;s Casino &#8211; Cherokee @ 2027-07-01 13:30-14:30; Harrah&#8217;s Casino &#8211; Cherokee @ 2027-08-05 13:30-14:30; Harrah&#8217;s Casino &#8211; Cherokee @ 2027-09-02 13:30-14:30; Harrah&#8217;s Casino &#8211; Cherokee @ 2027-10-07 13:30-14:30; Harrah&#8217;s Casino &#8211; Cherokee @ 2027-11-04 13:30-14:30; Harrah&#8217;s Casino &#8211; Cherokee @ 2027-12-02 13:30-14:30; Harrah&#8217;s Casino &#8211; Cherokee @ 2028-01-06 13:30-14:30; Harrah&#8217;s Casino &#8211; Cherokee @ 2028-02-03 13:30-14:30; Harrah&#8217;s Casino &#8211; Cherokee @ 2028-03-02 13:30-14:30; Harrah&#8217;s Casino &#8211; Cherokee @ 2028-04-06 13:30-14:30; Harrah&#8217;s Casino &#8211; Cherokee @ 2028-05-04 13:30-14:30; Harrah&#8217;s Casino &#8211; Cherokee @ 2028-06-01 13:30-14:30; Harrah&#8217;s Casino &#8211; Cherokee @ 2028-07-06 13:30-14:30",
+        "explicitDates": [
+          {
+            "date": "2026-08-06",
+            "startTime": "13:30",
+            "endTime": "14:30"
+          },
+          {
+            "date": "2026-09-03",
+            "startTime": "13:30",
+            "endTime": "14:30"
+          },
+          {
+            "date": "2026-10-01",
+            "startTime": "13:30",
+            "endTime": "14:30"
+          },
+          {
+            "date": "2026-11-05",
+            "startTime": "13:30",
+            "endTime": "14:30"
+          },
+          {
+            "date": "2026-12-03",
+            "startTime": "13:30",
+            "endTime": "14:30"
+          },
+          {
+            "date": "2027-01-07",
+            "startTime": "13:30",
+            "endTime": "14:30"
+          },
+          {
+            "date": "2027-02-04",
+            "startTime": "13:30",
+            "endTime": "14:30"
+          },
+          {
+            "date": "2027-03-04",
+            "startTime": "13:30",
+            "endTime": "14:30"
+          },
+          {
+            "date": "2027-04-01",
+            "startTime": "13:30",
+            "endTime": "14:30"
+          },
+          {
+            "date": "2027-05-06",
+            "startTime": "13:30",
+            "endTime": "14:30"
+          },
+          {
+            "date": "2027-06-03",
+            "startTime": "13:30",
+            "endTime": "14:30"
+          },
+          {
+            "date": "2027-07-01",
+            "startTime": "13:30",
+            "endTime": "14:30"
+          },
+          {
+            "date": "2027-08-05",
+            "startTime": "13:30",
+            "endTime": "14:30"
+          },
+          {
+            "date": "2027-09-02",
+            "startTime": "13:30",
+            "endTime": "14:30"
+          },
+          {
+            "date": "2027-10-07",
+            "startTime": "13:30",
+            "endTime": "14:30"
+          },
+          {
+            "date": "2027-11-04",
+            "startTime": "13:30",
+            "endTime": "14:30"
+          },
+          {
+            "date": "2027-12-02",
+            "startTime": "13:30",
+            "endTime": "14:30"
+          },
+          {
+            "date": "2028-01-06",
+            "startTime": "13:30",
+            "endTime": "14:30"
+          },
+          {
+            "date": "2028-02-03",
+            "startTime": "13:30",
+            "endTime": "14:30"
+          },
+          {
+            "date": "2028-03-02",
+            "startTime": "13:30",
+            "endTime": "14:30"
+          },
+          {
+            "date": "2028-04-06",
+            "startTime": "13:30",
+            "endTime": "14:30"
+          },
+          {
+            "date": "2028-05-04",
+            "startTime": "13:30",
+            "endTime": "14:30"
+          },
+          {
+            "date": "2028-06-01",
+            "startTime": "13:30",
+            "endTime": "14:30"
+          },
+          {
+            "date": "2028-07-06",
+            "startTime": "13:30",
+            "endTime": "14:30"
+          }
+        ]
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "sources": [
+        {
+          "id": "manna_mobile",
+          "name": "MANNA FoodBank Mobile Markets",
+          "url": "https://mannafoodbank.org/mobile-markets/",
+          "fetchedAt": "2026-07-14T22:06:57.935Z"
+        }
+      ]
+    },
+    {
+      "externalId": "manna_mobile:venue:510",
+      "name": "Fairview Library Market",
+      "address": "1 Taylor Rd.",
+      "city": "Fairview",
+      "state": "NC",
+      "zip": "28730",
+      "lat": 35.524689335232,
+      "lng": -82.413935030965,
+      "countyFips": "37021",
+      "county": "Buncombe",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=1FR",
+        "startTime": "15:00",
+        "endTime": "16:30",
+        "timezone": "America/New_York",
+        "raw": "Fairview Library Market @ 2026-08-07 15:00-16:30; Fairview Library Market @ 2026-09-04 15:00-16:30; Fairview Library Market @ 2026-10-02 15:00-16:30; Fairview Library Market @ 2026-11-06 15:00-16:30; Fairview Library Market @ 2026-12-04 15:00-16:30; Fairview Library Market @ 2027-01-01 15:00-16:30; Fairview Library Market @ 2027-02-05 15:00-16:30; Fairview Library Market @ 2027-03-05 15:00-16:30; Fairview Library Market @ 2027-04-02 15:00-16:30; Fairview Library Market @ 2027-05-07 15:00-16:30; Fairview Library Market @ 2027-06-04 15:00-16:30; Fairview Library Market @ 2027-07-02 15:00-16:30; Fairview Library Market @ 2027-08-06 15:00-16:30; Fairview Library Market @ 2027-09-03 15:00-16:30; Fairview Library Market @ 2027-10-01 15:00-16:30; Fairview Library Market @ 2027-11-05 15:00-16:30; Fairview Library Market @ 2027-12-03 15:00-16:30; Fairview Library Market @ 2028-01-07 15:00-16:30; Fairview Library Market @ 2028-02-04 15:00-16:30; Fairview Library Market @ 2028-03-03 15:00-16:30; Fairview Library Market @ 2028-04-07 15:00-16:30; Fairview Library Market @ 2028-05-05 15:00-16:30; Fairview Library Market @ 2028-06-02 15:00-16:30; Fairview Library Market @ 2028-07-07 15:00-16:30",
+        "explicitDates": [
+          {
+            "date": "2026-08-07",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-09-04",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-10-02",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-11-06",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-12-04",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-01-01",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-02-05",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-03-05",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-04-02",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-05-07",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-06-04",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-07-02",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-08-06",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-09-03",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-10-01",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-11-05",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-12-03",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-01-07",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-02-04",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-03-03",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-04-07",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-05-05",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-06-02",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-07-07",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          }
+        ]
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "sources": [
+        {
+          "id": "manna_mobile",
+          "name": "MANNA FoodBank Mobile Markets",
+          "url": "https://mannafoodbank.org/mobile-markets/",
+          "fetchedAt": "2026-07-14T22:06:57.935Z"
+        }
+      ]
+    },
+    {
+      "externalId": "manna_mobile:venue:511",
+      "name": "Pine Grove",
+      "address": "53 Pine Grove Rd",
+      "city": "Spruce Pine",
+      "state": "NC",
+      "zip": "28777",
+      "lat": 35.913155752505,
+      "lng": -82.079421059758,
+      "countyFips": "37121",
+      "county": "Mitchell",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=2MO",
+        "startTime": "12:00",
+        "endTime": "13:30",
+        "timezone": "America/New_York",
+        "raw": "Pine Grove @ 2026-08-10 12:00-13:30; Pine Grove @ 2026-09-14 12:00-13:30; Pine Grove @ 2026-10-12 12:00-13:30; Pine Grove @ 2026-11-09 12:00-13:30; Pine Grove @ 2026-12-14 12:00-13:30; Pine Grove @ 2027-01-11 12:00-13:30; Pine Grove @ 2027-02-08 12:00-13:30; Pine Grove @ 2027-03-08 12:00-13:30; Pine Grove @ 2027-04-12 12:00-13:30; Pine Grove @ 2027-05-10 12:00-13:30; Pine Grove @ 2027-06-14 12:00-13:30; Pine Grove @ 2027-07-12 12:00-13:30; Pine Grove @ 2027-08-09 12:00-13:30; Pine Grove @ 2027-09-13 12:00-13:30; Pine Grove @ 2027-10-11 12:00-13:30; Pine Grove @ 2027-11-08 12:00-13:30; Pine Grove @ 2027-12-13 12:00-13:30; Pine Grove @ 2028-01-10 12:00-13:30; Pine Grove @ 2028-02-14 12:00-13:30; Pine Grove @ 2028-03-13 12:00-13:30; Pine Grove @ 2028-04-10 12:00-13:30; Pine Grove @ 2028-05-08 12:00-13:30; Pine Grove @ 2028-06-12 12:00-13:30; Pine Grove @ 2028-07-10 12:00-13:30",
+        "explicitDates": [
+          {
+            "date": "2026-08-10",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2026-09-14",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2026-10-12",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2026-11-09",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2026-12-14",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-01-11",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-02-08",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-03-08",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-04-12",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-05-10",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-06-14",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-07-12",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-08-09",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-09-13",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-10-11",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-11-08",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-12-13",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2028-01-10",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2028-02-14",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2028-03-13",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2028-04-10",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2028-05-08",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2028-06-12",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2028-07-10",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          }
+        ]
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "sources": [
+        {
+          "id": "manna_mobile",
+          "name": "MANNA FoodBank Mobile Markets",
+          "url": "https://mannafoodbank.org/mobile-markets/",
+          "fetchedAt": "2026-07-14T22:06:57.935Z"
+        }
+      ]
+    },
+    {
+      "externalId": "manna_mobile:venue:514",
+      "name": "Maple Crest Apartments",
+      "address": "20 Lee Garden Ln",
+      "city": "Asheville",
+      "state": "NC",
+      "zip": "28801",
+      "lat": 35.604823735352,
+      "lng": -82.549623700449,
+      "countyFips": "37021",
+      "county": "Buncombe",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=2MO",
+        "startTime": "15:00",
+        "endTime": "16:30",
+        "timezone": "America/New_York",
+        "raw": "Maple Crest Apartments @ 2026-08-10 15:00-16:30; Maple Crest Apartments @ 2026-09-14 15:00-16:30; Maple Crest Apartments @ 2026-10-12 15:00-16:30; Maple Crest Apartments @ 2026-11-09 15:00-16:30; Maple Crest Apartments @ 2026-12-14 15:00-16:30; Maple Crest Apartments @ 2027-01-11 15:00-16:30; Maple Crest Apartments @ 2027-02-08 15:00-16:30; Maple Crest Apartments @ 2027-03-08 15:00-16:30; Maple Crest Apartments @ 2027-04-12 15:00-16:30; Maple Crest Apartments @ 2027-05-10 15:00-16:30; Maple Crest Apartments @ 2027-06-14 15:00-16:30; Maple Crest Apartments @ 2027-07-12 15:00-16:30; Maple Crest Apartments @ 2027-08-09 15:00-16:30; Maple Crest Apartments @ 2027-09-13 15:00-16:30; Maple Crest Apartments @ 2027-10-11 15:00-16:30; Maple Crest Apartments @ 2027-11-08 15:00-16:30; Maple Crest Apartments @ 2027-12-13 15:00-16:30; Maple Crest Apartments @ 2028-01-10 15:00-16:30; Maple Crest Apartments @ 2028-02-14 15:00-16:30; Maple Crest Apartments @ 2028-03-13 15:00-16:30; Maple Crest Apartments @ 2028-04-10 15:00-16:30; Maple Crest Apartments @ 2028-05-08 15:00-16:30; Maple Crest Apartments @ 2028-06-12 15:00-16:30; Maple Crest Apartments @ 2028-07-10 15:00-16:30",
+        "explicitDates": [
+          {
+            "date": "2026-08-10",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-09-14",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-10-12",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-11-09",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2026-12-14",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-01-11",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-02-08",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-03-08",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-04-12",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-05-10",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-06-14",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-07-12",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-08-09",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-09-13",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-10-11",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-11-08",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2027-12-13",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-01-10",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-02-14",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-03-13",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-04-10",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-05-08",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-06-12",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          },
+          {
+            "date": "2028-07-10",
+            "startTime": "15:00",
+            "endTime": "16:30"
+          }
+        ]
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "sources": [
+        {
+          "id": "manna_mobile",
+          "name": "MANNA FoodBank Mobile Markets",
+          "url": "https://mannafoodbank.org/mobile-markets/",
+          "fetchedAt": "2026-07-14T22:06:57.935Z"
+        }
+      ]
+    },
+    {
+      "externalId": "manna_mobile:venue:516",
+      "name": "Erwin Middle School",
+      "address": "20 Erwin Hills Road",
+      "city": "Asheville",
+      "state": "NC",
+      "zip": "28806",
+      "lat": 35.618964599734,
+      "lng": -82.62250269715,
+      "countyFips": "37021",
+      "county": "Buncombe",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=2MO",
+        "startTime": "17:00",
+        "endTime": "18:30",
+        "timezone": "America/New_York",
+        "raw": "Erwin Middle School @ 2026-08-10 17:00-18:30; Erwin Middle School @ 2026-09-14 17:00-18:30; Erwin Middle School @ 2026-10-12 17:00-18:30; Erwin Middle School @ 2026-11-09 17:00-18:30; Erwin Middle School @ 2026-12-14 17:00-18:30; Erwin Middle School @ 2027-01-11 17:00-18:30; Erwin Middle School @ 2027-02-08 17:00-18:30; Erwin Middle School @ 2027-03-08 17:00-18:30; Erwin Middle School @ 2027-04-12 17:00-18:30; Erwin Middle School @ 2027-05-10 17:00-18:30; Erwin Middle School @ 2027-06-14 17:00-18:30; Erwin Middle School @ 2027-07-12 17:00-18:30; Erwin Middle School @ 2027-08-09 17:00-18:30; Erwin Middle School @ 2027-09-13 17:00-18:30; Erwin Middle School @ 2027-10-11 17:00-18:30; Erwin Middle School @ 2027-11-08 17:00-18:30; Erwin Middle School @ 2027-12-13 17:00-18:30; Erwin Middle School @ 2028-01-10 17:00-18:30; Erwin Middle School @ 2028-02-14 17:00-18:30; Erwin Middle School @ 2028-03-13 17:00-18:30; Erwin Middle School @ 2028-04-10 17:00-18:30; Erwin Middle School @ 2028-05-08 17:00-18:30; Erwin Middle School @ 2028-06-12 17:00-18:30; Erwin Middle School @ 2028-07-10 17:00-18:30",
+        "explicitDates": [
+          {
+            "date": "2026-08-10",
+            "startTime": "17:00",
+            "endTime": "18:30"
+          },
+          {
+            "date": "2026-09-14",
+            "startTime": "17:00",
+            "endTime": "18:30"
+          },
+          {
+            "date": "2026-10-12",
+            "startTime": "17:00",
+            "endTime": "18:30"
+          },
+          {
+            "date": "2026-11-09",
+            "startTime": "17:00",
+            "endTime": "18:30"
+          },
+          {
+            "date": "2026-12-14",
+            "startTime": "17:00",
+            "endTime": "18:30"
+          },
+          {
+            "date": "2027-01-11",
+            "startTime": "17:00",
+            "endTime": "18:30"
+          },
+          {
+            "date": "2027-02-08",
+            "startTime": "17:00",
+            "endTime": "18:30"
+          },
+          {
+            "date": "2027-03-08",
+            "startTime": "17:00",
+            "endTime": "18:30"
+          },
+          {
+            "date": "2027-04-12",
+            "startTime": "17:00",
+            "endTime": "18:30"
+          },
+          {
+            "date": "2027-05-10",
+            "startTime": "17:00",
+            "endTime": "18:30"
+          },
+          {
+            "date": "2027-06-14",
+            "startTime": "17:00",
+            "endTime": "18:30"
+          },
+          {
+            "date": "2027-07-12",
+            "startTime": "17:00",
+            "endTime": "18:30"
+          },
+          {
+            "date": "2027-08-09",
+            "startTime": "17:00",
+            "endTime": "18:30"
+          },
+          {
+            "date": "2027-09-13",
+            "startTime": "17:00",
+            "endTime": "18:30"
+          },
+          {
+            "date": "2027-10-11",
+            "startTime": "17:00",
+            "endTime": "18:30"
+          },
+          {
+            "date": "2027-11-08",
+            "startTime": "17:00",
+            "endTime": "18:30"
+          },
+          {
+            "date": "2027-12-13",
+            "startTime": "17:00",
+            "endTime": "18:30"
+          },
+          {
+            "date": "2028-01-10",
+            "startTime": "17:00",
+            "endTime": "18:30"
+          },
+          {
+            "date": "2028-02-14",
+            "startTime": "17:00",
+            "endTime": "18:30"
+          },
+          {
+            "date": "2028-03-13",
+            "startTime": "17:00",
+            "endTime": "18:30"
+          },
+          {
+            "date": "2028-04-10",
+            "startTime": "17:00",
+            "endTime": "18:30"
+          },
+          {
+            "date": "2028-05-08",
+            "startTime": "17:00",
+            "endTime": "18:30"
+          },
+          {
+            "date": "2028-06-12",
+            "startTime": "17:00",
+            "endTime": "18:30"
+          },
+          {
+            "date": "2028-07-10",
+            "startTime": "17:00",
+            "endTime": "18:30"
+          }
+        ]
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "sources": [
+        {
+          "id": "manna_mobile",
+          "name": "MANNA FoodBank Mobile Markets",
+          "url": "https://mannafoodbank.org/mobile-markets/",
+          "fetchedAt": "2026-07-14T22:06:57.935Z"
+        }
+      ]
+    },
+    {
+      "externalId": "manna_mobile:venue:3561",
+      "name": "Micaville",
+      "address": "71 Newdale Church Rd.",
+      "city": "Burnsville",
+      "state": "North Carolina",
+      "zip": "28714",
+      "lat": 35.905022717772,
+      "lng": -82.175142213018,
+      "countyFips": "37199",
+      "county": "Yancey",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=2WE",
+        "startTime": "10:00",
+        "endTime": "11:30",
+        "timezone": "America/New_York",
+        "raw": "Micaville @ 2026-08-12 10:00-11:30; Micaville @ 2026-09-09 10:00-11:30; Micaville @ 2026-10-14 10:00-11:30; Micaville @ 2026-11-11 10:00-11:30; Micaville @ 2026-12-09 10:00-11:30; Micaville @ 2027-01-13 10:00-11:30; Micaville @ 2027-02-10 10:00-11:30; Micaville @ 2027-03-10 10:00-11:30; Micaville @ 2027-04-14 10:00-11:30; Micaville @ 2027-05-12 10:00-11:30; Micaville @ 2027-06-09 10:00-11:30; Micaville @ 2027-07-14 10:00-11:30; Micaville @ 2027-08-11 10:00-11:30; Micaville @ 2027-09-08 10:00-11:30; Micaville @ 2027-10-13 10:00-11:30; Micaville @ 2027-11-10 10:00-11:30; Micaville @ 2027-12-08 10:00-11:30; Micaville @ 2028-01-12 10:00-11:30; Micaville @ 2028-02-09 10:00-11:30; Micaville @ 2028-03-08 10:00-11:30; Micaville @ 2028-04-12 10:00-11:30; Micaville @ 2028-05-10 10:00-11:30; Micaville @ 2028-06-14 10:00-11:30; Micaville @ 2028-07-12 10:00-11:30",
+        "explicitDates": [
+          {
+            "date": "2026-08-12",
+            "startTime": "10:00",
+            "endTime": "11:30"
+          },
+          {
+            "date": "2026-09-09",
+            "startTime": "10:00",
+            "endTime": "11:30"
+          },
+          {
+            "date": "2026-10-14",
+            "startTime": "10:00",
+            "endTime": "11:30"
+          },
+          {
+            "date": "2026-11-11",
+            "startTime": "10:00",
+            "endTime": "11:30"
+          },
+          {
+            "date": "2026-12-09",
+            "startTime": "10:00",
+            "endTime": "11:30"
+          },
+          {
+            "date": "2027-01-13",
+            "startTime": "10:00",
+            "endTime": "11:30"
+          },
+          {
+            "date": "2027-02-10",
+            "startTime": "10:00",
+            "endTime": "11:30"
+          },
+          {
+            "date": "2027-03-10",
+            "startTime": "10:00",
+            "endTime": "11:30"
+          },
+          {
+            "date": "2027-04-14",
+            "startTime": "10:00",
+            "endTime": "11:30"
+          },
+          {
+            "date": "2027-05-12",
+            "startTime": "10:00",
+            "endTime": "11:30"
+          },
+          {
+            "date": "2027-06-09",
+            "startTime": "10:00",
+            "endTime": "11:30"
+          },
+          {
+            "date": "2027-07-14",
+            "startTime": "10:00",
+            "endTime": "11:30"
+          },
+          {
+            "date": "2027-08-11",
+            "startTime": "10:00",
+            "endTime": "11:30"
+          },
+          {
+            "date": "2027-09-08",
+            "startTime": "10:00",
+            "endTime": "11:30"
+          },
+          {
+            "date": "2027-10-13",
+            "startTime": "10:00",
+            "endTime": "11:30"
+          },
+          {
+            "date": "2027-11-10",
+            "startTime": "10:00",
+            "endTime": "11:30"
+          },
+          {
+            "date": "2027-12-08",
+            "startTime": "10:00",
+            "endTime": "11:30"
+          },
+          {
+            "date": "2028-01-12",
+            "startTime": "10:00",
+            "endTime": "11:30"
+          },
+          {
+            "date": "2028-02-09",
+            "startTime": "10:00",
+            "endTime": "11:30"
+          },
+          {
+            "date": "2028-03-08",
+            "startTime": "10:00",
+            "endTime": "11:30"
+          },
+          {
+            "date": "2028-04-12",
+            "startTime": "10:00",
+            "endTime": "11:30"
+          },
+          {
+            "date": "2028-05-10",
+            "startTime": "10:00",
+            "endTime": "11:30"
+          },
+          {
+            "date": "2028-06-14",
+            "startTime": "10:00",
+            "endTime": "11:30"
+          },
+          {
+            "date": "2028-07-12",
+            "startTime": "10:00",
+            "endTime": "11:30"
+          }
+        ]
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "sources": [
+        {
+          "id": "manna_mobile",
+          "name": "MANNA FoodBank Mobile Markets",
+          "url": "https://mannafoodbank.org/mobile-markets/",
+          "fetchedAt": "2026-07-14T22:06:57.935Z"
+        }
+      ]
+    },
+    {
+      "externalId": "manna_mobile:venue:523",
+      "name": "Harrah&#8217;s Casino-Valley River",
+      "address": "777 Casino Pkwy",
+      "city": "Murphy",
+      "state": "NC",
+      "zip": "28906",
+      "lat": 35.113231778672,
+      "lng": -83.992310165127,
+      "countyFips": "37039",
+      "county": "Cherokee",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=2WE",
+        "startTime": "11:00",
+        "endTime": "12:00",
+        "timezone": "America/New_York",
+        "raw": "Harrah&#8217;s Casino &#8211; Valley River @ 2026-08-12 11:00-12:00; Harrah&#8217;s Casino &#8211; Valley River @ 2026-10-14 11:00-12:00; Harrah&#8217;s Casino &#8211; Valley River @ 2026-12-09 11:00-12:00; Harrah&#8217;s Casino &#8211; Valley River @ 2027-02-10 11:00-12:00; Harrah&#8217;s Casino &#8211; Valley River @ 2027-04-14 11:00-12:00; Harrah&#8217;s Casino &#8211; Valley River @ 2027-06-09 11:00-12:00; Harrah&#8217;s Casino &#8211; Valley River @ 2027-08-11 11:00-12:00; Harrah&#8217;s Casino &#8211; Valley River @ 2027-10-13 11:00-12:00; Harrah&#8217;s Casino &#8211; Valley River @ 2027-12-08 11:00-12:00; Harrah&#8217;s Casino &#8211; Valley River @ 2028-02-09 11:00-12:00; Harrah&#8217;s Casino &#8211; Valley River @ 2028-04-12 11:00-12:00; Harrah&#8217;s Casino &#8211; Valley River @ 2028-06-14 11:00-12:00",
+        "explicitDates": [
+          {
+            "date": "2026-08-12",
+            "startTime": "11:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2026-10-14",
+            "startTime": "11:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2026-12-09",
+            "startTime": "11:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2027-02-10",
+            "startTime": "11:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2027-04-14",
+            "startTime": "11:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2027-06-09",
+            "startTime": "11:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2027-08-11",
+            "startTime": "11:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2027-10-13",
+            "startTime": "11:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2027-12-08",
+            "startTime": "11:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2028-02-09",
+            "startTime": "11:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2028-04-12",
+            "startTime": "11:00",
+            "endTime": "12:00"
+          },
+          {
+            "date": "2028-06-14",
+            "startTime": "11:00",
+            "endTime": "12:00"
+          }
+        ]
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "sources": [
+        {
+          "id": "manna_mobile",
+          "name": "MANNA FoodBank Mobile Markets",
+          "url": "https://mannafoodbank.org/mobile-markets/",
+          "fetchedAt": "2026-07-14T22:06:57.935Z"
+        }
+      ]
+    },
+    {
+      "externalId": "manna_mobile:venue:527",
+      "name": "Service Center for Latinos",
+      "address": "431 Oak Avenue",
+      "city": "Spruce Pine",
+      "state": "NC",
+      "zip": "28777",
+      "lat": 35.915106112992,
+      "lng": -82.066269567074,
+      "countyFips": "37121",
+      "county": "Mitchell",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=2TH",
+        "startTime": "11:30",
+        "endTime": "12:30",
+        "timezone": "America/New_York",
+        "raw": "Service Center for Latinos @ 2026-08-13 11:30-12:30; Service Center for Latinos @ 2026-09-10 11:30-12:30; Service Center for Latinos @ 2026-10-08 11:30-12:30; Service Center for Latinos @ 2026-11-12 11:30-12:30; Service Center for Latinos @ 2026-12-10 11:30-12:30; Service Center for Latinos @ 2027-01-14 11:30-12:30; Service Center for Latinos @ 2027-02-11 11:30-12:30; Service Center for Latinos @ 2027-03-11 11:30-12:30; Service Center for Latinos @ 2027-04-08 11:30-12:30; Service Center for Latinos @ 2027-05-13 11:30-12:30; Service Center for Latinos @ 2027-06-10 11:30-12:30; Service Center for Latinos @ 2027-07-08 11:30-12:30; Service Center for Latinos @ 2027-08-12 11:30-12:30; Service Center for Latinos @ 2027-09-09 11:30-12:30; Service Center for Latinos @ 2027-10-14 11:30-12:30; Service Center for Latinos @ 2027-11-11 11:30-12:30; Service Center for Latinos @ 2027-12-09 11:30-12:30; Service Center for Latinos @ 2028-01-13 11:30-12:30; Service Center for Latinos @ 2028-02-10 11:30-12:30; Service Center for Latinos @ 2028-03-09 11:30-12:30; Service Center for Latinos @ 2028-04-13 11:30-12:30; Service Center for Latinos @ 2028-05-11 11:30-12:30; Service Center for Latinos @ 2028-06-08 11:30-12:30; Service Center for Latinos @ 2028-07-13 11:30-12:30",
+        "explicitDates": [
+          {
+            "date": "2026-08-13",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2026-09-10",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2026-10-08",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2026-11-12",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2026-12-10",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-01-14",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-02-11",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-03-11",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-04-08",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-05-13",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-06-10",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-07-08",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-08-12",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-09-09",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-10-14",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-11-11",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2027-12-09",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2028-01-13",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2028-02-10",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2028-03-09",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2028-04-13",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2028-05-11",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2028-06-08",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          },
+          {
+            "date": "2028-07-13",
+            "startTime": "11:30",
+            "endTime": "12:30"
+          }
+        ]
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "sources": [
+        {
+          "id": "manna_mobile",
+          "name": "MANNA FoodBank Mobile Markets",
+          "url": "https://mannafoodbank.org/mobile-markets/",
+          "fetchedAt": "2026-07-14T22:06:57.935Z"
+        }
+      ]
+    },
+    {
+      "externalId": "manna_mobile:venue:529",
+      "name": "Grove Street Community Center",
+      "address": "36 Grove St.",
+      "city": "Asheville",
+      "state": "NC",
+      "zip": "28801",
+      "lat": 35.592647911265,
+      "lng": -82.55739961072,
+      "countyFips": "37021",
+      "county": "Buncombe",
+      "phone": null,
+      "website": null,
+      "hours": null,
+      "schedule": {
+        "rrule": "FREQ=MONTHLY;BYDAY=2FR",
+        "startTime": "12:00",
+        "endTime": "13:30",
+        "timezone": "America/New_York",
+        "raw": "Grove Street Community Center @ 2026-08-14 12:00-13:30; Grove Street Community Center @ 2026-09-11 12:00-13:30; Grove Street Community Center @ 2026-10-09 12:00-13:30; Grove Street Community Center @ 2026-11-13 12:00-13:30; Grove Street Community Center @ 2026-12-11 12:00-13:30; Grove Street Community Center @ 2027-01-08 12:00-13:30; Grove Street Community Center @ 2027-02-12 12:00-13:30; Grove Street Community Center @ 2027-03-12 12:00-13:30; Grove Street Community Center @ 2027-04-09 12:00-13:30; Grove Street Community Center @ 2027-05-14 12:00-13:30; Grove Street Community Center @ 2027-06-11 12:00-13:30; Grove Street Community Center @ 2027-07-09 12:00-13:30; Grove Street Community Center @ 2027-08-13 12:00-13:30; Grove Street Community Center @ 2027-09-10 12:00-13:30; Grove Street Community Center @ 2027-10-08 12:00-13:30; Grove Street Community Center @ 2027-11-12 12:00-13:30; Grove Street Community Center @ 2027-12-10 12:00-13:30; Grove Street Community Center @ 2028-01-14 12:00-13:30; Grove Street Community Center @ 2028-02-11 12:00-13:30; Grove Street Community Center @ 2028-03-10 12:00-13:30; Grove Street Community Center @ 2028-04-14 12:00-13:30; Grove Street Community Center @ 2028-05-12 12:00-13:30; Grove Street Community Center @ 2028-06-09 12:00-13:30; Grove Street Community Center @ 2028-07-14 12:00-13:30",
+        "explicitDates": [
+          {
+            "date": "2026-08-14",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2026-09-11",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2026-10-09",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2026-11-13",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2026-12-11",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-01-08",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-02-12",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-03-12",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-04-09",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-05-14",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-06-11",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-07-09",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-08-13",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-09-10",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-10-08",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-11-12",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2027-12-10",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2028-01-14",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2028-02-11",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2028-03-10",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2028-04-14",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2028-05-12",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2028-06-09",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          },
+          {
+            "date": "2028-07-14",
+            "startTime": "12:00",
+            "endTime": "13:30"
+          }
+        ]
+      },
+      "mobile": true,
+      "season": null,
+      "needsGeocode": false,
+      "sources": [
+        {
+          "id": "manna_mobile",
+          "name": "MANNA FoodBank Mobile Markets",
+          "url": "https://mannafoodbank.org/mobile-markets/",
+          "fetchedAt": "2026-07-14T22:06:57.935Z"
+        }
+      ]
+    }
+  ]
+}

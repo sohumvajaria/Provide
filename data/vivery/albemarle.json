@@ -1,0 +1,3931 @@
+{
+  "fetchedAt": "2026-07-14T20:38:05.656Z",
+  "region": {
+    "id": "albemarle",
+    "name": "Food Bank of the Albemarle",
+    "regionId": 128,
+    "regionMapId": 191,
+    "url": "https://afoodbank.org/get-help/food-locator/"
+  },
+  "count": 100,
+  "sites": [
+    {
+      "externalId": "vivery:27532",
+      "name": "Kingdom Entity Apostolic Ministries",
+      "address": "1062 East Avenue",
+      "city": "Hassell",
+      "state": "NC",
+      "zip": "27841",
+      "lat": 35.90881,
+      "lng": -77.27754,
+      "countyFips": "37117",
+      "phone": "(252) 214-0797",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27534",
+      "name": "TFBU Foundation",
+      "address": "105 West Commerce Street",
+      "city": "Oak City",
+      "state": "NC",
+      "zip": "27857",
+      "lat": 35.96199,
+      "lng": -77.30525,
+      "countyFips": "37117",
+      "phone": "(252) 497-3042",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27535",
+      "name": "Catholic Charities Robersonville Community Center",
+      "address": "202 East Green St",
+      "city": "Robersonville",
+      "state": "NC",
+      "zip": "27871",
+      "lat": 35.82767,
+      "lng": -77.25136,
+      "countyFips": "37117",
+      "phone": "(252) 426-7717",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": [
+        "Senior Food Box"
+      ],
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Senior Box Program",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27536",
+      "name": "Catholic Charities Bob Martin Agriculture Center",
+      "address": "2900 Prison Camp Rd.",
+      "city": "Williamston",
+      "state": "NC",
+      "zip": "27892",
+      "lat": 35.8214,
+      "lng": -77.11539,
+      "countyFips": "37117",
+      "phone": "(252) 426-7717",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": [
+        "Senior Food Box"
+      ],
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Senior Box Program",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27526",
+      "name": "Bibleway Project Relief",
+      "address": "301 Center Street",
+      "city": "Williamston",
+      "state": "NC",
+      "zip": "27892",
+      "lat": 35.85554,
+      "lng": -77.06543,
+      "countyFips": "37117",
+      "phone": "(252) 792-1157",
+      "website": "https://www.facebook.com/p/Project-Relief-100091532155998/",
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27529",
+      "name": "Friends of God Ministries",
+      "address": "503 N Haughton Street",
+      "city": "Williamston",
+      "state": "NC",
+      "zip": "27892",
+      "lat": 35.8574,
+      "lng": -77.06097,
+      "countyFips": "37117",
+      "phone": "(252) 799-9456",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27527",
+      "name": "Unlimited Care",
+      "address": "111 West Blvd.",
+      "city": "Williamston",
+      "state": "NC",
+      "zip": "27892",
+      "lat": 35.84119,
+      "lng": -77.06558,
+      "countyFips": "37117",
+      "phone": "(252) 508-6581",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27533",
+      "name": "Liberty Christian Center FP",
+      "address": "607 Washingtion St",
+      "city": "Williamston",
+      "state": "NC",
+      "zip": "27892",
+      "lat": 35.84663,
+      "lng": -77.05985,
+      "countyFips": "37117",
+      "phone": "(252) 792-8880",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27528",
+      "name": "Back Swamp Church of Christ",
+      "address": "1414 Bear Grass Rd",
+      "city": "Williamston",
+      "state": "NC",
+      "zip": "27892",
+      "lat": 35.82385,
+      "lng": -77.07272,
+      "countyFips": "37117",
+      "phone": "(252) 661-1532",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27530",
+      "name": "Full Gospel Way of the Cross",
+      "address": "1112 James Rd.",
+      "city": "Robersonville",
+      "state": "NC",
+      "zip": "27871",
+      "lat": 35.77328,
+      "lng": -77.24339,
+      "countyFips": "37117",
+      "phone": "(252) 343-0396",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27478",
+      "name": "Good Shepherd Food Pantry",
+      "address": "819 Governors Rd",
+      "city": "Windsor",
+      "state": "NC",
+      "zip": "27983",
+      "lat": 36.03373,
+      "lng": -77.01285,
+      "countyFips": "37015",
+      "phone": "(252) 794-1095",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27480",
+      "name": "Mt. Olive Missionary",
+      "address": "308  Governors Road",
+      "city": "Lewiston",
+      "state": "NC",
+      "zip": "27849",
+      "lat": 36.0146,
+      "lng": -76.97533,
+      "countyFips": "37015",
+      "phone": "(252) 484-2067",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27483",
+      "name": "MFP First Baptist Church Kelford",
+      "address": "408 East Church St",
+      "city": "Kelford",
+      "state": "NC",
+      "zip": "27847",
+      "lat": 36.181663,
+      "lng": -77.218127,
+      "countyFips": "37015",
+      "phone": "(252) 335-4035",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Mobile Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Pop-Up/Mobile Resource",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27481",
+      "name": "Place of Possibilities: All God's Children",
+      "address": "1427 Hexalena Road",
+      "city": "Aulander",
+      "state": "NC",
+      "zip": "27805",
+      "lat": 36.18903,
+      "lng": -77.06374,
+      "countyFips": "37015",
+      "phone": "(252) 642-4326",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27482",
+      "name": "Askewville Comm Food Pantry",
+      "address": "102 E Askewville St",
+      "city": "Windsor",
+      "state": "NC",
+      "zip": "27983",
+      "lat": 36.10948,
+      "lng": -76.93939,
+      "countyFips": "37015",
+      "phone": "(252) 325-3467",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27531",
+      "name": "Jamesville Community Food Pantry",
+      "address": "2038 Main St.",
+      "city": "Jamesville",
+      "state": "NC",
+      "zip": "27846",
+      "lat": 35.8108,
+      "lng": -76.89751,
+      "countyFips": "37117",
+      "phone": "(252) 799-1175",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27464",
+      "name": "Community Assistance Rural Empowerment (CARE)",
+      "address": "2283 St. John Church Road",
+      "city": "Washington",
+      "state": "NC",
+      "zip": "27889",
+      "lat": 35.65909,
+      "lng": -77.01334,
+      "countyFips": "37013",
+      "phone": "(252) 623-8894",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27540",
+      "name": "MFP- Northampton (CADA)",
+      "address": "120 Sessoms Drive",
+      "city": "Rich Square",
+      "state": "NC",
+      "zip": "27869",
+      "lat": 36.283656,
+      "lng": -77.280471,
+      "countyFips": "37131",
+      "phone": "(252) 335-4035",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Mobile Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Pop-Up/Mobile Resource",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27467",
+      "name": "Deeper Life Ministries",
+      "address": "4371 US 264 W",
+      "city": "Washington",
+      "state": "NC",
+      "zip": "27889",
+      "lat": 35.59653,
+      "lng": -77.10648,
+      "countyFips": "37013",
+      "phone": "(252) 258-4336",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27479",
+      "name": "MFP Powellsville",
+      "address": "407 East Main Street",
+      "city": "Powellsville",
+      "state": "NC",
+      "zip": "27967",
+      "lat": 36.225065,
+      "lng": -76.931308,
+      "countyFips": "37015",
+      "phone": "(252) 335-4035",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Mobile Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Pop-Up/Mobile Resource",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:28263",
+      "name": "Zion Grove MBC",
+      "address": "1631 NC Hwy 561 W",
+      "city": "Aulander",
+      "state": "NC",
+      "zip": "27805",
+      "lat": 36.30023,
+      "lng": -77.13395,
+      "countyFips": "37091",
+      "phone": "(252) 332-3379",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27466",
+      "name": "Word of Life",
+      "address": "4449 Market St.",
+      "city": "Washington",
+      "state": "NC",
+      "zip": "27889",
+      "lat": 35.6049,
+      "lng": -77.03115,
+      "countyFips": "37013",
+      "phone": "(252) 333-7606",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27512",
+      "name": "St. John's 2nd Baptist Church",
+      "address": "948 NC 561 West",
+      "city": "Aulander",
+      "state": "NC",
+      "zip": "27805",
+      "lat": 36.30187,
+      "lng": -77.07622,
+      "countyFips": "37091",
+      "phone": "(252) 395-3067",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27518",
+      "name": "Roanoke Chown Community Health Center",
+      "address": "112 Lakeview Rd",
+      "city": "Ahoskie",
+      "state": "NC",
+      "zip": "27910",
+      "lat": 36.28215,
+      "lng": -77.00073,
+      "countyFips": "37091",
+      "phone": "(252) 209-0237",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Mobile Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Pop-Up/Mobile Resource",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27558",
+      "name": "Roanoke Developmental Center",
+      "address": "609 Adams St.",
+      "city": "Plymouth",
+      "state": "NC",
+      "zip": "27970",
+      "lat": 35.86186,
+      "lng": -76.74643,
+      "countyFips": "37187",
+      "phone": "(252) 793-5077",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": [
+        "Senior Food Box",
+        "TEFAP Program"
+      ],
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27515",
+      "name": "Ahoskie Food Pantry",
+      "address": "701 East Church Street",
+      "city": "Ahoskie",
+      "state": "NC",
+      "zip": "27910",
+      "lat": 36.28171,
+      "lng": -76.98004,
+      "countyFips": "37091",
+      "phone": "(252) 676-8065",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27559",
+      "name": "Plymouth Food Pantry",
+      "address": "102 Old Roper Rd",
+      "city": "Plymouth",
+      "state": "NC",
+      "zip": "27962",
+      "lat": 35.85455,
+      "lng": -76.74215,
+      "countyFips": "37187",
+      "phone": "(252) 799-1494",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27510",
+      "name": "Calvary Missionary BC",
+      "address": "600 S Catherine St",
+      "city": "Ahoskie",
+      "state": "NC",
+      "zip": "27910",
+      "lat": 36.28929,
+      "lng": -76.98113,
+      "countyFips": "37091",
+      "phone": "(252) 395-0554",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27461",
+      "name": "Eagles Wings",
+      "address": "932 West 3rd St",
+      "city": "Washington",
+      "state": "NC",
+      "zip": "27889",
+      "lat": 35.55118,
+      "lng": -77.06717,
+      "countyFips": "37013",
+      "phone": "(252) 975-1138",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27474",
+      "name": "Mother of Mercy",
+      "address": "112 W. 9th St.",
+      "city": "Washington",
+      "state": "NC",
+      "zip": "27889",
+      "lat": 35.55064,
+      "lng": -77.05083,
+      "countyFips": "37013",
+      "phone": "(252) 495-8252",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27463",
+      "name": "Salvation Army/Beaufort",
+      "address": "112 E 7th St",
+      "city": "Washington",
+      "state": "NC",
+      "zip": "27889",
+      "lat": 35.54824,
+      "lng": -77.04966,
+      "countyFips": "37013",
+      "phone": "(252) 946-2523",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27477",
+      "name": "Zion Soup Kitchen",
+      "address": "114 W. Martin Luther King Jr. Dr.",
+      "city": "Washington",
+      "state": "NC",
+      "zip": "27889",
+      "lat": 35.54597,
+      "lng": -77.05324,
+      "countyFips": "37013",
+      "phone": "(252) 375-6815",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Soup Kitchen",
+          "category": "Food Program",
+          "foodProgramType": "Soup Kitchen",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27472",
+      "name": "MFP First Church of Christ",
+      "address": "520 E. 10th St.",
+      "city": "Washington",
+      "state": "NC",
+      "zip": "27889",
+      "lat": 35.548298,
+      "lng": -77.041995,
+      "countyFips": "37013",
+      "phone": "(252) 335-4035",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Mobile Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Pop-Up/Mobile Resource",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27492",
+      "name": "CSFP Chowan Rocky Hock",
+      "address": "113 Rocky Hock Church Rd",
+      "city": "Edenton",
+      "state": "NC",
+      "zip": "27932",
+      "lat": 36.16142,
+      "lng": -76.683622,
+      "countyFips": "37041",
+      "phone": "(252) 335-4035",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": [
+        "Senior Food Box"
+      ],
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Senior Box Program",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27538",
+      "name": "MFP Jackson",
+      "address": "206 Thomas Bragg Drive",
+      "city": "Jackson",
+      "state": "NC",
+      "zip": "27845",
+      "lat": 36.391965,
+      "lng": -77.420138,
+      "countyFips": "37131",
+      "phone": "(252) 335-4035",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Mobile Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Pop-Up/Mobile Resource",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27514",
+      "name": "Victory of Praise Food Pantry",
+      "address": "1750 NC Highway 45 South",
+      "city": "Cofield",
+      "state": "NC",
+      "zip": "27922",
+      "lat": 36.30791,
+      "lng": -76.81087,
+      "countyFips": "37091",
+      "phone": "(252) 332-9031",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27556",
+      "name": "MFP Roper",
+      "address": "101 June St",
+      "city": "Roper",
+      "state": "NC",
+      "zip": "27970",
+      "lat": 35.873719,
+      "lng": -76.609723,
+      "countyFips": "37187",
+      "phone": "(252) 335-4035",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Mobile Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Pop-Up/Mobile Resource",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27516",
+      "name": "Cultivator, Inc",
+      "address": "913 W Main St",
+      "city": "Murfreesboro",
+      "state": "NC",
+      "zip": "27855",
+      "lat": 36.44106,
+      "lng": -77.11792,
+      "countyFips": "37091",
+      "phone": "(252) 395-2327",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Mobile Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Pop-Up/Mobile Resource",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27490",
+      "name": "Shalom International Church",
+      "address": "115 West Hicks Street",
+      "city": "Edenton",
+      "state": "NC",
+      "zip": "27932",
+      "lat": 36.06689,
+      "lng": -76.60774,
+      "countyFips": "37041",
+      "phone": "(252) 548-2296",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27517",
+      "name": "MFP Hertford",
+      "address": "200 W Main Street",
+      "city": "Murfreesboro",
+      "state": "NC",
+      "zip": "27855",
+      "lat": 36.442762,
+      "lng": -77.102298,
+      "countyFips": "37091",
+      "phone": "(252) 335-4035",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Mobile Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Pop-Up/Mobile Resource",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27511",
+      "name": "St. Pauls Church of Murfr.",
+      "address": "101 Rhue Rd",
+      "city": "Murfreesboro",
+      "state": "NC",
+      "zip": "27855",
+      "lat": 36.44054,
+      "lng": -77.07913,
+      "countyFips": "37091",
+      "phone": "(772) 530-1930",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27489",
+      "name": "Edenton Chowan Food Pantry",
+      "address": "1370 N Broad St",
+      "city": "Edenton",
+      "state": "NC",
+      "zip": "27932",
+      "lat": 36.07695,
+      "lng": -76.58938,
+      "countyFips": "37041",
+      "phone": "(252) 482-2504",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27541",
+      "name": "Zoar Missionary Baptist Church",
+      "address": "1250 Deberry Rd",
+      "city": "Pendleton",
+      "state": "NC",
+      "zip": "27862",
+      "lat": 36.47197,
+      "lng": -77.26228,
+      "countyFips": "37131",
+      "phone": "(252) 398-3848",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27470",
+      "name": "MFP EW Haw Branch",
+      "address": "1501 Haw Branch Road",
+      "city": "Chocowinity",
+      "state": "NC",
+      "zip": "27817",
+      "lat": 35.42243,
+      "lng": -77.07932,
+      "countyFips": "37013",
+      "phone": "(252) 335-4035",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Mobile Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Pop-Up/Mobile Resource",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27469",
+      "name": "MFP Bath (Athens Chapel - Manna Ministries)",
+      "address": "35 Delia Wallace Road",
+      "city": "Bath",
+      "state": "NC",
+      "zip": "27808",
+      "lat": 35.492092,
+      "lng": -76.84947,
+      "countyFips": "37013",
+      "phone": "(252) 335-4035",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Mobile Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Pop-Up/Mobile Resource",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27468",
+      "name": "Macedonia Church of Christ",
+      "address": "1668 Swamp Road",
+      "city": "Pantego",
+      "state": "NC",
+      "zip": "27860",
+      "lat": 35.60424,
+      "lng": -76.6898,
+      "countyFips": "37013",
+      "phone": "(252) 944-6396",
+      "website": null,
+      "notes": null,
+      "hours": [
+        {
+          "day": "Tuesday",
+          "open": "9:00 AM",
+          "close": "11:00 AM",
+          "notes": null,
+          "weeksOfMonth": null,
+          "daysOfMonth": null,
+          "everyOtherWeekInd": false,
+          "contactForHoursMessage": null
+        }
+      ],
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27476",
+      "name": "Union Grove Food Pantry",
+      "address": "6889 NC HWY 99 N",
+      "city": "Pantego",
+      "state": "NC",
+      "zip": "27860",
+      "lat": 35.665,
+      "lng": -76.60963,
+      "countyFips": "37013",
+      "phone": "(252) 371-5431",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27473",
+      "name": "MFP Pantego",
+      "address": "150 Swamp Road",
+      "city": "Pantego",
+      "state": "NC",
+      "zip": "27860",
+      "lat": 35.586117,
+      "lng": -76.670167,
+      "countyFips": "37013",
+      "phone": "(252) 335-4035",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Mobile Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Pop-Up/Mobile Resource",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27491",
+      "name": "MFP Open Door Chowan",
+      "address": "1255 Haughton Road",
+      "city": "Edenton",
+      "state": "NC",
+      "zip": "27932",
+      "lat": 36.094947,
+      "lng": -76.534803,
+      "countyFips": "37041",
+      "phone": "(252) 335-4035",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Mobile Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Pop-Up/Mobile Resource",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27539",
+      "name": "MFP-Seaboard",
+      "address": "100 Washington St",
+      "city": "Seaboard",
+      "state": "NC",
+      "zip": "27876",
+      "lat": 36.489588,
+      "lng": -77.446487,
+      "countyFips": "37131",
+      "phone": "(252) 335-4035",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Mobile Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Pop-Up/Mobile Resource",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27509",
+      "name": "Gates County Dept. of Social Services",
+      "address": "122 Main St",
+      "city": "Gatesville",
+      "state": "NC",
+      "zip": "27938",
+      "lat": 36.4016,
+      "lng": -76.75209,
+      "countyFips": "37073",
+      "phone": "(252) 357-0075",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27465",
+      "name": "St. John's MBC(Bread of Life)",
+      "address": "953 Main St",
+      "city": "Aurora",
+      "state": "NC",
+      "zip": "27806",
+      "lat": 35.55092,
+      "lng": -76.63618,
+      "countyFips": "37013",
+      "phone": "(919) 999-6967",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27475",
+      "name": "Smyrna Free Will Baptist Church",
+      "address": "154 Flat Swamp Road",
+      "city": "Blounts Creek",
+      "state": "NC",
+      "zip": "27814",
+      "lat": 35.36763,
+      "lng": -76.95325,
+      "countyFips": "37013",
+      "phone": "(612) 817-8766",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27462",
+      "name": "Martha's Project",
+      "address": "1014 Hwy 264 East",
+      "city": "Belhaven",
+      "state": "NC",
+      "zip": "27810",
+      "lat": 35.553,
+      "lng": -76.62405,
+      "countyFips": "37013",
+      "phone": "(252) 943-2124",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27555",
+      "name": "MFP Washington",
+      "address": "11424 Newland Road",
+      "city": "Creswell",
+      "state": "NC",
+      "zip": "27928",
+      "lat": 35.834161,
+      "lng": -76.436801,
+      "countyFips": "37187",
+      "phone": "(252) 335-4035",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Mobile Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Pop-Up/Mobile Resource",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27549",
+      "name": "First Baptist Missionary Ch",
+      "address": "211 Hyde Park Street",
+      "city": "Hertford",
+      "state": "NC",
+      "zip": "27944",
+      "lat": 36.1872,
+      "lng": -76.4704,
+      "countyFips": "37143",
+      "phone": "(252) 455-4491",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27460",
+      "name": "Citizens on Southside Together",
+      "address": "17501 Hwy 33 East",
+      "city": "Blounts Creek",
+      "state": "NC",
+      "zip": "27814",
+      "lat": 35.34541,
+      "lng": -76.89803,
+      "countyFips": "37013",
+      "phone": "(252) 945-9866",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27508",
+      "name": "Gates Emergency Ministries",
+      "address": "25 Medical Center Road",
+      "city": "Gates",
+      "state": "NC",
+      "zip": "27937",
+      "lat": 36.45209,
+      "lng": -76.69952,
+      "countyFips": "37073",
+      "phone": "(252) 287-8158",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27552",
+      "name": "MFP Perquimans",
+      "address": "310 Granby Street",
+      "city": "Hertford",
+      "state": "NC",
+      "zip": "27944",
+      "lat": 36.17037,
+      "lng": -76.446654,
+      "countyFips": "37143",
+      "phone": "(252) 335-4035",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Mobile Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Pop-Up/Mobile Resource",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27551",
+      "name": "Open Door Perquimans",
+      "address": "293 Creek Drive",
+      "city": "Hertford",
+      "state": "NC",
+      "zip": "27944",
+      "lat": 36.2047,
+      "lng": -76.44868,
+      "countyFips": "37143",
+      "phone": "(252) 421-3700",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27471",
+      "name": "MFP EW Snowden",
+      "address": "693 7th Street",
+      "city": "Aurora",
+      "state": "NC",
+      "zip": "27806",
+      "lat": 35.306255,
+      "lng": -76.792874,
+      "countyFips": "37013",
+      "phone": "(252) 335-4035",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Mobile Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Pop-Up/Mobile Resource",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27537",
+      "name": "MFP Gaston",
+      "address": "962 NC Hwy 46",
+      "city": "Gaston",
+      "state": "NC",
+      "zip": "27832",
+      "lat": 36.526993,
+      "lng": -77.781079,
+      "countyFips": "37131",
+      "phone": "(252) 335-4035",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Mobile Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Pop-Up/Mobile Resource",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27550",
+      "name": "New Hope UMC",
+      "address": "2098 New Hope Rd",
+      "city": "Hertford",
+      "state": "NC",
+      "zip": "27944",
+      "lat": 36.15515,
+      "lng": -76.31695,
+      "countyFips": "37143",
+      "phone": "(252) 264-5763",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27521",
+      "name": "BRACE",
+      "address": "4240 US Hwy 264",
+      "city": "Scranton",
+      "state": "NC",
+      "zip": "27875",
+      "lat": 35.495,
+      "lng": -76.44596,
+      "countyFips": "37095",
+      "phone": "(252) 542-0525",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27542",
+      "name": "Big Heart Pantry",
+      "address": "1408 River Road",
+      "city": "Henrico",
+      "state": "NC",
+      "zip": "27842",
+      "lat": 36.53395,
+      "lng": -77.8382,
+      "countyFips": "37131",
+      "phone": "(252) 518-1506",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27554",
+      "name": "MFP Iglesia Baptist Church",
+      "address": "902 Main St.",
+      "city": "Columbia",
+      "state": "NC",
+      "zip": "27925",
+      "lat": 35.918817,
+      "lng": -76.24717,
+      "countyFips": "37177",
+      "phone": "(252) 335-4035",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Mobile Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Pop-Up/Mobile Resource",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27553",
+      "name": "Tyrrell County Food Pantry",
+      "address": "832 US Hwy 64 East",
+      "city": "Columbia",
+      "state": "NC",
+      "zip": "27928",
+      "lat": 35.91815,
+      "lng": -76.23771,
+      "countyFips": "37177",
+      "phone": "(252) 796-7810",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27485",
+      "name": "MFP South Mills Food Pantry",
+      "address": "400 Main St.",
+      "city": "South Mills",
+      "state": "NC",
+      "zip": "27976",
+      "lat": 36.44451,
+      "lng": -76.33097,
+      "countyFips": "37029",
+      "phone": "(252) 506-1767",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Mobile Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Pop-Up/Mobile Resource",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27548",
+      "name": "Vikings Care Food Pantry",
+      "address": "1704 Weeksville Road Griffin Hall Suite 300",
+      "city": "Elizabeth City",
+      "state": "NC",
+      "zip": "27909",
+      "lat": 36.27939,
+      "lng": -76.21576,
+      "countyFips": "37139",
+      "phone": "(252) 335-3281",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27545",
+      "name": "The First Baptist Church",
+      "address": "300 W Main St",
+      "city": "Elizabeth City",
+      "state": "NC",
+      "zip": "27909",
+      "lat": 36.30088,
+      "lng": -76.22568,
+      "countyFips": "37139",
+      "phone": "(252) 202-4490",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27543",
+      "name": "Neighborhood Hub Food Pantry",
+      "address": "109 Tidewater Way",
+      "city": "Elizabeth City",
+      "state": "NC",
+      "zip": "27909",
+      "lat": 36.26852,
+      "lng": -76.20855,
+      "countyFips": "37139",
+      "phone": "(252) 335-4035",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27546",
+      "name": "St. Stephens Soup Kitchen",
+      "address": "407 York Street",
+      "city": "Elizabeth City",
+      "state": "NC",
+      "zip": "27909",
+      "lat": 36.30587,
+      "lng": -76.2258,
+      "countyFips": "37139",
+      "phone": "(252) 335-5003",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Soup Kitchen",
+          "category": "Food Program",
+          "foodProgramType": "Soup Kitchen",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27544",
+      "name": "Salvation Army",
+      "address": "602 N Hughes Blvd",
+      "city": "Elizabeth City",
+      "state": "NC",
+      "zip": "27909",
+      "lat": 36.3105,
+      "lng": -76.22495,
+      "countyFips": "37139",
+      "phone": "(252) 338-4129",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27547",
+      "name": "Victory Praise & Worship Center",
+      "address": "718 Greenleaf St.",
+      "city": "Elizabeth City",
+      "state": "NC",
+      "zip": "27909",
+      "lat": 36.30785,
+      "lng": -76.2224,
+      "countyFips": "37139",
+      "phone": "(252) 312-9065",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27520",
+      "name": "MFP Swan Quarter",
+      "address": "1430 Main St. O.A. Peay Brick Building",
+      "city": "Swan Quarter",
+      "state": "NC",
+      "zip": "27885",
+      "lat": 35.423026,
+      "lng": -76.314345,
+      "countyFips": "37095",
+      "phone": "(252) 335-4035",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Mobile Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Pop-Up/Mobile Resource",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27525",
+      "name": "Jobe's Chapel Baptist Church",
+      "address": "121 Quarter Rd",
+      "city": "Swan Quarter",
+      "state": "NC",
+      "zip": "27885",
+      "lat": 35.42128,
+      "lng": -76.31437,
+      "countyFips": "37095",
+      "phone": "(919) 368-6438",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": [
+        "Senior Food Box"
+      ],
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Senior Box Program",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27523",
+      "name": "BRACE FAIRFIELD",
+      "address": "6680 NC Hwy 94",
+      "city": "Fairfield",
+      "state": "NC",
+      "zip": "27826",
+      "lat": 35.53731,
+      "lng": -76.2222,
+      "countyFips": "37095",
+      "phone": "(252) 542-0525",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27488",
+      "name": "New Mt. Zion Church of God",
+      "address": "118 N Carolina Hwy 343 S",
+      "city": "Camden",
+      "state": "NC",
+      "zip": "27921",
+      "lat": 36.3293,
+      "lng": -76.17374,
+      "countyFips": "37029",
+      "phone": "(252) 455-8252",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": [
+        "Senior Food Box"
+      ],
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        },
+        {
+          "name": "Senior Box Program",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27484",
+      "name": "Camden Food Pantry",
+      "address": "197 NC Hwy 343",
+      "city": "Camden",
+      "state": "NC",
+      "zip": "27921",
+      "lat": 36.31905,
+      "lng": -76.16128,
+      "countyFips": "37029",
+      "phone": "(252) 339-0505",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27487",
+      "name": "New Sawyer's Creek",
+      "address": "312 Sleepy Hollow Rd",
+      "city": "Camden",
+      "state": "NC",
+      "zip": "27921",
+      "lat": 36.35147,
+      "lng": -76.16809,
+      "countyFips": "37029",
+      "phone": "(252) 919-6569",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27495",
+      "name": "Moyock UMC",
+      "address": "268 Caratoke Hwy",
+      "city": "Moyock",
+      "state": "NC",
+      "zip": "27958",
+      "lat": 36.5396,
+      "lng": -76.18974,
+      "countyFips": "37053",
+      "phone": "(757) 513-0025",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27493",
+      "name": "Fellowship Baptist Church",
+      "address": "871 Tulls Creek Road",
+      "city": "Moyock",
+      "state": "NC",
+      "zip": "27958",
+      "lat": 36.5157,
+      "lng": -76.12763,
+      "countyFips": "37053",
+      "phone": "(401) 996-2970",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27522",
+      "name": "MFP Englehard",
+      "address": "33478 US hwy 264 E",
+      "city": "Englehard",
+      "state": "NC",
+      "zip": "27824",
+      "lat": 35.510883,
+      "lng": -76.022465,
+      "countyFips": "37095",
+      "phone": "(252) 335-4035",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Mobile Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Pop-Up/Mobile Resource",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27499",
+      "name": "YMCA - Currituck",
+      "address": "130 Community Way",
+      "city": "Currituck",
+      "state": "NC",
+      "zip": "27917",
+      "lat": 36.38809,
+      "lng": -76.0123,
+      "countyFips": "37053",
+      "phone": "(757) 243-7227",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27497",
+      "name": "MFP Wedgwood Lakes",
+      "address": "121 Wedgewood Dr.",
+      "city": "Moyock",
+      "state": "NC",
+      "zip": "27958",
+      "lat": 36.477565,
+      "lng": -76.036722,
+      "countyFips": "37053",
+      "phone": "(252) 335-4035",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Mobile Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Pop-Up/Mobile Resource",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27498",
+      "name": "Pilmoor UMC",
+      "address": "192 Courthouse Road",
+      "city": "Currituck",
+      "state": "NC",
+      "zip": "27929",
+      "lat": 36.44786,
+      "lng": -76.01477,
+      "countyFips": "37053",
+      "phone": "(641) 228-0157",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27494",
+      "name": "Lower Currituck Food Pantry",
+      "address": "109 Forbes Loop #4",
+      "city": "Grandy",
+      "state": "NC",
+      "zip": "27939",
+      "lat": 36.24034,
+      "lng": -75.8771,
+      "countyFips": "37053",
+      "phone": "(571) 226-2252",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27496",
+      "name": "MFP Powell's Point",
+      "address": "8387 Caratoke Hwy",
+      "city": "Powells Point",
+      "state": "NC",
+      "zip": "27966",
+      "lat": 36.119545,
+      "lng": -75.831851,
+      "countyFips": "37053",
+      "phone": "(252) 335-4035",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Mobile Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Pop-Up/Mobile Resource",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27502",
+      "name": "MFP Manns Harbor",
+      "address": "6658 W Hwy 64",
+      "city": "Manns Harbor",
+      "state": "NC",
+      "zip": "27953",
+      "lat": 35.886303,
+      "lng": -75.763025,
+      "countyFips": "37055",
+      "phone": "(252) 335-4035",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Mobile Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Pop-Up/Mobile Resource",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27503",
+      "name": "Beach Food Pantry",
+      "address": "4007 North Croatan Highway",
+      "city": "Kitty Hawk",
+      "state": "NC",
+      "zip": "27949",
+      "lat": 36.07086,
+      "lng": -75.6953,
+      "countyFips": "37055",
+      "phone": "(252) 261-2756",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:28275",
+      "name": "Roanoke Island Presbyterian",
+      "address": "855 US-64",
+      "city": "Manteo",
+      "state": "NC",
+      "zip": "27954",
+      "lat": 35.9155529,
+      "lng": -75.6766727,
+      "countyFips": "37055",
+      "phone": "(252) 335-4035",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": [
+        "Senior Food Box"
+      ],
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "CSFP Dare County",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27500",
+      "name": "MFP Dare/Manteo",
+      "address": "406 N. Hwy 64",
+      "city": "Manteo",
+      "state": "NC",
+      "zip": "27954",
+      "lat": 35.90840889,
+      "lng": -75.676235079,
+      "countyFips": "37055",
+      "phone": "(252) 335-4035",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Mobile Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Pop-Up/Mobile Resource",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27507",
+      "name": "Roanoke Island Food Pantry",
+      "address": "300 Ananias Dare St.",
+      "city": "Manteo",
+      "state": "NC",
+      "zip": "27954",
+      "lat": 35.90967,
+      "lng": -75.67239,
+      "countyFips": "37055",
+      "phone": "(252) 305-2656",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27501",
+      "name": "MFP Colington",
+      "address": "107 Veterans Drive",
+      "city": "Kill Devil Hills",
+      "state": "NC",
+      "zip": "27948",
+      "lat": 36.00658,
+      "lng": -75.664395,
+      "countyFips": "37055",
+      "phone": "(252) 335-4035",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Mobile Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Pop-Up/Mobile Resource",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27505",
+      "name": "MFP Community Care Clinic of Dare",
+      "address": "425 W Health Center Drive",
+      "city": "Nags Head",
+      "state": "NC",
+      "zip": "27959",
+      "lat": 35.977088,
+      "lng": -75.648646,
+      "countyFips": "37055",
+      "phone": "(252) 335-4035",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Mobile Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Pop-Up/Mobile Resource",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27506",
+      "name": "MFP Outer Banks Family YMCA",
+      "address": "3000 S. Croatan Hwy",
+      "city": "Nags Head",
+      "state": "NC",
+      "zip": "27959",
+      "lat": 35.976962,
+      "lng": -75.642119,
+      "countyFips": "37055",
+      "phone": "(252) 335-4035",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Mobile Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Pop-Up/Mobile Resource",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27524",
+      "name": "Bread of Life Food Pantry-Ocracoke",
+      "address": "459 Lighthouse Road",
+      "city": "Ocracoke",
+      "state": "NC",
+      "zip": "27960",
+      "lat": 35.10701,
+      "lng": -75.98681,
+      "countyFips": "37095",
+      "phone": "(252) 267-0070",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:27504",
+      "name": "Hatteras Islands Meals",
+      "address": "48221 Buxton Back Rd.",
+      "city": "Buxton",
+      "state": "NC",
+      "zip": "27920",
+      "lat": 35.26468,
+      "lng": -75.55032,
+      "countyFips": "37055",
+      "phone": "(610) 662-0083",
+      "website": null,
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": [
+        {
+          "name": "Food Pantry",
+          "category": "Food Program",
+          "foodProgramType": "Food Distribution",
+          "overview": null,
+          "qualifications": null,
+          "notes": null
+        }
+      ],
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:12207",
+      "name": "DarrensVoice",
+      "address": "613 Reed Street",
+      "city": "Laurinburg",
+      "state": "NC",
+      "zip": "28352",
+      "lat": 34.7740494,
+      "lng": -79.4628248,
+      "countyFips": "37165",
+      "phone": "(910) 683-8428",
+      "website": "@darrensvoice.net",
+      "notes": null,
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": null,
+      "wheelchair": null,
+      "programs": null,
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    },
+    {
+      "externalId": "vivery:12206",
+      "name": "DarrensVoice",
+      "address": "22 Safie 1st St",
+      "city": "Rockingham",
+      "state": "NC",
+      "zip": "28379",
+      "lat": 34.916218,
+      "lng": -79.7591704,
+      "countyFips": "37153",
+      "phone": "(910) 683-8428",
+      "website": "@darrensvoice.net",
+      "notes": "<strong>We will be providing Thanksgiving meals to the Community of East Rockingham, and any Children and families affected by fentanyl poisoning.</strong>",
+      "hours": null,
+      "languages": null,
+      "foodOfferings": null,
+      "dietRestrictions": null,
+      "foodServiceTypes": null,
+      "locationFeatures": [
+        "Safe Space"
+      ],
+      "wheelchair": false,
+      "programs": null,
+      "sources": [
+        {
+          "id": "vivery:albemarle",
+          "name": "Food Bank of the Albemarle",
+          "url": "https://afoodbank.org/get-help/food-locator/",
+          "fetchedAt": "2026-07-14T20:38:05.656Z"
+        }
+      ]
+    }
+  ]
+}

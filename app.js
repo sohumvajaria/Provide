@@ -6,6 +6,7 @@ const colors = {
   food_bank: '#F97316',
   free_meals_all_ages: '#EAB308',
   free_meals_under_18: '#EC4899',
+  cep: '#0D9488',
   wic: '#A855F7',
 };
 
@@ -14,14 +15,17 @@ const CATEGORY_LABELS = {
   food_bank: 'Food Pantry',
   free_meals_all_ages: 'Free Meals (all ages)',
   free_meals_under_18: 'Free Meals (under 18)',
+  cep: 'CEP Schools',
   wic: 'WIC Location',
 };
 
+/** Filter checkbox data-type -> resource filter id */
 const FILTER_TYPE_MAP = {
   snap: 'snap',
   foodbank: 'food_bank',
   'meal-all': 'free_meals_all_ages',
   'meal-under18': 'free_meals_under_18',
+  cep: 'cep',
   wic: 'wic',
 };
 
@@ -30,8 +34,11 @@ const CARD_CLASS_MAP = {
   food_bank: 'foodbank',
   free_meals_all_ages: 'meal-all',
   free_meals_under_18: 'meal-under18',
+  cep: 'cep',
   wic: 'wic',
 };
+
+const SEASONAL_INACTIVE_FILL = '#9CA3AF';
 
 const SCARCITY_TRACKER_LABEL = 'Food Scarcity Tracker';
 
@@ -241,7 +248,7 @@ function initMap() {
   }
 }
 
-function getActiveCategories() {
+function getActiveFilterIds() {
   const active = [];
   document.querySelectorAll('.filter-cb').forEach((cb) => {
     if (cb.checked) {
@@ -252,6 +259,45 @@ function getActiveCategories() {
   return active;
 }
 
+/** @deprecated use getActiveFilterIds — kept name alias for call sites */
+function getActiveCategories() {
+  return getActiveFilterIds();
+}
+
+/**
+ * CEP schools share category free_meals_under_18 but use filter id "cep".
+ * Summer kids meals use filter id "free_meals_under_18".
+ */
+function getResourceFilterId(resource) {
+  if (resource && resource.cepStatus === true) return 'cep';
+  return resource?.category;
+}
+
+function getResourceDisplayLabel(resource) {
+  if (resource?.cepStatus === true) return CATEGORY_LABELS.cep;
+  return CATEGORY_LABELS[resource?.category] || resource?.category || '';
+}
+
+function getResourceMarkerColor(resource, availability) {
+  if (availability?.markerMode === 'seasonal_inactive') {
+    return SEASONAL_INACTIVE_FILL;
+  }
+  if (resource?.cepStatus === true) return colors.cep;
+  return colors[resource?.category] || '#888888';
+}
+
+function classifyResourceAvailability(resource, date) {
+  const ds = window.ProvideDataSources;
+  if (ds && typeof ds.classifySiteAvailability === 'function') {
+    return ds.classifySiteAvailability(resource, date || ds.getMapToday());
+  }
+  return {
+    inSeason: true,
+    currentlyAvailable: true,
+    markerMode: 'active',
+    seasonLabel: null,
+  };
+}
 function getActiveCategoryHashIds() {
   const ids = [];
   document.querySelectorAll('.filter-cb').forEach((cb) => {
@@ -989,8 +1035,13 @@ function isSnapGroceryOnlyFilterActive() {
   return Boolean(el && el.checked);
 }
 
-function resourcePassesMapFilters(resource, activeCategories) {
-  if (!activeCategories.includes(resource.category)) return false;
+function resourcePassesMapFilters(resource, activeFilterIds) {
+  // Guard: never plot null-coord / needsGeocode rows (toFixed would throw).
+  if (!Number.isFinite(resource?.lat) || !Number.isFinite(resource?.lng)) {
+    return false;
+  }
+  const filterId = getResourceFilterId(resource);
+  if (!activeFilterIds.includes(filterId)) return false;
   if (
     resource.category === 'snap' &&
     isSnapGroceryOnlyFilterActive() &&
@@ -1263,9 +1314,12 @@ function showDetailPanelForResource(resource, marker) {
   );
   if (matchingCard) matchingCard.classList.add('active');
 
-  const badgeColor = colors[resource.category];
-  detailTypeBadge.textContent =
-    CATEGORY_LABELS[resource.category] || resource.category;
+  const availability = classifyResourceAvailability(resource);
+  const filterId = getResourceFilterId(resource);
+  const badgeColor = availability.markerMode === 'seasonal_inactive'
+    ? '#9ca3af'
+    : (colors[filterId] || colors[resource.category]);
+  detailTypeBadge.textContent = availability.seasonLabel || getResourceDisplayLabel(resource);
   detailTypeBadge.style.display = 'inline-block';
   detailTypeBadge.style.padding = '4px 10px';
   detailTypeBadge.style.borderRadius = '999px';
@@ -1429,7 +1483,7 @@ function showDetailPanelForResource(resource, marker) {
   }
 }
 
-function renderMarkers(activeCategories) {
+function renderMarkers(activeFilterIds) {
   clearMarkers();
   const visible = [];
   resourceTravelCache = new Map();
@@ -1444,9 +1498,14 @@ function renderMarkers(activeCategories) {
       : null;
 
   const stopCache = new Map();
+  // Season gate: every site is classified with isInSeason via classifySiteAvailability
+  // before being treated as currently available (app.js renderMarkers).
+  const today = window.ProvideDataSources.getMapToday();
 
   allResources.forEach((resource) => {
-    if (!resourcePassesMapFilters(resource, activeCategories)) return;
+    if (!resourcePassesMapFilters(resource, activeFilterIds)) return;
+
+    const availability = classifyResourceAvailability(resource, today);
 
     const travelKey = getResourceTravelKey(resource);
     const walkMin = searchCenter
@@ -1491,13 +1550,14 @@ function renderMarkers(activeCategories) {
       }
     }
 
+    const fillColor = getResourceMarkerColor(resource, availability);
     const marker = L.circleMarker([resource.lat, resource.lng], {
-      radius: 8,
-      fillColor: colors[resource.category],
+      radius: resource.cepStatus ? 6 : 8,
+      fillColor,
       color: '#ffffff',
       weight: 2,
-      opacity: 1,
-      fillOpacity: 0.95,
+      opacity: availability.markerMode === 'seasonal_inactive' ? 0.75 : 1,
+      fillOpacity: availability.markerMode === 'seasonal_inactive' ? 0.45 : 0.95,
     });
 
     marker.on('click', (e) => {
@@ -1511,9 +1571,12 @@ function renderMarkers(activeCategories) {
     marker.on('add', () => {
       const el = marker.getElement && marker.getElement();
       if (!el) return;
+      const seasonNote = availability.seasonLabel
+        ? ` ${availability.seasonLabel}.`
+        : '';
       el.setAttribute(
         'aria-label',
-        `${resource.name}. ${CATEGORY_LABELS[resource.category] || resource.category}.`
+        `${resource.name}. ${getResourceDisplayLabel(resource)}.${seasonNote}`
       );
       el.setAttribute('role', 'img');
       el.setAttribute('tabindex', '-1');
@@ -1530,7 +1593,13 @@ function renderMarkers(activeCategories) {
       commonRouteIds,
     });
 
-    visible.push({ resource, marker, bestMode, bestTimeMin });
+    visible.push({
+      resource,
+      marker,
+      bestMode,
+      bestTimeMin,
+      availability,
+    });
   });
 
   if (foodDesertLayer) foodDesertLayer.bringToBack();
@@ -1681,26 +1750,40 @@ function renderResultsPanel(visibleEntries) {
 
   const fragment = document.createDocumentFragment();
 
-  visibleEntries.forEach(({ resource, marker, bestMode }) => {
-    const cardClass = CARD_CLASS_MAP[resource.category] || 'foodbank';
+  visibleEntries.forEach(({ resource, marker, bestMode, availability }) => {
+    const cardClass =
+      CARD_CLASS_MAP[getResourceFilterId(resource)] ||
+      CARD_CLASS_MAP[resource.category] ||
+      'foodbank';
     const card = document.createElement('div');
-    card.className = `result-card ${cardClass}`;
+    card.className = `result-card ${cardClass}${
+      availability?.markerMode === 'seasonal_inactive' ? ' seasonal-inactive' : ''
+    }`;
     card.dataset.resourceKey = getResourceDomKey(resource);
     card.tabIndex = 0;
     card.setAttribute('role', 'button');
+    const displayLabel = getResourceDisplayLabel(resource);
     card.setAttribute(
       'aria-label',
-      `${resource.name}. ${CATEGORY_LABELS[resource.category] || resource.category}. ${bestMode === 'Bus' ? 'Best by bus.' : 'Best by walking.'} Activate for details.`
+      `${resource.name}. ${displayLabel}. ${bestMode === 'Bus' ? 'Best by bus.' : 'Best by walking.'}${
+        availability?.seasonLabel ? ` ${availability.seasonLabel}.` : ''
+      } Activate for details.`
     );
-    const badgeColor = colors[resource.category];
+    const badgeColor = getResourceMarkerColor(resource, availability);
     const bestLabel = bestMode === 'Bus' ? 'Best: Bus' : 'Best: Walk';
+    const seasonBadge = availability?.seasonLabel
+      ? `<span class="result-badge seasonal-badge">${escapeHtml(
+          availability.seasonLabel
+        )}</span>`
+      : '';
     card.innerHTML = `
       <div class="result-name">${escapeHtml(resource.name)}</div>
       <div class="result-address">${escapeHtml(resource.address)}</div>
       <div class="result-meta">
         <span class="result-badge" style="background: ${badgeColor}22; color: ${badgeColor};">
-          ${escapeHtml(CATEGORY_LABELS[resource.category])}
+          ${escapeHtml(displayLabel)}
         </span>
+        ${seasonBadge}
         <span class="result-dist">${bestLabel}</span>
       </div>
     `;
@@ -1727,10 +1810,16 @@ function countResourcesByCategory(resources) {
     food_bank: 0,
     free_meals_all_ages: 0,
     free_meals_under_18: 0,
+    cep: 0,
     wic: 0,
   };
+  const today = window.ProvideDataSources.getMapToday();
   resources.forEach((r) => {
-    if (counts[r.category] !== undefined) counts[r.category]++;
+    const availability = classifyResourceAvailability(r, today);
+    // Out-of-season sites are not counted as currently available food access.
+    if (!availability.currentlyAvailable) return;
+    const filterId = getResourceFilterId(r);
+    if (counts[filterId] !== undefined) counts[filterId]++;
   });
   return counts;
 }
@@ -1742,13 +1831,15 @@ function applyStatsCounts(counts) {
     counts.free_meals_all_ages;
   document.querySelector('#stat-meal-under18 .stat-num').textContent =
     counts.free_meals_under_18;
+  const cepStat = document.querySelector('#stat-cep .stat-num');
+  if (cepStat) cepStat.textContent = counts.cep;
   document.querySelector('#stat-wic .stat-num').textContent = counts.wic;
 }
 
 function updateStatsBar() {
-  const activeCategories = getActiveCategories();
+  const activeFilterIds = getActiveFilterIds();
   const matching = allResources.filter((r) =>
-    resourcePassesMapFilters(r, activeCategories)
+    resourcePassesMapFilters(r, activeFilterIds)
   );
   applyStatsCounts(countResourcesByCategory(matching));
 
@@ -1765,8 +1856,8 @@ function renderAll() {
 
   updateStatsBar();
 
-  const activeCategories = getActiveCategories();
-  const visibleEntries = renderMarkers(activeCategories);
+  const activeFilterIds = getActiveFilterIds();
+  const visibleEntries = renderMarkers(activeFilterIds);
   renderResultsPanel(visibleEntries);
 
   if (searchCenter) {
@@ -1799,6 +1890,7 @@ async function loadResourcesAt(lat, lng) {
     if (generation !== searchGeneration) return;
 
     allResources = Array.isArray(result?.resources) ? result.resources : [];
+    updateSummerMealsAvailabilityBanner(result?.summerMealsMeta);
     renderAll();
   } catch {
     if (generation !== searchGeneration) return;
@@ -1818,6 +1910,41 @@ async function loadResourcesAt(lat, lng) {
       setLoading(false);
     }
   }
+}
+
+function updateSummerMealsAvailabilityBanner(meta) {
+  const existing = document.getElementById('summer-meals-unavailable');
+  if (existing) existing.remove();
+
+  const today = window.ProvideDataSources?.getMapToday?.() || new Date();
+  const inSummer = window.ProvideDataSources?.isInSeason?.(
+    { season: 'summer' },
+    today
+  );
+  if (!inSummer) return;
+
+  const shouldWarn = Boolean(meta?.unavailable) || meta?.tier === 'empty';
+  if (!shouldWarn) {
+    if (meta?.staleNote) console.warn('[summer meals]', meta.staleNote);
+    return;
+  }
+
+  const banner = document.createElement('div');
+  banner.id = 'summer-meals-unavailable';
+  banner.setAttribute('role', 'status');
+  banner.className = 'summer-meals-unavailable';
+  banner.innerHTML =
+    '<strong>Summer meal site data is temporarily unavailable</strong>' +
+    '<span>Kids meals may still be open nearby. Call 1-866-3-HUNGRY or try again later.</span>';
+  const resultsList = document.getElementById('results-list');
+  if (resultsList?.parentElement) {
+    resultsList.parentElement.insertBefore(banner, resultsList);
+  } else {
+    document.body.prepend(banner);
+  }
+  console.warn(
+    '[Provide] Summer meal site data is temporarily unavailable (in-season layer resolved to 0).'
+  );
 }
 
 // ─── Loading ──────────────────────────────────────────────────

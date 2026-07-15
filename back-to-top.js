@@ -16,7 +16,11 @@
   }
 
   function scrollToTop() {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    if (window.ProvideLenis?.instance) {
+      window.ProvideLenis.instance.scrollTo(0);
+    } else {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
     const resultsList = document.getElementById('results-list');
     if (resultsList) {
       resultsList.scrollTo({ top: 0, behavior: 'smooth' });
@@ -45,6 +49,18 @@
     btn.addEventListener('click', scrollToTop);
     window.addEventListener('scroll', updateVisibility, { passive: true });
     document.addEventListener('provide:mobile-results-changed', updateVisibility);
+
+    if (window.ProvideLenis?.onScroll) {
+      window.ProvideLenis.onScroll(updateVisibility);
+    } else {
+      window.addEventListener(
+        'provide:lenis-ready',
+        () => {
+          window.ProvideLenis?.onScroll?.(updateVisibility);
+        },
+        { once: true }
+      );
+    }
 
     const resultsList = document.getElementById('results-list');
     if (resultsList) {

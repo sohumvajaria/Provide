@@ -539,7 +539,7 @@
 
     const dismiss = document.createElement('p');
     dismiss.className = 'mobile-onboarding-dismiss';
-    dismiss.textContent = 'Tap anywhere to continue';
+    dismiss.textContent = 'Tap tip or anywhere to continue';
     overlay.appendChild(dismiss);
 
     function positionBubble() {
@@ -578,6 +578,7 @@
     }
 
     function finish() {
+      document.removeEventListener('click', onHighlightTap, true);
       document.querySelectorAll('.onboarding-highlight').forEach((el) => {
         el.classList.remove('onboarding-highlight');
       });
@@ -598,7 +599,19 @@
       positionBubble();
     }
 
+    function onHighlightTap(event) {
+      if (!overlay.isConnected) {
+        document.removeEventListener('click', onHighlightTap, true);
+        return;
+      }
+      if (!event.target.closest?.('.onboarding-highlight')) return;
+      event.preventDefault();
+      event.stopPropagation();
+      nextStep();
+    }
+
     overlay.addEventListener('click', nextStep);
+    document.addEventListener('click', onHighlightTap, true);
     document.body.appendChild(overlay);
 
     window.setTimeout(() => {

@@ -1,9 +1,10 @@
 /**
- * Lenis smooth scroll for the home page (index.html).
- * Explorer uses overflow:hidden and does not initialize Lenis.
+ * Lenis smooth scroll for site pages.
+ * Explorer (page-explorer) uses overflow:hidden and does not initialize Lenis.
  */
 (function initProvideLenisScroll() {
-  if (!document.body.classList.contains('page-home')) return;
+  if (document.body.classList.contains('page-explorer')) return;
+  if (document.documentElement.classList.contains('page-explorer')) return;
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   if (typeof Lenis === 'undefined') return;
   if (window.ProvideLenis) return;
