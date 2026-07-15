@@ -748,22 +748,23 @@ function main() {
     `Mapped set (active !== false): ${mapped.length} (file keeps ${merged.length})`
   );
 
+  // Warn-and-proceed: a closed sole pantry must stay hideable, but never silently.
   if (overrideResult.hidden > 0) {
-    const activeByCounty = new Map();
-    for (const name of beforeCounty.counts.keys()) {
-      activeByCounty.set(name, 0);
+    const activeByCounty = countByCounty(mapped, countiesGeo);
+    const reopened = [];
+    for (const [county, before] of afterCounty.counts) {
+      const afterHide = activeByCounty.counts.get(county) || 0;
+      if (before >= 1 && afterHide < 1) reopened.push(county);
     }
-    for (const site of mapped) {
-      const county = locateCounty(site.lat, site.lng, countiesGeo);
-      if (!county) continue;
-      activeByCounty.set(county, (activeByCounty.get(county) || 0) + 1);
+    for (const county of reopened) {
+      console.warn(
+        `[overrides] WARNING: hiding site(s) reopens zero-food county ${county} (hide still applied)`
+      );
     }
-    for (const [county, n] of activeByCounty) {
-      if (n === 0) {
-        console.warn(
-          `[overrides] WARNING: hiding site(s) reopens zero-county ${county}`
-        );
-      }
+    if (reopened.length) {
+      console.warn(
+        `[overrides] ${reopened.length} county(ies) now have zero active food sites after hide. Map should show the gap; do not keep a closed pantry visible.`
+      );
     }
   }
 
