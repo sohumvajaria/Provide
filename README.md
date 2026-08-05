@@ -4,8 +4,6 @@
 
 **Live Link:** https://provide-nc.org/ · **Repo:** (https://github.com/sohumvajaria/Provide)
 
-Custom domain planned; for now the app is hosted from this repository.
-
 Provide is a free, public web map that helps North Carolina residents find SNAP retailers, food pantries, free meal sites, and WIC clinics near any address or ZIP code. It also overlays USDA food-access data and NC transit routes so communities can see both resources and structural barriers in one place.
 
 This project was built for North Carolina—not as a generic national product. Search is validated to NC boundaries; datasets, transit layers, and refresh scripts are tuned to state agencies and regional partners (NC DHHS, NC 211, Food Bank of Central & Eastern North Carolina, Mecklenburg SNAP cache, statewide GTFS). The architecture is designed so additional states can be added over time without rewriting the core experience.
