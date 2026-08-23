@@ -3,14 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Provide — Food Access Map</title>
+  <title>Provide - Food Access Map</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="preload" href="https://cdn.jsdelivr.net/gh/google/fonts@main/ofl/allura/Allura-Regular.ttf" as="font" type="font/ttf" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Allura&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.23/dist/lenis.css" />
-  <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="style.css" />
   <link rel="icon" href="favicon.ico" type="image/x-icon">
 
@@ -105,7 +104,7 @@
     <div class="home-involve-inner" data-reveal>
       <p class="home-involve-eyebrow">Attention</p>
       <h2 id="involve-title" class="home-involve-title">
-        Provide is looking for organizations and neighbors to get involved.
+        Provide's looking for organizations and neighbors to get involved.
       </h2>
       <p class="home-involve-text">
         Running a pantry shift, food drive, or meal service? Need a place to help nearby? List an opening or find a volunteer opportunity in your community.
@@ -228,7 +227,7 @@
 
       <div class="home-how-grid">
         <article class="home-how-step" data-reveal data-reveal-delay="1">
-          <p class="home-how-step-label">01 — Search</p>
+          <p class="home-how-step-label">01 - Search</p>
           <h3 class="home-how-step-title">ZIP Discovery</h3>
           <p class="home-how-step-text">
             Enter a ZIP code and we geocode your area, centering the map on your neighborhood so the search starts where you live.
@@ -236,15 +235,15 @@
         </article>
 
         <article class="home-how-step" data-reveal data-reveal-delay="2">
-          <p class="home-how-step-label">02 — Explore</p>
+          <p class="home-how-step-label">02 - Explore</p>
           <h3 class="home-how-step-title">Live Resource Map</h3>
           <p class="home-how-step-text">
-            SNAP retailers, food pantries, free meal sites, and WIC locations appear on the map; filter by type and adjust radius to see what's nearby.
+            SNAP retailers, food pantries, free meal sites, WIC locations, and drinking water access points appear on the map; filter by type and adjust radius to see what's nearby.
           </p>
         </article>
 
         <article class="home-how-step" data-reveal data-reveal-delay="3">
-          <p class="home-how-step-label">03 — Act</p>
+          <p class="home-how-step-label">03 - Act</p>
           <h3 class="home-how-step-title">Resources at Hand</h3>
           <p class="home-how-step-text">
             Compare distance, hours, and contact details, overlay public transit routes and stops in your search radius, then open directions or call directly from the dashboard.
@@ -267,14 +266,14 @@
           See your neighborhood’s<br />food resources.
         </h2>
         <p class="home-preview-sub">
-          SNAP, pantries, meals, WIC · Food-access gradient · NC bus routes in your search radius
+          SNAP, pantries, meals, WIC, drinking water · Food-access and water-quality layers · NC bus routes in your search radius
         </p>
       </header>
       <div id="map-preview-mount" class="home-preview-mount" data-reveal data-reveal-delay="1" data-motion-group aria-label="Static preview of the Provide food access explorer">
         <div class="explorer-preview-shell">
           <img
             src="assets/explorer-preview.png"
-            alt="Provide explorer preview — Charlotte ZIP 28202 with SNAP, pantries, meals, WIC, and food-access layers"
+            alt="Provide explorer preview - Charlotte ZIP 28202 with SNAP, pantries, meals, WIC, drinking water, and food-access layers"
             class="explorer-preview-image"
             width="1280"
             height="720"
@@ -283,6 +282,104 @@
           />
         </div>
       </div>
+    </div>
+  </section>
+
+  <div class="food-divider" data-reveal aria-hidden="true">
+    <img src="food-divider.svg" alt="" class="food-divider-img" width="1200" height="96" loading="lazy" decoding="async" />
+  </div>
+
+  <section id="clean-water" class="home-water" aria-labelledby="clean-water-title">
+    <header class="home-water-header" data-reveal>
+      <p class="home-water-eyebrow">CLEAN WATER</p>
+      <h2 id="clean-water-title" class="home-water-title">
+        Clean water next to food access.
+      </h2>
+      <p class="home-water-lead">
+        Provide maps drinking water the same way it maps meals: where to find it, what's in the tap, and how to test a private well.
+      </p>
+      <ul class="home-water-stats" aria-label="Water coverage across North Carolina">
+        <li class="home-water-stat">
+          <span class="home-water-stat-value">674</span>
+          <span class="home-water-stat-label">Mapped drinking fountains and refill stations across North Carolina</span>
+        </li>
+        <li class="home-water-stat">
+          <span class="home-water-stat-value">1,840</span>
+          <span class="home-water-stat-label">Community water systems in the Water Quality Tracker</span>
+        </li>
+        <li class="home-water-stat">
+          <span class="home-water-stat-value">247</span>
+          <span class="home-water-stat-label">County health, Extension, and certified lab contacts for well testing</span>
+        </li>
+      </ul>
+    </header>
+
+    <div class="home-water-rows">
+      <article class="home-water-row" data-reveal>
+        <div class="home-water-media">
+          <img
+            class="home-water-photo"
+            src="assets/home-water-fountain.png"
+            alt="Person filling a reusable bottle at a public outdoor water refill station"
+            width="1200"
+            height="800"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div class="home-water-copy">
+          <p class="home-water-row-eyebrow">Drink</p>
+          <h3 class="home-water-row-title">Find water you can drink</h3>
+          <p class="home-water-row-text">
+            Public drinking fountains, refill stations, libraries, parks, and rest areas across North Carolina. Open the explorer, choose water, and see what's near an address or ZIP.
+          </p>
+          <a href="explorer.html" class="home-water-link">Open the water map →</a>
+        </div>
+      </article>
+
+      <article class="home-water-row home-water-row--flip" data-reveal data-reveal-delay="1">
+        <div class="home-water-media">
+          <img
+            class="home-water-photo"
+            src="assets/home-water-quality.png"
+            alt="Gloved hands checking a glass of water with a handheld water quality meter"
+            width="1200"
+            height="800"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div class="home-water-copy">
+          <p class="home-water-row-eyebrow">Track</p>
+          <h3 class="home-water-row-title">Know what's in your water</h3>
+          <p class="home-water-row-text">
+            The Water Quality Tracker uses EPA drinking water violation data for the utility that serves an address. That's the system on the pipe, not a county-wide average.
+          </p>
+          <a href="explorer.html" class="home-water-link">Check water quality →</a>
+        </div>
+      </article>
+
+      <article class="home-water-row" data-reveal data-reveal-delay="2">
+        <div class="home-water-media">
+          <img
+            class="home-water-photo"
+            src="assets/home-water-well-testing.png"
+            alt="Person in a lab coat collecting a water sample from a rocky stream in a test tube"
+            width="1200"
+            height="800"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div class="home-water-copy">
+          <p class="home-water-row-eyebrow">Test</p>
+          <h3 class="home-water-row-title">Test your well</h3>
+          <p class="home-water-row-text">
+            Roughly a third of North Carolina households drink from private wells. EPA drinking water rules don't cover those wells. County health departments and Cooperative Extension centers provide testing and kits.
+          </p>
+          <a href="explorer.html" class="home-water-link">Find well testing →</a>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -323,7 +420,7 @@
         <a href="explorer.html" class="stat-card" data-reveal data-reveal-delay="1" aria-label="13000 plus food access locations mapped across North Carolina">
           <span class="stat-card-inner">
             <span class="home-reach-value">13,000+</span>
-            <span class="stat-card-caption">Food access locations mapped statewide: SNAP, pantries, meals, WIC, and kids meal sites</span>
+            <span class="stat-card-caption">Food access locations mapped statewide: SNAP, pantries, meals, WIC, kids meal sites, and drinking water</span>
           </span>
         </a>
         <a href="explorer.html" class="stat-card" data-reveal data-reveal-delay="2" aria-label="100 NC counties mapped with food resources">
@@ -341,8 +438,8 @@
       </div>
       <div class="home-reach-ticker" data-reveal data-reveal-delay="1" data-motion-group aria-hidden="true">
         <div class="home-reach-ticker-track">
-          <span>13,000+ locations statewide</span><span>8,969 SNAP retailers</span><span>1,761 pantry and meal sites</span><span>1,118 summer meal sites</span><span>1,886 CEP schools</span><span>158 WIC clinics</span><span>100 NC counties</span><span>820 bus routes</span><span>9,226 transit stops</span><span>353 food deserts</span><span>North Carolina</span>
-          <span>13,000+ locations statewide</span><span>8,969 SNAP retailers</span><span>1,761 pantry and meal sites</span><span>1,118 summer meal sites</span><span>1,886 CEP schools</span><span>158 WIC clinics</span><span>100 NC counties</span><span>820 bus routes</span><span>9,226 transit stops</span><span>353 food deserts</span><span>North Carolina</span>
+          <span>13,000+ locations statewide</span><span>8,969 SNAP retailers</span><span>1,761 pantry and meal sites</span><span>1,118 summer meal sites</span><span>1,886 CEP schools</span><span>158 WIC clinics</span><span>1,476 water resources</span><span>100 NC counties</span><span>820 bus routes</span><span>9,226 transit stops</span><span>353 food deserts</span><span>North Carolina</span>
+          <span>13,000+ locations statewide</span><span>8,969 SNAP retailers</span><span>1,761 pantry and meal sites</span><span>1,118 summer meal sites</span><span>1,886 CEP schools</span><span>158 WIC clinics</span><span>1,476 water resources</span><span>100 NC counties</span><span>820 bus routes</span><span>9,226 transit stops</span><span>353 food deserts</span><span>North Carolina</span>
         </div>
       </div>
     </div>

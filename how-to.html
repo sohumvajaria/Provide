@@ -89,7 +89,7 @@
       <h2 id="howto-search-title" class="howto-section-title">Search by address or ZIP code</h2>
       <p class="howto-section-text">
         Enter a North Carolina street address or 5-digit ZIP code in the search bar, then tap <strong>Find</strong>.
-        You can also use <strong>Current Location</strong> to search near where you are, or tap anywhere on the map to search that spot.
+        You can also use <strong>Current Location</strong> to search near you, or tap anywhere on the map to search that spot.
       </p>
       <p class="howto-section-text">
         A green circle shows your search radius. Colored dots on the map are individual resources; tap a dot or a result card for full details.
@@ -138,6 +138,13 @@
             <p class="howto-resource-desc">Nutrition support for pregnant women, new mothers, and children under 5. Appointments are usually required.</p>
           </div>
         </div>
+        <div class="howto-resource-item">
+          <span class="howto-resource-dot water-dot"></span>
+          <div>
+            <p class="howto-resource-name">Drinking Water</p>
+            <p class="howto-resource-desc">Public drinking fountains and bottle refill stations from OpenStreetMap. Community-mapped: availability and working condition aren't guaranteed. Safe water is treated as part of nutrition security alongside food resources.</p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -157,19 +164,22 @@
         Each result shows a <strong>Best: Walk</strong> or <strong>Best: Bus</strong> label. Provide compares estimated walking time to a combined bus trip (walk to stop, ride, walk to site) using NC transit data when available.
       </p>
       <p class="howto-section-text">
-        <strong>Best: Walk</strong> means walking is likely faster or transit is not available on a shared route.
+        <strong>Best: Walk</strong> means walking is likely faster or transit isn't available on a shared route.
         <strong>Best: Bus</strong> means a bus connection between your search center and the resource may be quicker. Open a location’s detail panel for nearest stop information.
       </p>
     </section>
 
     <section class="howto-section" aria-labelledby="howto-scarcity-title" data-howto-slide hidden data-reveal-group>
       <p class="howto-step-num">Step 5</p>
-      <h2 id="howto-scarcity-title" class="howto-section-title">Food Scarcity heatmap</h2>
+      <h2 id="howto-scarcity-title" class="howto-section-title">Map layer trackers</h2>
       <p class="howto-section-text">
         Turn on <strong>Food Scarcity Tracker</strong> in Filters to overlay USDA 2019 census tract data. Colors range from green (lower risk) through yellow and orange to red (severe low food access among low-income residents).
       </p>
       <p class="howto-section-text">
         Tracts outlined in dark red are USDA-designated food deserts. Hover or tap a tract for percentages and context. Gray areas have no data available.
+      </p>
+      <p class="howto-section-text">
+        Or turn on <strong>Water Quality Tracker</strong> for a county choropleth of EPA SDWIS health-based drinking water violations (share of community water systems with a violation in the last 3 years). Only one tracker can be on at a time. This layer covers regulated community systems; it doesn't describe private wells.
       </p>
     </section>
 
@@ -199,11 +209,11 @@
       <p class="howto-step-num">Step 8</p>
       <h2 id="howto-prefs-title" class="howto-section-title">Dark mode &amp; font size</h2>
       <p class="howto-section-text">
-        At the bottom of the Explorer sidebar (desktop), use <strong>Dark mode</strong> to switch between the default light panel and a high-contrast dark theme. Font size buttons <strong>A</strong>, <strong>A+</strong>, and <strong>A++</strong> increase text size across the Explorer and this guide. Your choices are saved automatically.
+        At the bottom of the Explorer sidebar (desktop), use <strong>Dark mode</strong> to switch between the default light panel and a high-contrast dark theme. On mobile, open <strong>Filters &amp; map layers</strong> and use the Display controls at the bottom of that sheet. Font size buttons <strong>A</strong>, <strong>A+</strong>, and <strong>A++</strong> increase text size across the Explorer and this guide. Your choices are saved automatically.
       </p>
       <div class="howto-pref-demo">
         <div class="pref-controls">
-          <button type="button" id="theme-toggle" class="pref-btn" aria-pressed="false">Dark mode</button>
+          <button type="button" id="theme-toggle" class="pref-btn" data-theme-toggle aria-pressed="false">Dark mode</button>
           <div class="font-size-controls" role="group" aria-label="Font size">
             <button type="button" class="pref-btn font-scale-btn" data-font-scale-btn="normal" aria-pressed="true">A</button>
             <button type="button" class="pref-btn font-scale-btn" data-font-scale-btn="large" aria-pressed="false">A+</button>
@@ -217,7 +227,7 @@
       <p class="howto-step-num">Mobile tips</p>
       <h2 id="howto-mobile-title" class="howto-section-title">Using Provide on a phone</h2>
       <p class="howto-section-text">
-        On mobile, the search bar stays pinned at the top. Tap <strong>Filters &amp; map layers</strong> to choose SNAP, pantries, meals, WIC, the food scarcity tracker, and bus routes. After searching, swipe up on the results bar to peek at matches, or swipe down to tuck it away and see more map. Drag the map with one finger; <strong>double-tap</strong> a location to search there.
+        On mobile, the search bar stays pinned at the top. Tap <strong>Filters &amp; map layers</strong> to choose SNAP, pantries, meals, WIC, drinking water, the food scarcity or water quality tracker, and bus routes. After searching, swipe up on the results bar to peek at matches, or swipe down to tuck it away and see more map. Drag the map with one finger; <strong>double-tap</strong> a location to search there.
       </p>
     </section>
         </div>

@@ -31,8 +31,21 @@
 
   const WIC_NC_JSON = 'data/wic-nc.json';
   const GTFS_NC_ROUTES_JSON = 'data/gtfs-nc-routes.geojson';
+  const NC_WATER_SYSTEMS_JSON = 'data/nc-water-systems.geojson';
+  const WATER_ACCESS_NC_JSON = 'data/water-access-nc.json';
+  const WELL_TESTING_NC_JSON = 'data/well-testing-nc.json';
+  const WATER_ASSISTANCE_NC_JSON = 'data/water-assistance-nc.json';
+  const LIBRARIES_NC_JSON = 'data/libraries-nc.json';
+  const REC_CENTERS_NC_JSON = 'data/rec-centers-nc.json';
+  const EXTENSION_OFFICES_NC_JSON = 'data/extension-offices-nc.json';
+  const TESTING_LABS_NC_JSON = 'data/testing-labs-nc.json';
+  const REST_AREAS_NC_JSON = 'data/rest-areas-nc.json';
+  const PARKS_WATER_NC_JSON = 'data/parks-water-nc.json';
+  const HEALTH_SATELLITES_NC_JSON = 'data/health-satellites-nc.json';
+  const CAMPUS_WATER_NC_JSON = 'data/campus-water-nc.json';
   const CEP_SCHOOLS_NC_JSON = 'data/cep-schools-nc.json';
   const SUMMER_MEALS_NC_JSON = 'data/summer-meals-nc.json';
+  const OVERPASS_URL = 'https://overpass-api.de/api/interpreter';
   const DPI_SUMMER_ARCGIS =
     'https://services.arcgis.com/jBUMuPL1Irp5kPy3/arcgis/rest/services/t_ncdpi_open_summer_meal_sites/FeatureServer/0';
   const USDA_SUMMER_2026_ARCGIS =
@@ -46,6 +59,18 @@
   let nc211SoupKitchenCache = null;
   let foodFinderCache = null;
   let transitDataCache = null;
+  let waterQualityCache = null;
+  let waterAccessCache = null;
+  let wellTestingCache = null;
+  let waterAssistanceCache = null;
+  let librariesCache = null;
+  let recCentersCache = null;
+  let extensionOfficesCache = null;
+  let testingLabsCache = null;
+  let restAreasCache = null;
+  let parksWaterCache = null;
+  let healthSatellitesCache = null;
+  let campusWaterCache = null;
   let cepSchoolsCache = null;
   let summerMealsCache = null;
   /** Last summer-meals load metadata for UI. */
@@ -1363,6 +1388,866 @@
     return filterByRadius(locations, centerLat, centerLng, radiusMiles);
   }
 
+  /**
+   * @param {Record<string, string> | undefined} tags
+   * @returns {boolean}
+   */
+  function waterShouldExcludeTags(tags) {
+    if (!tags) return false;
+    if (tags.drinking_water === 'no') return true;
+    if (tags.access === 'private') return true;
+    return false;
+  }
+
+  /**
+   * @param {Record<string, string> | undefined} tags
+   * @returns {string | null}
+   */
+  function waterAddressFromTags(tags) {
+    if (!tags) return null;
+    const line = [
+      [tags['addr:housenumber'], tags['addr:street']].filter(Boolean).join(' '),
+      tags['addr:city'],
+      tags['addr:state'],
+      tags['addr:postcode'],
+    ]
+      .map((part) => (part ? String(part).trim() : ''))
+      .filter(Boolean)
+      .join(', ');
+    return line || null;
+  }
+
+  /**
+   * @param {Record<string, string> | undefined} tags
+   * @returns {string}
+   */
+  function waterAccessTypeFromTags(tags) {
+    if (!tags) return 'Public drinking water';
+    if (
+      tags['drinking_water:refill'] === 'yes' ||
+      tags.fountain === 'bottle_refill' ||
+      tags.bottle === 'yes'
+    ) {
+      return 'Bottle refill station';
+    }
+    if (tags.amenity === 'water_point') return 'Water point';
+    if (tags.man_made === 'water_tap') return 'Water tap';
+    if (tags.amenity === 'drinking_water' || tags.fountain === 'drinking') {
+      return 'Drinking fountain';
+    }
+    if (tags.drinking_water === 'yes') {
+      return 'Drinking water';
+    }
+    return 'Public drinking water';
+  }
+
+  /**
+   * @param {Record<string, string> | undefined} tags
+   * @returns {boolean | null}
+   */
+  function waterIndoorFromTags(tags) {
+    if (!tags || tags.indoor == null || tags.indoor === '') return null;
+    if (tags.indoor === 'yes') return true;
+    if (tags.indoor === 'no') return false;
+    return null;
+  }
+
+  /**
+   * Map an Overpass element to the shared water fixture resource shape.
+   * @param {object} el
+   * @returns {object | null}
+   */
+  function mapOverpassWaterElement(el) {
+    if (!el || (el.type !== 'node' && el.type !== 'way')) return null;
+
+    let lat = null;
+    let lng = null;
+    if (el.type === 'node') {
+      lat = Number(el.lat);
+      lng = Number(el.lon);
+    } else if (el.center) {
+      lat = Number(el.center.lat);
+      lng = Number(el.center.lon);
+    }
+    if (!Number.isFinite(lat) || !Number.isFinite(lng)) return null;
+
+    const tags = el.tags || {};
+    if (waterShouldExcludeTags(tags)) return null;
+
+    const name =
+      typeof tags.name === 'string' && tags.name.trim()
+        ? tags.name.trim()
+        : 'Public drinking water';
+
+    return {
+      name,
+      lat,
+      lng,
+      address: waterAddressFromTags(tags),
+      category: 'water',
+      waterResourceType: 'fixture',
+      venueType: 'mapped_fixture',
+      verified: true,
+      accessType: waterAccessTypeFromTags(tags),
+      indoor: waterIndoorFromTags(tags),
+      wheelchair: tags.wheelchair || null,
+      operator: tags.operator || null,
+      osmId: `${el.type}/${el.id}`,
+      source: 'OpenStreetMap',
+    };
+  }
+
+  /**
+   * Resolve waterResourceType onto the three allowed filter values.
+   * Legacy well_testing -> testing. Missing -> fixture.
+   * @param {unknown} value
+   * @returns {'fixture' | 'testing' | 'bill_help'}
+   */
+  function resolveWaterResourceType(value) {
+    if (value === 'well_testing') return 'testing';
+    if (value === 'testing' || value === 'bill_help' || value === 'fixture') {
+      return value;
+    }
+    return 'fixture';
+  }
+
+  /**
+   * Normalize a cached water-access row (any subtype).
+   * Defaults: waterResourceType fixture, venueType mapped_fixture, verified true.
+   * @param {object} s
+   * @returns {object | null}
+   */
+  function normalizeWaterAccessRow(s) {
+    if (!s || !Number.isFinite(s.lat) || !Number.isFinite(s.lng)) return null;
+    return {
+      name: s.name || 'Public drinking water',
+      lat: s.lat,
+      lng: s.lng,
+      address: s.address || null,
+      category: 'water',
+      waterResourceType: resolveWaterResourceType(s.waterResourceType),
+      venueType: s.venueType || 'mapped_fixture',
+      verified: typeof s.verified === 'boolean' ? s.verified : true,
+      accessType: s.accessType || 'Public drinking water',
+      indoor: typeof s.indoor === 'boolean' ? s.indoor : null,
+      wheelchair: s.wheelchair || null,
+      operator: s.operator || null,
+      osmId: s.osmId || null,
+      inferenceNote: s.inferenceNote || null,
+      seasonalNote: s.seasonalNote || null,
+      source: s.source || 'OpenStreetMap',
+    };
+  }
+
+  /**
+   * @param {object} s
+   * @returns {object | null}
+   */
+  function normalizeWellTestingRow(s) {
+    if (!s) return null;
+    const lat = Number(s.lat);
+    const lng = Number(s.lng);
+    if (!Number.isFinite(lat) || !Number.isFinite(lng)) return null;
+    return {
+      name: s.name || 'County Health Department (well testing)',
+      lat,
+      lng,
+      address: s.address || null,
+      phone: s.phone || null,
+      county: s.county || null,
+      testingServicesUrl: s.testingServicesUrl || null,
+      category: 'water',
+      waterResourceType: resolveWaterResourceType(
+        s.waterResourceType || 'testing'
+      ),
+      venueType: s.venueType || 'health_dept',
+      verified: typeof s.verified === 'boolean' ? s.verified : true,
+      source: s.source || 'NC DHHS / county health departments',
+    };
+  }
+
+  /**
+   * @param {object} s
+   * @returns {object | null}
+   */
+  function normalizeWaterAssistanceRow(s) {
+    if (!s) return null;
+    const lat = Number(s.lat);
+    const lng = Number(s.lng);
+    if (!Number.isFinite(lat) || !Number.isFinite(lng)) return null;
+    return {
+      name: s.name || 'Water bill assistance',
+      lat,
+      lng,
+      address: s.address || null,
+      phone: s.phone || null,
+      county: s.county || null,
+      programUrl: s.programUrl || null,
+      administers: s.administers || null,
+      notes: s.notes || null,
+      category: 'water',
+      waterResourceType: resolveWaterResourceType(
+        s.waterResourceType || 'bill_help'
+      ),
+      venueType: s.venueType || 'utility_program',
+      verified: typeof s.verified === 'boolean' ? s.verified : true,
+      source: s.source || 'Local utility / county DSS (curated)',
+    };
+  }
+
+  /**
+   * Public library branches as inferred water fixtures (verified false).
+   * Always preserve inferenceNote — directory does not assert fountains.
+   * @param {object} s
+   * @returns {object | null}
+   */
+  function normalizeLibrariesRow(s) {
+    if (!s) return null;
+    const lat = Number(s.lat);
+    const lng = Number(s.lng);
+    if (!Number.isFinite(lat) || !Number.isFinite(lng)) return null;
+    return {
+      name: s.name || 'Public library',
+      lat,
+      lng,
+      address: s.address || null,
+      phone: s.phone || null,
+      county: s.county || null,
+      system: s.system || null,
+      url: s.url || null,
+      hoursUrl: s.hoursUrl || null,
+      category: 'water',
+      waterResourceType: resolveWaterResourceType(
+        s.waterResourceType || 'fixture'
+      ),
+      venueType: s.venueType || 'library',
+      verified: typeof s.verified === 'boolean' ? s.verified : false,
+      inferenceNote:
+        s.inferenceNote ||
+        "Public building - drinking water typically available during open hours. Isn't individually verified.",
+      source:
+        s.source ||
+        'State Library of North Carolina public library directory',
+    };
+  }
+
+  /**
+   * @param {object} s
+   * @returns {object | null}
+   */
+  function normalizeRecCenterRow(s) {
+    if (!s) return null;
+    const lat = Number(s.lat);
+    const lng = Number(s.lng);
+    if (!Number.isFinite(lat) || !Number.isFinite(lng)) return null;
+    return {
+      name: s.name || 'Recreation center',
+      lat,
+      lng,
+      address: s.address || null,
+      phone: s.phone || null,
+      county: s.county || null,
+      operator: s.operator || null,
+      url: s.url || null,
+      category: 'water',
+      waterResourceType: resolveWaterResourceType(
+        s.waterResourceType || 'fixture'
+      ),
+      venueType: s.venueType || 'rec_center',
+      verified: typeof s.verified === 'boolean' ? s.verified : false,
+      inferenceNote: s.inferenceNote || null,
+      source:
+        s.source ||
+        'Municipal or county parks & recreation facility directory',
+    };
+  }
+
+  /**
+   * @param {object} s
+   * @returns {object | null}
+   */
+  function normalizeExtensionOfficeRow(s) {
+    if (!s) return null;
+    const lat = Number(s.lat);
+    const lng = Number(s.lng);
+    if (!Number.isFinite(lat) || !Number.isFinite(lng)) return null;
+    return {
+      name: s.name || 'Cooperative Extension center',
+      lat,
+      lng,
+      address: s.address || null,
+      phone: s.phone || null,
+      county: s.county || null,
+      url: s.url || null,
+      services: s.services || null,
+      category: 'water',
+      waterResourceType: resolveWaterResourceType(
+        s.waterResourceType || 'testing'
+      ),
+      venueType: s.venueType || 'extension_office',
+      verified: typeof s.verified === 'boolean' ? s.verified : true,
+      source: s.source || 'NC State Extension county centers directory',
+    };
+  }
+
+  /**
+   * @param {object} s
+   * @returns {object | null}
+   */
+  function normalizeTestingLabRow(s) {
+    if (!s) return null;
+    const lat = Number(s.lat);
+    const lng = Number(s.lng);
+    if (!Number.isFinite(lat) || !Number.isFinite(lng)) return null;
+    return {
+      name: s.name || 'Certified drinking water laboratory',
+      lat,
+      lng,
+      address: s.address || null,
+      phone: s.phone || null,
+      county: s.county || null,
+      certificationNumber: s.certificationNumber || null,
+      url: s.url || null,
+      category: 'water',
+      waterResourceType: resolveWaterResourceType(
+        s.waterResourceType || 'testing'
+      ),
+      venueType: s.venueType || 'lab',
+      verified: typeof s.verified === 'boolean' ? s.verified : true,
+      source:
+        s.source ||
+        'NCSLPH certified drinking water commercial laboratories',
+    };
+  }
+
+  /**
+   * @param {object} s
+   * @returns {object | null}
+   */
+  function normalizeRestAreaRow(s) {
+    if (!s) return null;
+    const lat = Number(s.lat);
+    const lng = Number(s.lng);
+    if (!Number.isFinite(lat) || !Number.isFinite(lng)) return null;
+    return {
+      name: s.name || 'Highway rest area',
+      lat,
+      lng,
+      route: s.route || null,
+      direction: s.direction || null,
+      county: s.county || null,
+      category: 'water',
+      waterResourceType: resolveWaterResourceType(
+        s.waterResourceType || 'fixture'
+      ),
+      venueType: s.venueType || 'rest_area',
+      verified: typeof s.verified === 'boolean' ? s.verified : false,
+      source: s.source || 'NCDOT DriveNC Rest Areas / Welcome Centers',
+    };
+  }
+
+  /**
+   * @param {object} s
+   * @returns {object | null}
+   */
+  function normalizeParksWaterRow(s) {
+    if (!s) return null;
+    const lat = Number(s.lat);
+    const lng = Number(s.lng);
+    if (!Number.isFinite(lat) || !Number.isFinite(lng)) return null;
+    return {
+      name: s.name || 'Park water access',
+      lat,
+      lng,
+      agency: s.agency || null,
+      county: s.county || null,
+      url: s.url || null,
+      seasonalNote: s.seasonalNote || null,
+      category: 'water',
+      waterResourceType: resolveWaterResourceType(
+        s.waterResourceType || 'fixture'
+      ),
+      venueType: s.venueType || 'park',
+      verified: typeof s.verified === 'boolean' ? s.verified : false,
+      source: s.source || 'NC / federal park recreation directory',
+    };
+  }
+
+  /**
+   * @param {object} s
+   * @returns {object | null}
+   */
+  function normalizeHealthSatelliteRow(s) {
+    if (!s) return null;
+    const lat = Number(s.lat);
+    const lng = Number(s.lng);
+    if (!Number.isFinite(lat) || !Number.isFinite(lng)) return null;
+    return {
+      name: s.name || 'County health department satellite',
+      lat,
+      lng,
+      address: s.address || null,
+      phone: s.phone || null,
+      county: s.county || null,
+      operator: s.operator || null,
+      url: s.url || null,
+      category: 'water',
+      waterResourceType: resolveWaterResourceType(
+        s.waterResourceType || 'testing'
+      ),
+      venueType: s.venueType || 'health_dept',
+      verified: typeof s.verified === 'boolean' ? s.verified : true,
+      source: s.source || 'NC county health department satellite',
+    };
+  }
+
+  /**
+   * @param {object} s
+   * @returns {object | null}
+   */
+  function normalizeCampusWaterRow(s) {
+    if (!s) return null;
+    const lat = Number(s.lat);
+    const lng = Number(s.lng);
+    if (!Number.isFinite(lat) || !Number.isFinite(lng)) return null;
+    return {
+      name: s.name || 'Campus water access',
+      lat,
+      lng,
+      address: s.address || null,
+      phone: s.phone || null,
+      url: s.url || null,
+      system: s.system || null,
+      publicAccess: typeof s.publicAccess === 'boolean' ? s.publicAccess : null,
+      category: 'water',
+      waterResourceType: resolveWaterResourceType(
+        s.waterResourceType || 'fixture'
+      ),
+      venueType: s.venueType || 'campus',
+      verified: typeof s.verified === 'boolean' ? s.verified : false,
+      inferenceNote:
+        s.inferenceNote ||
+        "Campus facility - drinking water typically available during open hours. Isn't individually verified.",
+      stationNote: s.stationNote || null,
+      source: s.source || 'NC public campus directory',
+    };
+  }
+
+  /**
+   * @param {unknown} payload
+   * @returns {object[]}
+   */
+  function rowsFromPayload(payload) {
+    if (Array.isArray(payload)) return payload;
+    if (payload && Array.isArray(payload.sites)) return payload.sites;
+    return [];
+  }
+
+  async function loadWaterAccessNorthCarolina() {
+    if (waterAccessCache) return waterAccessCache;
+
+    const res = await fetch(WATER_ACCESS_NC_JSON);
+    if (!res.ok) throw new Error(`Water access failed to load: ${res.status}`);
+    const payload = await res.json();
+    waterAccessCache = rowsFromPayload(payload)
+      .map(normalizeWaterAccessRow)
+      .filter(Boolean);
+
+    console.log(
+      `Loaded ${waterAccessCache.length} NC water fixtures (OpenStreetMap cache)`
+    );
+    return waterAccessCache;
+  }
+
+  async function loadWellTestingNorthCarolina() {
+    if (wellTestingCache) return wellTestingCache;
+
+    const res = await fetch(WELL_TESTING_NC_JSON);
+    if (!res.ok) throw new Error(`Well testing failed to load: ${res.status}`);
+    const payload = await res.json();
+    wellTestingCache = rowsFromPayload(payload)
+      .map(normalizeWellTestingRow)
+      .filter(Boolean);
+
+    console.log(
+      `Loaded ${wellTestingCache.length} NC well-testing contacts (county health)`
+    );
+    return wellTestingCache;
+  }
+
+  async function loadWaterAssistanceNorthCarolina() {
+    if (waterAssistanceCache) return waterAssistanceCache;
+
+    const res = await fetch(WATER_ASSISTANCE_NC_JSON);
+    if (!res.ok) {
+      throw new Error(`Water assistance failed to load: ${res.status}`);
+    }
+    const payload = await res.json();
+    waterAssistanceCache = rowsFromPayload(payload)
+      .map(normalizeWaterAssistanceRow)
+      .filter(Boolean);
+
+    console.log(
+      `Loaded ${waterAssistanceCache.length} NC water bill-help programs (curated)`
+    );
+    return waterAssistanceCache;
+  }
+
+  async function loadLibrariesNorthCarolina() {
+    if (librariesCache) return librariesCache;
+
+    const res = await fetch(LIBRARIES_NC_JSON);
+    if (!res.ok) throw new Error(`Libraries failed to load: ${res.status}`);
+    const payload = await res.json();
+    librariesCache = rowsFromPayload(payload)
+      .map(normalizeLibrariesRow)
+      .filter(Boolean);
+
+    console.log(
+      `Loaded ${librariesCache.length} NC public library branches (inferred water)`
+    );
+    return librariesCache;
+  }
+
+  async function loadRecCentersNorthCarolina() {
+    if (recCentersCache) return recCentersCache;
+
+    const res = await fetch(REC_CENTERS_NC_JSON);
+    if (!res.ok) throw new Error(`Rec centers failed to load: ${res.status}`);
+    const payload = await res.json();
+    recCentersCache = rowsFromPayload(payload)
+      .map(normalizeRecCenterRow)
+      .filter(Boolean);
+
+    console.log(
+      `Loaded ${recCentersCache.length} NC rec centers (inferred water)`
+    );
+    return recCentersCache;
+  }
+
+  async function loadExtensionOfficesNorthCarolina() {
+    if (extensionOfficesCache) return extensionOfficesCache;
+
+    const res = await fetch(EXTENSION_OFFICES_NC_JSON);
+    if (!res.ok) {
+      throw new Error(`Extension offices failed to load: ${res.status}`);
+    }
+    const payload = await res.json();
+    extensionOfficesCache = rowsFromPayload(payload)
+      .map(normalizeExtensionOfficeRow)
+      .filter(Boolean);
+
+    console.log(
+      `Loaded ${extensionOfficesCache.length} NC Cooperative Extension centers`
+    );
+    return extensionOfficesCache;
+  }
+
+  async function loadTestingLabsNorthCarolina() {
+    if (testingLabsCache) return testingLabsCache;
+
+    const res = await fetch(TESTING_LABS_NC_JSON);
+    if (!res.ok) throw new Error(`Testing labs failed to load: ${res.status}`);
+    const payload = await res.json();
+    testingLabsCache = rowsFromPayload(payload)
+      .map(normalizeTestingLabRow)
+      .filter(Boolean);
+
+    console.log(
+      `Loaded ${testingLabsCache.length} NC certified drinking water labs`
+    );
+    return testingLabsCache;
+  }
+
+  async function loadRestAreasNorthCarolina() {
+    if (restAreasCache) return restAreasCache;
+
+    const res = await fetch(REST_AREAS_NC_JSON);
+    if (!res.ok) throw new Error(`Rest areas failed to load: ${res.status}`);
+    const payload = await res.json();
+    restAreasCache = rowsFromPayload(payload)
+      .map(normalizeRestAreaRow)
+      .filter(Boolean);
+
+    console.log(
+      `Loaded ${restAreasCache.length} NCDOT rest areas / welcome centers`
+    );
+    return restAreasCache;
+  }
+
+  async function loadParksWaterNorthCarolina() {
+    if (parksWaterCache) return parksWaterCache;
+
+    const res = await fetch(PARKS_WATER_NC_JSON);
+    if (!res.ok) throw new Error(`Parks water failed to load: ${res.status}`);
+    const payload = await res.json();
+    parksWaterCache = rowsFromPayload(payload)
+      .map(normalizeParksWaterRow)
+      .filter(Boolean);
+
+    console.log(
+      `Loaded ${parksWaterCache.length} NC / federal park water sites`
+    );
+    return parksWaterCache;
+  }
+
+  async function loadHealthSatellitesNorthCarolina() {
+    if (healthSatellitesCache) return healthSatellitesCache;
+
+    const res = await fetch(HEALTH_SATELLITES_NC_JSON);
+    if (!res.ok) {
+      throw new Error(`Health satellites failed to load: ${res.status}`);
+    }
+    const payload = await res.json();
+    healthSatellitesCache = rowsFromPayload(payload)
+      .map(normalizeHealthSatelliteRow)
+      .filter(Boolean);
+
+    console.log(
+      `Loaded ${healthSatellitesCache.length} NC health department satellites`
+    );
+    return healthSatellitesCache;
+  }
+
+  async function loadCampusWaterNorthCarolina() {
+    if (campusWaterCache) return campusWaterCache;
+
+    const res = await fetch(CAMPUS_WATER_NC_JSON);
+    if (!res.ok) throw new Error(`Campus water failed to load: ${res.status}`);
+    const payload = await res.json();
+    campusWaterCache = rowsFromPayload(payload)
+      .map(normalizeCampusWaterRow)
+      .filter(Boolean);
+
+    console.log(
+      `Loaded ${campusWaterCache.length} NC campus water resources`
+    );
+    return campusWaterCache;
+  }
+
+  /**
+   * Live Overpass query around a point (fixtures only). Returns [] on failure.
+   * @param {number} centerLat
+   * @param {number} centerLng
+   * @param {number} radiusMiles
+   * @returns {Promise<object[]>}
+   */
+  async function fetchWaterAccessOverpassLive(
+    centerLat,
+    centerLng,
+    radiusMiles
+  ) {
+    const radiusM = Math.max(1, Math.round(Number(radiusMiles) * 1609.34));
+    const query = `
+[out:json][timeout:25];
+(
+  node["amenity"="drinking_water"](around:${radiusM},${centerLat},${centerLng});
+  way["amenity"="drinking_water"](around:${radiusM},${centerLat},${centerLng});
+  node["drinking_water"="yes"](around:${radiusM},${centerLat},${centerLng});
+  way["drinking_water"="yes"](around:${radiusM},${centerLat},${centerLng});
+  node["amenity"="water_point"](around:${radiusM},${centerLat},${centerLng});
+  way["amenity"="water_point"](around:${radiusM},${centerLat},${centerLng});
+  node["man_made"="water_tap"](around:${radiusM},${centerLat},${centerLng});
+  way["man_made"="water_tap"](around:${radiusM},${centerLat},${centerLng});
+  node["fountain"="drinking"](around:${radiusM},${centerLat},${centerLng});
+  way["fountain"="drinking"](around:${radiusM},${centerLat},${centerLng});
+  node["drinking_water:refill"="yes"](around:${radiusM},${centerLat},${centerLng});
+  way["drinking_water:refill"="yes"](around:${radiusM},${centerLat},${centerLng});
+);
+out center tags;
+`.trim();
+
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 6000);
+    try {
+      const res = await fetch(OVERPASS_URL, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/x-www-form-urlencoded',
+          Accept: 'application/json',
+        },
+        body: `data=${encodeURIComponent(query)}`,
+        signal: controller.signal,
+      });
+      if (!res.ok) throw new Error(`Overpass HTTP ${res.status}`);
+      const data = await res.json();
+      if (!data || !Array.isArray(data.elements)) {
+        throw new Error('Overpass response missing elements');
+      }
+      /** @type {Map<string, object>} */
+      const byId = new Map();
+      for (const el of data.elements) {
+        const site = mapOverpassWaterElement(el);
+        if (!site) continue;
+        byId.set(site.osmId, site);
+      }
+      return [...byId.values()];
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  /**
+   * Fixtures: live Overpass then cache fallback. Well testing + bill help:
+   * curated JSON only, radius-filtered. Merged result carries waterResourceType.
+   * @param {number} centerLat
+   * @param {number} centerLng
+   * @param {number} radiusMiles
+   * @returns {Promise<object[]>}
+   */
+  async function fetchWaterAccessNear(centerLat, centerLng, radiusMiles) {
+    /** @type {object[]} */
+    let fixtures = [];
+    try {
+      const live = await fetchWaterAccessOverpassLive(
+        centerLat,
+        centerLng,
+        radiusMiles
+      );
+      if (live.length > 0) {
+        console.log(
+          `[ProvideDataSources] water fixtures tier=live sites=${live.length}`
+        );
+        fixtures = live;
+      } else {
+        console.log(
+          '[ProvideDataSources] water fixtures tier=live empty; falling back to cache'
+        );
+        fixtures = filterByRadius(
+          await loadWaterAccessNorthCarolina(),
+          centerLat,
+          centerLng,
+          radiusMiles
+        );
+        console.log(
+          `[ProvideDataSources] water fixtures tier=cache sites=${fixtures.length}`
+        );
+      }
+    } catch (err) {
+      console.warn(
+        '[ProvideDataSources] water fixtures live Overpass failed:',
+        err?.message || err
+      );
+      fixtures = filterByRadius(
+        await loadWaterAccessNorthCarolina(),
+        centerLat,
+        centerLng,
+        radiusMiles
+      );
+      console.log(
+        `[ProvideDataSources] water fixtures tier=cache sites=${fixtures.length}`
+      );
+    }
+
+    const wellTesting = filterByRadius(
+      await loadWellTestingNorthCarolina().catch((err) => {
+        console.warn('[ProvideDataSources]', err?.message || err);
+        return [];
+      }),
+      centerLat,
+      centerLng,
+      radiusMiles
+    );
+    const billHelp = filterByRadius(
+      await loadWaterAssistanceNorthCarolina().catch((err) => {
+        console.warn('[ProvideDataSources]', err?.message || err);
+        return [];
+      }),
+      centerLat,
+      centerLng,
+      radiusMiles
+    );
+    const libraries = filterByRadius(
+      await loadLibrariesNorthCarolina().catch((err) => {
+        console.warn('[ProvideDataSources]', err?.message || err);
+        return [];
+      }),
+      centerLat,
+      centerLng,
+      radiusMiles
+    );
+    const recCenters = filterByRadius(
+      await loadRecCentersNorthCarolina().catch((err) => {
+        console.warn('[ProvideDataSources]', err?.message || err);
+        return [];
+      }),
+      centerLat,
+      centerLng,
+      radiusMiles
+    );
+    const healthSatellites = filterByRadius(
+      await loadHealthSatellitesNorthCarolina().catch((err) => {
+        console.warn('[ProvideDataSources]', err?.message || err);
+        return [];
+      }),
+      centerLat,
+      centerLng,
+      radiusMiles
+    );
+    const campusWater = filterByRadius(
+      await loadCampusWaterNorthCarolina().catch((err) => {
+        console.warn('[ProvideDataSources]', err?.message || err);
+        return [];
+      }),
+      centerLat,
+      centerLng,
+      radiusMiles
+    );
+    const extensionOffices = filterByRadius(
+      await loadExtensionOfficesNorthCarolina().catch((err) => {
+        console.warn('[ProvideDataSources]', err?.message || err);
+        return [];
+      }),
+      centerLat,
+      centerLng,
+      radiusMiles
+    );
+    const testingLabs = filterByRadius(
+      await loadTestingLabsNorthCarolina().catch((err) => {
+        console.warn('[ProvideDataSources]', err?.message || err);
+        return [];
+      }),
+      centerLat,
+      centerLng,
+      radiusMiles
+    );
+    const restAreas = filterByRadius(
+      await loadRestAreasNorthCarolina().catch((err) => {
+        console.warn('[ProvideDataSources]', err?.message || err);
+        return [];
+      }),
+      centerLat,
+      centerLng,
+      radiusMiles
+    );
+    const parksWater = filterByRadius(
+      await loadParksWaterNorthCarolina().catch((err) => {
+        console.warn('[ProvideDataSources]', err?.message || err);
+        return [];
+      }),
+      centerLat,
+      centerLng,
+      radiusMiles
+    );
+
+    console.log(
+      `[ProvideDataSources] water resources merged fixtures=${fixtures.length} testing=${wellTesting.length} bill_help=${billHelp.length} libraries=${libraries.length} rec_centers=${recCenters.length} health_satellites=${healthSatellites.length} campus=${campusWater.length} extension=${extensionOffices.length} labs=${testingLabs.length} rest_areas=${restAreas.length} parks=${parksWater.length}`
+    );
+    return [
+      ...fixtures,
+      ...wellTesting,
+      ...billHelp,
+      ...libraries,
+      ...recCenters,
+      ...healthSatellites,
+      ...campusWater,
+      ...extensionOffices,
+      ...testingLabs,
+      ...restAreas,
+      ...parksWater,
+    ];
+  }
+
   async function fetchAllResources(centerLat, centerLng, radiusMiles) {
     const safe = async (fn) => {
       try {
@@ -1373,17 +2258,25 @@
       }
     };
 
-    const [snap, foodBanks, mealsAllAges, summerMeals, cepSchools, wic] =
-      await Promise.all([
-        safe(() => fetchSnapNear(centerLat, centerLng, radiusMiles)),
-        safe(() =>
-          fetchFeedingAmericaFoodBanks(centerLat, centerLng, radiusMiles)
-        ),
-        safe(() => fetchFreeMealsAllAgesNear(centerLat, centerLng, radiusMiles)),
-        safe(() => fetchSummerMealsNear(centerLat, centerLng, radiusMiles)),
-        safe(() => fetchCepSchoolsNear(centerLat, centerLng, radiusMiles)),
-        safe(() => fetchWicNear(centerLat, centerLng, radiusMiles)),
-      ]);
+    const [
+      snap,
+      foodBanks,
+      mealsAllAges,
+      summerMeals,
+      cepSchools,
+      wic,
+      waterAccess,
+    ] = await Promise.all([
+      safe(() => fetchSnapNear(centerLat, centerLng, radiusMiles)),
+      safe(() =>
+        fetchFeedingAmericaFoodBanks(centerLat, centerLng, radiusMiles)
+      ),
+      safe(() => fetchFreeMealsAllAgesNear(centerLat, centerLng, radiusMiles)),
+      safe(() => fetchSummerMealsNear(centerLat, centerLng, radiusMiles)),
+      safe(() => fetchCepSchoolsNear(centerLat, centerLng, radiusMiles)),
+      safe(() => fetchWicNear(centerLat, centerLng, radiusMiles)),
+      safe(() => fetchWaterAccessNear(centerLat, centerLng, radiusMiles)),
+    ]);
 
     if (!summerMeals.length) {
       const summerProbe = { season: 'summer' };
@@ -1403,6 +2296,7 @@
         ...summerMeals,
         ...cepSchools,
         ...wic,
+        ...waterAccess,
       ]),
       summerMealsCount: summerMeals.length,
       cepSchoolsCount: cepSchools.length,
@@ -1428,6 +2322,30 @@
       return transitDataCache;
     } catch (err) {
       console.error('loadTransitData failed:', err);
+      return null;
+    }
+  }
+
+  async function loadWaterQualityData() {
+    if (waterQualityCache) return waterQualityCache;
+
+    try {
+      const res = await fetch(NC_WATER_SYSTEMS_JSON);
+      if (!res.ok) {
+        throw new Error(`Water quality data failed to load: ${res.status}`);
+      }
+      const geojson = await res.json();
+      if (
+        !geojson ||
+        geojson.type !== 'FeatureCollection' ||
+        !Array.isArray(geojson.features)
+      ) {
+        throw new Error('Invalid water quality GeoJSON format');
+      }
+      waterQualityCache = geojson;
+      return waterQualityCache;
+    } catch (err) {
+      console.error('loadWaterQualityData failed:', err);
       return null;
     }
   }
@@ -1486,6 +2404,24 @@
     return '#dc2626';
   }
 
+  function getWaterRiskColor(score) {
+    if (score === null || score === undefined || score === '') return null;
+
+    const v = parseFloat(score);
+    if (Number.isNaN(v)) return null;
+
+    if (v <= 0.25) {
+      const t = v / 0.25;
+      return lerpColor('#dbeafe', '#60a5fa', t);
+    }
+    if (v <= 0.5) {
+      const t = (v - 0.25) / 0.25;
+      return lerpColor('#60a5fa', '#f59e0b', t);
+    }
+    const t = Math.min(1, (v - 0.5) / 0.5);
+    return lerpColor('#f59e0b', '#b91c1c', t);
+  }
+
   function getNearestStop(lat, lng, stopFeatures) {
     if (!stopFeatures || stopFeatures.length === 0) return null;
 
@@ -1530,14 +2466,28 @@
     fetchCepSchoolsNear,
     fetchFreeMealsAllAgesNear,
     fetchWicNear,
+    fetchWaterAccessNear,
     loadSnapNorthCarolina,
     loadCepSchoolsNorthCarolina,
     loadSummerMealsNorthCarolina,
     loadWicNorthCarolina,
+    loadWaterAccessNorthCarolina,
+    loadWellTestingNorthCarolina,
+    loadWaterAssistanceNorthCarolina,
+    loadLibrariesNorthCarolina,
+    loadRecCentersNorthCarolina,
+    loadExtensionOfficesNorthCarolina,
+    loadTestingLabsNorthCarolina,
+    loadRestAreasNorthCarolina,
+    loadParksWaterNorthCarolina,
+    loadHealthSatellitesNorthCarolina,
+    loadCampusWaterNorthCarolina,
     loadTransitData,
+    loadWaterQualityData,
     getNearestStop,
     getSnapStoreCategory,
     getFoodDesertColor,
+    getWaterRiskColor,
     normalizeFoodAccessShare,
     geocodeAddress,
     reverseGeocode: reverseGeocodeWithPhoton,

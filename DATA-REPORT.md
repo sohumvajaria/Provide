@@ -1,7 +1,7 @@
 # Provide Data Inventory Report
 
-**Generated:** 2026-07-14  
-**Scope:** North Carolina–first food access map (`data/` caches + live sources used by `data-sources.js`)  
+**Generated:** 2026-08-22  
+**Scope:** North Carolina–first food access map with drinking water as a nutrition-security dimension (`data/` caches + live sources used by `data-sources.js`)  
 **Method:** Exact counts from local JSON/GeoJSON files; live USDA ArcGIS counts for SNAP; Feeding America ArcGIS fallback probed remotely.
 
 ---
@@ -16,8 +16,16 @@
 | Food pantries (NC 211) | **502** | Statewide |
 | Free meals / soup kitchens, all ages (NC 211) | **188** | Statewide |
 | WIC clinics | **158** | Statewide |
+| Drinking water access (OSM) | **674** | Statewide; community-mapped fixtures |
+| Well / water testing (county health) | **100** | Verified health department contacts |
+| Water bill help (curated) | **3** | Sparse statewide; 2-1-1 referral when none nearby |
+| Libraries (inferred water) | **393** | Venue-type inference; `verified: false` |
+| Rec centers (inferred water) | **49** | Partial city coverage; inferred |
+| Health department satellites | **9** | Wake County satellites (verified testing) |
+| Campus water (inferred) | **58** | NCCCS campuses; inferred |
+| **Water resources placeable subtotal** | **1,286** | 725 verified · 561 unverified |
 | Food Bank CENC FoodFinder sites | **549** | Regional partner network |
-| **Cached location subtotal** | **2,090** | Before live SNAP / summer meals / Feeding America |
+**Cached location subtotal** | **3,376** | Before live SNAP / summer meals / Feeding America / live Overpass; includes 1,286 placeable water rows |
 
 ### Overlay & support layers (bundled)
 
@@ -28,6 +36,7 @@
 | Non-desert tracts | **1,842** |
 | Transit routes (LineString) | **820** |
 | Transit stops (Point) | **9,226** |
+| Water quality counties (`nc-water-systems.geojson`) | **100** |
 | Transit GeoJSON features total | **10,046** |
 | Volunteer opportunities (sample listings) | **5** |
 
@@ -176,7 +185,50 @@ Provide combines up to three pantry-related sources, then dedupes.
 
 ---
 
-### 6. Food access / food desert overlay
+### 6. Water resources (drinking water, testing, bill help)
+
+Provide maps three `waterResourceType` filters: **Drinking Water** (`fixture`), **Water Testing** (`testing`), and **Water Bill Help** (`bill_help`). Pins also carry `venueType` and `verified` so inferred venues stay distinguishable from confirmed fixtures.
+
+#### Verified fixtures and confirmed service contacts
+
+These rows assert a real drinking-water fixture, a health-department testing contact, or a curated bill-help program. They render as filled `--water` markers.
+
+| Source | File | Count | Placeable | `waterResourceType` | `venueType` | Why verified |
+|---|---|---:|---:|---|---|---|
+| OpenStreetMap drinking water (explicit tags) | `data/water-access-nc.json` | **674** | **674** | fixture | mostly `mapped_fixture`; some `rest_area` | OSM tags naming drinking water (or equivalent). **61** bare rest-area rows in this file are `verified: false` (see inferences). |
+| County health well testing | `data/well-testing-nc.json` | **100** | **100** | testing | `health_dept` | Official county health department contacts for private-well testing |
+| Health department satellites | `data/health-satellites-nc.json` | **9** | **9** | testing | `health_dept` | Named satellite clinics from county directories (currently Wake) |
+| Water bill assistance (curated) | `data/water-assistance-nc.json` | **3** | **3** | bill_help | `utility_program` | Manually curated utility/county programs; sparse on purpose |
+
+#### Venue-type inferences (not individually verified)
+
+These directories list public buildings or campuses where drinking water is typically available during open hours. Provide does **not** claim a mapped fountain at each site. They render as hollow / lower-opacity `--water` markers and must show an `inferenceNote` in the detail panel.
+
+| Source | File | Count | Placeable | `venueType` | Why inferred |
+|---|---|---:|---:|---|---|
+| NC public libraries | `data/libraries-nc.json` | **393** | **393** | `library` | State Library directory; water assumed during open hours |
+| Municipal / county rec centers | `data/rec-centers-nc.json` | **49** | **49** | `rec_center` | Parks & recreation directories (partial city coverage) |
+| NC community college campuses | `data/campus-water-nc.json` | **58** | **58** | `campus` | Campus-level directory points; not building-level fixtures |
+| Bare OSM rest areas (no drinking_water tag) | subset of `water-access-nc.json` | **61** | **61** | `rest_area` | Rest area amenity present; water not individually tagged |
+
+**Placeable water total: 1,286** (725 verified · 561 unverified).
+
+**Explorer behavior:** three filters matching `waterResourceType`; a single “Show unverified locations” checkbox (default on); bill-help empty searches append a 2-1-1 / nc211.org notice because only three curated programs exist statewide.
+
+**Live path:** `fetchWaterAccessNear()` merges OSM (live Overpass or cache), well testing, bill help, libraries, rec centers, health satellites, and campus rows, filtered by search radius.
+
+**Refresh:** `npm run fetch-water-access` plus the per-source fetch scripts for libraries, rec centers, health satellites, campus, well testing, and assistance.
+
+**Known limitations:**
+
+1. **Coverage is uneven.** OSM density and municipal open-data coverage vary widely; rural counties are under-represented.
+2. **Inferred venues are not fixtures.** A library or campus pin means “water is typically available here when open,” not a surveyed fountain.
+3. **Bill help is intentionally sparse.** Absence of a pin must not be read as “no help exists”; use 2-1-1.
+4. **Addresses may be missing** on OSM nodes; Provide never fabricates addresses or phones.
+
+---
+
+### 7. Food access / food desert overlay
 
 | | |
 |---|---|
@@ -192,7 +244,29 @@ Example attributes: `County`, `PovertyRate`, `MedianFamilyIncome`, `LILATracts_1
 
 ---
 
-### 7. Transit overlay
+### 8. Water quality overlay (Water Quality Tracker)
+
+| | |
+|---|---|
+| **What it is** | County choropleth of drinking water quality risk for regulated community water systems |
+| **Explorer layer** | Water Quality Tracker (mutually exclusive with Food Scarcity Tracker) |
+| **Source** | EPA Envirofacts SDWIS REST (`WATER_SYSTEM` + `GEOGRAPHIC_AREA` + health-based `VIOLATION`) |
+| **Bundled file** | `data/nc-water-systems.geojson` |
+| **Count** | **100** NC counties |
+| **Risk metric** | `riskScore` = share of community water systems serving the county with ≥1 health-based violation in the last 3 years (`null` when `systemCount` is 0) |
+| **Example fields** | `county`, `countyFips`, `systemCount`, `populationServed`, `healthViolations`, `systemsInViolation`, `contaminants`, `lastViolationDate`, `riskScore` |
+| **Refresh** | `npm run prepare-water-quality` |
+
+**Known limitations:**
+
+1. **Reported regulatory violations for community water systems (CWS) only.** SDWIS does not describe private wells, which serve a large share of rural NC households. A low county `riskScore` must not be read as “safe well water.”
+2. **Health-based window is the last 3 compliance years** from pipeline run date; older resolved issues drop out of the score.
+3. **Multi-county systems** (when present) count toward each served county via `county_served`; population served can be attributed to more than one county.
+4. **Contaminant labels in the GeoJSON are EPA contaminant codes** as returned by Envirofacts (no invented chemical names).
+
+---
+
+### 9. Transit overlay
 
 | | |
 |---|---|
@@ -205,7 +279,7 @@ Example attributes: `County`, `PovertyRate`, `MedianFamilyIncome`, `LILATracts_1
 
 ---
 
-### 8. Volunteer opportunities (Provide feature, not USDA/211)
+### 10. Volunteer opportunities (Provide feature, not USDA/211)
 
 | | |
 |---|---|
@@ -238,8 +312,11 @@ For a given address/ZIP + radius, `fetchAllResources()` gathers:
 5. Free meals all ages / soup kitchens (live or cache)  
 6. Summer meals under 18 (live)  
 7. WIC (full NC cache filtered by radius)  
+8. Drinking water and related water resources (OSM live/cache, well testing, bill help, libraries, rec centers, health satellites, campus)  
 
 Results are filtered by radius and deduped (including SNAP store-type merge rules).
+
+Optional choropleths (not part of `fetchAllResources`): Food Scarcity Tracker (`nc-food-desert.geojson`) and Water Quality Tracker (`nc-water-systems.geojson`); only one may be active at a time.
 
 ---
 
@@ -250,7 +327,10 @@ Results are filtered by radius and deduped (including SNAP store-type merge rule
 3. **Summer meals have no local snapshot**, so the inventory cannot assert a fixed NC site count today.  
 4. **NC 211 caches omit phones** (0 phones in both pantry and soup-kitchen files).  
 5. **Pantry-like feeds overlap** — 211 (502) + CENC (549) + Feeding America (7 NC banks on fallback layer); runtime dedupe reduces double-counting on the map.  
-6. **Home marketing numbers** (e.g. 502 pantries, 188 meal sites, 158 WIC, 549 CENC, 9,226 stops, 353 deserts) match these exact local counts.
+6. **Home marketing numbers** (e.g. 502 pantries, 188 meal sites, 158 WIC, 549 CENC, **1,286** placeable water resources, 9,226 stops, 353 deserts) match these exact local counts.  
+7. **OSM drinking water coverage is uneven** and skewed toward urban and park areas; many rural fixtures are unmapped. Inferred venues (libraries, campuses, rec centers) fill some gaps but are not surveyed fixtures.  
+8. **SDWIS water quality reflects reported CWS violations only** and says nothing about private wells, which serve a large share of rural NC households.  
+9. **Water bill help lists only 3 curated programs statewide**; Explorer shows a 2-1-1 referral when a search has zero `bill_help` hits.
 
 ---
 
@@ -265,7 +345,9 @@ Results are filtered by radius and deduped (including SNAP store-type merge rule
 | Meals (all ages) | NC 211 | Live + `nc211-soup-kitchens.json` |
 | Meals (under 18) | [USDA Meals for Kids](https://www.fns.usda.gov/meals4kids) | Live only |
 | WIC | NC DHHS WIC Agency Directory | `wic-nc.json` |
+| Drinking water / water services | OpenStreetMap / Overpass + NC directories | Live + water JSON caches (see §6) |
 | Food deserts | USDA Food Access Research Atlas 2019 | `nc-food-desert.geojson` |
+| Water quality | EPA Envirofacts SDWIS | `nc-water-systems.geojson` |
 | Transit | NC GTFS feeds | `gtfs-nc-routes.geojson` |
 
 Provide aggregates and presents public data; it is not itself the system of record for eligibility or referral. For casework, defer to 2-1-1, county DSS, and official WIC enrollment channels.

@@ -1,0 +1,50 @@
+[
+  {
+    "name": "City of Raleigh Utility Customer Assistance Program (UCAP)",
+    "address": "220 Swinburne St, Raleigh, NC 27640",
+    "phone": null,
+    "county": "Wake",
+    "lat": 35.781064199461,
+    "lng": -78.585411220742,
+    "programUrl": "https://raleighnc.gov/water-and-sewer/services/payment-assistance-utility-customers",
+    "administers": "Wake County Human Services (eligibility screening)",
+    "notes": "Up to $275 per fiscal year for eligible Raleigh water/sewer customers until funds are exhausted. Apply via Wake County Human Services.",
+    "category": "water",
+    "waterResourceType": "bill_help",
+    "venueType": "utility_program",
+    "verified": true,
+    "source": "Local utility / county DSS (curated)"
+  },
+  {
+    "name": "City of Durham Water Hardship Assistance",
+    "address": null,
+    "phone": null,
+    "county": "Durham",
+    "lat": null,
+    "lng": null,
+    "programUrl": "https://www.durhamnc.gov/5464/Utility-Bill-Assistance",
+    "administers": "City of Durham Water Management",
+    "notes": "Monthly credits for qualifying customers and situational hardship assistance for city water/sewer accounts. Apply via City of Durham forms.",
+    "category": "water",
+    "waterResourceType": "bill_help",
+    "venueType": "utility_program",
+    "verified": true,
+    "source": "Local utility / county DSS (curated)"
+  },
+  {
+    "name": "CFPUA Assist (Cape Fear Public Utility Authority)",
+    "address": "1650 Greenfield St, Wilmington, NC 28401",
+    "phone": "910-798-3500",
+    "county": "New Hanover",
+    "lat": 34.218039730786,
+    "lng": -77.925717066498,
+    "programUrl": "https://cfpua.org/818/Financial-Assistance",
+    "administers": "New Hanover County Department of Social Services",
+    "notes": "Emergency financial assistance for CFPUA water and sewer bills administered with New Hanover County DSS.",
+    "category": "water",
+    "waterResourceType": "bill_help",
+    "venueType": "utility_program",
+    "verified": true,
+    "source": "Local utility / county DSS (curated)"
+  }
+]

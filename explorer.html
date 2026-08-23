@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Explorer — Provide</title>
+  <title>Explorer - Provide</title>
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -82,6 +82,7 @@
         </button>
       </div>
 
+      <div id="sidebar-body">
       <div id="filters-drawer-panel" class="mobile-drawer-panel">
         <div class="mobile-drawer-header mobile-only">
           <span class="mobile-drawer-title">Filters &amp; layers</span>
@@ -124,7 +125,7 @@
             Summer Meals (under 18)
             <span class="info-tooltip" tabindex="0" aria-label="Free summer meals for children and teens 18 and under. Default on in summer; CEP schools are a separate school-year layer.">
               <span class="info-icon">?</span>
-              <span class="info-bubble">Free summer meal sites (SFSP/SSO) for kids and teens 18 and under. Active June–August. Sourced from NC DPI with USDA fill. CEP schools are a separate layer for the school year.</span>
+              <span class="info-bubble">Free summer meal sites (SFSP/SSO) for kids and teens 18 and under. Active June-August. Sourced from NC DPI with USDA fill. CEP schools are a separate layer for the school year.</span>
             </span>
           </label>
           <label class="filter-item">
@@ -133,7 +134,7 @@
             CEP Schools
             <span class="info-tooltip" tabindex="0" aria-label="Community Eligibility Provision schools: free breakfast and lunch for every enrolled student during the school year.">
               <span class="info-icon">?</span>
-              <span class="info-bubble">NC schools in CEP: free breakfast and lunch for every enrolled student, no application. Active during the school year (Sep–May); greyed in summer.</span>
+              <span class="info-bubble">NC schools in CEP: free breakfast and lunch for every enrolled student, no application. Active during the school year (Sep-May); greyed in summer.</span>
             </span>
           </label>
           <label class="filter-item">
@@ -145,6 +146,51 @@
               <span class="info-bubble">WIC clinics offering nutrition support for pregnant women, new mothers, and children under 5. Appointment usually required.</span>
             </span>
           </label>
+          <label class="filter-item">
+            <input type="checkbox" class="filter-cb" data-type="water" checked />
+            <span class="filter-dot water-dot"></span>
+            Drinking Water
+            <span class="info-tooltip" tabindex="0" aria-label="Public drinking water sites: OpenStreetMap fixtures plus inferred venues such as libraries, parks, and campuses. Unverified sites are hollow markers.">
+              <span class="info-icon">?</span>
+              <span class="info-bubble">Public drinking water sites: OpenStreetMap fixtures plus inferred venues such as libraries, parks, and campuses. Filled markers are verified listings; hollow markers are inferred and aren't individually confirmed.</span>
+            </span>
+          </label>
+          <label class="filter-item">
+            <input type="checkbox" class="filter-cb" data-type="water-well" checked />
+            <span class="filter-dot water-dot"></span>
+            Water Testing
+            <span class="info-tooltip" tabindex="0" aria-label="County health departments and labs that offer private well water testing. Private wells aren't covered by EPA drinking water regulations.">
+              <span class="info-icon">?</span>
+              <span class="info-bubble">County health departments and labs that offer private well water testing. Private wells aren't covered by EPA drinking water regulations. Testing is the only way to know what's in your water.</span>
+            </span>
+          </label>
+          <label class="filter-item">
+            <input type="checkbox" class="filter-cb" data-type="water-bill" checked />
+            <span class="filter-dot water-dot"></span>
+            Water Bill Help
+            <span class="info-tooltip" tabindex="0" aria-label="Local utility or county programs that may help with water bills. Call first to confirm current program availability.">
+              <span class="info-icon">?</span>
+              <span class="info-bubble">Local utility or county programs that may help with water bills. Call first to confirm current program availability before relying on this assistance. Coverage is sparse; call 2-1-1 for more options.</span>
+            </span>
+          </label>
+          <label class="filter-item filter-item--nested">
+            <input type="checkbox" id="water-show-unverified" checked />
+            Show unverified locations
+            <span class="info-tooltip" tabindex="0" aria-label="Unverified sites are inferred from venue type, such as libraries or rest areas. They aren't individually confirmed drinking water fixtures.">
+              <span class="info-icon">?</span>
+              <span class="info-bubble">Unverified sites are inferred from venue type (libraries, parks, campuses, rest areas, and similar). They appear as hollow markers. Turn off to show only verified water listings.</span>
+            </span>
+          </label>
+          <div class="water-verification-legend" aria-hidden="true">
+            <span class="legend-item">
+              <span class="filter-dot water-dot"></span>
+              Verified
+            </span>
+            <span class="legend-item">
+              <span class="filter-dot water-unverified-dot"></span>
+              Unverified (inferred)
+            </span>
+          </div>
         </div>
       </div>
 
@@ -189,6 +235,40 @@
           </div>
         </div>
 
+        <label class="scarcity-toggle">
+          <input type="checkbox" id="water-quality-toggle" class="scarcity-toggle-input" />
+          <span class="water-quality-label scarcity-toggle-title">Water Quality Tracker</span>
+          <span class="info-tooltip align-right" tabindex="0" aria-label="EPA drinking water violation data by community water system service area where available, with county estimates as fallback. Share of systems or violation intensity over the last 3 years.">
+            <span class="info-icon">?</span>
+            <span class="info-bubble">EPA drinking water violation data by community water system service area where available, with county estimates when boundaries are incomplete. Private wells aren't included.</span>
+          </span>
+          <span class="scarcity-badge">EPA</span>
+        </label>
+
+        <p class="scarcity-desc">
+          Per water system where service areas exist; county estimate otherwise
+        </p>
+
+        <div id="water-quality-legend" class="scarcity-legend hidden" hidden>
+          <div class="food-desert-legend">
+            <div class="legend-title">Drinking Water Risk</div>
+            <div class="water-legend-gradient-bar"></div>
+            <div class="legend-labels">
+              <span>Low</span>
+              <span>Moderate</span>
+              <span>High</span>
+              <span>Severe</span>
+            </div>
+            <div class="legend-items">
+              <div class="legend-item">
+                <span class="legend-swatch" style="background:#e5e7eb; border: 1px solid #94a3b8;"></span>
+                <span>No data available</span>
+              </div>
+            </div>
+            <div class="legend-source">Source: EPA SDWIS, last 3 compliance years</div>
+          </div>
+        </div>
+
         <div class="overlay-toggle-row" id="transit-toggle-row">
           <label class="scarcity-toggle toggle-label" for="transit-toggle">
             <input type="checkbox" id="transit-toggle" class="scarcity-toggle-input" />
@@ -206,6 +286,18 @@
           <p class="scarcity-desc overlay-note">Loads on first use · stop markers appear at zoom 13+</p>
         </div>
       </section>
+
+      <div class="mobile-filters-prefs mobile-only">
+        <p class="mobile-filters-prefs-label">Display</p>
+        <div class="pref-controls">
+          <button type="button" class="pref-btn" data-theme-toggle aria-pressed="false">Dark mode</button>
+          <div class="font-size-controls" role="group" aria-label="Font size">
+            <button type="button" class="pref-btn font-scale-btn" data-font-scale-btn="normal" aria-pressed="true">A</button>
+            <button type="button" class="pref-btn font-scale-btn" data-font-scale-btn="large" aria-pressed="false">A+</button>
+            <button type="button" class="pref-btn font-scale-btn" data-font-scale-btn="xlarge" aria-pressed="false">A++</button>
+          </div>
+        </div>
+      </div>
       </div>
 
       <div id="results-drawer-panel" class="mobile-drawer-panel">
@@ -240,7 +332,7 @@
           <div class="results-header-top">
             <span class="field-label">Results</span>
             <div class="results-header-actions">
-              <span id="results-count">—</span>
+              <span id="results-count">-</span>
               <button
                 type="button"
                 id="desktop-results-expand-btn"
@@ -283,10 +375,11 @@
         </div>
       </div>
       </div>
+      </div>
 
       <footer id="sidebar-footer">
         <div class="pref-controls">
-          <button type="button" id="theme-toggle" class="pref-btn" aria-pressed="false">Dark mode</button>
+          <button type="button" id="theme-toggle" class="pref-btn" data-theme-toggle aria-pressed="false">Dark mode</button>
           <div class="font-size-controls" role="group" aria-label="Font size">
             <button type="button" class="pref-btn font-scale-btn" data-font-scale-btn="normal" aria-pressed="true">A</button>
             <button type="button" class="pref-btn font-scale-btn" data-font-scale-btn="large" aria-pressed="false">A+</button>
@@ -346,6 +439,11 @@
           <span class="stat-num">0</span>
           <span class="stat-label">WIC</span>
         </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item" id="stat-water">
+          <span class="stat-num">0</span>
+          <span class="stat-label">Water resources</span>
+        </div>
       </div>
 
       <div class="explorer-help-anchor">
@@ -362,11 +460,8 @@
 
   <div id="mobile-drawer-backdrop" class="mobile-drawer-backdrop hidden" aria-hidden="true"></div>
 
-  <div data-site-footer></div>
-
   <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" aria-hidden="true">↑ Top</button>
 
-  <script defer src="site-footer.js"></script>
   <script defer src="preferences.js"></script>
   <script defer src="vendor/leaflet/leaflet.js"></script>
   <script defer src="data-sources.js"></script>

@@ -8,6 +8,7 @@ const colors = {
   free_meals_under_18: '#EC4899',
   cep: '#0D9488',
   wic: '#A855F7',
+  water: '#0EA5E9',
 };
 
 const CATEGORY_LABELS = {
@@ -17,7 +18,34 @@ const CATEGORY_LABELS = {
   free_meals_under_18: 'Free Meals (under 18)',
   cep: 'CEP Schools',
   wic: 'WIC Location',
+  water: 'Drinking Water',
 };
+
+const WATER_SUBTYPE_LABELS = {
+  fixture: 'Drinking Water',
+  testing: 'Water Testing',
+  bill_help: 'Water Bill Help',
+};
+
+/** Default credibility copy when a venue lacks inferenceNote. */
+const WATER_VENUE_INFERENCE_DEFAULTS = {
+  library:
+    "Public building - drinking water typically available during open hours. Isn't individually verified.",
+  park:
+    "Public park - drinking water typically available during open hours. Isn't individually verified.",
+  rec_center:
+    "Public recreation / community center - drinking water typically available during open hours. Isn't individually verified.",
+  campus:
+    "Campus facility - drinking water typically available during open hours. Isn't individually verified.",
+  rest_area:
+    "Rest area - drinking water typically available during open hours. Isn't individually verified.",
+};
+
+const WATER_HOURS_CAVEAT =
+  'Confirm hours before you go; water access depends on when the site is open.';
+
+const WATER_PRIVATE_WELL_LINE =
+  "Private wells aren't covered by EPA drinking water regulations. Testing is the only way to know what's in your water.";
 
 /** Filter checkbox data-type -> resource filter id */
 const FILTER_TYPE_MAP = {
@@ -27,6 +55,9 @@ const FILTER_TYPE_MAP = {
   'meal-under18': 'free_meals_under_18',
   cep: 'cep',
   wic: 'wic',
+  water: 'water',
+  'water-well': 'water_well_testing',
+  'water-bill': 'water_bill_help',
 };
 
 const CARD_CLASS_MAP = {
@@ -36,15 +67,21 @@ const CARD_CLASS_MAP = {
   free_meals_under_18: 'meal-under18',
   cep: 'cep',
   wic: 'wic',
+  water: 'water',
+  water_well_testing: 'water-well',
+  water_bill_help: 'water-bill',
 };
 
 const SEASONAL_INACTIVE_FILL = '#9CA3AF';
 
 const SCARCITY_TRACKER_LABEL = 'Food Scarcity Tracker';
+const WATER_QUALITY_LABEL = 'Water Quality Tracker';
 
 // ─── State ────────────────────────────────────────────────────
 let map;
 let markersLayer = [];
+let markersLayerGroup = null;
+let resourceMarkerRenderer = null;
 let radiusCircle = null;
 let selectedMiles = 2;
 let resourceLoadTimer = 0;
@@ -53,6 +90,8 @@ let searchCenter = null;
 let searchGeneration = 0;
 let foodDesertLayer = null;
 let foodDesertData = null;
+let waterQualityLayer = null;
+let waterQualityData = null;
 let transitLayer = null;
 let transitStopLayer = null;
 let transitRouteFeatures = [];
@@ -179,7 +218,7 @@ function addResilientTileLayer(targetMap) {
 
     if (index >= MAP_TILE_PROVIDERS.length) {
       showMapBootError(
-        'Map tiles could not be loaded. If you are in China or on a restricted network, try a VPN or check that tile servers are reachable.'
+        "Map tiles couldn't be loaded. If you're in China or on a restricted network, try a VPN or check that tile servers are reachable."
       );
       return;
     }
@@ -232,6 +271,10 @@ function initMap() {
     zoomControl: !isPreview,
   });
 
+  // Canvas path renderer: hundreds of circleMarkers as SVG DOM nodes are too slow.
+  resourceMarkerRenderer = L.canvas({ padding: 0.5 });
+  markersLayerGroup = L.layerGroup().addTo(map);
+
   addResilientTileLayer(map);
 
   map.on('zoomend', updateTransitStopVisibility);
@@ -266,15 +309,31 @@ function getActiveCategories() {
 
 /**
  * CEP schools share category free_meals_under_18 but use filter id "cep".
- * Summer kids meals use filter id "free_meals_under_18".
+ * Water subtypes share category "water" but use distinct filter ids.
  */
 function getResourceFilterId(resource) {
   if (resource && resource.cepStatus === true) return 'cep';
+  if (resource?.category === 'water') {
+    const subtype = resource.waterResourceType || 'fixture';
+    if (subtype === 'testing' || subtype === 'well_testing') {
+      return 'water_well_testing';
+    }
+    if (subtype === 'bill_help') return 'water_bill_help';
+    return 'water';
+  }
   return resource?.category;
 }
 
 function getResourceDisplayLabel(resource) {
   if (resource?.cepStatus === true) return CATEGORY_LABELS.cep;
+  if (resource?.category === 'water') {
+    const subtype = resource.waterResourceType || 'fixture';
+    return (
+      WATER_SUBTYPE_LABELS[subtype] ||
+      CATEGORY_LABELS.water ||
+      'Drinking Water'
+    );
+  }
   return CATEGORY_LABELS[resource?.category] || resource?.category || '';
 }
 
@@ -283,7 +342,74 @@ function getResourceMarkerColor(resource, availability) {
     return SEASONAL_INACTIVE_FILL;
   }
   if (resource?.cepStatus === true) return colors.cep;
+  if (resource?.category === 'water') return colors.water;
   return colors[resource?.category] || '#888888';
+}
+
+/**
+ * True when a water resource is treated as verified (missing defaults to true).
+ * @param {object} resource
+ * @returns {boolean}
+ */
+function isWaterVerified(resource) {
+  return resource?.verified !== false;
+}
+
+/**
+ * Whether the "Show unverified locations" checkbox is on (default ON).
+ * @returns {boolean}
+ */
+function showUnverifiedWaterLocations() {
+  const el = document.getElementById('water-show-unverified');
+  if (!el) return true;
+  return Boolean(el.checked);
+}
+
+/**
+ * CircleMarker options. Water stays on --water: verified = filled dot;
+ * unverified = hollow / reduced opacity and slightly smaller radius so food
+ * pins stay readable when water volume is high.
+ * @param {object} resource
+ * @param {object} availability
+ * @returns {object}
+ */
+function getMarkerPathOptions(resource, availability) {
+  const fillColor = getResourceMarkerColor(resource, availability);
+  const inactive = availability?.markerMode === 'seasonal_inactive';
+  const base = {
+    opacity: inactive ? 0.75 : 1,
+    fillOpacity: inactive ? 0.45 : 0.95,
+  };
+
+  if (resource?.category === 'water') {
+    const verified = isWaterVerified(resource);
+    if (!verified) {
+      return {
+        ...base,
+        radius: 6,
+        fillColor: '#ffffff',
+        color: fillColor,
+        weight: 2.5,
+        opacity: inactive ? 0.55 : 0.85,
+        fillOpacity: inactive ? 0.15 : 0.2,
+      };
+    }
+    return {
+      ...base,
+      radius: 8,
+      fillColor,
+      color: '#ffffff',
+      weight: 2,
+    };
+  }
+
+  return {
+    ...base,
+    radius: resource?.cepStatus ? 6 : 8,
+    fillColor,
+    color: '#ffffff',
+    weight: 2,
+  };
 }
 
 function classifyResourceAvailability(resource, date) {
@@ -361,6 +487,7 @@ function updateShareableHash() {
   params.set('address', address);
   params.set('r', String(selectedMiles));
   params.set('cat', getActiveCategoryHashIds().join(','));
+  params.set('unverified', showUnverifiedWaterLocations() ? '1' : '0');
   if (shareApproxLat != null && shareApproxLng != null) {
     params.set('approx', '1');
     params.set('lat', shareApproxLat.toFixed(6));
@@ -372,6 +499,12 @@ function updateShareableHash() {
 
   const nextUrl = `${window.location.pathname}${window.location.search}#${hash}`;
   window.history.replaceState(null, '', nextUrl);
+}
+
+function applyUnverifiedFilterFromHash(unverifiedParam) {
+  const el = document.getElementById('water-show-unverified');
+  if (!el || unverifiedParam == null || unverifiedParam === '') return;
+  el.checked = unverifiedParam !== '0';
 }
 
 function setCopyLinkVisible(visible) {
@@ -458,8 +591,14 @@ async function bootEmbeddedPreview() {
   }
 
   renderAll();
-  if (radiusCircle) radiusCircle.bringToFront();
-  if (homeMarker) homeMarker.bringToFront();
+  if (radiusCircle && typeof radiusCircle.bringToFront === 'function') {
+    radiusCircle.bringToFront();
+  }
+  if (homeMarker && typeof homeMarker.bringToFront === 'function') {
+    homeMarker.bringToFront();
+  } else if (homeMarker && typeof homeMarker.setZIndexOffset === 'function') {
+    homeMarker.setZIndexOffset(1000);
+  }
 
   window.setTimeout(() => map.invalidateSize(), 100);
   window.setTimeout(() => map.invalidateSize(), 500);
@@ -481,6 +620,8 @@ function restoreSearchFromHash() {
 
   const cats = params.get('cat');
   if (cats) applyCategoryFiltersFromHash(cats);
+
+  applyUnverifiedFilterFromHash(params.get('unverified'));
 
   const approxFlag = params.get('approx');
   const approxLatRaw = params.get('lat');
@@ -552,7 +693,7 @@ async function handleMapClickToSearch(e) {
 
   if (!inNC) {
     showAddressError(
-      'This location is outside NC — please click on a North Carolina address or ZIP.'
+      'This location is outside NC - please click on a North Carolina address or ZIP.'
     );
     return;
   }
@@ -653,7 +794,7 @@ function buildTractTooltipHtml(p) {
   if (window.ProvideDataSources.getFoodDesertColor(p.lalowi1share) === null) {
     return `
       <div class="food-desert-tooltip-inner">
-        <span style="color:#ccc;">Data is not available</span><br/>
+        <span style="color:#ccc;">Data isn't available</span><br/>
         ${getTractCountyLine(p)}
       </div>
     `;
@@ -689,7 +830,7 @@ function buildTractPopupHtml(p) {
   const pct = `${(share * 100).toFixed(0)}%`;
   const desertLine =
     p.LILATracts_1And10 === 1
-      ? '<p style="color:#dc2626;font-weight:600;margin:0 0 8px;">⚠️ USDA-designated food desert</p>'
+      ? '<span style="color:#dc2626;font-weight:600;">⚠️ USDA-designated food desert</span><br/>'
       : '';
   const poverty = formatPovertyRate(p);
   const income = p.MedianFamilyIncome
@@ -768,7 +909,9 @@ async function renderFoodDesertOverlay() {
   fillLayer.addTo(foodDesertLayer);
   outlineLayer.addTo(foodDesertLayer);
   foodDesertLayer.addTo(map);
-  foodDesertLayer.bringToBack();
+  if (foodDesertLayer && typeof foodDesertLayer.bringToBack === 'function') {
+    foodDesertLayer.bringToBack();
+  }
   if (radiusCircle && map.hasLayer(radiusCircle)) {
     radiusCircle.bringToFront();
   }
@@ -778,6 +921,300 @@ function removeFoodDesertOverlay() {
   if (foodDesertLayer) {
     map.removeLayer(foodDesertLayer);
     foodDesertLayer = null;
+  }
+}
+
+function getWaterQualityToggleLabel() {
+  const toggle = document.getElementById('water-quality-toggle');
+  if (!toggle) return null;
+  return (
+    toggle.closest('.scarcity-toggle')?.querySelector('.water-quality-label') ??
+    null
+  );
+}
+
+function getWaterQualityStyle(feature) {
+  const { riskScore, geometryLevel } = feature.properties || {};
+  const fillColor = window.ProvideDataSources.getWaterRiskColor(riskScore);
+  const isServiceArea = geometryLevel === 'service_area';
+
+  if (fillColor === null) {
+    return {
+      fill: true,
+      fillColor: '#e5e7eb',
+      fillOpacity: 0.3,
+      weight: isServiceArea ? 0.6 : 0.3,
+      color: '#94a3b8',
+      opacity: 1,
+    };
+  }
+
+  return {
+    fill: true,
+    fillColor,
+    fillOpacity: 0.65,
+    weight: isServiceArea ? 0.6 : 0.3,
+    color: '#94a3b8',
+    opacity: 1,
+  };
+}
+
+function formatContaminantsLine(contaminants) {
+  if (!Array.isArray(contaminants) || contaminants.length === 0) {
+    return 'None listed';
+  }
+  const shown = contaminants.slice(0, 5).map((c) => escapeHtml(String(c)));
+  const more = contaminants.length - shown.length;
+  return more > 0 ? `${shown.join(', ')} and ${more} more` : shown.join(', ');
+}
+
+function buildWaterSystemTooltipHtml(p) {
+  if (p.geometryLevel === 'service_area') {
+    const name = escapeHtml(p.name || p.pwsid || 'Water system');
+    if (p.riskScore == null) {
+      return `
+        <div class="food-desert-tooltip-inner">
+          <strong style="color:#fff;">${name}</strong><br/>
+          <span style="color:#ccc;">No health-based violations (last 3 years)</span>
+        </div>
+      `;
+    }
+    const intensity = `${(Number(p.riskScore) * 100).toFixed(0)}%`;
+    return `
+      <div class="food-desert-tooltip-inner">
+        <strong style="color:#fff;">${name}</strong><br/>
+        <span style="color:#ccc;">Violation intensity: </span>
+        <strong style="color:#fff;">${intensity}</strong>
+        <span style="color:#ccc;"> (${escapeHtml(String(p.healthViolations ?? 0))} health-based)</span>
+      </div>
+    `;
+  }
+
+  const county = p.county ? escapeHtml(p.county) : 'Unknown county';
+  if (
+    window.ProvideDataSources.getWaterRiskColor(p.riskScore) === null ||
+    p.riskScore == null
+  ) {
+    return `
+      <div class="food-desert-tooltip-inner">
+        <strong style="color:#fff;">${county}</strong><br/>
+        <span style="color:#ccc;">No data available</span>
+      </div>
+    `;
+  }
+
+  const pct = `${(Number(p.riskScore) * 100).toFixed(1)}%`;
+  return `
+    <div class="food-desert-tooltip-inner">
+      <strong style="color:#fff;">${county}</strong><br/>
+      <span style="color:#ccc;">Water risk: </span>
+      <strong style="color:#fff;">${pct}</strong>
+      <span style="color:#ccc;"> of systems with health-based violations</span>
+      <br/><span style="color:#999;font-size:11px;">County estimate (service areas incomplete here)</span>
+    </div>
+  `;
+}
+
+function buildWaterServiceAreaPopupHtml(p) {
+  const name = escapeHtml(p.name || p.pwsid || 'Water system');
+  const populationServed =
+    p.populationServed != null && Number.isFinite(Number(p.populationServed))
+      ? escapeHtml(Number(p.populationServed).toLocaleString())
+      : 'N/A';
+  const healthViolations =
+    p.healthViolations != null
+      ? escapeHtml(String(p.healthViolations))
+      : 'N/A';
+  const counties = Array.isArray(p.counties) && p.counties.length
+    ? escapeHtml(p.counties.join(', '))
+    : 'Not listed';
+  const lastViolationDate = p.lastViolationDate
+    ? escapeHtml(String(p.lastViolationDate))
+    : 'None in window';
+  const contaminantsLine = formatContaminantsLine(p.contaminants);
+
+  const riskLine =
+    p.riskScore == null
+      ? '<p style="margin:0 0 8px;color:#666;">No health-based violations in the last 3 years</p>'
+      : `<p style="margin:0 0 8px;"><strong>${escapeHtml(
+          `${(Number(p.riskScore) * 100).toFixed(0)}%`
+        )}</strong> violation intensity (saturates at 5 health-based violations)</p>`;
+
+  return `
+    <div style="font-family:sans-serif;font-size:12px;min-width:200px;line-height:1.6;">
+      <p style="margin:0 0 4px;"><strong>${name}</strong></p>
+      <p style="margin:0 0 8px;color:#666;font-size:11px;">Utility service area for this community water system</p>
+      ${riskLine}
+      <span style="color:#666;">Serves:</span>
+      <strong>${populationServed}</strong> people<br/>
+      <span style="color:#666;">Counties:</span>
+      <strong>${counties}</strong><br/>
+      <span style="color:#666;">Health-based violations:</span>
+      <strong>${healthViolations}</strong><br/>
+      <span style="color:#666;">Contaminants:</span>
+      <strong>${contaminantsLine}</strong><br/>
+      <span style="color:#666;">Last violation date:</span>
+      <strong>${lastViolationDate}</strong>
+      <hr style="border-color:#e5e7eb;margin:8px 0;"/>
+      <span style="color:#9ca3af;font-size:11px;">Source: EPA SDWIS + EPA CWS service areas, last 3 years</span>
+    </div>
+  `;
+}
+
+function buildWaterCountyPopupHtml(p) {
+  const county = p.county ? escapeHtml(p.county) : 'Unknown county';
+  const systemCount =
+    p.systemCount != null ? escapeHtml(String(p.systemCount)) : 'N/A';
+  const populationServed =
+    p.populationServed != null && Number.isFinite(Number(p.populationServed))
+      ? escapeHtml(Number(p.populationServed).toLocaleString())
+      : 'N/A';
+  const healthViolations =
+    p.healthViolations != null
+      ? escapeHtml(String(p.healthViolations))
+      : 'N/A';
+  const systemsInViolation =
+    p.systemsInViolation != null
+      ? escapeHtml(String(p.systemsInViolation))
+      : 'N/A';
+  const contaminantsLine = formatContaminantsLine(p.contaminants);
+  const lastViolationDate = p.lastViolationDate
+    ? escapeHtml(String(p.lastViolationDate))
+    : 'None in window';
+
+  const riskLine =
+    p.riskScore == null
+      ? '<p style="margin:0 0 8px;color:#666;">Risk score: no data</p>'
+      : `<p style="margin:0 0 8px;"><strong>${escapeHtml(
+          `${(Number(p.riskScore) * 100).toFixed(1)}%`
+        )}</strong> of community systems had a health-based violation</p>`;
+
+  return `
+    <div style="font-family:sans-serif;font-size:12px;min-width:200px;line-height:1.6;">
+      <p style="margin:0 0 8px;"><strong>${county} County</strong></p>
+      <p style="margin:0 0 8px;color:#92400e;font-size:11px;">
+        Service area boundaries are unavailable or incomplete here, so this is a county-wide estimate.
+      </p>
+      ${riskLine}
+      <span style="color:#666;">Community systems:</span>
+      <strong>${systemCount}</strong><br/>
+      <span style="color:#666;">Population served:</span>
+      <strong>${populationServed}</strong><br/>
+      <span style="color:#666;">Health-based violations:</span>
+      <strong>${healthViolations}</strong><br/>
+      <span style="color:#666;">Systems in violation:</span>
+      <strong>${systemsInViolation}</strong><br/>
+      <span style="color:#666;">Contaminants:</span>
+      <strong>${contaminantsLine}</strong><br/>
+      <span style="color:#666;">Last violation date:</span>
+      <strong>${lastViolationDate}</strong>
+      <hr style="border-color:#e5e7eb;margin:8px 0;"/>
+      <span style="color:#9ca3af;font-size:11px;">Source: EPA SDWIS, last 3 years</span>
+    </div>
+  `;
+}
+
+function buildWaterSystemPopupHtml(p) {
+  if (p.geometryLevel === 'service_area') {
+    return buildWaterServiceAreaPopupHtml(p);
+  }
+  return buildWaterCountyPopupHtml(p);
+}
+
+function onEachWaterFeature(feature, layer) {
+  const p = feature.properties;
+  const tooltipHtml = buildWaterSystemTooltipHtml(p);
+  if (!tooltipHtml) return;
+
+  layer.bindTooltip(tooltipHtml, {
+    sticky: true,
+    opacity: 0.95,
+    className: 'food-desert-tooltip',
+  });
+
+  const popupHtml = buildWaterSystemPopupHtml(p);
+  if (popupHtml) {
+    layer.bindPopup(popupHtml);
+  }
+}
+
+async function renderWaterQualityOverlay() {
+  if (!waterQualityData) {
+    waterQualityData = await window.ProvideDataSources.loadWaterQualityData();
+    if (!waterQualityData) {
+      showWaterQualityError();
+      return;
+    }
+  }
+
+  removeWaterQualityOverlay();
+
+  waterQualityLayer = L.geoJSON(waterQualityData, {
+    style: getWaterQualityStyle,
+    onEachFeature: onEachWaterFeature,
+  });
+  waterQualityLayer.addTo(map);
+  if (typeof waterQualityLayer.bringToBack === 'function') {
+    waterQualityLayer.bringToBack();
+  }
+  if (radiusCircle && map.hasLayer(radiusCircle)) {
+    radiusCircle.bringToFront();
+  }
+}
+
+function removeWaterQualityOverlay() {
+  if (waterQualityLayer) {
+    map.removeLayer(waterQualityLayer);
+    waterQualityLayer = null;
+  }
+}
+
+function showWaterQualityError() {
+  const toggle = document.getElementById('water-quality-toggle');
+  if (toggle) {
+    toggle.checked = false;
+    const label = getWaterQualityToggleLabel();
+    if (label) {
+      label.textContent = `${WATER_QUALITY_LABEL} (unavailable)`;
+    }
+  }
+  const legend = document.getElementById('water-quality-legend');
+  if (legend) {
+    legend.classList.add('hidden');
+    legend.hidden = true;
+  }
+}
+
+/**
+ * Keep food-desert and water-quality choropleths mutually exclusive.
+ * @param {'food' | 'water'} which The layer being activated; the other is cleared.
+ */
+function deactivateOtherChoropleth(which) {
+  if (which === 'water') {
+    const foodToggle = document.getElementById('food-desert-toggle');
+    if (foodToggle) foodToggle.checked = false;
+    removeFoodDesertOverlay();
+    const foodLegend = document.getElementById('food-desert-legend');
+    if (foodLegend) {
+      foodLegend.classList.add('hidden');
+      foodLegend.hidden = true;
+    }
+    const foodLabel = getFoodDesertToggleLabel();
+    if (foodLabel) foodLabel.textContent = SCARCITY_TRACKER_LABEL;
+    return;
+  }
+
+  if (which === 'food') {
+    const waterToggle = document.getElementById('water-quality-toggle');
+    if (waterToggle) waterToggle.checked = false;
+    removeWaterQualityOverlay();
+    const waterLegend = document.getElementById('water-quality-legend');
+    if (waterLegend) {
+      waterLegend.classList.add('hidden');
+      waterLegend.hidden = true;
+    }
+    const waterLabel = getWaterQualityToggleLabel();
+    if (waterLabel) waterLabel.textContent = WATER_QUALITY_LABEL;
   }
 }
 
@@ -939,7 +1376,7 @@ function appendTransitPopupBlock(popupHtml, lat, lng) {
   return `${popupHtml}
       <div class="popup-transit">
         🚌 <strong>${escapeHtml(nearestStop.stop_name)}</strong>
-        &mdash; ${nearestStop.distance_mi} mi &middot; ~${nearestStop.walk_min} min walk
+        &middot; ${nearestStop.distance_mi} mi &middot; ~${nearestStop.walk_min} min walk
       </div>`;
 }
 
@@ -1010,6 +1447,210 @@ function buildWicPopupHtml(resource) {
   return appendTransitPopupBlock(popupHtml, resource.lat, resource.lng);
 }
 
+function buildWaterAccessPopupHtml(resource) {
+  return appendTransitPopupBlock(
+    buildWaterVenuePopupHtml(resource),
+    resource.lat,
+    resource.lng
+  );
+}
+
+/**
+ * Resolve credibility copy for an unverified water venue.
+ * @param {object} resource
+ * @returns {string | null}
+ */
+function getWaterInferenceNote(resource) {
+  if (isWaterVerified(resource)) return null;
+  const fromRow =
+    resource.inferenceNote && String(resource.inferenceNote).trim()
+      ? String(resource.inferenceNote).trim()
+      : null;
+  const raw =
+    fromRow ||
+    WATER_VENUE_INFERENCE_DEFAULTS[resource.venueType || ''] ||
+    "Drinking water at this location is inferred and hasn't been individually verified.";
+  return raw.replace(/[—–]/g, '-');
+}
+
+/**
+ * Venue-specific body lines inside the shared water popup frame.
+ * @param {object} resource
+ * @returns {string}
+ */
+function buildWaterVenueBodyHtml(resource) {
+  const venue = resource.venueType || 'mapped_fixture';
+  const subtype = resource.waterResourceType || 'fixture';
+  const parts = [];
+
+  if (subtype === 'testing' || subtype === 'well_testing' || venue === 'health_dept') {
+    parts.push(
+      `<p style="font-size: 11px; color: #92400e; margin: 0 0 8px;">${escapeHtml(
+        WATER_PRIVATE_WELL_LINE
+      )}</p>`
+    );
+  }
+
+  if (venue === 'extension_office' || venue === 'lab') {
+    const services =
+      resource.services && String(resource.services).trim()
+        ? String(resource.services).trim()
+        : null;
+    if (services) {
+      parts.push(`<div style="font-size: 12px; color: #374151; margin-bottom: 6px;">
+        <span style="color:#666;">Services:</span>
+        <strong>${escapeHtml(services)}</strong>
+      </div>`);
+    }
+  }
+
+  if (venue === 'mapped_fixture' || (!venue && subtype === 'fixture')) {
+    const accessType = resource.accessType
+      ? escapeHtml(String(resource.accessType))
+      : 'Public drinking water';
+    parts.push(`<div style="font-size: 12px; color: #374151; margin-bottom: 6px;">
+        <span style="color:#666;">Access:</span>
+        <strong>${accessType}</strong>
+      </div>`);
+    if (
+      resource.wheelchair != null &&
+      String(resource.wheelchair).trim() !== ''
+    ) {
+      parts.push(`<div style="font-size: 12px; color: #374151; margin-bottom: 6px;">
+        <span style="color:#666;">Wheelchair:</span>
+        <strong>${escapeHtml(String(resource.wheelchair))}</strong>
+      </div>`);
+    }
+    if (isWaterVerified(resource)) {
+      parts.push(`<p style="font-size: 11px; color: #92400e; margin: 0 0 8px;">
+        Community-mapped on OpenStreetMap. Availability and working condition aren't guaranteed.
+      </p>`);
+    }
+  }
+
+  if (venue === 'utility_program' || subtype === 'bill_help') {
+    if (resource.administers) {
+      parts.push(`<div style="font-size: 12px; color: #374151; margin-bottom: 6px;">
+        <span style="color:#666;">Program:</span>
+        <strong>${escapeHtml(String(resource.administers))}</strong>
+      </div>`);
+    }
+    parts.push(`<p style="font-size: 11px; color: #92400e; margin: 0 0 8px;">
+      Call first to confirm current program availability before relying on this assistance.
+    </p>`);
+  }
+
+  if (
+    venue === 'library' ||
+    venue === 'park' ||
+    venue === 'rec_center' ||
+    venue === 'campus' ||
+    venue === 'rest_area'
+  ) {
+    parts.push(
+      `<p style="font-size: 11px; color: #6b7280; margin: 0 0 8px;">${escapeHtml(
+        WATER_HOURS_CAVEAT
+      )}</p>`
+    );
+  }
+
+  if (
+    venue === 'park' &&
+    resource.seasonalNote &&
+    String(resource.seasonalNote).trim()
+  ) {
+    parts.push(`<div style="font-size: 12px; color: #374151; margin-bottom: 6px;">
+      <span style="color:#666;">Season:</span>
+      <strong>${escapeHtml(String(resource.seasonalNote).trim())}</strong>
+    </div>`);
+  }
+
+  return parts.join('');
+}
+
+/**
+ * Shared water popup frame: name, address, venue body, inference note, links.
+ * @param {object} resource
+ * @returns {string}
+ */
+function buildWaterVenuePopupHtml(resource) {
+  const name = escapeHtml(resource.name || 'Water resource');
+  const county = resource.county
+    ? escapeHtml(String(resource.county))
+    : null;
+  const address = resource.address
+    ? escapeHtml(resource.address)
+    : '<span style="color:#999;">Address not listed</span>';
+  const phone = resource.phone ? String(resource.phone).trim() : '';
+  const telHref = phone ? `tel:${phone.replace(/[^\d+]/g, '')}` : '';
+  const testingUrl =
+    resource.testingServicesUrl && String(resource.testingServicesUrl).trim()
+      ? String(resource.testingServicesUrl).trim()
+      : null;
+  const programUrl =
+    resource.programUrl && String(resource.programUrl).trim()
+      ? String(resource.programUrl).trim()
+      : null;
+  const infoUrl =
+    resource.url && String(resource.url).trim()
+      ? String(resource.url).trim()
+      : null;
+  const inferenceNote = getWaterInferenceNote(resource);
+  const sourceChip = resource.source
+    ? `<div style="margin-top:10px;"><span class="popup-source-chip">Source: ${escapeHtml(resource.source)}</span></div>`
+    : '';
+
+  return `
+    <div style="font-family: sans-serif; min-width: 180px;">
+      <strong style="font-size: 13px;">${name}</strong><br/>
+      ${
+        county
+          ? `<span style="font-size: 12px; color: #0ea5e9; font-weight: 600;">${county} County</span><br/>`
+          : ''
+      }
+      <span style="font-size: 12px; color: #666;">${address}</span><br/><br/>
+
+      ${buildWaterVenueBodyHtml(resource)}
+
+      ${
+        inferenceNote
+          ? `<p style="font-size: 11px; color: #92400e; margin: 0 0 8px; line-height: 1.4;">${escapeHtml(
+              inferenceNote
+            )}</p>`
+          : ''
+      }
+
+      ${
+        phone
+          ? `<a href="${telHref}" style="display:block;font-size:12px;color:#0ea5e9;margin-bottom:6px;text-decoration:none;">${escapeHtml(phone)}</a>`
+          : ''
+      }
+      ${
+        testingUrl
+          ? `<a href="${escapeHtml(testingUrl)}" target="_blank" rel="noopener noreferrer" style="display:block;font-size:12px;color:#0ea5e9;margin-bottom:6px;text-decoration:none;">Testing / department info →</a>`
+          : ''
+      }
+      ${
+        programUrl
+          ? `<a href="${escapeHtml(programUrl)}" target="_blank" rel="noopener noreferrer" style="display:block;font-size:12px;color:#0ea5e9;margin-bottom:6px;text-decoration:none;">Program information →</a>`
+          : ''
+      }
+      ${
+        infoUrl && !testingUrl && !programUrl
+          ? `<a href="${escapeHtml(infoUrl)}" target="_blank" rel="noopener noreferrer" style="display:block;font-size:12px;color:#0ea5e9;margin-bottom:6px;text-decoration:none;">More information →</a>`
+          : ''
+      }
+      <a href="https://www.google.com/maps/dir/?api=1&destination=${resource.lat},${resource.lng}"
+         target="_blank"
+         rel="noopener noreferrer"
+         style="font-size: 12px; color: #0ea5e9; text-decoration: none;">
+        Get Directions →
+      </a>
+      ${sourceChip}
+    </div>
+  `;
+}
+
 function buildSnapStoreTypeBlock(resource) {
   const storeType = resource.storeType;
   if (!storeType) return '';
@@ -1022,7 +1663,7 @@ function buildSnapStoreTypeBlock(resource) {
     return `
       <span class="store-type-badge store-type-convenience">⚠️ Convenience Store</span>
       <p class="store-type-warning">
-        Limited grocery selection — may not carry fresh produce or staple foods.
+        Limited grocery selection - may not carry fresh produce or staple foods.
         Consider calling ahead before traveling.
       </p>
     `;
@@ -1043,6 +1684,13 @@ function resourcePassesMapFilters(resource, activeFilterIds) {
   const filterId = getResourceFilterId(resource);
   if (!activeFilterIds.includes(filterId)) return false;
   if (
+    resource.category === 'water' &&
+    !isWaterVerified(resource) &&
+    !showUnverifiedWaterLocations()
+  ) {
+    return false;
+  }
+  if (
     resource.category === 'snap' &&
     isSnapGroceryOnlyFilterActive() &&
     window.ProvideDataSources.getSnapStoreCategory(resource.storeType || '') !==
@@ -1056,6 +1704,9 @@ function resourcePassesMapFilters(resource, activeFilterIds) {
 function buildPopupHtml(resource) {
   if (resource.category === 'wic') {
     return buildWicPopupHtml(resource);
+  }
+  if (resource.category === 'water') {
+    return buildWaterAccessPopupHtml(resource);
   }
 
   const name = escapeHtml(resource.name);
@@ -1151,7 +1802,7 @@ async function doSearch() {
 
   if (!geocoded.inNC) {
     showAddressError(
-      'This address is outside NC — please enter a North Carolina address or ZIP code.'
+      'This address is outside NC - please enter a North Carolina address or ZIP code.'
     );
     return;
   }
@@ -1204,8 +1855,21 @@ function setHomeMarker(lat, lng) {
 }
 
 function clearMarkers() {
-  markersLayer.forEach((marker) => map.removeLayer(marker));
+  if (markersLayerGroup) {
+    markersLayerGroup.clearLayers();
+  } else {
+    markersLayer.forEach((marker) => map.removeLayer(marker));
+  }
   markersLayer = [];
+}
+
+function createResourceCircleMarker(resource, availability) {
+  const options = getMarkerPathOptions(resource, availability);
+  options.interactive = true;
+  if (resourceMarkerRenderer) {
+    options.renderer = resourceMarkerRenderer;
+  }
+  return L.circleMarker([resource.lat, resource.lng], options);
 }
 
 function drawRadiusCircle(lat, lng, radiusMiles) {
@@ -1225,6 +1889,7 @@ function drawRadiusCircle(lat, lng, radiusMiles) {
     color: '#4ade80',
     fillOpacity: 0.05,
     weight: 1.5,
+    interactive: false,
   }).addTo(map);
 }
 
@@ -1337,7 +2002,35 @@ function showDetailPanelForResource(resource, marker) {
   detailAddress.textContent = resource.address || '';
 
   const travelKey = getResourceTravelKey(resource);
-  const travel = resourceTravelCache.get(travelKey);
+  let travel = resourceTravelCache.get(travelKey);
+
+  // Nearest-stop lookup is skipped during bulk renderMarkers when the transit
+  // overlay is off (performance). Resolve on demand for the detail panel.
+  if (
+    transitDataLoaded &&
+    transitStopFeatures.length &&
+    (!travel?.stopToResource || (searchCenter && !travel?.centerNearestStop))
+  ) {
+    const stopToResource = window.ProvideDataSources.getNearestStop(
+      resource.lat,
+      resource.lng,
+      transitStopFeatures
+    );
+    const centerNearestStop = searchCenter
+      ? window.ProvideDataSources.getNearestStop(
+          searchCenter.lat,
+          searchCenter.lng,
+          transitStopFeatures
+        )
+      : null;
+    travel = {
+      ...(travel || {}),
+      stopToResource: stopToResource || travel?.stopToResource || null,
+      centerNearestStop:
+        centerNearestStop || travel?.centerNearestStop || null,
+    };
+    resourceTravelCache.set(travelKey, travel);
+  }
 
   const metaRow = (key, valHtml) => `
     <div class="detail-meta-row">
@@ -1372,14 +2065,21 @@ function showDetailPanelForResource(resource, marker) {
     : '';
 
   let transitHtml = '';
-  if (travel?.centerNearestStop && travel?.stopToResource) {
-    transitHtml = `${metaRow(
-      'Nearest stop (you)',
-      `${escapeValueForHtml(travel.centerNearestStop.stop_name)} · ~${travel.centerNearestStop.walk_min} min walk`
-    )}${metaRow(
-      'Nearest stop (site)',
-      `${escapeValueForHtml(travel.stopToResource.stop_name)} · ~${travel.stopToResource.walk_min} min walk`
-    )}`;
+  if (travel?.stopToResource) {
+    if (travel.centerNearestStop) {
+      transitHtml = `${metaRow(
+        'Nearest stop (you)',
+        `${escapeValueForHtml(travel.centerNearestStop.stop_name)} · ~${travel.centerNearestStop.walk_min} min walk`
+      )}${metaRow(
+        'Nearest stop (site)',
+        `${escapeValueForHtml(travel.stopToResource.stop_name)} · ~${travel.stopToResource.walk_min} min walk`
+      )}`;
+    } else {
+      transitHtml = metaRow(
+        'Nearest bus stop',
+        `${escapeValueForHtml(travel.stopToResource.stop_name)} · ${travel.stopToResource.distance_mi} mi · ~${travel.stopToResource.walk_min} min walk`
+      );
+    }
   } else {
     transitHtml = metaRow(
       'Nearest bus stop',
@@ -1395,6 +2095,68 @@ function showDetailPanelForResource(resource, marker) {
   if (phoneHtml) metaParts.push(metaRow('Phone', phoneHtml));
   if (hours) metaParts.push(metaRow('Hours', escapeValueForHtml(hours).replace(/\n/g, '<br/>')));
   if (snapTypeHtml) metaParts.push(metaRow('SNAP type', snapTypeHtml));
+
+  if (resource.category === 'water') {
+    const venue = resource.venueType || 'mapped_fixture';
+    const subtype = resource.waterResourceType || 'fixture';
+    if (subtype === 'testing' || subtype === 'well_testing' || venue === 'health_dept') {
+      metaParts.push(
+        `<p class="detail-water-note">${escapeValueForHtml(WATER_PRIVATE_WELL_LINE)}</p>`
+      );
+    }
+    if (
+      (venue === 'extension_office' || venue === 'lab') &&
+      resource.services &&
+      String(resource.services).trim()
+    ) {
+      metaParts.push(
+        metaRow('Services', escapeValueForHtml(String(resource.services).trim()))
+      );
+    }
+    if (resource.accessType) {
+      metaParts.push(metaRow('Access', escapeValueForHtml(String(resource.accessType))));
+    }
+    if (
+      venue === 'library' ||
+      venue === 'park' ||
+      venue === 'rec_center' ||
+      venue === 'campus' ||
+      venue === 'rest_area'
+    ) {
+      metaParts.push(
+        `<p class="detail-water-note detail-water-note--muted">${escapeValueForHtml(
+          WATER_HOURS_CAVEAT
+        )}</p>`
+      );
+    }
+    if (
+      venue === 'park' &&
+      resource.seasonalNote &&
+      String(resource.seasonalNote).trim()
+    ) {
+      metaParts.push(
+        metaRow('Season', escapeValueForHtml(String(resource.seasonalNote).trim()))
+      );
+    }
+    if (resource.administers) {
+      metaParts.push(
+        metaRow('Program', escapeValueForHtml(String(resource.administers)))
+      );
+    }
+    const inferenceNote = getWaterInferenceNote(resource);
+    if (inferenceNote) {
+      metaParts.push(
+        `<p class="detail-water-note detail-water-inference">${escapeValueForHtml(
+          inferenceNote
+        )}</p>`
+      );
+    } else if (venue === 'mapped_fixture' && isWaterVerified(resource)) {
+      metaParts.push(
+        `<p class="detail-water-note">Community-mapped on OpenStreetMap. Availability and working condition aren't guaranteed.</p>`
+      );
+    }
+  }
+
   metaParts.push(transitHtml);
   if (sourceHtml) metaParts.push(metaRow('Source', sourceHtml));
   detailMeta.innerHTML = metaParts.join('');
@@ -1484,12 +2246,23 @@ function showDetailPanelForResource(resource, marker) {
 }
 
 function renderMarkers(activeFilterIds) {
+  const renderStartedAt =
+    typeof performance !== 'undefined' && performance.now
+      ? performance.now()
+      : Date.now();
+
   clearMarkers();
   const visible = [];
   resourceTravelCache = new Map();
 
+  const transitToggleOn = Boolean(
+    document.getElementById('transit-toggle')?.checked
+  );
   const centerNearestStop =
-    transitDataLoaded && transitStopFeatures.length && searchCenter
+    transitToggleOn &&
+    transitDataLoaded &&
+    transitStopFeatures.length &&
+    searchCenter
       ? window.ProvideDataSources.getNearestStop(
           searchCenter.lat,
           searchCenter.lng,
@@ -1550,15 +2323,7 @@ function renderMarkers(activeFilterIds) {
       }
     }
 
-    const fillColor = getResourceMarkerColor(resource, availability);
-    const marker = L.circleMarker([resource.lat, resource.lng], {
-      radius: resource.cepStatus ? 6 : 8,
-      fillColor,
-      color: '#ffffff',
-      weight: 2,
-      opacity: availability.markerMode === 'seasonal_inactive' ? 0.75 : 1,
-      fillOpacity: availability.markerMode === 'seasonal_inactive' ? 0.45 : 0.95,
-    });
+    const marker = createResourceCircleMarker(resource, availability);
 
     marker.on('click', (e) => {
       L.DomEvent.stopPropagation(e);
@@ -1568,20 +2333,8 @@ function renderMarkers(activeFilterIds) {
       }
       showDetailPanelForResource(resource, marker);
     });
-    marker.on('add', () => {
-      const el = marker.getElement && marker.getElement();
-      if (!el) return;
-      const seasonNote = availability.seasonLabel
-        ? ` ${availability.seasonLabel}.`
-        : '';
-      el.setAttribute(
-        'aria-label',
-        `${resource.name}. ${getResourceDisplayLabel(resource)}.${seasonNote}`
-      );
-      el.setAttribute('role', 'img');
-      el.setAttribute('tabindex', '-1');
-    });
-    marker.addTo(map);
+
+    marker.addTo(markersLayerGroup || map);
     markersLayer.push(marker);
 
     resourceTravelCache.set(travelKey, {
@@ -1602,10 +2355,33 @@ function renderMarkers(activeFilterIds) {
     });
   });
 
-  if (foodDesertLayer) foodDesertLayer.bringToBack();
-  if (homeMarker) homeMarker.bringToFront();
+  if (foodDesertLayer && typeof foodDesertLayer.bringToBack === 'function') {
+    foodDesertLayer.bringToBack();
+  }
+  if (waterQualityLayer && typeof waterQualityLayer.bringToBack === 'function') {
+    waterQualityLayer.bringToBack();
+  }
+  if (homeMarker && typeof homeMarker.bringToFront === 'function') {
+    homeMarker.bringToFront();
+  } else if (homeMarker && typeof homeMarker.setZIndexOffset === 'function') {
+    homeMarker.setZIndexOffset(1000);
+  }
 
   visible.sort((a, b) => a.bestTimeMin - b.bestTimeMin);
+
+  const renderEndedAt =
+    typeof performance !== 'undefined' && performance.now
+      ? performance.now()
+      : Date.now();
+  const renderMs = Math.round(renderEndedAt - renderStartedAt);
+  console.log(
+    `[renderMarkers] ${renderMs}ms · ${visible.length} markers · radius ${selectedMiles}mi`
+  );
+  if (typeof window !== 'undefined') {
+    window.__lastRenderMarkersMs = renderMs;
+    window.__lastRenderMarkersCount = visible.length;
+  }
+
   return visible;
 }
 
@@ -1652,6 +2428,24 @@ const LIMITED_FOOD_RESULTS_HTML = `
   </div>
 `;
 
+const LIMITED_WATER_BILL_HELP_HTML = `
+  <div style="
+    background: #e0f2fe;
+    border: 1px solid #7dd3fc;
+    border-radius: 6px;
+    padding: 12px;
+    font-size: 12px;
+    color: #0369a1;
+    margin-top: 8px;
+  ">
+    <strong style="color: #0c4a6e;">Water bill help is sparse on this map</strong><br/>
+    Only a few curated utility programs are listed statewide. Call
+    <strong style="color: #0284c7;">2-1-1</strong> or visit
+    <a href="https://nc211.org" target="_blank" rel="noopener noreferrer" style="color: #0284c7;">nc211.org</a>
+    for local water bill assistance and utility relief options.
+  </div>
+`;
+
 function appendLimitedFoodResultsNotice() {
   const list = document.getElementById('results-list');
   if (!list) return;
@@ -1664,6 +2458,24 @@ function appendLimitedFoodResultsNotice() {
   const notice = document.createElement('div');
   notice.setAttribute('data-limited-food-notice', '');
   notice.innerHTML = LIMITED_FOOD_RESULTS_HTML;
+  list.appendChild(notice);
+}
+
+function appendLimitedWaterBillHelpNotice() {
+  const list = document.getElementById('results-list');
+  if (!list) return;
+
+  const billHelpResults = allResources.filter((r) => {
+    if (r.category !== 'water') return false;
+    return (r.waterResourceType || '') === 'bill_help';
+  });
+  if (billHelpResults.length > 0 || !searchCenter) return;
+
+  if (list.querySelector('[data-limited-water-bill-notice]')) return;
+
+  const notice = document.createElement('div');
+  notice.setAttribute('data-limited-water-bill-notice', '');
+  notice.innerHTML = LIMITED_WATER_BILL_HELP_HTML;
   list.appendChild(notice);
 }
 
@@ -1710,9 +2522,10 @@ function showResultsMessage(html, options = {}) {
   placeholder.classList.toggle('is-loading', isLoading);
   list.innerHTML = '';
   list.appendChild(placeholder);
-  document.getElementById('results-count').textContent = isLoading ? 'Searching…' : '—';
+  document.getElementById('results-count').textContent = isLoading ? 'Searching…' : '-';
   if (hideStats && statsBar) statsBar.classList.add('hidden');
   appendLimitedFoodResultsNotice();
+  appendLimitedWaterBillHelpNotice();
 }
 
 function renderResultsPanel(visibleEntries) {
@@ -1801,6 +2614,7 @@ function renderResultsPanel(visibleEntries) {
 
   list.appendChild(fragment);
   appendLimitedFoodResultsNotice();
+  appendLimitedWaterBillHelpNotice();
   notifyMobileResultsAvailability(true);
 }
 
@@ -1812,6 +2626,7 @@ function countResourcesByCategory(resources) {
     free_meals_under_18: 0,
     cep: 0,
     wic: 0,
+    water: 0,
   };
   const today = window.ProvideDataSources.getMapToday();
   resources.forEach((r) => {
@@ -1819,6 +2634,14 @@ function countResourcesByCategory(resources) {
     // Out-of-season sites are not counted as currently available food access.
     if (!availability.currentlyAvailable) return;
     const filterId = getResourceFilterId(r);
+    if (
+      filterId === 'water' ||
+      filterId === 'water_well_testing' ||
+      filterId === 'water_bill_help'
+    ) {
+      counts.water++;
+      return;
+    }
     if (counts[filterId] !== undefined) counts[filterId]++;
   });
   return counts;
@@ -1834,6 +2657,8 @@ function applyStatsCounts(counts) {
   const cepStat = document.querySelector('#stat-cep .stat-num');
   if (cepStat) cepStat.textContent = counts.cep;
   document.querySelector('#stat-wic .stat-num').textContent = counts.wic;
+  const waterStat = document.querySelector('#stat-water .stat-num');
+  if (waterStat) waterStat.textContent = counts.water;
 }
 
 function updateStatsBar() {
@@ -1900,7 +2725,7 @@ async function loadResourcesAt(lat, lng) {
     applyStatsCounts(countResourcesByCategory([]));
     showResultsMessage(
       buildResultsEmptyHtml(
-        'Could not load map data',
+        "Couldn't load map data",
         'Please refresh the page and try again.'
       )
     );
@@ -1980,7 +2805,7 @@ const locateBtn = document.getElementById('locate-btn');
 if (locateBtn) {
   locateBtn.addEventListener('click', () => {
     if (!navigator.geolocation) {
-      showAddressError('Geolocation is not supported by your browser.');
+      showAddressError("Geolocation isn't supported by your browser.");
       return;
     }
 
@@ -2013,7 +2838,7 @@ if (locateBtn) {
           await runSearchAt(latitude, longitude, { showHomeMarker: true });
         } catch {
           showAddressError(
-            'Could not detect your location. Try entering an address manually.'
+            "Couldn't detect your location. Try entering an address manually."
           );
         }
 
@@ -2022,7 +2847,7 @@ if (locateBtn) {
       (err) => {
         const messages = {
           1: 'Location access denied. Please enter an address manually.',
-          2: 'Could not determine your location. Try entering an address manually.',
+          2: "Couldn't determine your location. Try entering an address manually.",
           3: 'Location request timed out. Try entering an address manually.',
         };
         showAddressError(messages[err.code] || 'Location unavailable.');
@@ -2056,6 +2881,13 @@ document.querySelectorAll('.filter-cb').forEach((cb) => {
 const snapGroceryOnlyCb = document.getElementById('snap-grocery-only');
 if (snapGroceryOnlyCb) {
   snapGroceryOnlyCb.addEventListener('change', () => {
+    if (searchCenter || allResources.length) renderAll();
+  });
+}
+
+const waterShowUnverifiedCb = document.getElementById('water-show-unverified');
+if (waterShowUnverifiedCb) {
+  waterShowUnverifiedCb.addEventListener('change', () => {
     if (searchCenter || allResources.length) renderAll();
   });
 }
@@ -2156,6 +2988,7 @@ if (foodDesertToggle) {
     const label = getFoodDesertToggleLabel();
 
     if (toggle.checked) {
+      deactivateOtherChoropleth('food');
       if (label) label.textContent = 'Loading...';
       try {
         await renderFoodDesertOverlay();
@@ -2175,6 +3008,38 @@ if (foodDesertToggle) {
         legend.hidden = true;
       }
       if (label) label.textContent = SCARCITY_TRACKER_LABEL;
+    }
+  });
+}
+
+const waterQualityToggle = document.getElementById('water-quality-toggle');
+if (waterQualityToggle) {
+  waterQualityToggle.addEventListener('change', async (e) => {
+    const toggle = e.target;
+    const legend = document.getElementById('water-quality-legend');
+    const label = getWaterQualityToggleLabel();
+
+    if (toggle.checked) {
+      deactivateOtherChoropleth('water');
+      if (label) label.textContent = 'Loading...';
+      try {
+        await renderWaterQualityOverlay();
+      } finally {
+        if (toggle.checked && label) {
+          label.textContent = WATER_QUALITY_LABEL;
+        }
+      }
+      if (toggle.checked && legend) {
+        legend.classList.remove('hidden');
+        legend.hidden = false;
+      }
+    } else {
+      removeWaterQualityOverlay();
+      if (legend) {
+        legend.classList.add('hidden');
+        legend.hidden = true;
+      }
+      if (label) label.textContent = WATER_QUALITY_LABEL;
     }
   });
 }

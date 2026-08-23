@@ -9,7 +9,7 @@
     } else {
       root.removeAttribute('data-theme');
     }
-    document.querySelectorAll('#theme-toggle').forEach((toggle) => {
+    document.querySelectorAll('[data-theme-toggle]').forEach((toggle) => {
       toggle.setAttribute('aria-pressed', theme === 'dark' ? 'true' : 'false');
       toggle.textContent = theme === 'dark' ? 'Light mode' : 'Dark mode';
     });
@@ -69,20 +69,24 @@
   }
 
   function bindPreferenceControls() {
-    document.addEventListener('click', (event) => {
-      const fontBtn = event.target.closest('[data-font-scale-btn]');
-      if (fontBtn) {
-        const scale = fontBtn.getAttribute('data-font-scale-btn') || 'normal';
-        setFontScale(scale);
-        return;
-      }
+    document.addEventListener(
+      'click',
+      (event) => {
+        const fontBtn = event.target.closest('[data-font-scale-btn]');
+        if (fontBtn) {
+          const scale = fontBtn.getAttribute('data-font-scale-btn') || 'normal';
+          setFontScale(scale);
+          return;
+        }
 
-      const themeToggle = event.target.closest('#theme-toggle');
-      if (themeToggle) {
-        const next = readStoredTheme() === 'dark' ? 'light' : 'dark';
-        setTheme(next);
-      }
-    });
+        const themeToggle = event.target.closest('[data-theme-toggle]');
+        if (themeToggle) {
+          const next = readStoredTheme() === 'dark' ? 'light' : 'dark';
+          setTheme(next);
+        }
+      },
+      true
+    );
   }
 
   applyTheme(readStoredTheme());

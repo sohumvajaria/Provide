@@ -20,6 +20,7 @@ const previewUrl = `${baseUrl}/explorer.html?preview=1`;
 
 mkdirSync(path.dirname(outputPath), { recursive: true });
 
+// Longer wait: preview boot geocodes, loads SNAP shards, water caches, food-desert, transit.
 const result = spawnSync(
   'npx',
   [
@@ -31,11 +32,11 @@ const result = spawnSync(
     '--viewport-size',
     '1280,720',
     '--wait-for-timeout',
-    '12000',
+    '45000',
     previewUrl,
     outputPath,
   ],
-  { cwd: rootDir, stdio: 'inherit', shell: false }
+  { cwd: rootDir, stdio: 'inherit', shell: false, env: process.env }
 );
 
 if (result.status !== 0) {
