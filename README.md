@@ -202,6 +202,22 @@ Node dependencies are only required for these maintenance scripts, not for day-t
 
 ---
 
+## Deploying CSS changes
+
+`style.css` is linked with a version query (`style.css?v=YYYYMMDD`) in every
+page. Cloudflare serves the stylesheet with a 7-day `max-age` (JS gets 4
+hours), so without the query a deploy can ship new HTML against a week-old
+stylesheet and the site renders broken.
+
+**Bump the version in all 11 pages whenever style.css changes:**
+
+```bash
+sed -i '' 's/style\.css?v=[0-9]*/style.css?v='"$(date +%Y%m%d)"'/' *.html
+```
+
+Purging the Cloudflare cache also works, but the version query means you
+don't have to remember to.
+
 ## Tech stack
 
 - Vanilla HTML, CSS, JavaScript
