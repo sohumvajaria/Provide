@@ -992,7 +992,15 @@ html.is-scrolling .hero-map-shimmer {
 
 /* ─── Home stats band ─────────────────────────────────────────── */
 .home-stats {
-  background: var(--cream);
+  /* Matches the water and healthcare sections so the three domains read as
+     a set; green is the quietest of the three, so the tint is lighter. */
+  background:
+    linear-gradient(
+      165deg,
+      color-mix(in srgb, var(--leaf) 10%, var(--cream-dk)) 0%,
+      var(--cream-dk) 42%,
+      color-mix(in srgb, var(--leaf) 5%, var(--cream)) 100%
+    );
   color: var(--ink);
   padding: 56px 48px 64px;
 }
@@ -1929,9 +1937,9 @@ html.is-scrolling .hero-map-shimmer {
 }
 
 .home-reach-title {
-  /* 16ch keeps the three-line break; auto margins center that narrow box
-     inside the header, which text-align alone cannot do. */
-  max-width: 16ch;
+  /* Wide enough to hold "maps across North Carolina." on one line; auto
+     margins center that box, which text-align alone cannot do. */
+  max-width: 24ch;
   margin-inline: auto;
   line-height: 1.12;
 }
@@ -7342,7 +7350,14 @@ body.page-home .site-footer {
 
 .home-health {
   padding: clamp(64px, 9vw, 120px) clamp(20px, 6vw, 96px);
-  background: var(--cream);
+  /* Same shape as the clean water gradient, tinted to the healthcare hue. */
+  background:
+    linear-gradient(
+      165deg,
+      color-mix(in srgb, var(--domain-health) 11%, var(--cream-dk)) 0%,
+      var(--cream-dk) 42%,
+      color-mix(in srgb, var(--domain-health) 6%, var(--cream)) 100%
+    );
 }
 
 .home-health-header {
@@ -7355,11 +7370,26 @@ body.page-home .site-footer {
 }
 
 .home-health-eyebrow {
+  display: flex;
+  align-items: center;
+  /* The healthcare header is centered, so the lockup centers as a unit
+     rather than anchoring left like the water and food eyebrows. */
+  justify-content: center;
+  gap: 16px;
   margin: 0 0 12px;
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.18em;
   color: var(--domain-health);
+}
+
+.home-health-eyebrow::after {
+  content: '';
+  flex: 1;
+  max-width: 120px;
+  height: 1px;
+  background: var(--domain-health);
+  opacity: 0.55;
 }
 
 .home-health-title {
