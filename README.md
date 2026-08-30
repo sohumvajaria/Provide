@@ -204,19 +204,21 @@ Node dependencies are only required for these maintenance scripts, not for day-t
 
 ## Deploying CSS changes
 
-`style.css` is linked with a version query (`style.css?v=YYYYMMDD`) in every
-page. Cloudflare serves the stylesheet with a 7-day `max-age` (JS gets 4
-hours), so without the query a deploy can ship new HTML against a week-old
-stylesheet and the site renders broken.
+Cloudflare serves `style.css` with a 7-day `max-age` (JS gets 4 hours), so a
+deploy can ship new HTML against a week-old stylesheet and the site renders
+broken. Every page therefore links the stylesheet with a hash of its contents:
+`style.css?v=<sha1>`.
 
-**Bump the version in all 11 pages whenever style.css changes:**
+**After any `style.css` edit, before committing:**
 
 ```bash
-sed -i '' 's/style\.css?v=[0-9]*/style.css?v='"$(date +%Y%m%d)"'/' *.html
+npm run stamp-css
 ```
 
-Purging the Cloudflare cache also works, but the version query means you
-don't have to remember to.
+That rewrites the link in all 11 pages to the new hash, so the URL changes
+exactly when the bytes change. A date-based version is not enough: two CSS
+changes on the same day reuse the same query string and the edge keeps
+serving the first one.
 
 ## Tech stack
 
