@@ -208,23 +208,26 @@ Node dependencies are only required for these maintenance scripts, not for day-t
 
 ---
 
-## Deploying CSS changes
+## Deploying CSS or JS changes
 
-Cloudflare serves `style.css` with a 7-day `max-age` (JS gets 4 hours), so a
-deploy can ship new HTML against a week-old stylesheet and the site renders
-broken. Every page therefore links the stylesheet with a hash of its contents:
-`style.css?v=<sha1>`.
+Cloudflare caches `style.css` for 7 days and the scripts for 4 hours, so a
+deploy can ship new HTML while the edge still serves old assets. That failure
+is confusing rather than obvious: markup for a new feature renders, but the
+code behind it is the previous build, so controls appear and do nothing.
 
-**After any `style.css` edit, before committing:**
+Every local CSS and JS reference is therefore linked with a hash of its
+contents (`app.js?v=<sha1>`).
+
+**After editing any CSS or JS, before committing:**
 
 ```bash
-npm run stamp-css
+npm run stamp-assets
 ```
 
-That rewrites the link in all 11 pages to the new hash, so the URL changes
-exactly when the bytes change. A date-based version is not enough: two CSS
-changes on the same day reuse the same query string and the edge keeps
-serving the first one.
+The URL then changes exactly when the bytes change, and a deploy can never be
+masked by a stale cache entry. A date-based version is not enough: two changes
+on the same day reuse the query string. Vendored files under `vendor/` are
+skipped, since they're pinned.
 
 ## Tech stack
 
