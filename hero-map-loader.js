@@ -92,7 +92,7 @@
         const placeholder = container.querySelector('.hero-map-placeholder');
         if (placeholder) placeholder.remove();
         container.innerHTML =
-          '<p class="hero-map-fallback">Map unavailable — <a href="explorer.html">open the explorer</a> to find food resources.</p>';
+          '<p class="hero-map-fallback">Map unavailable. <a href="explorer.html">open the explorer</a> to find resources near you.</p>';
       });
 
     return loadChain;

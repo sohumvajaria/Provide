@@ -30,7 +30,7 @@
           <img class="sidebar-sprout nav-sprout" src="assets/provide-logo.png" alt="" width="32" height="32" decoding="async" />
           <div id="logo-text">
             <span class="logo-title">Provide</span>
-            <span class="logo-sub">Food Access</span>
+            <span class="logo-sub">Resource Access</span>
           </div>
         </a>
         <nav class="sidebar-nav-links" aria-label="Explorer navigation">
@@ -42,6 +42,48 @@
             <a href="how-to.html" class="sidebar-nav-link" id="explorer-user-guide-link">User Guide</a>
           </div>
         </nav>
+      </div>
+
+      <div id="domain-switcher" class="domain-switcher">
+        <button
+          type="button"
+          id="domain-trigger"
+          class="domain-trigger"
+          aria-haspopup="listbox"
+          aria-expanded="false"
+          aria-controls="domain-menu"
+        >
+          <span class="domain-trigger-copy">
+            <span class="domain-trigger-eyebrow">Dashboard</span>
+            <span class="domain-trigger-value" id="domain-current-label">Food Access</span>
+          </span>
+          <svg class="domain-trigger-chevron" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="domain-menu" id="domain-menu" role="listbox" aria-label="Choose a dashboard" hidden>
+          <button type="button" class="domain-option is-active" data-domain="food" role="option" aria-selected="true">
+            <span class="domain-option-dot domain-dot-food" aria-hidden="true"></span>
+            <span class="domain-option-copy">
+              <span class="domain-option-name">Food Access</span>
+              <span class="domain-option-desc">SNAP, pantries, free meals, WIC</span>
+            </span>
+          </button>
+          <button type="button" class="domain-option" data-domain="water" role="option" aria-selected="false">
+            <span class="domain-option-dot domain-dot-water" aria-hidden="true"></span>
+            <span class="domain-option-copy">
+              <span class="domain-option-name">Clean Water</span>
+              <span class="domain-option-desc">Drinking water, well testing, bill help</span>
+            </span>
+          </button>
+          <button type="button" class="domain-option" data-domain="health" role="option" aria-selected="false">
+            <span class="domain-option-dot domain-dot-health" aria-hidden="true"></span>
+            <span class="domain-option-copy">
+              <span class="domain-option-name">Healthcare</span>
+              <span class="domain-option-desc">Health centers, clinics, pharmacies</span>
+            </span>
+          </button>
+        </div>
       </div>
 
       <div id="search-section">
@@ -92,8 +134,9 @@
       <div id="filter-section">
         <label class="field-label">SHOW (Click circles to enable/disable)</label>
         <div id="filters">
+          <div class="filter-group" data-domain="food">
           <label class="filter-item">
-            <input type="checkbox" class="filter-cb" data-type="snap" checked />
+            <input type="checkbox" class="filter-cb" data-domain="food" data-type="snap" checked />
             <span class="filter-dot snap-dot"></span>
             SNAP Retailers
             <span class="info-tooltip" tabindex="0" aria-label="Stores that accept SNAP/EBT benefits. Indicates different types of them like supermarkets, grocery stores, and convenience stores.">
@@ -102,7 +145,7 @@
             </span>
           </label>
           <label class="filter-item">
-            <input type="checkbox" class="filter-cb" data-type="foodbank" checked />
+            <input type="checkbox" class="filter-cb" data-domain="food" data-type="foodbank" checked />
             <span class="filter-dot foodbank-dot"></span>
             Food Pantries
             <span class="info-tooltip" tabindex="0" aria-label="Free food distribution sites. Hours and eligibility vary; call ahead when possible.">
@@ -111,7 +154,7 @@
             </span>
           </label>
           <label class="filter-item">
-            <input type="checkbox" class="filter-cb" data-type="meal-all" checked />
+            <input type="checkbox" class="filter-cb" data-domain="food" data-type="meal-all" checked />
             <span class="filter-dot meal-all-dot"></span>
             Free Meals (all ages)
             <span class="info-tooltip" tabindex="0" aria-label="Sites serving free meals to anyone regardless of age. Includes soup kitchens and community meal programs.">
@@ -120,7 +163,7 @@
             </span>
           </label>
           <label class="filter-item">
-            <input type="checkbox" class="filter-cb" data-type="meal-under18" checked />
+            <input type="checkbox" class="filter-cb" data-domain="food" data-type="meal-under18" checked />
             <span class="filter-dot meal-under18-dot"></span>
             Summer Meals (under 18)
             <span class="info-tooltip" tabindex="0" aria-label="Free summer meals for children and teens 18 and under. Default on in summer; CEP schools are a separate school-year layer.">
@@ -129,7 +172,7 @@
             </span>
           </label>
           <label class="filter-item">
-            <input type="checkbox" class="filter-cb" data-type="cep" />
+            <input type="checkbox" class="filter-cb" data-domain="food" data-type="cep" />
             <span class="filter-dot cep-dot"></span>
             CEP Schools
             <span class="info-tooltip" tabindex="0" aria-label="Community Eligibility Provision schools: free breakfast and lunch for every enrolled student during the school year.">
@@ -138,7 +181,7 @@
             </span>
           </label>
           <label class="filter-item">
-            <input type="checkbox" class="filter-cb" data-type="wic" checked />
+            <input type="checkbox" class="filter-cb" data-domain="food" data-type="wic" checked />
             <span class="filter-dot wic-dot"></span>
             WIC Locations
             <span class="info-tooltip" tabindex="0" aria-label="WIC clinics offering nutrition support for pregnant women, new mothers, and children under 5. Appointment usually required.">
@@ -146,8 +189,11 @@
               <span class="info-bubble">WIC clinics offering nutrition support for pregnant women, new mothers, and children under 5. Appointment usually required.</span>
             </span>
           </label>
+          </div>
+
+          <div class="filter-group" data-domain="water" hidden>
           <label class="filter-item">
-            <input type="checkbox" class="filter-cb" data-type="water" checked />
+            <input type="checkbox" class="filter-cb" data-domain="water" data-type="water" checked />
             <span class="filter-dot water-dot"></span>
             Drinking Water
             <span class="info-tooltip" tabindex="0" aria-label="Public drinking water sites: OpenStreetMap fixtures plus inferred venues such as libraries, parks, and campuses. Unverified sites are hollow markers.">
@@ -156,7 +202,7 @@
             </span>
           </label>
           <label class="filter-item">
-            <input type="checkbox" class="filter-cb" data-type="water-well" checked />
+            <input type="checkbox" class="filter-cb" data-domain="water" data-type="water-well" checked />
             <span class="filter-dot water-dot"></span>
             Water Testing
             <span class="info-tooltip" tabindex="0" aria-label="County health departments and labs that offer private well water testing. Private wells aren't covered by EPA drinking water regulations.">
@@ -165,7 +211,16 @@
             </span>
           </label>
           <label class="filter-item">
-            <input type="checkbox" class="filter-cb" data-type="water-bill" checked />
+            <input type="checkbox" class="filter-cb" data-domain="water" data-type="water-utility" checked />
+            <span class="filter-dot water-utility-dot"></span>
+            Water Utility Offices
+            <span class="info-tooltip" tabindex="0" aria-label="Community water system offices: who to call about a bill, a shutoff, a boil-water advisory, or a taste or quality complaint.">
+              <span class="info-icon">?</span>
+              <span class="info-bubble">Offices of the community water systems that pipe water to homes. This is who to contact about a bill, a shutoff, a boil-water advisory, low pressure, or a taste, odor, or quality complaint. Ask for the latest Consumer Confidence Report.</span>
+            </span>
+          </label>
+          <label class="filter-item">
+            <input type="checkbox" class="filter-cb" data-domain="water" data-type="water-bill" checked />
             <span class="filter-dot water-dot"></span>
             Water Bill Help
             <span class="info-tooltip" tabindex="0" aria-label="Local utility or county programs that may help with water bills. Call first to confirm current program availability.">
@@ -191,12 +246,89 @@
               Unverified (inferred)
             </span>
           </div>
+          </div>
+
+          <div class="filter-group" data-domain="health" hidden>
+          <label class="filter-item">
+            <input type="checkbox" class="filter-cb" data-domain="health" data-type="health-center" checked />
+            <span class="filter-dot health-center-dot"></span>
+            Community Health Centers
+            <span class="info-tooltip" tabindex="0" aria-label="Federally funded health centers (FQHCs). Required to treat patients regardless of ability to pay, on a sliding fee scale.">
+              <span class="info-icon">?</span>
+              <span class="info-bubble">Federally funded health centers (FQHCs) and look-alikes. Required to treat patients regardless of ability to pay, with fees on a sliding scale by income. Uninsured patients are accepted. Usually the right first stop.</span>
+            </span>
+          </label>
+          <label class="filter-item">
+            <input type="checkbox" class="filter-cb" data-domain="health" data-type="free-clinic" checked />
+            <span class="filter-dot free-clinic-dot"></span>
+            Free &amp; Charitable Clinics
+            <span class="info-tooltip" tabindex="0" aria-label="Clinics offering care at no charge or a small nominal fee, often volunteer-staffed.">
+              <span class="info-icon">?</span>
+              <span class="info-bubble">Clinics offering care at no charge or for a small nominal fee, often partly volunteer-staffed. Eligibility and hours vary widely; call before going.</span>
+            </span>
+          </label>
+          <label class="filter-item">
+            <input type="checkbox" class="filter-cb" data-domain="health" data-type="health-dept" checked />
+            <span class="filter-dot health-dept-dot"></span>
+            Health Departments
+            <span class="info-tooltip" tabindex="0" aria-label="County and district public health departments: immunizations, disease testing, maternal and child health.">
+              <span class="info-icon">?</span>
+              <span class="info-bubble">County and district public health departments. Immunizations, communicable disease testing, and maternal and child health services are usually offered on a sliding scale or at no cost.</span>
+            </span>
+          </label>
+          <label class="filter-item">
+            <input type="checkbox" class="filter-cb" data-domain="health" data-type="pharmacy" checked />
+            <span class="filter-dot pharmacy-dot"></span>
+            Pharmacies
+            <span class="info-tooltip" tabindex="0" aria-label="Pharmacies. Many fill prescriptions on discount programs and give routine vaccinations without an appointment.">
+              <span class="info-icon">?</span>
+              <span class="info-bubble">Pharmacies. Many fill prescriptions on discount programs and give routine vaccinations without an appointment. Community-mapped, so hours may be incomplete.</span>
+            </span>
+          </label>
+          <label class="filter-item">
+            <input type="checkbox" class="filter-cb" data-domain="health" data-type="urgent-care" checked />
+            <span class="filter-dot urgent-care-dot"></span>
+            Urgent Care
+            <span class="info-tooltip" tabindex="0" aria-label="Urgent care clinics. Usually cheaper than an emergency room for non-emergencies.">
+              <span class="info-icon">?</span>
+              <span class="info-bubble">Urgent care clinics. Usually much cheaper than an emergency room for non-emergencies. Ask for the self-pay rate up front if you are uninsured.</span>
+            </span>
+          </label>
+          <label class="filter-item">
+            <input type="checkbox" class="filter-cb" data-domain="health" data-type="hospital" checked />
+            <span class="filter-dot hospital-dot"></span>
+            Hospitals &amp; ER
+            <span class="info-tooltip" tabindex="0" aria-label="Hospitals and emergency departments. Emergency rooms must screen and stabilize everyone regardless of ability to pay.">
+              <span class="info-icon">?</span>
+              <span class="info-bubble">Hospitals and emergency departments. Emergency rooms must screen and stabilize everyone regardless of ability to pay or insurance status (EMTALA). Ask about financial assistance or charity care before you leave.</span>
+            </span>
+          </label>
+          <label class="filter-item filter-item--nested">
+            <input type="checkbox" id="health-show-unverified" checked />
+            Show community-mapped locations
+            <span class="info-tooltip" tabindex="0" aria-label="Community-mapped facilities come from OpenStreetMap and aren't confirmed against a program registry.">
+              <span class="info-icon">?</span>
+              <span class="info-bubble">Health centers come from HRSA's federal registry and are verified. Pharmacies, hospitals, urgent care, free clinics, and health departments come from OpenStreetMap and appear as hollow markers. Turn this off to show only registry-verified locations.</span>
+            </span>
+          </label>
+          <div class="water-verification-legend" aria-hidden="true">
+            <span class="legend-item">
+              <span class="filter-dot health-center-dot"></span>
+              Registry-verified
+            </span>
+            <span class="legend-item">
+              <span class="filter-dot health-unverified-dot"></span>
+              Community-mapped
+            </span>
+          </div>
+          </div>
         </div>
       </div>
 
       <section id="scarcity-section" class="scarcity-section" aria-labelledby="scarcity-heading">
         <h2 id="scarcity-heading" class="field-label">Map layer</h2>
 
+        <div class="tracker-group" data-domain="food">
         <label class="scarcity-toggle">
           <input type="checkbox" id="food-desert-toggle" class="scarcity-toggle-input" />
           <span class="food-desert-label scarcity-toggle-title">Food Scarcity Tracker</span>
@@ -235,6 +367,9 @@
           </div>
         </div>
 
+        </div>
+
+        <div class="tracker-group" data-domain="water" hidden>
         <label class="scarcity-toggle">
           <input type="checkbox" id="water-quality-toggle" class="scarcity-toggle-input" />
           <span class="water-quality-label scarcity-toggle-title">Water Quality Tracker</span>
@@ -266,6 +401,18 @@
               </div>
             </div>
             <div class="legend-source">Source: EPA SDWIS, last 3 compliance years</div>
+          </div>
+        </div>
+
+        </div>
+
+        <div class="tracker-group" data-domain="health" hidden>
+          <div class="tracker-empty-note">
+            <p class="scarcity-desc">
+              No healthcare overlay yet. Care-access layers (federally designated
+              primary care shortage areas, chronic disease prevalence) are the
+              next thing planned here.
+            </p>
           </div>
         </div>
 
@@ -410,39 +557,90 @@
       </div>
 
       <div id="stats-bar" class="hidden">
-        <div class="stat-item" id="stat-snap">
-          <span class="stat-num">0</span>
-          <span class="stat-label">SNAP</span>
+        <div class="stats-group" data-domain="food">
+          <div class="stat-item" data-stat="snap">
+            <span class="stat-num">0</span>
+            <span class="stat-label">SNAP</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item" data-stat="food_bank">
+            <span class="stat-num">0</span>
+            <span class="stat-label">Food Pantries</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item" data-stat="free_meals_all_ages">
+            <span class="stat-num">0</span>
+            <span class="stat-label">Meals (all)</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item" data-stat="free_meals_under_18">
+            <span class="stat-num">0</span>
+            <span class="stat-label">Meals (u18)</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item" data-stat="cep">
+            <span class="stat-num">0</span>
+            <span class="stat-label">CEP</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item" data-stat="wic">
+            <span class="stat-num">0</span>
+            <span class="stat-label">WIC</span>
+          </div>
         </div>
-        <div class="stat-divider"></div>
-        <div class="stat-item" id="stat-foodbank">
-          <span class="stat-num">0</span>
-          <span class="stat-label">Food Pantries</span>
+
+        <div class="stats-group" data-domain="water" hidden>
+          <div class="stat-item" data-stat="water">
+            <span class="stat-num">0</span>
+            <span class="stat-label">Drinking Water</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item" data-stat="water_well_testing">
+            <span class="stat-num">0</span>
+            <span class="stat-label">Water Testing</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item" data-stat="water_utility">
+            <span class="stat-num">0</span>
+            <span class="stat-label">Utility Offices</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item" data-stat="water_bill_help">
+            <span class="stat-num">0</span>
+            <span class="stat-label">Bill Help</span>
+          </div>
         </div>
-        <div class="stat-divider"></div>
-        <div class="stat-item" id="stat-meal-all">
-          <span class="stat-num">0</span>
-          <span class="stat-label">Meals (all)</span>
-        </div>
-        <div class="stat-divider"></div>
-        <div class="stat-item" id="stat-meal-under18">
-          <span class="stat-num">0</span>
-          <span class="stat-label">Meals (u18)</span>
-        </div>
-        <div class="stat-divider"></div>
-        <div class="stat-item" id="stat-cep">
-          <span class="stat-num">0</span>
-          <span class="stat-label">CEP</span>
-        </div>
-        <div class="stat-divider"></div>
-        <div class="stat-item" id="stat-wic">
-          <span class="stat-num">0</span>
-          <span class="stat-label">WIC</span>
-        </div>
-        <div class="stat-divider"></div>
-        <div class="stat-item" id="stat-water">
-          <span class="stat-num">0</span>
-          <span class="stat-label">Water resources</span>
+
+        <div class="stats-group" data-domain="health" hidden>
+          <div class="stat-item" data-stat="health_center">
+            <span class="stat-num">0</span>
+            <span class="stat-label">Health Centers</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item" data-stat="free_clinic">
+            <span class="stat-num">0</span>
+            <span class="stat-label">Free Clinics</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item" data-stat="health_dept">
+            <span class="stat-num">0</span>
+            <span class="stat-label">Health Depts</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item" data-stat="pharmacy">
+            <span class="stat-num">0</span>
+            <span class="stat-label">Pharmacies</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item" data-stat="urgent_care">
+            <span class="stat-num">0</span>
+            <span class="stat-label">Urgent Care</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item" data-stat="hospital">
+            <span class="stat-num">0</span>
+            <span class="stat-label">Hospitals</span>
+          </div>
         </div>
       </div>
 

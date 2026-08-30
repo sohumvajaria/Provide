@@ -1,10 +1,12 @@
 # Provide
 
-**Food and water access intelligence for North Carolina.** Local today. Nationwide tomorrow.
+**Food, water, and healthcare access intelligence for North Carolina.** Local today. Nationwide tomorrow.
 
 **Live Link:** https://provide-nc.org/ · **Repo:** (https://github.com/sohumvajaria/Provide)
 
-Provide is a free, public web map that helps North Carolina residents find SNAP retailers, food pantries, free meal sites, WIC clinics, and public drinking water access points near any address or ZIP code. It also overlays USDA food-access data, EPA drinking water quality risk by water system, and NC transit routes so communities can see both resources and structural barriers in one place.
+Provide is a free, public web map that helps North Carolina residents find essential resources near any address or ZIP code. It also overlays USDA food-access data, EPA drinking water quality risk by water system, and NC transit routes so communities can see both resources and structural barriers in one place.
+
+The Explorer is organized as **three independent dashboards** — Food Access, Clean Water, and Healthcare — selected from a dropdown at the top of the sidebar. Each has its own filters, its own map overlay, and its own remembered state, so someone who needs food tonight is not handed a map of pharmacies. **Public transit routes are shared across all three**, because a resource you cannot reach is the same problem whether it is a pantry, a water tap, or a clinic.
 
 This project was built for North Carolina—not as a generic national product. Search is validated to NC boundaries; datasets, transit layers, and refresh scripts are tuned to state agencies and regional partners (NC DHHS, NC 211, Food Bank of Central & Eastern North Carolina, Mecklenburg SNAP cache, statewide GTFS). The architecture is designed so additional states can be added over time without rewriting the core experience.
 
@@ -23,9 +25,32 @@ Enter a street address or ZIP code in North Carolina (or use **Current Location*
 | **Free meals (all ages)** | NC 211 soup-kitchen data |
 | **Free meals (under 18)** | USDA Meals for Kids API (ArcGIS fallback) |
 | **WIC locations** | NC DHHS WIC Agency Directory → `data/wic-nc.json` |
-| **Drinking water** | OpenStreetMap (community-mapped) |
+| **Drinking water** | OpenStreetMap fixtures plus public venues — community centers, shelters, government buildings, post offices, museums, campuses, transit stations, markets, hospitals — where water is typically available |
+| **Water utility offices** | Community water system offices (EPA SDWIS): who to call about a bill, a shutoff, or a boil-water advisory |
+| **Water bill help** | Curated utility programs plus all county DSS offices |
+| **Community health centers** | HRSA FQHCs and look-alikes — sliding scale, uninsured accepted |
+| **Free & charitable clinics** | NC Association of Free & Charitable Clinics member directory |
+| **Health departments** | All NC local health departments (NC DHHS) |
+| **Pharmacies** | CMS NPPES NPI Registry |
+| **Urgent care** | CMS NPPES NPI Registry |
+| **Hospitals & ER** | CMS Hospital General Information, with emergency-department flag |
 
 When pantry results are thin, the app points users to **[NC 211](https://nc211.org)** and **2-1-1** by phone. Provide maps and links—it does not enroll clients or deliver food.
+
+### Dashboards (Explorer)
+
+Selected from the **Dashboard** dropdown at the top of the sidebar. Switching
+dashboards swaps the filter set, the map overlay, and the stats bar; each
+dashboard remembers what you had toggled. Search location and radius are shared,
+so switching does not re-run the search.
+
+| Dashboard | Filters | Overlay |
+|---|---|---|
+| **Food Access** | SNAP, pantries, free meals (all ages), summer meals, CEP schools, WIC | Food Scarcity Tracker |
+| **Clean Water** | Drinking water, well testing, utility offices, bill help | Water Quality Tracker |
+| **Healthcare** | Health centers, free clinics, health departments, pharmacies, urgent care, hospitals & ER | *(none yet — care-access layers planned)* |
+
+**NC bus routes** sit outside the dashboards and stay available in all three.
 
 ### Map layers (Explorer)
 
@@ -67,6 +92,16 @@ Bundled caches (refresh via `scripts/` and `npm run`):
 | Libraries (inferred water) | `data/libraries-nc.json` | 393 |
 | Rec centers (inferred water) | `data/rec-centers-nc.json` | 49 |
 | Health satellites (testing) | `data/health-satellites-nc.json` | 9 |
+| Public venues (inferred water) | `data/public-venues-water-nc.json` | 3,679 |
+| Hospitals & health depts (inferred water) | `data/healthcare-water-nc.json` | 201 |
+| Water utility offices | `data/water-utility-offices-nc.json` | 141 |
+| County DSS offices (bill help) | `data/dss-offices-nc.json` | 90 |
+| Community health centers | `data/health-centers-nc.json` | 774 |
+| Pharmacies | `data/pharmacies-nc.json` | 2,872 |
+| Urgent care | `data/urgent-care-nc.json` | 354 |
+| Hospitals | `data/hospitals-nc.json` | 110 |
+| Local health departments | `data/health-departments-nc.json` | 96 |
+| Free & charitable clinics | `data/free-clinics-nc.json` | 58 |
 | Campus water (inferred) | `data/campus-water-nc.json` | 58 |
 | Food access overlay | `data/nc-food-desert.geojson` | 2,195 tracts (353 deserts) |
 | Water quality overlay | `data/nc-water-systems.geojson` | 100 counties |
@@ -84,10 +119,16 @@ At search time, live public APIs supplement caches (USDA ArcGIS, NC 211, Feeding
 | WIC | [NC DHHS WIC Agency Directory](https://www.ncdhhs.gov/) → parsed to `data/wic-nc.json` |
 | Drinking water access | [OpenStreetMap](https://www.openstreetmap.org/) via Overpass API (community-mapped fixtures) plus inferred venues (libraries, rec centers, campuses) clearly marked unverified |
 | Water testing | NC county health departments (`data/well-testing-nc.json`) |
-| Water bill help | Curated utility programs (`data/water-assistance-nc.json`); call 2-1-1 for broader coverage |
+| Water bill help | Curated utility programs (`data/water-assistance-nc.json`) plus [NC DHHS local DSS directory](https://www.ncdhhs.gov/divisions/social-services/local-dss-directory); call 2-1-1 for broader coverage |
+| Water utility offices | [EPA Envirofacts SDWIS](https://data.epa.gov/efservice/) community water system records |
 | Food access | USDA Food Access Research Atlas 2019 + NC census tracts |
 | Water quality | [EPA Envirofacts SDWIS](https://www.epa.gov/enviro/envirofacts-data-service-api) (community water systems) |
 | Transit | NC GTFS feeds |
+| Community health centers | [HRSA Health Center Service Delivery and LookAlike Sites](https://data.hrsa.gov/) |
+| Free & charitable clinics | [NC Association of Free & Charitable Clinics](https://ncafcc.org/our-clinics/) member directory |
+| Local health departments | [NC DHHS Division of Public Health](https://www.dph.ncdhhs.gov/contact/LHD) |
+| Pharmacies · urgent care | [CMS NPPES NPI Registry](https://npiregistry.cms.hhs.gov/) |
+| Hospitals | [CMS Hospital General Information](https://data.cms.gov/provider-data/dataset/xubh-q36u) |
 
 Provide **aggregates and presents** public data; it is not a proprietary warehouse. Always defer to **2-1-1**, county DSS, and WIC enrollment for referrals beyond what the map shows.
 
@@ -129,7 +170,33 @@ npm run fetch-water-access
 
 # NC transit GeoJSON
 npm run refresh-gtfs
+
+# Public venues with likely drinking water (OpenStreetMap)
+npm run fetch-public-venues-water
+
+# Water utility offices + pwsid->phone lookup for the tracker popups (EPA SDWIS)
+npm run fetch-water-utilities
+
+# County DSS offices, the water bill help tier (NC DHHS)
+npm run fetch-dss-offices
+
+# Hospitals and health departments re-expressed as water venues (local, no network)
+npm run prepare-healthcare-water
+
+# Healthcare
+npm run fetch-health-centers      # HRSA FQHCs
+npm run fetch-health-departments  # NC DHHS local health departments
+npm run fetch-free-clinics        # NCAFCC member clinics
+npm run fetch-hospitals           # CMS, geocoded
+npm run fetch-pharmacies          # NPPES, geocoded (slow)
+npm run fetch-urgent-care         # NPPES, geocoded
 ```
+
+**Note on Overpass:** the OpenStreetMap fetchers issue statewide queries and
+Overpass will IP-block after a burst of them, sometimes for hours. Every
+successful class is cached under `data/.cache/`, so re-running the script picks
+up where it left off. `PROVIDE_OVERPASS_CACHE_ONLY=1` runs against the cache
+only, without touching the network.
 
 Node dependencies are only required for these maintenance scripts, not for day-to-day browsing.
 

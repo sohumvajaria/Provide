@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>How to Use — Provide</title>
+  <title>How to Use - Provide</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
@@ -26,7 +26,7 @@
         <img class="nav-sprout" src="assets/provide-logo.png" alt="" width="32" height="32" decoding="async" />
         <div class="nav-logo-text-wrap">
           <span class="logo-title">Provide</span>
-          <span class="logo-sub">Food Access</span>
+          <span class="logo-sub">Resource Access</span>
         </div>
       </a>
       <div class="nav-actions">
@@ -62,12 +62,12 @@
     <h1 id="howto-page-title" class="howto-page-title" data-reveal>How to use <span class="howto-page-title-brand">Provide</span>:</h1>
     <div class="vol-rule howto-title-rule" aria-hidden="true"></div>
     <p class="howto-guide-lead" data-reveal>
-      Follow each step in order. Use the arrows to move forward or back, or tap the dots below to jump to any step.
+      Provide has a lot of features, this guide will hopefully answer most questions about our website.
     </p>
 
     <div class="howto-carousel" data-howto-carousel>
       <div class="howto-carousel-toolbar">
-        <p class="howto-carousel-status" data-howto-status aria-live="polite">Step 1 of 9</p>
+        <p class="howto-carousel-status" data-howto-status aria-live="polite">Step 1 of 10</p>
         <div class="howto-carousel-controls">
           <button type="button" class="howto-carousel-btn" data-howto-prev aria-label="Previous step">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -84,8 +84,27 @@
 
       <div class="howto-carousel-viewport">
         <div class="howto-carousel-track" data-howto-track>
-    <section class="howto-section is-active" aria-labelledby="howto-search-title" data-howto-slide data-reveal-group>
+    <section class="howto-section is-active" aria-labelledby="howto-dashboard-title" data-howto-slide data-reveal-group>
       <p class="howto-step-num">Step 1</p>
+      <h2 id="howto-dashboard-title" class="howto-section-title">Choose a dashboard</h2>
+      <p class="howto-section-text">
+        Provide is three separate maps. At the top of the sidebar, under <strong>Dashboard</strong>,
+        pick <strong>Food Access</strong>, <strong>Clean Water</strong>, or <strong>Healthcare</strong>.
+        Each has its own resource types, its own map layer, and its own settings.
+      </p>
+      <p class="howto-section-text">
+        They are kept apart on purpose. Someone who needs groceries tonight shouldn't have to
+        scroll past pharmacies to find a pantry. Switching dashboards doesn't run your search
+        again. Your address and radius stay put, and whatever you had turned on in a
+        dashboard is still there when you come back to it.
+      </p>
+      <p class="howto-section-text">
+        <strong>NC bus routes</strong> sit outside the three and stay available in all of them.
+      </p>
+    </section>
+
+    <section class="howto-section" aria-labelledby="howto-search-title" data-howto-slide hidden data-reveal-group>
+      <p class="howto-step-num">Step 2</p>
       <h2 id="howto-search-title" class="howto-section-title">Search by address or ZIP code</h2>
       <p class="howto-section-text">
         Enter a North Carolina street address or 5-digit ZIP code in the search bar, then tap <strong>Find</strong>.
@@ -97,11 +116,13 @@
     </section>
 
     <section class="howto-section" aria-labelledby="howto-types-title" data-howto-slide hidden data-reveal-group>
-      <p class="howto-step-num">Step 2</p>
+      <p class="howto-step-num">Step 3</p>
       <h2 id="howto-types-title" class="howto-section-title">Resource types &amp; color indicators</h2>
       <p class="howto-section-text">
         Each resource type has a color used on the map, in result badges, and on result cards. Use <strong>Filters</strong> to show or hide types.
       </p>
+      <p class="howto-resource-group">Food Access dashboard</p>
+      <p class="howto-resource-group-note">Every food location comes from a federal or state program list.</p>
       <div class="howto-resource-list" data-reveal-group>
         <div class="howto-resource-item">
           <span class="howto-resource-dot snap-dot"></span>
@@ -132,24 +153,104 @@
           </div>
         </div>
         <div class="howto-resource-item">
+          <span class="howto-resource-dot cep-dot"></span>
+          <div>
+            <p class="howto-resource-name">CEP Schools</p>
+            <p class="howto-resource-desc">Schools serving free breakfast and lunch to every enrolled student, no application. School year only.</p>
+          </div>
+        </div>
+        <div class="howto-resource-item">
           <span class="howto-resource-dot wic-dot"></span>
           <div>
             <p class="howto-resource-name">WIC Locations</p>
             <p class="howto-resource-desc">Nutrition support for pregnant women, new mothers, and children under 5. Appointments are usually required.</p>
           </div>
         </div>
+      </div>
+
+      <p class="howto-resource-group">Clean Water dashboard</p>
+      <p class="howto-resource-group-note">Filled dots are verified. Hollow dots are inferred from the type of building. A library or community center probably has a fountain, but nobody confirmed that one individually.</p>
+      <div class="howto-resource-list" data-reveal-group>
         <div class="howto-resource-item">
           <span class="howto-resource-dot water-dot"></span>
           <div>
             <p class="howto-resource-name">Drinking Water</p>
-            <p class="howto-resource-desc">Public drinking fountains and bottle refill stations from OpenStreetMap. Community-mapped: availability and working condition aren't guaranteed. Safe water is treated as part of nutrition security alongside food resources.</p>
+            <p class="howto-resource-desc">Fountains and refill stations, plus public buildings where water is normally available during open hours: libraries, community centers, government buildings, shelters, post offices, campuses, and hospital lobbies.</p>
+          </div>
+        </div>
+        <div class="howto-resource-item">
+          <span class="howto-resource-dot water-dot"></span>
+          <div>
+            <p class="howto-resource-name">Water Testing</p>
+            <p class="howto-resource-desc">County health departments, Cooperative Extension centers, and state-certified labs that test private well water.</p>
+          </div>
+        </div>
+        <div class="howto-resource-item">
+          <span class="howto-resource-dot water-utility-dot"></span>
+          <div>
+            <p class="howto-resource-name">Water Utility Offices</p>
+            <p class="howto-resource-desc">The community water system that pipes water to an address. Who to call about a bill, a shutoff, a boil-water advisory, or a taste or quality complaint.</p>
+          </div>
+        </div>
+        <div class="howto-resource-item">
+          <span class="howto-resource-dot water-dot"></span>
+          <div>
+            <p class="howto-resource-name">Water Bill Help</p>
+            <p class="howto-resource-desc">Utility assistance programs and county social services offices. Water-specific federal funding ended in 2023, so what each county can cover varies; call before relying on it.</p>
+          </div>
+        </div>
+      </div>
+
+      <p class="howto-resource-group">Healthcare dashboard</p>
+      <p class="howto-resource-group-note">Sorted by what it costs you, not by what it is. If you are uninsured, start at the top of this list.</p>
+      <div class="howto-resource-list" data-reveal-group>
+        <div class="howto-resource-item">
+          <span class="howto-resource-dot health-center-dot"></span>
+          <div>
+            <p class="howto-resource-name">Community Health Centers</p>
+            <p class="howto-resource-desc">Federally funded clinics required to treat you regardless of ability to pay, on a sliding scale by income. Uninsured patients are accepted.</p>
+          </div>
+        </div>
+        <div class="howto-resource-item">
+          <span class="howto-resource-dot free-clinic-dot"></span>
+          <div>
+            <p class="howto-resource-name">Free &amp; Charitable Clinics</p>
+            <p class="howto-resource-desc">No charge or a small nominal fee, largely volunteer-staffed. Eligibility rules vary a lot; call first.</p>
+          </div>
+        </div>
+        <div class="howto-resource-item">
+          <span class="howto-resource-dot health-dept-dot"></span>
+          <div>
+            <p class="howto-resource-name">Health Departments</p>
+            <p class="howto-resource-desc">County public health: immunizations, disease and STI testing, and maternal and child health, usually free or sliding scale.</p>
+          </div>
+        </div>
+        <div class="howto-resource-item">
+          <span class="howto-resource-dot pharmacy-dot"></span>
+          <div>
+            <p class="howto-resource-name">Pharmacies</p>
+            <p class="howto-resource-desc">Prescriptions, discount programs, and walk-in vaccinations. Ask for the cash price; it is sometimes lower than a copay.</p>
+          </div>
+        </div>
+        <div class="howto-resource-item">
+          <span class="howto-resource-dot urgent-care-dot"></span>
+          <div>
+            <p class="howto-resource-name">Urgent Care</p>
+            <p class="howto-resource-desc">Far cheaper than an emergency room for anything that is not an emergency. Ask for the self-pay rate up front.</p>
+          </div>
+        </div>
+        <div class="howto-resource-item">
+          <span class="howto-resource-dot hospital-dot"></span>
+          <div>
+            <p class="howto-resource-name">Hospitals &amp; ER</p>
+            <p class="howto-resource-desc">Emergency departments must screen and stabilize anyone regardless of ability to pay or insurance status. Ask about financial assistance before you leave.</p>
           </div>
         </div>
       </div>
     </section>
 
     <section class="howto-section" aria-labelledby="howto-radius-title" data-howto-slide hidden data-reveal-group>
-      <p class="howto-step-num">Step 3</p>
+      <p class="howto-step-num">Step 4</p>
       <h2 id="howto-radius-title" class="howto-section-title">Radius filter</h2>
       <p class="howto-section-text">
         Choose <strong>2 mi</strong>, <strong>5 mi</strong>, or <strong>10 mi</strong> to control how far from your search center Provide looks for resources.
@@ -158,7 +259,7 @@
     </section>
 
     <section class="howto-section" aria-labelledby="howto-transit-labels-title" data-howto-slide hidden data-reveal-group>
-      <p class="howto-step-num">Step 4</p>
+      <p class="howto-step-num">Step 5</p>
       <h2 id="howto-transit-labels-title" class="howto-section-title">Walk vs Bus labels</h2>
       <p class="howto-section-text">
         Each result shows a <strong>Best: Walk</strong> or <strong>Best: Bus</strong> label. Provide compares estimated walking time to a combined bus trip (walk to stop, ride, walk to site) using NC transit data when available.
@@ -170,24 +271,24 @@
     </section>
 
     <section class="howto-section" aria-labelledby="howto-scarcity-title" data-howto-slide hidden data-reveal-group>
-      <p class="howto-step-num">Step 5</p>
+      <p class="howto-step-num">Step 6</p>
       <h2 id="howto-scarcity-title" class="howto-section-title">Map layer trackers</h2>
       <p class="howto-section-text">
-        Turn on <strong>Food Scarcity Tracker</strong> in Filters to overlay USDA 2019 census tract data. Colors range from green (lower risk) through yellow and orange to red (severe low food access among low-income residents).
+        On the <strong>Food Access</strong> dashboard, turn on <strong>Food Scarcity Tracker</strong> to overlay USDA 2019 census tract data. Colors range from green (lower risk) through yellow and orange to red (severe low food access among low-income residents).
       </p>
       <p class="howto-section-text">
         Tracts outlined in dark red are USDA-designated food deserts. Hover or tap a tract for percentages and context. Gray areas have no data available.
       </p>
       <p class="howto-section-text">
-        Or turn on <strong>Water Quality Tracker</strong> for a county choropleth of EPA SDWIS health-based drinking water violations (share of community water systems with a violation in the last 3 years). Only one tracker can be on at a time. This layer covers regulated community systems; it doesn't describe private wells.
+        Each dashboard has its own map layer, so you'll only see the tracker that belongs to the dashboard you're on. On <strong>Clean Water</strong>, turn on <strong>Water Quality Tracker</strong> for EPA drinking water violations shaded by the utility that actually serves an address rather than a county-wide average. Click a service area for its violation history and a phone number for that system. This layer covers regulated community systems; it does not describe private wells, which roughly a third of NC households drink from.
       </p>
     </section>
 
     <section class="howto-section" aria-labelledby="howto-bus-title" data-howto-slide hidden data-reveal-group>
-      <p class="howto-step-num">Step 6</p>
+      <p class="howto-step-num">Step 7</p>
       <h2 id="howto-bus-title" class="howto-section-title">NC Bus Routes layer</h2>
       <p class="howto-section-text">
-        Enable <strong>NC bus routes</strong> after running a search. Route lines appear within your search radius; zoom in to level 13 or higher to see individual stop markers.
+        Enable <strong>NC bus routes</strong> after running a search. Unlike the trackers, this layer is shared by all three dashboards. A resource you can't reach is the same problem whether it's a pantry, a water tap, or a clinic. Route lines appear within your search radius; zoom to level 13 or higher for individual stop markers.
       </p>
       <p class="howto-section-text">
         Routes load on first use. Tap a route or stop on the map for the agency and stop name.
@@ -195,7 +296,7 @@
     </section>
 
     <section class="howto-section" aria-labelledby="howto-share-title" data-howto-slide hidden data-reveal-group>
-      <p class="howto-step-num">Step 7</p>
+      <p class="howto-step-num">Step 8</p>
       <h2 id="howto-share-title" class="howto-section-title">Share a search</h2>
       <p class="howto-section-text">
         After searching, use <strong>Share this search</strong> in the results header to copy a link that preserves your address, radius, and active filters. Send the link to a colleague or client so they see the same view.
@@ -206,7 +307,7 @@
     </section>
 
     <section class="howto-section" aria-labelledby="howto-prefs-title" data-howto-slide hidden data-reveal-group>
-      <p class="howto-step-num">Step 8</p>
+      <p class="howto-step-num">Step 9</p>
       <h2 id="howto-prefs-title" class="howto-section-title">Dark mode &amp; font size</h2>
       <p class="howto-section-text">
         At the bottom of the Explorer sidebar (desktop), use <strong>Dark mode</strong> to switch between the default light panel and a high-contrast dark theme. On mobile, open <strong>Filters &amp; map layers</strong> and use the Display controls at the bottom of that sheet. Font size buttons <strong>A</strong>, <strong>A+</strong>, and <strong>A++</strong> increase text size across the Explorer and this guide. Your choices are saved automatically.

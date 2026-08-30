@@ -40,7 +40,7 @@ const USER_AGENT =
 
 /**
  * Curated large-county location directories (authoritative county sites only).
- * Counties not listed here are reported as skipped — no statewide satellite list.
+ * Counties not listed here are reported as skipped; no statewide satellite list.
  * @type {{ county: string, operator: string, url: string }[]}
  */
 const COUNTY_LOCATION_PAGES = [

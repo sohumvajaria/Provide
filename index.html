@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Provide - Food Access Map</title>
+  <title>Provide - Resource Access Map for North Carolina</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
@@ -30,7 +30,7 @@
         <img class="nav-sprout" src="assets/provide-logo.png" alt="" width="32" height="32" decoding="async" />
         <div id="logo-text" class="nav-logo-text-wrap">
           <span class="logo-title">Provide</span>
-          <span class="logo-sub">Food Access</span>
+          <span class="logo-sub">Resource Access</span>
         </div>
       </a>
       <div class="nav-actions">
@@ -79,7 +79,7 @@
         </h1>
 
         <p class="hero-subtitle" data-reveal data-reveal-delay="1">
-          Low-income communities deserve to have access to nutritious food. Find SNAP retailers, food pantries, free meals, and WIC: starting in North Carolina, expanding nationwide.
+          Our mission is to increase access to nutritious food, clean water, and quality healthcare in North Carolina, particularly for underrepresented communities.
         </p>
         <p id="hero-nearby-count" class="hero-nearby-count" role="status" aria-live="polite" hidden></p>
 
@@ -104,10 +104,10 @@
     <div class="home-involve-inner" data-reveal>
       <p class="home-involve-eyebrow">Attention</p>
       <h2 id="involve-title" class="home-involve-title">
-        Provide's looking for organizations and neighbors to get involved.
+        Provide is looking for organizations and neighbors to get involved.
       </h2>
       <p class="home-involve-text">
-        Running a pantry shift, food drive, or meal service? Need a place to help nearby? List an opening or find a volunteer opportunity in your community.
+        Running a pantry shift, food drive, meal service, or a clinic that needs volunteers? Need a place to help nearby? List an opening or find a volunteer opportunity in your community.
       </p>
       <div class="home-involve-actions">
         <a href="volunteers.html" class="home-involve-cta">Get involved →</a>
@@ -152,9 +152,79 @@
     <img src="food-divider.svg" alt="" class="food-divider-img" width="1200" height="96" loading="lazy" decoding="async" />
   </div>
 
+  <section id="how-it-works" class="home-how" aria-labelledby="how-it-works-title">
+    <div class="home-how-inner">
+      <header class="home-how-header" data-reveal>
+        <p class="home-how-eyebrow">HOW PROVIDE WORKS</p>
+        <h2 id="how-it-works-title" class="home-how-title">
+          From ZIP code<br />to what you actually need.
+        </h2>
+      </header>
+
+      <div class="home-how-grid">
+        <article class="home-how-step" data-reveal data-reveal-delay="1">
+          <p class="home-how-step-label">01 - Search</p>
+          <h3 class="home-how-step-title">ZIP Discovery</h3>
+          <p class="home-how-step-text">
+            Enter a ZIP code and we geocode your area, centering the map on your neighborhood so the search starts where you live.
+          </p>
+        </article>
+
+        <article class="home-how-step" data-reveal data-reveal-delay="2">
+          <p class="home-how-step-label">02 - Explore</p>
+          <h3 class="home-how-step-title">Pick a dashboard</h3>
+          <p class="home-how-step-text">
+            Check out our three separate maps for food, clean water, and health care, with their own filters and overlays. Switch between them from the sidebar without searching again.
+          </p>
+        </article>
+
+        <article class="home-how-step" data-reveal data-reveal-delay="3">
+          <p class="home-how-step-label">03 - Act</p>
+          <h3 class="home-how-step-title">Resources at Hand</h3>
+          <p class="home-how-step-text">
+            Compare distance, hours, cost, and contact details. Bus routes and stops overlay all three dashboards, increasing accessibility for those who rely on public transportation. Then get directions or call straight from the map.
+          </p>
+        </article>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="food-divider" data-reveal aria-hidden="true">
+    <img src="food-divider.svg" alt="" class="food-divider-img" width="1200" height="96" loading="lazy" decoding="async" />
+  </div>
+
+  <section id="map-preview" class="home-preview" aria-labelledby="map-preview-title">
+    <div class="home-preview-inner">
+      <header class="home-preview-header" data-reveal>
+        <p class="home-preview-eyebrow">LIVE PREVIEW</p>
+        <h2 id="map-preview-title" class="home-preview-title">
+          See what your<br />neighborhood has.
+        </h2>
+      </header>
+      <div id="map-preview-mount" class="home-preview-mount" data-reveal data-reveal-delay="1" data-motion-group aria-label="Static preview of the Provide explorer">
+        <div class="explorer-preview-shell">
+          <img
+            src="assets/explorer-preview.png"
+            alt="Provide explorer preview showing Charlotte ZIP 28202 with resource markers, the food-access layer, and transit routes"
+            class="explorer-preview-image"
+            width="1280"
+            height="720"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="food-divider" data-reveal aria-hidden="true">
+    <img src="food-divider.svg" alt="" class="food-divider-img" width="1200" height="96" loading="lazy" decoding="async" />
+  </div>
+
   <section id="stats" class="home-stats" aria-labelledby="stats-title">
     <header class="home-stats-header">
-      <h2 id="stats-title" class="home-stats-eyebrow">THE PROBLEM</h2>
+      <h2 id="stats-title" class="home-stats-eyebrow">HEALTHY FOOD</h2>
       <p class="home-stats-lead">
         <span class="home-stats-lead-line">Food insecurity in the US affects</span>
         <span class="home-stats-lead-line">almost 50 million people.</span>
@@ -209,80 +279,65 @@
         </span>
       </a>
     </div>
+
+    <div class="home-food-intro" data-reveal>
+      <h3 class="home-food-intro-title">What Provide maps for food access</h3>
+      <p class="home-food-intro-text">
+        Every food program Provide covers in North Carolina, with location counts.
+      </p>
+    </div>
+
+    <div class="home-stats-inner home-food-grid" aria-label="Food resources mapped across North Carolina">
+      <a href="explorer.html#mode=food" class="stat-card home-food-card" data-reveal data-reveal-delay="1" aria-label="SNAP retailers: 8,969 mapped across North Carolina">
+        <span class="stat-card-inner">
+          <img class="home-food-card-logo" src="assets/partners/snap.png" alt="SNAP" loading="lazy" decoding="async" />
+          <span class="home-stat-value">8,969</span>
+          <span class="home-food-card-name">SNAP retailers</span>
+          <span class="stat-card-caption">Stores that accept SNAP/EBT, with supermarkets flagged separately from convenience stores</span>
+        </span>
+      </a>
+      <a href="explorer.html#mode=food" class="stat-card home-food-card" data-reveal data-reveal-delay="2" aria-label="Food pantries: 1,050 mapped across North Carolina">
+        <span class="stat-card-inner">
+          <img class="home-food-card-logo" src="assets/partners/food-bank-cenc.png" alt="Food Bank of Central and Eastern North Carolina" loading="lazy" decoding="async" />
+          <span class="home-stat-value">1,050</span>
+          <span class="home-food-card-name">Food pantries</span>
+          <span class="stat-card-caption">Free groceries from NC 211 and the Food Bank of Central &amp; Eastern North Carolina</span>
+        </span>
+      </a>
+      <a href="explorer.html#mode=food" class="stat-card home-food-card" data-reveal data-reveal-delay="3" aria-label="CEP schools: 1,926 mapped across North Carolina">
+        <span class="stat-card-inner">
+          <span class="home-food-card-logo home-food-card-logo--none" aria-hidden="true"></span>
+          <span class="home-stat-value">1,926</span>
+          <span class="home-food-card-name">CEP schools</span>
+          <span class="stat-card-caption">Free breakfast and lunch for every enrolled student, no application</span>
+        </span>
+      </a>
+      <a href="explorer.html#mode=food" class="stat-card home-food-card" data-reveal data-reveal-delay="1" aria-label="Summer meals: 1,118 mapped across North Carolina">
+        <span class="stat-card-inner">
+          <img class="home-food-card-logo" src="assets/partners/sun-meals.png" alt="SUN Meals" loading="lazy" decoding="async" />
+          <span class="home-stat-value">1,118</span>
+          <span class="home-food-card-name">Summer meals</span>
+          <span class="stat-card-caption">Free summer meal sites for anyone 18 and under</span>
+        </span>
+      </a>
+      <a href="explorer.html#mode=food" class="stat-card home-food-card" data-reveal data-reveal-delay="2" aria-label="Free meals, all ages: 188 mapped across North Carolina">
+        <span class="stat-card-inner">
+          <img class="home-food-card-logo" src="assets/partners/nc-211.png" alt="NC 2-1-1" loading="lazy" decoding="async" />
+          <span class="home-stat-value">188</span>
+          <span class="home-food-card-name">Free meals, all ages</span>
+          <span class="stat-card-caption">Soup kitchens and community meals open to anyone</span>
+        </span>
+      </a>
+      <a href="explorer.html#mode=food" class="stat-card home-food-card" data-reveal data-reveal-delay="3" aria-label="WIC clinics: 158 mapped across North Carolina">
+        <span class="stat-card-inner">
+          <img class="home-food-card-logo" src="assets/partners/wic.png" alt="WIC" loading="lazy" decoding="async" />
+          <span class="home-stat-value">158</span>
+          <span class="home-food-card-name">WIC clinics</span>
+          <span class="stat-card-caption">Nutrition support for pregnant women, new mothers, and children under 5</span>
+        </span>
+      </a>
+    </div>
     <p class="home-stats-source" data-reveal data-reveal-delay="2">Sources: USDA Economic Research Service · USDA FNS</p>
-  </section>
-
-  <div class="food-divider" data-reveal aria-hidden="true">
-    <img src="food-divider.svg" alt="" class="food-divider-img" width="1200" height="96" loading="lazy" decoding="async" />
-  </div>
-
-  <section id="how-it-works" class="home-how" aria-labelledby="how-it-works-title">
-    <div class="home-how-inner">
-      <header class="home-how-header" data-reveal>
-        <p class="home-how-eyebrow">HOW PROVIDE WORKS</p>
-        <h2 id="how-it-works-title" class="home-how-title">
-          From ZIP code<br />to food on the table.
-        </h2>
-      </header>
-
-      <div class="home-how-grid">
-        <article class="home-how-step" data-reveal data-reveal-delay="1">
-          <p class="home-how-step-label">01 - Search</p>
-          <h3 class="home-how-step-title">ZIP Discovery</h3>
-          <p class="home-how-step-text">
-            Enter a ZIP code and we geocode your area, centering the map on your neighborhood so the search starts where you live.
-          </p>
-        </article>
-
-        <article class="home-how-step" data-reveal data-reveal-delay="2">
-          <p class="home-how-step-label">02 - Explore</p>
-          <h3 class="home-how-step-title">Live Resource Map</h3>
-          <p class="home-how-step-text">
-            SNAP retailers, food pantries, free meal sites, WIC locations, and drinking water access points appear on the map; filter by type and adjust radius to see what's nearby.
-          </p>
-        </article>
-
-        <article class="home-how-step" data-reveal data-reveal-delay="3">
-          <p class="home-how-step-label">03 - Act</p>
-          <h3 class="home-how-step-title">Resources at Hand</h3>
-          <p class="home-how-step-text">
-            Compare distance, hours, and contact details, overlay public transit routes and stops in your search radius, then open directions or call directly from the dashboard.
-          </p>
-        </article>
-      </div>
-
-    </div>
-  </section>
-
-  <div class="food-divider" data-reveal aria-hidden="true">
-    <img src="food-divider.svg" alt="" class="food-divider-img" width="1200" height="96" loading="lazy" decoding="async" />
-  </div>
-
-  <section id="map-preview" class="home-preview" aria-labelledby="map-preview-title">
-    <div class="home-preview-inner">
-      <header class="home-preview-header" data-reveal>
-        <p class="home-preview-eyebrow">LIVE PREVIEW</p>
-        <h2 id="map-preview-title" class="home-preview-title">
-          See your neighborhood’s<br />food resources.
-        </h2>
-        <p class="home-preview-sub">
-          SNAP, pantries, meals, WIC, drinking water · Food-access and water-quality layers · NC bus routes in your search radius
-        </p>
-      </header>
-      <div id="map-preview-mount" class="home-preview-mount" data-reveal data-reveal-delay="1" data-motion-group aria-label="Static preview of the Provide food access explorer">
-        <div class="explorer-preview-shell">
-          <img
-            src="assets/explorer-preview.png"
-            alt="Provide explorer preview - Charlotte ZIP 28202 with SNAP, pantries, meals, WIC, drinking water, and food-access layers"
-            class="explorer-preview-image"
-            width="1280"
-            height="720"
-            loading="lazy"
-            decoding="async"
-          />
-        </div>
-      </div>
-    </div>
   </section>
 
   <div class="food-divider" data-reveal aria-hidden="true">
@@ -387,59 +442,195 @@
     <img src="food-divider.svg" alt="" class="food-divider-img" width="1200" height="96" loading="lazy" decoding="async" />
   </div>
 
+  <section id="healthcare" class="home-health" aria-labelledby="healthcare-title">
+    <header class="home-health-header" data-reveal>
+      <p class="home-health-eyebrow">HEALTHCARE</p>
+      <h2 id="healthcare-title" class="home-health-title">
+        Healthcare locations,<br />classified by cost of access.
+      </h2>
+      <p class="home-health-lead">
+        Provide maps 4,264 healthcare locations in North Carolina, drawn entirely from
+        federal and state registries. Each is classified by the payment terms it operates
+        under, so sliding-scale and no-cost providers can be identified directly.
+      </p>
+      <div class="home-stats-inner home-health-grid" aria-label="Healthcare coverage across North Carolina">
+        <a href="explorer.html#mode=health" class="stat-card home-health-card" data-reveal data-reveal-delay="1">
+          <span class="stat-card-inner">
+            <span class="home-stat-value">4,264</span>
+            <span class="stat-card-caption">Healthcare locations statewide, every one sourced from a federal or state registry</span>
+          </span>
+        </a>
+        <a href="explorer.html#mode=health" class="stat-card home-health-card" data-reveal data-reveal-delay="2">
+          <span class="stat-card-inner">
+            <span class="home-stat-value">774</span>
+            <span class="stat-card-caption">Federally funded health centers required to charge on a sliding fee scale</span>
+          </span>
+        </a>
+        <a href="explorer.html#mode=health" class="stat-card home-health-card" data-reveal data-reveal-delay="3">
+          <span class="stat-card-inner">
+            <span class="home-stat-value">92</span>
+            <span class="stat-card-caption">Of 100 NC counties with at least one federally funded health center</span>
+          </span>
+        </a>
+      </div>
+    </header>
+
+    <div class="home-health-mosaic" data-reveal data-reveal-delay="1">
+
+      <article class="home-health-tile home-health-tile--feature" data-tier="free">
+          <div class="home-health-ph" data-slot="feature" role="img" aria-label=" Patient checking in at a community health center front desk">
+            <img class="home-health-photo" src="assets/home-health-center.jpg" alt="Front-desk staff member in scrubs handing a clipboard to two patients at a health center check-in counter" loading="lazy" decoding="async" />
+            <svg class="home-health-ph-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="8.5" cy="9.5" r="1.75" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M4 17.5l4.5-4.2a2 2 0 0 1 2.7 0L20 20.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            <span class="home-health-ph-caption">Patient checking in at a community health center front desk</span>
+            <code class="home-health-ph-file">assets/home-health-center.jpg</code>
+          </div>
+        <div class="home-health-tile-copy">
+          <p class="home-health-tier">Sliding fee scale</p>
+          <h3 class="home-health-tile-title">Community health centers</h3>
+          <p class="home-health-tile-text">
+            774 HRSA-funded health centers and look-alikes. Federal statute requires
+            them to serve patients regardless of ability to pay and to set fees on a
+            sliding scale by household income. Present in 92 of 100 counties.
+          </p>
+          <a href="explorer.html#mode=health" class="home-health-link">Find a health center &rarr;</a>
+        </div>
+      </article>
+
+      <article class="home-health-tile home-health-tile--tall" data-tier="free">
+          <div class="home-health-ph" data-slot="clinic" role="img" aria-label=" Volunteer clinician with a patient at a free clinic">
+            <img class="home-health-photo" src="assets/home-health-free-clinic.jpg" alt="Clinician in a mask and gloves taking notes while a mother holds her baby at a community clinic visit" loading="lazy" decoding="async" />
+            <svg class="home-health-ph-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="8.5" cy="9.5" r="1.75" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M4 17.5l4.5-4.2a2 2 0 0 1 2.7 0L20 20.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            <span class="home-health-ph-caption">Volunteer clinician with a patient at a free clinic</span>
+            <code class="home-health-ph-file">assets/home-health-free-clinic.jpg</code>
+          </div>
+        <div class="home-health-tile-copy">
+          <p class="home-health-tier">Free or nominal fee</p>
+          <h3 class="home-health-tile-title">Free &amp; charitable clinics</h3>
+          <p class="home-health-tile-text">
+            58 clinics listed by the NC Association of Free &amp; Charitable Clinics.
+            No charge or a nominal fee; eligibility criteria vary by site.
+          </p>
+        </div>
+      </article>
+
+      <article class="home-health-tile" data-tier="public">
+          <div class="home-health-ph" data-slot="dept" role="img" aria-label=" County health department exterior sign">
+            <img class="home-health-photo" src="assets/home-health-dept.jpg" alt="Exterior monument sign reading Cumberland County Public Health Center" loading="lazy" decoding="async" />
+            <svg class="home-health-ph-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="8.5" cy="9.5" r="1.75" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M4 17.5l4.5-4.2a2 2 0 0 1 2.7 0L20 20.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            <span class="home-health-ph-caption">County health department exterior sign</span>
+            <code class="home-health-ph-file">assets/home-health-dept.jpg</code>
+          </div>
+        <div class="home-health-tile-copy">
+          <p class="home-health-tier">Public &middot; sliding scale</p>
+          <h3 class="home-health-tile-title">Health departments</h3>
+          <p class="home-health-tile-text">
+            96 local health departments from the NC DHHS directory. Immunization,
+            communicable disease testing, and maternal and child health services.
+          </p>
+        </div>
+      </article>
+
+      <article class="home-health-tile" data-tier="retail">
+          <div class="home-health-ph" data-slot="pharmacy" role="img" aria-label=" Pharmacist handing a prescription across the counter">
+            <img class="home-health-photo" src="assets/home-health-pharmacy.jpg" alt="Pharmacist handing a filled prescription bag across the counter to a customer" loading="lazy" decoding="async" />
+            <svg class="home-health-ph-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="8.5" cy="9.5" r="1.75" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M4 17.5l4.5-4.2a2 2 0 0 1 2.7 0L20 20.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            <span class="home-health-ph-caption">Pharmacist handing a prescription across the counter</span>
+            <code class="home-health-ph-file">assets/home-health-pharmacy.jpg</code>
+          </div>
+        <div class="home-health-tile-copy">
+          <p class="home-health-tier">Walk-in</p>
+          <h3 class="home-health-tile-title">Pharmacies</h3>
+          <p class="home-health-tile-text">
+            2,872 locations from the CMS NPPES registry. Many dispense under
+            manufacturer and state discount programs and administer vaccines.
+          </p>
+        </div>
+      </article>
+
+      <article class="home-health-tile home-health-tile--wide" data-tier="urgent">
+          <div class="home-health-ph" data-slot="urgent" role="img" aria-label="Urgent care exterior">
+            <img class="home-health-photo" src="assets/home-health-urgent-care.jpg" alt="Exterior of an urgent care clinic at dusk with a lit URGENT CARE sign above the entrance" loading="lazy" decoding="async" />
+            <svg class="home-health-ph-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="8.5" cy="9.5" r="1.75" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M4 17.5l4.5-4.2a2 2 0 0 1 2.7 0L20 20.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            <span class="home-health-ph-caption">Urgent care waiting room at dusk</span>
+            <code class="home-health-ph-file">assets/home-health-urgent-care.jpg</code>
+          </div>
+        <div class="home-health-tile-copy">
+          <p class="home-health-tier">Acute care</p>
+          <h3 class="home-health-tile-title">Urgent care and hospitals</h3>
+          <p class="home-health-tile-text">
+            354 urgent care locations from the CMS NPPES registry and 110
+            Medicare-certified hospitals from CMS Hospital General Information, 96 of
+            which operate an emergency department. Under EMTALA, emergency departments
+            must screen and stabilize all patients regardless of ability to pay or
+            insurance status.
+          </p>
+          <a href="explorer.html#mode=health" class="home-health-link">Compare what's near you &rarr;</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <div class="food-divider" data-reveal aria-hidden="true">
+    <img src="food-divider.svg" alt="" class="food-divider-img" width="1200" height="96" loading="lazy" decoding="async" />
+  </div>
+
   <section id="reach" class="home-reach" aria-labelledby="reach-title">
     <div class="home-reach-inner">
       <header class="home-reach-header" data-reveal>
         <div class="home-reach-header-copy">
           <p class="home-reach-eyebrow">OUR REACH</p>
           <h2 id="reach-title" class="home-reach-title">
-            Increasing food<br />
-            accessibility across<br />
+            Everything Provide<br />
+            maps across<br />
             North Carolina.
           </h2>
         </div>
-        <div class="home-reach-logos-wrap">
-          <div class="home-reach-logos" aria-label="Programs and networks mapped on Provide">
-            <div class="home-reach-logos-row">
-              <img class="home-reach-logo-img home-reach-logo-img--snap" src="assets/partners/snap.png" alt="SNAP" width="200" height="200" loading="lazy" decoding="async" />
-              <img class="home-reach-logo-img home-reach-logo-img--wic" src="assets/partners/wic.png" alt="WIC" width="200" height="200" loading="lazy" decoding="async" />
-              <img class="home-reach-logo-img home-reach-logo-img--sun" src="assets/partners/sun-meals.png" alt="SUN Meals" width="280" height="160" loading="lazy" decoding="async" />
-              <img class="home-reach-logo-img home-reach-logo-img--fa" src="assets/partners/feeding-america.png" alt="Feeding America" width="280" height="120" loading="lazy" decoding="async" />
-            </div>
-            <div class="home-reach-logos-row home-reach-logos-row--second">
-              <img class="home-reach-logo-img home-reach-logo-img--cenc" src="assets/partners/food-bank-cenc.png" alt="Food Bank of Central and Eastern North Carolina" width="280" height="160" loading="lazy" decoding="async" />
-              <img class="home-reach-logo-img home-reach-logo-img--mow" src="assets/partners/meals-on-wheels.png" alt="Meals on Wheels" width="200" height="240" loading="lazy" decoding="async" />
-              <img class="home-reach-logo-img home-reach-logo-img--211" src="assets/partners/nc-211.png" alt="North Carolina 2-1-1" width="280" height="140" loading="lazy" decoding="async" />
-              <img class="home-reach-logo-img home-reach-logo-img--sh" src="assets/partners/second-harvest-metrolina.png" alt="Second Harvest Food Bank of Metrolina" width="280" height="160" loading="lazy" decoding="async" />
-            </div>
-          </div>
-          <p class="home-reach-logos-note">Resources from these programs and networks are included on our map.</p>
-        </div>
       </header>
       <div class="home-reach-grid">
-        <a href="explorer.html" class="stat-card" data-reveal data-reveal-delay="1" aria-label="13000 plus food access locations mapped across North Carolina">
+        <a href="explorer.html#mode=food" class="stat-card" data-reveal data-reveal-delay="1" aria-label="13409 food access locations mapped across North Carolina">
           <span class="stat-card-inner">
-            <span class="home-reach-value">13,000+</span>
-            <span class="stat-card-caption">Food access locations mapped statewide: SNAP, pantries, meals, WIC, kids meal sites, and drinking water</span>
+            <span class="home-reach-value">13,409</span>
+            <span class="stat-card-caption">Food access locations: SNAP retailers, pantries, free meals, summer and school meals, and WIC</span>
           </span>
         </a>
-        <a href="explorer.html" class="stat-card" data-reveal data-reveal-delay="2" aria-label="100 NC counties mapped with food resources">
+        <a href="explorer.html#mode=water" class="stat-card" data-reveal data-reveal-delay="2" aria-label="5648 water resources mapped across North Carolina">
           <span class="stat-card-inner">
-            <span class="home-reach-value">100</span>
-            <span class="stat-card-caption">All 100 NC counties mapped with food resources people can reach today</span>
+            <span class="home-reach-value">5,648</span>
+            <span class="stat-card-caption">Water resources: drinking water, well testing, utility offices, and bill assistance</span>
           </span>
         </a>
-        <a href="explorer.html" class="stat-card" data-reveal data-reveal-delay="3" aria-label="9000 plus transit stops mapped across North Carolina for public transit routes">
+        <a href="explorer.html#mode=health" class="stat-card" data-reveal data-reveal-delay="3" aria-label="4264 healthcare locations mapped across North Carolina">
           <span class="stat-card-inner">
-            <span class="home-reach-value">9,000+</span>
-            <span class="stat-card-caption">Transit stops on public routes you can overlay to reach food without a car</span>
+            <span class="home-reach-value">4,264</span>
+            <span class="stat-card-caption">Healthcare locations: health centers, clinics, health departments, pharmacies, urgent care, and hospitals</span>
           </span>
         </a>
       </div>
       <div class="home-reach-ticker" data-reveal data-reveal-delay="1" data-motion-group aria-hidden="true">
         <div class="home-reach-ticker-track">
-          <span>13,000+ locations statewide</span><span>8,969 SNAP retailers</span><span>1,761 pantry and meal sites</span><span>1,118 summer meal sites</span><span>1,886 CEP schools</span><span>158 WIC clinics</span><span>1,476 water resources</span><span>100 NC counties</span><span>820 bus routes</span><span>9,226 transit stops</span><span>353 food deserts</span><span>North Carolina</span>
-          <span>13,000+ locations statewide</span><span>8,969 SNAP retailers</span><span>1,761 pantry and meal sites</span><span>1,118 summer meal sites</span><span>1,886 CEP schools</span><span>158 WIC clinics</span><span>1,476 water resources</span><span>100 NC counties</span><span>820 bus routes</span><span>9,226 transit stops</span><span>353 food deserts</span><span>North Carolina</span>
+          <span>23,321 locations statewide</span><span>13,409 food access</span><span>5,648 water resources</span><span>4,264 healthcare</span><span>8,969 SNAP retailers</span><span>2,872 pharmacies</span><span>1,926 CEP schools</span><span>774 community health centers</span><span>1,050 pantry and meal sites</span><span>141 water utility offices</span><span>100 NC counties</span><span>820 bus routes</span><span>9,226 transit stops</span><span>353 food deserts</span><span>North Carolina</span>
+          <span>23,321 locations statewide</span><span>13,409 food access</span><span>5,648 water resources</span><span>4,264 healthcare</span><span>8,969 SNAP retailers</span><span>2,872 pharmacies</span><span>1,926 CEP schools</span><span>774 community health centers</span><span>1,050 pantry and meal sites</span><span>141 water utility offices</span><span>100 NC counties</span><span>820 bus routes</span><span>9,226 transit stops</span><span>353 food deserts</span><span>North Carolina</span>
         </div>
       </div>
     </div>
@@ -465,7 +656,7 @@
           <g class="cursive-glyphs"></g>
         </svg>
       </h2>
-      <p class="home-closing-tagline" data-reveal data-reveal-delay="1">Food access intelligence. Local today. Nationwide tomorrow.</p>
+      <p class="home-closing-tagline" data-reveal data-reveal-delay="1">Resource access intelligence. Local today. Nationwide tomorrow.</p>
       <a href="explorer.html" class="home-closing-cta" data-reveal data-reveal-delay="2">Explore the dashboard →</a>
       <p class="home-closing-footer" data-reveal data-reveal-delay="3">Made with ❤️ - Alan Cai NCSSM '27, Matthew Gervescu Ballantyne Ridge '28, Sohum Vajaria NCSSM '28</p>
     </div>

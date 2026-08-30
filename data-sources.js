@@ -43,6 +43,17 @@
   const PARKS_WATER_NC_JSON = 'data/parks-water-nc.json';
   const HEALTH_SATELLITES_NC_JSON = 'data/health-satellites-nc.json';
   const CAMPUS_WATER_NC_JSON = 'data/campus-water-nc.json';
+  const PUBLIC_VENUES_WATER_NC_JSON = 'data/public-venues-water-nc.json';
+  const WATER_UTILITY_OFFICES_NC_JSON = 'data/water-utility-offices-nc.json';
+  const WATER_UTILITY_CONTACTS_NC_JSON = 'data/water-utility-contacts-nc.json';
+  const DSS_OFFICES_NC_JSON = 'data/dss-offices-nc.json';
+  const HEALTHCARE_WATER_NC_JSON = 'data/healthcare-water-nc.json';
+  const HEALTH_CENTERS_NC_JSON = 'data/health-centers-nc.json';
+  const HOSPITALS_NC_JSON = 'data/hospitals-nc.json';
+  const HEALTH_DEPARTMENTS_NC_JSON = 'data/health-departments-nc.json';
+  const FREE_CLINICS_NC_JSON = 'data/free-clinics-nc.json';
+  const PHARMACIES_NC_JSON = 'data/pharmacies-nc.json';
+  const URGENT_CARE_NC_JSON = 'data/urgent-care-nc.json';
   const CEP_SCHOOLS_NC_JSON = 'data/cep-schools-nc.json';
   const SUMMER_MEALS_NC_JSON = 'data/summer-meals-nc.json';
   const OVERPASS_URL = 'https://overpass-api.de/api/interpreter';
@@ -216,10 +227,37 @@
     return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a)) <= radiusMiles;
   }
 
+  /**
+   * Collapse duplicates across sources.
+   *
+   * Food keys on category + name, because the same pantry arriving from NC 211
+   * and Feeding America is geocoded slightly differently by each and should
+   * still merge.
+   *
+   * Water and healthcare additionally key on rounded coordinates. Their rows
+   * frequently carry generic fallback names — an unnamed OSM fountain becomes
+   * "Public drinking water" — so name-only keying silently collapsed every
+   * such fountain in a city into a single pin. Cross-source duplicates in
+   * these categories are already removed by coordinate in the fetch scripts,
+   * so nothing is lost by keying on position here.
+   *
+   * @param {object[]} resources
+   * @returns {object[]}
+   */
   function dedupeByName(resources) {
     const seen = new Set();
     return resources.filter((r) => {
-      const key = `${r.category}|${r.name.trim().toLowerCase()}`;
+      const name = (r.name || '').trim().toLowerCase();
+      let key = `${r.category}|${name}`;
+      if (r.category === 'water' || r.category === 'health') {
+        const lat = Number(r.lat);
+        const lng = Number(r.lng);
+        const place =
+          Number.isFinite(lat) && Number.isFinite(lng)
+            ? `${lat.toFixed(4)},${lng.toFixed(4)}`
+            : 'nocoord';
+        key = `${key}|${place}`;
+      }
       if (seen.has(key)) return false;
       seen.add(key);
       return true;
@@ -1498,14 +1536,22 @@
   }
 
   /**
-   * Resolve waterResourceType onto the three allowed filter values.
+   * Resolve waterResourceType onto the allowed filter values.
+   * Keep in sync with WATER_RESOURCE_TYPES in src/lib/water-resources.js —
+   * a value missing here silently collapses to 'fixture', which looks like
+   * data loss rather than a bug.
    * Legacy well_testing -> testing. Missing -> fixture.
    * @param {unknown} value
-   * @returns {'fixture' | 'testing' | 'bill_help'}
+   * @returns {'fixture' | 'testing' | 'bill_help' | 'utility'}
    */
   function resolveWaterResourceType(value) {
     if (value === 'well_testing') return 'testing';
-    if (value === 'testing' || value === 'bill_help' || value === 'fixture') {
+    if (
+      value === 'testing' ||
+      value === 'bill_help' ||
+      value === 'fixture' ||
+      value === 'utility'
+    ) {
       return value;
     }
     return 'fixture';
@@ -2032,6 +2078,292 @@
    * @param {number} radiusMiles
    * @returns {Promise<object[]>}
    */
+  /**
+   * Water tiers added after the original hand-written loaders. Table-driven
+   * because the list keeps growing and each entry differs only by file,
+   * default subtype, and fallback copy.
+   *
+   * @type {{ key: string, path: string, label: string, resourceType: string, venueType: string, note: string, verifiedDefault: boolean }[]}
+   */
+  const EXTRA_WATER_SOURCES = [
+    {
+      key: 'publicVenues',
+      path: PUBLIC_VENUES_WATER_NC_JSON,
+      label: 'public venues (inferred water)',
+      resourceType: 'fixture',
+      venueType: 'mapped_fixture',
+      note:
+        "Public building - drinking water typically available during open hours. Isn't individually verified.",
+      verifiedDefault: false,
+    },
+    {
+      key: 'healthcareWater',
+      path: HEALTHCARE_WATER_NC_JSON,
+      label: 'hospitals & health departments (inferred water)',
+      resourceType: 'fixture',
+      venueType: 'health_dept',
+      note:
+        "Public healthcare building - drinking water typically available during open hours. Isn't individually verified.",
+      verifiedDefault: false,
+    },
+    {
+      key: 'utilityOffices',
+      path: WATER_UTILITY_OFFICES_NC_JSON,
+      label: 'water utility offices',
+      resourceType: 'utility',
+      venueType: 'utility_program',
+      note: null,
+      verifiedDefault: true,
+    },
+    {
+      key: 'dssOffices',
+      path: DSS_OFFICES_NC_JSON,
+      label: 'county DSS offices (water bill help)',
+      resourceType: 'bill_help',
+      venueType: 'utility_program',
+      note:
+        'County social services office. Ask about crisis or emergency assistance for a water or sewer bill; availability varies by county. Call 2-1-1 for other options.',
+      verifiedDefault: false,
+    },
+  ];
+
+  /** @type {Record<string, object[] | null>} */
+  const extraWaterCaches = {};
+
+  /**
+   * @param {typeof EXTRA_WATER_SOURCES[number]} source
+   * @returns {Promise<object[]>}
+   */
+  async function loadExtraWaterSource(source) {
+    if (extraWaterCaches[source.key]) return extraWaterCaches[source.key];
+
+    const res = await fetch(source.path);
+    if (!res.ok) throw new Error(`${source.label} failed to load: ${res.status}`);
+    const payload = await res.json();
+
+    const rows = rowsFromPayload(payload)
+      .map((row) => {
+        const lat = Number(row?.lat);
+        const lng = Number(row?.lng);
+        if (!Number.isFinite(lat) || !Number.isFinite(lng)) return null;
+        return {
+          ...row,
+          name: row.name || 'Water resource',
+          lat,
+          lng,
+          address: row.address || null,
+          phone: row.phone || null,
+          url: row.url || null,
+          category: 'water',
+          waterResourceType: resolveWaterResourceType(
+            row.waterResourceType || source.resourceType
+          ),
+          venueType: row.venueType || source.venueType,
+          verified:
+            typeof row.verified === 'boolean'
+              ? row.verified
+              : source.verifiedDefault,
+          inferenceNote: row.inferenceNote || source.note || null,
+          source: row.source || source.label,
+        };
+      })
+      .filter(Boolean);
+
+    extraWaterCaches[source.key] = rows;
+    console.log(`Loaded ${rows.length} NC ${source.label}`);
+    return rows;
+  }
+
+  /**
+   * @param {number} centerLat
+   * @param {number} centerLng
+   * @param {number} radiusMiles
+   * @returns {Promise<object[]>}
+   */
+  async function fetchExtraWaterNear(centerLat, centerLng, radiusMiles) {
+    const loaded = await Promise.all(
+      EXTRA_WATER_SOURCES.map((source) =>
+        loadExtraWaterSource(source).catch((err) => {
+          console.warn('[ProvideDataSources]', err?.message || err);
+          return [];
+        })
+      )
+    );
+
+    /** @type {object[]} */
+    const merged = [];
+    /** @type {string[]} */
+    const summary = [];
+    for (let i = 0; i < EXTRA_WATER_SOURCES.length; i++) {
+      const near = filterByRadius(loaded[i], centerLat, centerLng, radiusMiles);
+      summary.push(`${EXTRA_WATER_SOURCES[i].key}=${near.length}`);
+      merged.push(...near);
+    }
+    console.log(`[ProvideDataSources] extra water ${summary.join(' ')}`);
+    return merged;
+  }
+
+  /** @type {Record<string, object> | null} */
+  let waterUtilityContactsCache = null;
+
+  /**
+   * pwsid -> { name, phone, ownerType, city } for the water system popups.
+   * @returns {Promise<Record<string, object>>}
+   */
+  async function loadWaterUtilityContacts() {
+    if (waterUtilityContactsCache) return waterUtilityContactsCache;
+    try {
+      const res = await fetch(WATER_UTILITY_CONTACTS_NC_JSON);
+      if (!res.ok) throw new Error(`Water utility contacts: ${res.status}`);
+      waterUtilityContactsCache = await res.json();
+    } catch (err) {
+      console.warn('[ProvideDataSources]', err?.message || err);
+      waterUtilityContactsCache = {};
+    }
+    return waterUtilityContactsCache;
+  }
+
+  // ─── Healthcare ─────────────────────────────────────────────
+
+  /**
+   * @param {object} s
+   * @returns {object | null}
+   */
+  function normalizeHealthRow(s) {
+    if (!s) return null;
+    const lat = Number(s.lat);
+    const lng = Number(s.lng);
+    if (!Number.isFinite(lat) || !Number.isFinite(lng)) return null;
+    return {
+      name: s.name || 'Healthcare location',
+      lat,
+      lng,
+      address: s.address || null,
+      phone: s.phone || null,
+      url: s.url || null,
+      hours: s.hours || null,
+      county: s.county || null,
+      operator: s.operator || null,
+      osmId: s.osmId || null,
+      category: 'health',
+      healthResourceType: s.healthResourceType || 'health_center',
+      venueType: s.venueType || 'mapped_facility',
+      verified: typeof s.verified === 'boolean' ? s.verified : true,
+      slidingScale: s.slidingScale === true,
+      acceptsUninsured: s.acceptsUninsured === true,
+      serviceNote: s.serviceNote || null,
+      hospitalType: s.hospitalType || null,
+      ownership: s.ownership || null,
+      emergencyServices: s.emergencyServices === true,
+      source: s.source || 'Public healthcare directory',
+    };
+  }
+
+  /**
+   * Healthcare sources, each a bundled cache with its own provenance.
+   * Table-driven because the list grows: one entry per file, and a file that
+   * fails to load drops that service type without taking the dashboard down.
+   *
+   * @type {{ key: string, path: string, label: string }[]}
+   */
+  const HEALTH_SOURCES = [
+    {
+      key: 'healthCenters',
+      path: HEALTH_CENTERS_NC_JSON,
+      label: 'community health center sites (HRSA)',
+    },
+    {
+      key: 'hospitals',
+      path: HOSPITALS_NC_JSON,
+      label: 'hospitals (CMS)',
+    },
+    {
+      key: 'healthDepartments',
+      path: HEALTH_DEPARTMENTS_NC_JSON,
+      label: 'local health departments (NC DHHS)',
+    },
+    {
+      key: 'freeClinics',
+      path: FREE_CLINICS_NC_JSON,
+      label: 'free & charitable clinics (NCAFCC)',
+    },
+    {
+      key: 'pharmacies',
+      path: PHARMACIES_NC_JSON,
+      label: 'pharmacies (NPPES)',
+    },
+    {
+      key: 'urgentCare',
+      path: URGENT_CARE_NC_JSON,
+      label: 'urgent care centers (NPPES)',
+    },
+  ];
+
+  /** @type {Record<string, object[] | null>} */
+  const healthSourceCaches = {};
+
+  /**
+   * @param {{ key: string, path: string, label: string }} source
+   * @returns {Promise<object[]>}
+   */
+  async function loadHealthSource(source) {
+    if (healthSourceCaches[source.key]) return healthSourceCaches[source.key];
+
+    const res = await fetch(source.path);
+    if (!res.ok) {
+      throw new Error(`${source.label} failed to load: ${res.status}`);
+    }
+    const payload = await res.json();
+    const rows = rowsFromPayload(payload).map(normalizeHealthRow).filter(Boolean);
+    healthSourceCaches[source.key] = rows;
+
+    console.log(`Loaded ${rows.length} NC ${source.label}`);
+    return rows;
+  }
+
+  /**
+   * @param {string} key
+   * @returns {Promise<object[]>}
+   */
+  function loadHealthSourceByKey(key) {
+    const source = HEALTH_SOURCES.find((entry) => entry.key === key);
+    if (!source) return Promise.resolve([]);
+    return loadHealthSource(source);
+  }
+
+  /**
+   * All healthcare resources within the search radius.
+   * @param {number} centerLat
+   * @param {number} centerLng
+   * @param {number} radiusMiles
+   * @returns {Promise<object[]>}
+   */
+  async function fetchHealthNear(centerLat, centerLng, radiusMiles) {
+    const loaded = await Promise.all(
+      HEALTH_SOURCES.map((source) =>
+        loadHealthSource(source).catch((err) => {
+          console.warn('[ProvideDataSources]', err?.message || err);
+          return [];
+        })
+      )
+    );
+
+    /** @type {object[]} */
+    const merged = [];
+    /** @type {string[]} */
+    const summary = [];
+    for (let i = 0; i < HEALTH_SOURCES.length; i++) {
+      const near = filterByRadius(loaded[i], centerLat, centerLng, radiusMiles);
+      summary.push(`${HEALTH_SOURCES[i].key}=${near.length}`);
+      merged.push(...near);
+    }
+
+    console.log(
+      `[ProvideDataSources] health resources merged ${summary.join(' ')}`
+    );
+    return merged;
+  }
+
   async function fetchWaterAccessOverpassLive(
     centerLat,
     centerLng,
@@ -2230,6 +2562,11 @@ out center tags;
       radiusMiles
     );
 
+    const publicVenues = await fetchExtraWaterNear(
+      centerLat,
+      centerLng,
+      radiusMiles
+    );
     console.log(
       `[ProvideDataSources] water resources merged fixtures=${fixtures.length} testing=${wellTesting.length} bill_help=${billHelp.length} libraries=${libraries.length} rec_centers=${recCenters.length} health_satellites=${healthSatellites.length} campus=${campusWater.length} extension=${extensionOffices.length} labs=${testingLabs.length} rest_areas=${restAreas.length} parks=${parksWater.length}`
     );
@@ -2245,6 +2582,7 @@ out center tags;
       ...testingLabs,
       ...restAreas,
       ...parksWater,
+      ...publicVenues,
     ];
   }
 
@@ -2266,6 +2604,7 @@ out center tags;
       cepSchools,
       wic,
       waterAccess,
+      health,
     ] = await Promise.all([
       safe(() => fetchSnapNear(centerLat, centerLng, radiusMiles)),
       safe(() =>
@@ -2276,6 +2615,7 @@ out center tags;
       safe(() => fetchCepSchoolsNear(centerLat, centerLng, radiusMiles)),
       safe(() => fetchWicNear(centerLat, centerLng, radiusMiles)),
       safe(() => fetchWaterAccessNear(centerLat, centerLng, radiusMiles)),
+      safe(() => fetchHealthNear(centerLat, centerLng, radiusMiles)),
     ]);
 
     if (!summerMeals.length) {
@@ -2297,6 +2637,7 @@ out center tags;
         ...cepSchools,
         ...wic,
         ...waterAccess,
+        ...health,
       ]),
       summerMealsCount: summerMeals.length,
       cepSchoolsCount: cepSchools.length,
@@ -2467,6 +2808,7 @@ out center tags;
     fetchFreeMealsAllAgesNear,
     fetchWicNear,
     fetchWaterAccessNear,
+    fetchHealthNear,
     loadSnapNorthCarolina,
     loadCepSchoolsNorthCarolina,
     loadSummerMealsNorthCarolina,
@@ -2482,6 +2824,8 @@ out center tags;
     loadParksWaterNorthCarolina,
     loadHealthSatellitesNorthCarolina,
     loadCampusWaterNorthCarolina,
+    loadWaterUtilityContacts,
+    loadHealthSourceByKey,
     loadTransitData,
     loadWaterQualityData,
     getNearestStop,

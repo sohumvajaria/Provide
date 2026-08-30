@@ -269,7 +269,7 @@ async function discoverNcFeeds() {
     console.warn('⚠️  Mobility Database CSV returned no matching NC GTFS feeds');
   } catch (err) {
     console.warn(
-      `⚠️  Mobility Database CSV unavailable — using hardcoded seed list (${err.message})`
+      `⚠️  Mobility Database CSV unavailable; using hardcoded seed list (${err.message})`
     );
   }
 
@@ -335,7 +335,7 @@ async function appendNtdFeeds(feeds) {
   try {
     records = await fetchNtdNcRecords();
   } catch {
-    console.warn('⚠️  NTD API unavailable — skipping supplemental feeds');
+    console.warn('⚠️  NTD API unavailable; skipping supplemental feeds');
     return feeds;
   }
 

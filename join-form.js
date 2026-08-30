@@ -80,7 +80,7 @@
       },
       body: JSON.stringify({
         access_key: accessKey,
-        subject: `[Provide Join Us] ${positionLabel} — ${payload.name}`,
+        subject: `[Provide Join Us] ${positionLabel}: ${payload.name}`,
         from_name: 'Provide Join Form',
         replyto: payload.email,
         email: payload.email,

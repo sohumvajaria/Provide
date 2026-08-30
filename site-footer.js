@@ -13,10 +13,10 @@
           <img class="nav-sprout site-footer-sprout" src="assets/provide-logo.png" alt="" width="32" height="32" decoding="async" />
           <div class="nav-logo-text-wrap">
             <span class="logo-title">Provide</span>
-            <span class="logo-sub">Food Access</span>
+            <span class="logo-sub">Resource Access</span>
           </div>
         </a>
-        <p class="site-footer-tagline">Making healthy food more accessible across North Carolina.</p>
+        <p class="site-footer-tagline">Making food, clean water, and healthcare more accessible across North Carolina.</p>
       </div>
 
       <div class="site-footer-col">

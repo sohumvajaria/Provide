@@ -9,6 +9,18 @@ const colors = {
   cep: '#0D9488',
   wic: '#A855F7',
   water: '#0EA5E9',
+  water_utility: '#0369A1',
+  health: '#DC2626',
+};
+
+/** Per-service marker colors for the healthcare dashboard. */
+const HEALTH_COLORS = {
+  health_center: '#DC2626',
+  free_clinic: '#F43F5E',
+  health_dept: '#7C3AED',
+  pharmacy: '#059669',
+  urgent_care: '#EA580C',
+  hospital: '#BE123C',
 };
 
 const CATEGORY_LABELS = {
@@ -19,12 +31,23 @@ const CATEGORY_LABELS = {
   cep: 'CEP Schools',
   wic: 'WIC Location',
   water: 'Drinking Water',
+  health: 'Healthcare',
+};
+
+const HEALTH_SUBTYPE_LABELS = {
+  health_center: 'Community Health Center',
+  free_clinic: 'Free / Charitable Clinic',
+  health_dept: 'Health Department',
+  pharmacy: 'Pharmacy',
+  urgent_care: 'Urgent Care',
+  hospital: 'Hospital / ER',
 };
 
 const WATER_SUBTYPE_LABELS = {
   fixture: 'Drinking Water',
   testing: 'Water Testing',
   bill_help: 'Water Bill Help',
+  utility: 'Water Utility Office',
 };
 
 /** Default credibility copy when a venue lacks inferenceNote. */
@@ -58,6 +81,13 @@ const FILTER_TYPE_MAP = {
   water: 'water',
   'water-well': 'water_well_testing',
   'water-bill': 'water_bill_help',
+  'water-utility': 'water_utility',
+  'health-center': 'health_center',
+  'free-clinic': 'free_clinic',
+  'health-dept': 'health_dept',
+  pharmacy: 'pharmacy',
+  'urgent-care': 'urgent_care',
+  hospital: 'hospital',
 };
 
 const CARD_CLASS_MAP = {
@@ -70,12 +100,75 @@ const CARD_CLASS_MAP = {
   water: 'water',
   water_well_testing: 'water-well',
   water_bill_help: 'water-bill',
+  water_utility: 'water-utility',
+  health_center: 'health-center',
+  free_clinic: 'free-clinic',
+  health_dept: 'health-dept',
+  pharmacy: 'pharmacy',
+  urgent_care: 'urgent-care',
+  hospital: 'hospital',
 };
 
 const SEASONAL_INACTIVE_FILL = '#9CA3AF';
 
 const SCARCITY_TRACKER_LABEL = 'Food Scarcity Tracker';
 const WATER_QUALITY_LABEL = 'Water Quality Tracker';
+
+/**
+ * The three dashboards. Each owns its own filter set, its own choropleth, and
+ * its own saved state; nothing leaks between them. Transit is deliberately
+ * absent here because it belongs to all three — a resource you can't reach is
+ * the same problem whether it's a pantry, a water tap, or a clinic.
+ */
+const DOMAINS = {
+  food: {
+    id: 'food',
+    label: 'Food Access',
+    sublabel: 'Food Access',
+    /** Overlay toggles this dashboard owns, cleared on the way out. */
+    trackerIds: ['food-desert-toggle'],
+    printLabel: 'Food resources',
+    loadingHint:
+      'This may take a moment while we load SNAP, pantry, meal, and WIC locations.',
+    printHelpLine: 'For help finding food resources, call 2-1-1',
+    emptyMessage:
+      'No food resources found in this radius. Call 2-1-1 for a live referral.',
+  },
+  water: {
+    id: 'water',
+    label: 'Clean Water',
+    sublabel: 'Clean Water',
+    trackerIds: ['water-quality-toggle'],
+    printLabel: 'Water resources',
+    loadingHint:
+      'This may take a moment while we load drinking water, well testing, and bill assistance locations.',
+    printHelpLine:
+      'For help with water bills or well testing, call 2-1-1',
+    emptyMessage:
+      'No water resources found in this radius. Call 2-1-1 for help with water bills or well testing.',
+  },
+  health: {
+    id: 'health',
+    label: 'Healthcare',
+    sublabel: 'Healthcare',
+    trackerIds: [],
+    printLabel: 'Healthcare locations',
+    loadingHint:
+      'This may take a moment while we load health centers, clinics, pharmacies, and hospitals.',
+    printHelpLine:
+      'Community health centers charge on a sliding scale and accept uninsured patients. For help, call 2-1-1',
+    emptyMessage:
+      'No healthcare locations found in this radius. Call 2-1-1, or contact your county health department.',
+  },
+};
+
+const DEFAULT_DOMAIN = 'food';
+
+/** Dashboard-scoped "show unverified" checkbox, if the dashboard has one. */
+const DOMAIN_EXTRA_TOGGLE = {
+  water: 'water-show-unverified',
+  health: 'health-show-unverified',
+};
 
 // ─── State ────────────────────────────────────────────────────
 let map;
@@ -92,6 +185,8 @@ let foodDesertLayer = null;
 let foodDesertData = null;
 let waterQualityLayer = null;
 let waterQualityData = null;
+/** pwsid -> { name, phone, ownerType, city }, for "who do I call" on popups. */
+let waterUtilityContacts = null;
 let transitLayer = null;
 let transitStopLayer = null;
 let transitRouteFeatures = [];
@@ -103,6 +198,13 @@ let shareApproxLat = null;
 let shareApproxLng = null;
 let resourceTravelCache = new Map();
 let mapClickToSearchEnabled = false;
+let activeDomain = DEFAULT_DOMAIN;
+/**
+ * Per-dashboard saved state, so switching away and back restores what you had
+ * rather than resetting to defaults.
+ * @type {Record<string, { filters: Record<string, boolean>, trackers: Record<string, boolean> } | null>}
+ */
+let domainStateCache = { food: null, water: null, health: null };
 
 function isExplorerPreviewEmbed() {
   return new URLSearchParams(window.location.search).get('preview') === '1';
@@ -291,9 +393,19 @@ function initMap() {
   }
 }
 
+/**
+ * Checkboxes belonging to a dashboard. Out-of-domain boxes keep their state but
+ * are invisible to every read, which is what makes the three maps independent.
+ * @param {string} [domain]
+ * @returns {NodeListOf<HTMLInputElement>}
+ */
+function getDomainFilterCheckboxes(domain = activeDomain) {
+  return document.querySelectorAll(`.filter-cb[data-domain="${domain}"]`);
+}
+
 function getActiveFilterIds() {
   const active = [];
-  document.querySelectorAll('.filter-cb').forEach((cb) => {
+  getDomainFilterCheckboxes().forEach((cb) => {
     if (cb.checked) {
       const key = FILTER_TYPE_MAP[cb.dataset.type];
       if (key) active.push(key);
@@ -319,9 +431,212 @@ function getResourceFilterId(resource) {
       return 'water_well_testing';
     }
     if (subtype === 'bill_help') return 'water_bill_help';
+    if (subtype === 'utility') return 'water_utility';
     return 'water';
   }
+  if (resource?.category === 'health') {
+    return resource.healthResourceType || 'health_center';
+  }
   return resource?.category;
+}
+
+/**
+ * Which dashboard a resource belongs to. Resources outside the active
+ * dashboard are never plotted, even when a stale hash re-checks their filter.
+ * @param {object} resource
+ * @returns {'food' | 'water' | 'health'}
+ */
+function getResourceDomain(resource) {
+  if (resource?.category === 'water') return 'water';
+  if (resource?.category === 'health') return 'health';
+  return 'food';
+}
+
+// ─── Dashboards ───────────────────────────────────────────────
+
+/**
+ * @param {string} [domain]
+ * @returns {typeof DOMAINS[keyof typeof DOMAINS]}
+ */
+function getDomainConfig(domain = activeDomain) {
+  return DOMAINS[domain] || DOMAINS[DEFAULT_DOMAIN];
+}
+
+/**
+ * Snapshot a dashboard's controls so switching away isn't destructive.
+ * @param {string} domain
+ */
+function captureDomainState(domain) {
+  /** @type {Record<string, boolean>} */
+  const filters = {};
+  getDomainFilterCheckboxes(domain).forEach((cb) => {
+    if (cb.dataset.type) filters[cb.dataset.type] = cb.checked;
+  });
+
+  /** @type {Record<string, boolean>} */
+  const trackers = {};
+  for (const id of getDomainConfig(domain).trackerIds) {
+    const el = document.getElementById(id);
+    if (el) trackers[id] = el.checked;
+  }
+
+  /** @type {Record<string, boolean>} */
+  const extras = {};
+  const extraId = DOMAIN_EXTRA_TOGGLE[domain];
+  if (extraId) {
+    const el = document.getElementById(extraId);
+    if (el) extras[extraId] = el.checked;
+  }
+
+  return { filters, trackers, extras };
+}
+
+/**
+ * @param {string} domain
+ * @param {{ filters: Record<string, boolean>, trackers: Record<string, boolean>, extras: Record<string, boolean> }} state
+ */
+function applyDomainState(domain, state) {
+  if (!state) return;
+
+  getDomainFilterCheckboxes(domain).forEach((cb) => {
+    const saved = state.filters?.[cb.dataset.type];
+    if (typeof saved === 'boolean') cb.checked = saved;
+  });
+
+  for (const [id, checked] of Object.entries(state.extras || {})) {
+    const el = document.getElementById(id);
+    if (el) el.checked = checked;
+  }
+
+  // Trackers go through their own change handlers so the overlay actually
+  // re-renders rather than just the checkbox flipping.
+  for (const [id, checked] of Object.entries(state.trackers || {})) {
+    const el = document.getElementById(id);
+    if (el && el.checked !== checked) {
+      el.checked = checked;
+      el.dispatchEvent(new Event('change', { bubbles: true }));
+    }
+  }
+}
+
+/**
+ * Take a dashboard's choropleth off the map. Reuses the toggle's own change
+ * handler so teardown stays in one place.
+ * @param {string} domain
+ */
+function clearDomainOverlays(domain) {
+  for (const id of getDomainConfig(domain).trackerIds) {
+    const el = document.getElementById(id);
+    if (el && el.checked) {
+      el.checked = false;
+      el.dispatchEvent(new Event('change', { bubbles: true }));
+    }
+  }
+}
+
+/**
+ * @param {string} domain
+ */
+function setDomainVisibility(domain) {
+  const config = getDomainConfig(domain);
+
+  document
+    .querySelectorAll('.filter-group[data-domain], .tracker-group[data-domain]')
+    .forEach((group) => {
+      group.hidden = group.dataset.domain !== domain;
+    });
+
+  document.querySelectorAll('.domain-option[data-domain]').forEach((btn) => {
+    const isActive = btn.dataset.domain === domain;
+    btn.classList.toggle('is-active', isActive);
+    btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+  });
+
+  const currentLabel = document.getElementById('domain-current-label');
+  if (currentLabel) currentLabel.textContent = config.label;
+
+  const logoSub = document.querySelector('#logo-text .logo-sub');
+  if (logoSub) logoSub.textContent = config.sublabel;
+
+  document.body.dataset.domain = domain;
+}
+
+function closeDomainMenu() {
+  const menu = document.getElementById('domain-menu');
+  const trigger = document.getElementById('domain-trigger');
+  if (menu) menu.hidden = true;
+  if (trigger) trigger.setAttribute('aria-expanded', 'false');
+}
+
+function openDomainMenu() {
+  const menu = document.getElementById('domain-menu');
+  const trigger = document.getElementById('domain-trigger');
+  if (menu) menu.hidden = false;
+  if (trigger) trigger.setAttribute('aria-expanded', 'true');
+}
+
+/**
+ * Switch dashboards. The outgoing dashboard's filters are remembered and its
+ * overlay removed; the incoming one is restored from its own snapshot.
+ *
+ * @param {string} nextDomain
+ * @param {{ force?: boolean, skipRender?: boolean }} [options]
+ */
+function setDomain(nextDomain, options = {}) {
+  const target = DOMAINS[nextDomain] ? nextDomain : DEFAULT_DOMAIN;
+  if (target === activeDomain && !options.force) {
+    closeDomainMenu();
+    return;
+  }
+
+  if (DOMAINS[activeDomain]) {
+    domainStateCache[activeDomain] = captureDomainState(activeDomain);
+    clearDomainOverlays(activeDomain);
+  }
+
+  activeDomain = target;
+  setDomainVisibility(target);
+  applyDomainState(target, domainStateCache[target]);
+  closeDomainMenu();
+
+  if (options.skipRender) return;
+  if (searchCenter || allResources.length) {
+    renderAll();
+  } else {
+    updateShareableHash();
+  }
+}
+
+function initDomainSwitcher() {
+  const trigger = document.getElementById('domain-trigger');
+  const menu = document.getElementById('domain-menu');
+  if (!trigger || !menu) return;
+
+  trigger.addEventListener('click', (e) => {
+    e.stopPropagation();
+    if (menu.hidden) openDomainMenu();
+    else closeDomainMenu();
+  });
+
+  menu.querySelectorAll('.domain-option[data-domain]').forEach((btn) => {
+    btn.addEventListener('click', () => setDomain(btn.dataset.domain));
+  });
+
+  document.addEventListener('click', (e) => {
+    if (menu.hidden) return;
+    if (e.target instanceof Node && menu.contains(e.target)) return;
+    if (e.target instanceof Node && trigger.contains(e.target)) return;
+    closeDomainMenu();
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !menu.hidden) {
+      closeDomainMenu();
+      trigger.focus();
+    }
+  });
+
+  setDomainVisibility(activeDomain);
 }
 
 function getResourceDisplayLabel(resource) {
@@ -334,6 +649,12 @@ function getResourceDisplayLabel(resource) {
       'Drinking Water'
     );
   }
+  if (resource?.category === 'health') {
+    const subtype = resource.healthResourceType || 'health_center';
+    return (
+      HEALTH_SUBTYPE_LABELS[subtype] || CATEGORY_LABELS.health || 'Healthcare'
+    );
+  }
   return CATEGORY_LABELS[resource?.category] || resource?.category || '';
 }
 
@@ -342,7 +663,17 @@ function getResourceMarkerColor(resource, availability) {
     return SEASONAL_INACTIVE_FILL;
   }
   if (resource?.cepStatus === true) return colors.cep;
-  if (resource?.category === 'water') return colors.water;
+  if (resource?.category === 'water') {
+    return resource.waterResourceType === 'utility'
+      ? colors.water_utility
+      : colors.water;
+  }
+  if (resource?.category === 'health') {
+    return (
+      HEALTH_COLORS[resource.healthResourceType || 'health_center'] ||
+      colors.health
+    );
+  }
   return colors[resource?.category] || '#888888';
 }
 
@@ -361,6 +692,25 @@ function isWaterVerified(resource) {
  */
 function showUnverifiedWaterLocations() {
   const el = document.getElementById('water-show-unverified');
+  if (!el) return true;
+  return Boolean(el.checked);
+}
+
+/**
+ * HRSA health centers are registry-verified; OSM-derived facilities are not.
+ * @param {object} resource
+ * @returns {boolean}
+ */
+function isHealthVerified(resource) {
+  return resource?.verified !== false;
+}
+
+/**
+ * Whether "Show community-mapped locations" is on (default ON).
+ * @returns {boolean}
+ */
+function showUnverifiedHealthLocations() {
+  const el = document.getElementById('health-show-unverified');
   if (!el) return true;
   return Boolean(el.checked);
 }
@@ -403,6 +753,18 @@ function getMarkerPathOptions(resource, availability) {
     };
   }
 
+  if (resource?.category === 'health' && !isHealthVerified(resource)) {
+    return {
+      ...base,
+      radius: 6,
+      fillColor: '#ffffff',
+      color: fillColor,
+      weight: 2.5,
+      opacity: inactive ? 0.55 : 0.85,
+      fillOpacity: inactive ? 0.15 : 0.2,
+    };
+  }
+
   return {
     ...base,
     radius: resource?.cepStatus ? 6 : 8,
@@ -426,10 +788,38 @@ function classifyResourceAvailability(resource, date) {
 }
 function getActiveCategoryHashIds() {
   const ids = [];
-  document.querySelectorAll('.filter-cb').forEach((cb) => {
+  getDomainFilterCheckboxes().forEach((cb) => {
     if (cb.checked && cb.dataset.type) ids.push(cb.dataset.type);
   });
   return ids;
+}
+
+/**
+ * Which dashboard a legacy `cat` list belongs to. Returns null when the list is
+ * empty, mixed, or already food — food is the default, so there's nothing to do.
+ *
+ * @param {string | null} catParam
+ * @returns {string | null}
+ */
+function inferDomainFromCategories(catParam) {
+  if (!catParam) return null;
+
+  const ids = catParam
+    .split(',')
+    .map((part) => part.trim())
+    .filter(Boolean);
+  if (!ids.length) return null;
+
+  /** @type {Set<string>} */
+  const domains = new Set();
+  for (const id of ids) {
+    const cb = document.querySelector(`.filter-cb[data-type="${id}"]`);
+    if (cb?.dataset.domain) domains.add(cb.dataset.domain);
+  }
+
+  if (domains.size !== 1) return null;
+  const only = [...domains][0];
+  return only === DEFAULT_DOMAIN ? null : only;
 }
 
 function applyCategoryFiltersFromHash(catParam) {
@@ -441,7 +831,7 @@ function applyCategoryFiltersFromHash(catParam) {
   );
   if (!allowed.size) return;
 
-  document.querySelectorAll('.filter-cb').forEach((cb) => {
+  getDomainFilterCheckboxes().forEach((cb) => {
     if (!cb.dataset.type) return;
     cb.checked = allowed.has(cb.dataset.type);
   });
@@ -485,6 +875,7 @@ function updateShareableHash() {
 
   const params = new URLSearchParams();
   params.set('address', address);
+  params.set('mode', activeDomain);
   params.set('r', String(selectedMiles));
   params.set('cat', getActiveCategoryHashIds().join(','));
   params.set('unverified', showUnverifiedWaterLocations() ? '1' : '0');
@@ -533,12 +924,13 @@ function printResourceList() {
     day: 'numeric',
   });
 
+  const config = getDomainConfig();
   const header = document.createElement('div');
   header.id = 'print-header';
   header.innerHTML = `
-    <h2>Food resources near ${escapeHtml(address)} · within ${selectedMiles} miles</h2>
+    <h2>${escapeHtml(config.printLabel)} near ${escapeHtml(address)} · within ${selectedMiles} miles</h2>
     <p>Found via Provide · provide-nc.org · ${escapeHtml(today)}</p>
-    <p>For help finding food resources, call 2-1-1</p>
+    <p>${escapeHtml(config.printHelpLine)}</p>
   `;
   document.body.prepend(header);
 
@@ -611,6 +1003,18 @@ function restoreSearchFromHash() {
   const params = new URLSearchParams(hash);
   const address = params.get('address') || params.get('zip');
   if (!address) return;
+
+  // Dashboard first — `cat` is scoped to whichever one is active.
+  const mode = params.get('mode');
+  if (mode && DOMAINS[mode]) {
+    setDomain(mode, { skipRender: true });
+  } else {
+    // Links shared before dashboards existed have no `mode` and a flat `cat`
+    // list. Infer the dashboard from the categories so an old link doesn't
+    // open on an empty Food map.
+    const inferred = inferDomainFromCategories(params.get('cat'));
+    if (inferred) setDomain(inferred, { skipRender: true });
+  }
 
   const addressInput = document.getElementById('address-input');
   if (addressInput) addressInput.value = address;
@@ -1015,6 +1419,34 @@ function buildWaterSystemTooltipHtml(p) {
   `;
 }
 
+/**
+ * The tracker can tell someone their water system logged violations; without
+ * this it can't tell them who to raise it with. Empty string when the system
+ * publishes no phone number, rather than a dead-end placeholder.
+ *
+ * @param {object} p feature properties
+ * @returns {string}
+ */
+function buildWaterSystemContactHtml(p) {
+  const contact = waterUtilityContacts?.[p?.pwsid];
+  if (!contact?.phone) return '';
+
+  const tel = String(contact.phone).replace(/[^0-9+]/g, '');
+  const owner = contact.ownerType
+    ? `<span style="color:#9ca3af;font-size:11px;"> · ${escapeHtml(contact.ownerType)}</span>`
+    : '';
+
+  return `
+      <hr style="border-color:#e5e7eb;margin:8px 0;"/>
+      <p style="margin:0 0 2px;"><strong>Contact this system</strong></p>
+      <a href="tel:${escapeHtml(tel)}" style="color:#2563eb;text-decoration:none;">${escapeHtml(
+        contact.phone
+      )}</a>${owner}
+      <p style="margin:4px 0 0;color:#666;font-size:11px;">
+        Ask about a bill, a shutoff, a boil-water advisory, or the latest Consumer Confidence Report.
+      </p>`;
+}
+
 function buildWaterServiceAreaPopupHtml(p) {
   const name = escapeHtml(p.name || p.pwsid || 'Water system');
   const populationServed =
@@ -1055,6 +1487,7 @@ function buildWaterServiceAreaPopupHtml(p) {
       <strong>${contaminantsLine}</strong><br/>
       <span style="color:#666;">Last violation date:</span>
       <strong>${lastViolationDate}</strong>
+      ${buildWaterSystemContactHtml(p)}
       <hr style="border-color:#e5e7eb;margin:8px 0;"/>
       <span style="color:#9ca3af;font-size:11px;">Source: EPA SDWIS + EPA CWS service areas, last 3 years</span>
     </div>
@@ -1139,6 +1572,10 @@ function onEachWaterFeature(feature, layer) {
 }
 
 async function renderWaterQualityOverlay() {
+  if (!waterUtilityContacts) {
+    waterUtilityContacts =
+      await window.ProvideDataSources.loadWaterUtilityContacts();
+  }
   if (!waterQualityData) {
     waterQualityData = await window.ProvideDataSources.loadWaterQualityData();
     if (!waterQualityData) {
@@ -1456,6 +1893,98 @@ function buildWaterAccessPopupHtml(resource) {
 }
 
 /**
+ * Healthcare popup. Leads with the cost question, because for the people this
+ * map is for that is the first thing they need to know about a clinic — not
+ * its hours and not its specialty.
+ *
+ * @param {object} resource
+ * @returns {string}
+ */
+function buildHealthVenueBodyHtml(resource) {
+  const name = escapeHtml(resource.name);
+  const subtype = resource.healthResourceType || 'health_center';
+  const typeLabel = escapeHtml(
+    HEALTH_SUBTYPE_LABELS[subtype] || CATEGORY_LABELS.health
+  );
+  const address = resource.address ? escapeHtml(resource.address) : '';
+  const verified = isHealthVerified(resource);
+
+  const badge = `<span class="popup-type-chip">${typeLabel}</span>`;
+
+  let costLine = '';
+  if (resource.slidingScale) {
+    costLine = `<div class="popup-cost-line popup-cost-line--good">Sliding scale &middot; uninsured accepted</div>`;
+  } else if (resource.emergencyServices) {
+    costLine = `<div class="popup-cost-line popup-cost-line--good">Emergency department &middot; must treat regardless of ability to pay</div>`;
+  }
+
+  const addressLine = address
+    ? `<span style="font-size: 12px; color: #666;">${address}</span><br/>`
+    : '';
+
+  const phoneLine = resource.phone
+    ? `<div style="font-size: 12px; margin-top:4px;"><a href="tel:${escapeHtml(
+        String(resource.phone).replace(/[^0-9+]/g, '')
+      )}" style="color:#2563eb; text-decoration:none;">${escapeHtml(
+        resource.phone
+      )}</a></div>`
+    : '';
+
+  const hoursLine = resource.hours
+    ? `<div style="font-size: 12px; color: #666; margin-top:6px;">Hours: ${escapeHtml(
+        resource.hours
+      )}</div>`
+    : '';
+
+  const noteLine = resource.serviceNote
+    ? `<div class="popup-inference-note">${escapeHtml(resource.serviceNote)}</div>`
+    : '';
+
+  const unverifiedLine = verified
+    ? ''
+    : `<div class="popup-inference-note popup-inference-note--warn">Community-mapped location (OpenStreetMap). Services and hours aren't confirmed against a program registry; call before going.</div>`;
+
+  const sourceChip = resource.source
+    ? `<div style="margin-top:10px;"><span class="popup-source-chip">Source: ${escapeHtml(
+        resource.source
+      )}</span></div>`
+    : '';
+
+  return `
+    <div style="font-family: sans-serif; min-width: 190px;">
+      <strong style="font-size: 13px;">${name}</strong><br/>
+      ${badge}
+      ${costLine}
+      ${addressLine}
+      ${phoneLine}
+      ${hoursLine}
+      ${noteLine}
+      ${unverifiedLine}
+      <br/>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=${resource.lat},${resource.lng}"
+         target="_blank"
+         rel="noopener noreferrer"
+         style="font-size: 12px; color: #22c55e; text-decoration: none;">
+        Get Directions &rarr;
+      </a>
+      ${sourceChip}
+    </div>
+  `;
+}
+
+/**
+ * @param {object} resource
+ * @returns {string}
+ */
+function buildHealthPopupHtml(resource) {
+  return appendTransitPopupBlock(
+    buildHealthVenueBodyHtml(resource),
+    resource.lat,
+    resource.lng
+  );
+}
+
+/**
  * Resolve credibility copy for an unverified water venue.
  * @param {object} resource
  * @returns {string | null}
@@ -1528,7 +2057,30 @@ function buildWaterVenueBodyHtml(resource) {
     }
   }
 
-  if (venue === 'utility_program' || subtype === 'bill_help') {
+  if (subtype === 'utility') {
+    // A utility office is a place to raise a problem, not a place to get a
+    // drink — its copy is about what this office can actually do for you.
+    if (Number.isFinite(Number(resource.populationServed))) {
+      parts.push(`<div style="font-size: 12px; color: #374151; margin-bottom: 6px;">
+        <span style="color:#666;">Serves:</span>
+        <strong>${escapeHtml(
+          Number(resource.populationServed).toLocaleString()
+        )}</strong> people
+      </div>`);
+    }
+    if (Array.isArray(resource.alsoServes) && resource.alsoServes.length) {
+      parts.push(`<div style="font-size: 11px; color: #6b7280; margin-bottom: 6px;">
+        Also administers: ${escapeHtml(resource.alsoServes.join(', '))}
+      </div>`);
+    }
+    if (resource.serviceNote) {
+      parts.push(
+        `<p style="font-size: 11px; color: #6b7280; margin: 0 0 8px;">${escapeHtml(
+          String(resource.serviceNote)
+        )}</p>`
+      );
+    }
+  } else if (venue === 'utility_program' || subtype === 'bill_help') {
     if (resource.administers) {
       parts.push(`<div style="font-size: 12px; color: #374151; margin-bottom: 6px;">
         <span style="color:#666;">Program:</span>
@@ -1681,12 +2233,23 @@ function resourcePassesMapFilters(resource, activeFilterIds) {
   if (!Number.isFinite(resource?.lat) || !Number.isFinite(resource?.lng)) {
     return false;
   }
+  // Dashboard gate first: a resource from another dashboard never plots, even
+  // if a stale hash left its checkbox ticked.
+  if (getResourceDomain(resource) !== activeDomain) return false;
+
   const filterId = getResourceFilterId(resource);
   if (!activeFilterIds.includes(filterId)) return false;
   if (
     resource.category === 'water' &&
     !isWaterVerified(resource) &&
     !showUnverifiedWaterLocations()
+  ) {
+    return false;
+  }
+  if (
+    resource.category === 'health' &&
+    !isHealthVerified(resource) &&
+    !showUnverifiedHealthLocations()
   ) {
     return false;
   }
@@ -1707,6 +2270,9 @@ function buildPopupHtml(resource) {
   }
   if (resource.category === 'water') {
     return buildWaterAccessPopupHtml(resource);
+  }
+  if (resource.category === 'health') {
+    return buildHealthPopupHtml(resource);
   }
 
   const name = escapeHtml(resource.name);
@@ -1980,10 +2546,11 @@ function showDetailPanelForResource(resource, marker) {
   if (matchingCard) matchingCard.classList.add('active');
 
   const availability = classifyResourceAvailability(resource);
-  const filterId = getResourceFilterId(resource);
+  // Reuse the marker's own color logic so healthcare and water subtypes get
+  // their real color instead of falling back to the category default.
   const badgeColor = availability.markerMode === 'seasonal_inactive'
     ? '#9ca3af'
-    : (colors[filterId] || colors[resource.category]);
+    : getResourceMarkerColor(resource, availability);
   detailTypeBadge.textContent = availability.seasonLabel || getResourceDisplayLabel(resource);
   detailTypeBadge.style.display = 'inline-block';
   detailTypeBadge.style.padding = '4px 10px';
@@ -2153,6 +2720,49 @@ function showDetailPanelForResource(resource, marker) {
     } else if (venue === 'mapped_fixture' && isWaterVerified(resource)) {
       metaParts.push(
         `<p class="detail-water-note">Community-mapped on OpenStreetMap. Availability and working condition aren't guaranteed.</p>`
+      );
+    }
+
+    if (subtype === 'utility' && resource.serviceNote) {
+      if (Number.isFinite(Number(resource.populationServed))) {
+        metaParts.push(
+          metaRow(
+            'Serves',
+            `${escapeValueForHtml(
+              Number(resource.populationServed).toLocaleString()
+            )} people`
+          )
+        );
+      }
+      metaParts.push(
+        `<p class="detail-water-note detail-water-note--muted">${escapeValueForHtml(
+          String(resource.serviceNote)
+        )}</p>`
+      );
+    }
+  }
+
+  if (resource.category === 'health') {
+    // Cost first. For someone uninsured it decides whether the rest matters.
+    if (resource.slidingScale) {
+      metaParts.push(
+        `<p class="detail-water-note detail-water-inference">Sliding scale &middot; uninsured accepted</p>`
+      );
+    } else if (resource.emergencyServices) {
+      metaParts.push(
+        `<p class="detail-water-note detail-water-inference">Emergency department &middot; must treat regardless of ability to pay</p>`
+      );
+    }
+    if (resource.serviceNote) {
+      metaParts.push(
+        `<p class="detail-water-note detail-water-note--muted">${escapeValueForHtml(
+          resource.serviceNote
+        )}</p>`
+      );
+    }
+    if (!isHealthVerified(resource)) {
+      metaParts.push(
+        `<p class="detail-water-note">Community-mapped on OpenStreetMap. Services and hours aren't confirmed against a program registry - call before going.</p>`
       );
     }
   }
@@ -2390,7 +3000,7 @@ function buildResultsLoadingHtml() {
     <div class="results-state results-loading-state" role="status" aria-live="polite">
       <div class="results-state-spinner" aria-hidden="true"></div>
       <p class="results-state-title">Searching nearby resources…</p>
-      <p class="results-state-hint">This may take a moment while we load SNAP, pantry, meal, and WIC locations.</p>
+      <p class="results-state-hint">${escapeHtml(getDomainConfig().loadingHint)}</p>
     </div>
   `;
 }
@@ -2542,11 +3152,19 @@ function renderResultsPanel(visibleEntries) {
     `Showing ${visibleResources.length} locations`;
 
   if (!visibleResources.length) {
+    // Distinguish "nothing loaded here" from "this dashboard has nothing here",
+    // since with three dashboards the second is far more likely and the
+    // referral to call differs by dashboard.
+    const hasOtherDomainResults = allResources.some(
+      (r) => getResourceDomain(r) !== activeDomain
+    );
     const emptyMsg = allResources.length
-      ? 'No resources match the selected filters'
+      ? hasOtherDomainResults
+        ? getDomainConfig().emptyMessage
+        : 'No resources match the selected filters'
       : 'No results found in this area';
     const emptyHint = allResources.length
-      ? 'Try enabling more resource types in Filters.'
+      ? 'Try expanding your radius, or switch dashboards from the menu at the top of the sidebar.'
       : 'Try expanding your radius or searching a nearby ZIP code.';
     showResultsMessage(buildResultsEmptyHtml(emptyMsg, emptyHint), {
       hideStats: allResources.length === 0,
@@ -2619,46 +3237,29 @@ function renderResultsPanel(visibleEntries) {
 }
 
 function countResourcesByCategory(resources) {
-  const counts = {
-    snap: 0,
-    food_bank: 0,
-    free_meals_all_ages: 0,
-    free_meals_under_18: 0,
-    cep: 0,
-    wic: 0,
-    water: 0,
-  };
+  /** @type {Record<string, number>} */
+  const counts = {};
   const today = window.ProvideDataSources.getMapToday();
   resources.forEach((r) => {
     const availability = classifyResourceAvailability(r, today);
-    // Out-of-season sites are not counted as currently available food access.
+    // Out-of-season sites are not counted as currently available.
     if (!availability.currentlyAvailable) return;
     const filterId = getResourceFilterId(r);
-    if (
-      filterId === 'water' ||
-      filterId === 'water_well_testing' ||
-      filterId === 'water_bill_help'
-    ) {
-      counts.water++;
-      return;
-    }
-    if (counts[filterId] !== undefined) counts[filterId]++;
+    if (!filterId) return;
+    counts[filterId] = (counts[filterId] || 0) + 1;
   });
   return counts;
 }
 
 function applyStatsCounts(counts) {
-  document.querySelector('#stat-snap .stat-num').textContent = counts.snap;
-  document.querySelector('#stat-foodbank .stat-num').textContent = counts.food_bank;
-  document.querySelector('#stat-meal-all .stat-num').textContent =
-    counts.free_meals_all_ages;
-  document.querySelector('#stat-meal-under18 .stat-num').textContent =
-    counts.free_meals_under_18;
-  const cepStat = document.querySelector('#stat-cep .stat-num');
-  if (cepStat) cepStat.textContent = counts.cep;
-  document.querySelector('#stat-wic .stat-num').textContent = counts.wic;
-  const waterStat = document.querySelector('#stat-water .stat-num');
-  if (waterStat) waterStat.textContent = counts.water;
+  document.querySelectorAll('#stats-bar .stat-item[data-stat]').forEach((item) => {
+    const num = item.querySelector('.stat-num');
+    if (num) num.textContent = String(counts[item.dataset.stat] || 0);
+  });
+
+  document.querySelectorAll('#stats-bar .stats-group[data-domain]').forEach((group) => {
+    group.hidden = group.dataset.domain !== activeDomain;
+  });
 }
 
 function updateStatsBar() {
@@ -2892,6 +3493,13 @@ if (waterShowUnverifiedCb) {
   });
 }
 
+const healthShowUnverifiedCb = document.getElementById('health-show-unverified');
+if (healthShowUnverifiedCb) {
+  healthShowUnverifiedCb.addEventListener('change', () => {
+    if (searchCenter || allResources.length) renderAll();
+  });
+}
+
 document.getElementById('detail-close').addEventListener('click', () => {
   const panel = document.getElementById('detail-panel');
   if (panel) {
@@ -3046,6 +3654,7 @@ if (waterQualityToggle) {
 
 // ─── Boot ─────────────────────────────────────────────────────
 initMap();
+initDomainSwitcher();
 loadTransitOverlay({ silent: true });
 if (isExplorerPreviewEmbed()) {
   bootEmbeddedPreview();

@@ -15,6 +15,10 @@
     'meal-service': 'Meal service',
     packing: 'Packing',
     delivery: 'Delivery',
+    'water-distribution': 'Water distribution',
+    'well-testing': 'Well testing',
+    'clinic-support': 'Clinic support',
+    'health-screening': 'Health screening',
     outreach: 'Outreach',
     other: 'Other',
   };

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Refresh one NC foodbank feed: fetch RawSite[] from provider, drift-log, write cache.
- * Providers return sites only — this script owns file paths and history.
+ * Providers return sites only; this script owns file paths and history.
  *
  * Usage:
  *   node scripts/refresh-nc-feed.mjs <feed>

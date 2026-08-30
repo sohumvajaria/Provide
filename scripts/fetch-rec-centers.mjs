@@ -6,7 +6,7 @@
  * There is no statewide directory. This script prioritizes Census Bureau
  * subcounty population estimates (top 30 municipalities) and attempts curated
  * official facility directories. Counties without a verified directory URL are
- * reported as skipped — never invented.
+ * reported as skipped; never invented.
  *
  * waterResourceType fixture, venueType rec_center, verified false.
  *
@@ -148,7 +148,7 @@ function parseRaleigh(html, meta) {
     const name = m[1].trim();
     const phone = m[2].trim();
     let address = m[3].trim().replace(/\s+/g, ' ');
-    // Raleigh often omits city — append Raleigh, NC when ZIP present alone
+    // Raleigh often omits city; append Raleigh, NC when ZIP present alone
     if (/^\d/.test(address) && !/,\s*NC/i.test(address)) {
       const zipMatch = address.match(/(\d{5})\s*$/);
       if (zipMatch) {

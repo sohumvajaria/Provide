@@ -50,7 +50,7 @@ if (classify(windowSite, AUG15).currentlyAvailable) {
 
 const cache = readSummerCache(OUT_PATH);
 if (!cache?.sites?.length) {
-  throw new Error('missing summer-meals-nc.json — run fetch-summer-meals.mjs first');
+  throw new Error('missing summer-meals-nc.json; run fetch-summer-meals.mjs first');
 }
 
 const dpi = cache.sourceBreakdown?.dpi ?? 0;

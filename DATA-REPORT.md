@@ -1,7 +1,7 @@
 # Provide Data Inventory Report
 
-**Generated:** 2026-08-22  
-**Scope:** North Carolina–first food access map with drinking water as a nutrition-security dimension (`data/` caches + live sources used by `data-sources.js`)  
+**Generated:** 2026-08-28  
+**Scope:** North Carolina–first access map across three dashboards — food, drinking water, and healthcare (`data/` caches + live sources used by `data-sources.js`)  
 **Method:** Exact counts from local JSON/GeoJSON files; live USDA ArcGIS counts for SNAP; Feeding America ArcGIS fallback probed remotely.
 
 ---
@@ -23,9 +23,71 @@
 | Rec centers (inferred water) | **49** | Partial city coverage; inferred |
 | Health department satellites | **9** | Wake County satellites (verified testing) |
 | Campus water (inferred) | **58** | NCCCS campuses; inferred |
-| **Water resources placeable subtotal** | **1,286** | 725 verified · 561 unverified |
+| Public venues (inferred water) | **3,679** | Community centers, shelters, government buildings, post offices, museums, campuses, transit stations, markets, sports centers; OSM, inferred |
+| Hospitals & health depts (inferred water) | **201** | Derived from the healthcare caches; inferred |
+| Water utility offices | **141** | EPA SDWIS; verified |
+| County DSS offices (bill help) | **90** | NC DHHS; office verified, water program not |
+| **Water resources placeable subtotal** | **5,648** | 866 verified · 4,782 unverified |
+
+Water grew from 1,286 placeable rows to 5,648 (4.4x) on 2026-08-28. Two changes
+account for it: several new venue classes and resource types, and a dedupe fix.
+
+**Dedupe fix.** `dedupeByName` keyed only on category + name. Unnamed
+OpenStreetMap fountains all normalize to the fallback name "Public drinking
+water", so every such fountain in a city collapsed into one pin — 124 distinct
+fountains within 10 miles of uptown Charlotte were rendering as 1. Water and
+healthcare now additionally key on rounded coordinates. Food still keys on name
+alone, because the same pantry arriving from two feeds is geocoded slightly
+differently by each and should still merge. Visible drinking water points near
+uptown Charlotte went from 107 to 232 at a 10-mile radius from this fix alone.
+
+**New water resource type: `utility`.** The Water Quality Tracker could tell
+someone their water system had health-based violations and then left them with
+no way to act on it. Utility offices are now a fourth filter, and the
+service-area popups carry a phone number for the 1,815 systems that publish
+one.
 | Food Bank CENC FoodFinder sites | **549** | Regional partner network |
 **Cached location subtotal** | **3,376** | Before live SNAP / summer meals / Feeding America / live Overpass; includes 1,286 placeable water rows |
+
+### Healthcare dashboard (bundled caches)
+
+Added 2026-08-28. Every source below is a government program file or a state
+association directory — there is no OpenStreetMap tier here, because each
+service type had an authoritative source available.
+
+| Resource type | Count | Source | Verified |
+|---|---:|---|---|
+| Pharmacies | **2,872** | CMS NPPES NPI Registry | yes |
+| Community health centers (FQHC) | **774** | HRSA Health Center Service Delivery and LookAlike Sites | yes |
+| Urgent care | **354** | CMS NPPES NPI Registry | yes |
+| Hospitals | **110** | CMS Hospital General Information | yes |
+| Local health departments | **96** | NC DHHS Division of Public Health | yes |
+| Free & charitable clinics | **58** | NC Association of Free & Charitable Clinics | yes |
+| **Healthcare subtotal** | **4,264** | | |
+
+Coverage notes, stated rather than smoothed over:
+
+- **Health centers:** 774 of 813 NC rows in the HRSA file. 37 administrative-only
+  records dropped (not places a patient is seen); 349 of those kept are
+  school-based sites, which may require enrollment at that school.
+- **Hospitals:** 110 of 120 CMS facilities. 10 addresses failed both the Census
+  batch geocoder and the Nominatim fallback. 96 of the 110 have an emergency
+  department.
+- **Health departments:** 96 of 99 directory rows. NC has 100 counties but some
+  are served by consolidated health districts, so 99 rows is the full directory.
+- **Pharmacies:** 2,872 distinct locations. 4,298 unique NPIs returned, 3,982
+  with usable addresses, 319 failed geocoding, and **791 collapsed as extra NPI
+  registrations at an address already mapped**. NPPES issues one NPI per billing
+  entity rather than per building, so a hospital's retail, inpatient, and
+  specialty pharmacies all register at the same street address; plotted as-is
+  they were pins stacked exactly on top of each other, reading as coverage that
+  wasn't there. Urgent care had the same artifact (44 collapsed, 398 -> 354).
+- **Health centers:** 77 HRSA rows share an address with another row and are
+  deliberately kept — a health center campus registering separate medical,
+  dental, and mobile-unit sites is a real service distinction, not a duplicate
+  registration.
+- **Free clinics:** this is the state association's membership roll, not a
+  registry. Free clinics that aren't association members do not appear.
 
 ### Overlay & support layers (bundled)
 

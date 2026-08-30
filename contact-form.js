@@ -56,7 +56,7 @@
       },
       body: JSON.stringify({
         access_key: accessKey,
-        subject: `[Provide Contact] ${topicLabel} — ${payload.name}`,
+        subject: `[Provide Contact] ${topicLabel}: ${payload.name}`,
         from_name: 'Provide Contact Form',
         replyto: payload.email,
         email: payload.email,

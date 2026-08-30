@@ -36,7 +36,7 @@ const UNC_INSTITUTIONS_URL = 'https://www.northcarolina.edu/institutions/';
 const NCCCS_COLLEGES_API =
   'https://wordpress.nccommunitycolleges.edu/wp-json/wp/v2/colleges?per_page=100';
 
-/** NCSSM is a selective residential high school — exclude (restricted access). */
+/** NCSSM is a selective residential high school; exclude (restricted access). */
 const EXCLUDE_SLUGS = new Set([
   'north-carolina-school-of-science-and-mathematics',
   'ncssm',
@@ -233,7 +233,7 @@ async function fetchUncCampuses() {
   for (const name of known) {
     if (/science and mathematics/i.test(name)) {
       excluded.push(
-        `${name}: selective residential high school — restricted access, excluded`
+        `${name}: selective residential high school; restricted access, excluded`
       );
       continue;
     }
@@ -323,9 +323,9 @@ async function tryRefillStations(campus) {
       );
       return [];
     }
-    // No structured station GeoJSON on these pages today — do not invent pins.
+    // No structured station GeoJSON on these pages today; do not invent pins.
     console.log(
-      `  refill map reachable for ${campus.name} but no machine-readable station coordinates published — using campus-level record`
+      `  refill map reachable for ${campus.name} but no machine-readable station coordinates published; using campus-level record`
     );
     return [];
   } catch (err) {
