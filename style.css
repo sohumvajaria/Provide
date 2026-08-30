@@ -7697,3 +7697,18 @@ body.page-home .site-footer {
 .home-food-grid {
   margin-top: 18px;
 }
+
+/* Health Vulnerability Tracker legend ramp, matching the SVI color scale. */
+.health-legend-gradient-bar {
+  height: 8px;
+  border-radius: 4px;
+  margin: 6px 0 4px;
+  background: linear-gradient(
+    90deg,
+    #f5edff 0%,
+    #e0c9fb 25%,
+    #c4a0f2 50%,
+    #a274e0 75%,
+    #7c4dc4 100%
+  );
+}

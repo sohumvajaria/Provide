@@ -113,6 +113,7 @@ const SEASONAL_INACTIVE_FILL = '#9CA3AF';
 
 const SCARCITY_TRACKER_LABEL = 'Food Scarcity Tracker';
 const WATER_QUALITY_LABEL = 'Water Quality Tracker';
+const HEALTH_VULNERABILITY_LABEL = 'Health Vulnerability Tracker';
 
 /**
  * The three dashboards. Each owns its own filter set, its own choropleth, and
@@ -151,7 +152,7 @@ const DOMAINS = {
     id: 'health',
     label: 'Healthcare',
     sublabel: 'Healthcare',
-    trackerIds: [],
+    trackerIds: ['health-vulnerability-toggle'],
     printLabel: 'Healthcare locations',
     loadingHint:
       'This may take a moment while we load health centers, clinics, pharmacies, and hospitals.',
@@ -185,6 +186,8 @@ let foodDesertLayer = null;
 let foodDesertData = null;
 let waterQualityLayer = null;
 let waterQualityData = null;
+let healthVulnerabilityLayer = null;
+let healthVulnerabilityData = null;
 /** pwsid -> { name, phone, ownerType, city }, for "who do I call" on popups. */
 let waterUtilityContacts = null;
 let transitLayer = null;
@@ -1626,32 +1629,277 @@ function showWaterQualityError() {
  * Keep food-desert and water-quality choropleths mutually exclusive.
  * @param {'food' | 'water'} which The layer being activated; the other is cleared.
  */
-function deactivateOtherChoropleth(which) {
-  if (which === 'water') {
-    const foodToggle = document.getElementById('food-desert-toggle');
-    if (foodToggle) foodToggle.checked = false;
-    removeFoodDesertOverlay();
-    const foodLegend = document.getElementById('food-desert-legend');
-    if (foodLegend) {
-      foodLegend.classList.add('hidden');
-      foodLegend.hidden = true;
-    }
-    const foodLabel = getFoodDesertToggleLabel();
-    if (foodLabel) foodLabel.textContent = SCARCITY_TRACKER_LABEL;
-    return;
+/**
+ * @returns {HTMLElement | null}
+ */
+function getHealthVulnerabilityToggleLabel() {
+  const toggle = document.getElementById('health-vulnerability-toggle');
+  if (!toggle) return null;
+  return toggle.parentElement?.querySelector('.health-vulnerability-label') || null;
+}
+
+/**
+ * @param {object} feature
+ * @returns {object}
+ */
+function getHealthVulnerabilityStyle(feature) {
+  const p = feature.properties || {};
+  const fillColor = window.ProvideDataSources.getHealthVulnerabilityColor(p.svi);
+
+  if (fillColor === null) {
+    return {
+      fill: true,
+      fillColor: '#e5e7eb',
+      fillOpacity: 0.3,
+      weight: 0.3,
+      color: '#94a3b8',
+      opacity: 1,
+    };
   }
 
-  if (which === 'food') {
-    const waterToggle = document.getElementById('water-quality-toggle');
-    if (waterToggle) waterToggle.checked = false;
-    removeWaterQualityOverlay();
-    const waterLegend = document.getElementById('water-quality-legend');
-    if (waterLegend) {
-      waterLegend.classList.add('hidden');
-      waterLegend.hidden = true;
+  // Outline the tracts that are both most vulnerable and have no sliding-scale
+  // or no-cost provider inside them. That overlap is the layer's whole point.
+  const strandedHighNeed = p.svi >= 0.75 && p.safetyNetCount === 0;
+
+  return {
+    fill: true,
+    fillColor,
+    fillOpacity: 0.45,
+    weight: strandedHighNeed ? 1.6 : 0.3,
+    color: strandedHighNeed ? '#4c1d95' : '#94a3b8',
+    opacity: 1,
+  };
+}
+
+/**
+ * @param {number | null} value
+ * @param {string} [suffix]
+ * @returns {string}
+ */
+function formatVulnerabilityValue(value, suffix = '%') {
+  if (value == null || !Number.isFinite(Number(value))) return 'Not reported';
+  return `${Number(value).toFixed(1)}${suffix}`;
+}
+
+/**
+ * @param {number | null} percentile
+ * @returns {string}
+ */
+function formatVulnerabilityPercentile(percentile) {
+  if (percentile == null || !Number.isFinite(Number(percentile))) {
+    return 'Not scored';
+  }
+  const n = Math.round(Number(percentile) * 100);
+  // 11th/12th/13th are the exceptions to the last-digit rule.
+  const teens = n % 100 >= 11 && n % 100 <= 13;
+  const suffix = teens
+    ? 'th'
+    : { 1: 'st', 2: 'nd', 3: 'rd' }[n % 10] || 'th';
+  return `${n}${suffix} percentile`;
+}
+
+/**
+ * @param {object} p
+ * @returns {string}
+ */
+function buildHealthVulnerabilityTooltipHtml(p) {
+  const name = escapeHtml(`Tract ${p.name || p.geoid}`);
+  const county = p.county ? escapeHtml(`${p.county} County`) : '';
+  const svi = escapeHtml(formatVulnerabilityPercentile(p.svi));
+  const care =
+    p.safetyNetCount === 0
+      ? 'No safety-net provider in this tract'
+      : `${p.safetyNetCount} safety-net provider${p.safetyNetCount === 1 ? '' : 's'}`;
+
+  return `
+    <div style="font-family:sans-serif;font-size:12px;line-height:1.5;">
+      <strong>${name}</strong>${county ? ` &middot; ${county}` : ''}<br/>
+      Social vulnerability: <strong>${svi}</strong><br/>
+      <span style="color:#666;">${escapeHtml(care)}</span>
+    </div>
+  `;
+}
+
+/**
+ * @param {object} p
+ * @returns {string}
+ */
+function buildHealthVulnerabilityPopupHtml(p) {
+  const name = escapeHtml(`Census Tract ${p.name || p.geoid}`);
+  const county = p.county ? escapeHtml(`${p.county} County`) : 'North Carolina';
+  const pop =
+    p.pop != null && Number.isFinite(Number(p.pop))
+      ? escapeHtml(Number(p.pop).toLocaleString())
+      : 'Not reported';
+
+  const themes = p.themes || {};
+  const themeRow = (label, value) => `
+    <div style="display:flex;justify-content:space-between;gap:12px;">
+      <span style="color:#666;">${label}</span>
+      <strong>${escapeHtml(formatVulnerabilityPercentile(value))}</strong>
+    </div>`;
+
+  const indicator = (label, value) => `
+    <div style="display:flex;justify-content:space-between;gap:12px;">
+      <span style="color:#666;">${label}</span>
+      <strong>${escapeHtml(formatVulnerabilityValue(value))}</strong>
+    </div>`;
+
+  const careLine =
+    p.safetyNetCount === 0
+      ? `<p style="margin:0 0 4px;color:#7f1d1d;"><strong>No sliding-scale or no-cost provider inside this tract.</strong></p>`
+      : `<p style="margin:0 0 4px;"><strong>${p.safetyNetCount}</strong> sliding-scale or no-cost provider${p.safetyNetCount === 1 ? '' : 's'} inside this tract.</p>`;
+
+  const otherLine = `<p style="margin:0 0 8px;color:#666;">${p.otherCareCount} pharmacy, urgent care, or hospital location${p.otherCareCount === 1 ? '' : 's'} inside this tract.</p>`;
+
+  return `
+    <div style="font-family:sans-serif;font-size:12px;min-width:250px;line-height:1.6;">
+      <p style="margin:0 0 2px;"><strong>${name}</strong></p>
+      <p style="margin:0 0 8px;color:#666;font-size:11px;">${county} &middot; ${pop} residents</p>
+
+      <p style="margin:0 0 8px;">
+        Social vulnerability:
+        <strong>${escapeHtml(formatVulnerabilityPercentile(p.svi))}</strong>
+        <span style="color:#666;">among NC tracts</span>
+      </p>
+
+      ${careLine}
+      ${otherLine}
+
+      <hr style="border:0;border-top:1px solid #e5e7eb;margin:8px 0;"/>
+      <p style="margin:0 0 4px;font-weight:600;">Vulnerability themes</p>
+      ${themeRow('Socioeconomic status', themes.t1)}
+      ${themeRow('Household characteristics', themes.t2)}
+      ${themeRow('Racial &amp; ethnic minority status', themes.t3)}
+      ${themeRow('Housing type &amp; transportation', themes.t4)}
+
+      <hr style="border:0;border-top:1px solid #e5e7eb;margin:8px 0;"/>
+      <p style="margin:0 0 4px;font-weight:600;">Selected indicators</p>
+      ${indicator('Uninsured', p.uninsured)}
+      ${indicator('Below 150% poverty line', p.poverty)}
+      ${indicator('No vehicle available', p.noVehicle)}
+      ${indicator('With a disability', p.disability)}
+      ${indicator('Limited English', p.limitedEnglish)}
+
+      <hr style="border:0;border-top:1px solid #e5e7eb;margin:8px 0;"/>
+      <p style="margin:0;color:#6b7280;font-size:11px;">
+        SVI ranks each tract against every other NC tract; it measures the
+        conditions around illness, not illness itself. It is also a
+        classification governments use to decide where resources go, so read
+        it as one authority's model of need rather than a neutral fact.
+      </p>
+      <p style="margin:6px 0 0;color:#9ca3af;font-size:11px;">
+        Source: CDC/ATSDR SVI 2022 (Census ACS 2018-2022)
+      </p>
+    </div>
+  `;
+}
+
+/**
+ * @param {object} feature
+ * @param {object} layer
+ */
+function onEachVulnerabilityTract(feature, layer) {
+  const p = feature.properties;
+  if (!p) return;
+  layer.bindTooltip(buildHealthVulnerabilityTooltipHtml(p), {
+    sticky: true,
+    opacity: 0.95,
+    className: 'food-desert-tooltip',
+  });
+  layer.bindPopup(buildHealthVulnerabilityPopupHtml(p));
+}
+
+async function renderHealthVulnerabilityOverlay() {
+  if (!healthVulnerabilityData) {
+    healthVulnerabilityData =
+      await window.ProvideDataSources.loadHealthVulnerabilityData();
+    if (!healthVulnerabilityData) {
+      showHealthVulnerabilityError();
+      return;
     }
-    const waterLabel = getWaterQualityToggleLabel();
-    if (waterLabel) waterLabel.textContent = WATER_QUALITY_LABEL;
+  }
+
+  removeHealthVulnerabilityOverlay();
+
+  healthVulnerabilityLayer = L.geoJSON(healthVulnerabilityData, {
+    style: getHealthVulnerabilityStyle,
+    onEachFeature: onEachVulnerabilityTract,
+  });
+  healthVulnerabilityLayer.addTo(map);
+  if (typeof healthVulnerabilityLayer.bringToBack === 'function') {
+    healthVulnerabilityLayer.bringToBack();
+  }
+  if (radiusCircle && map.hasLayer(radiusCircle)) {
+    radiusCircle.bringToFront();
+  }
+}
+
+function removeHealthVulnerabilityOverlay() {
+  if (healthVulnerabilityLayer) {
+    map.removeLayer(healthVulnerabilityLayer);
+    healthVulnerabilityLayer = null;
+  }
+}
+
+function showHealthVulnerabilityError() {
+  const toggle = document.getElementById('health-vulnerability-toggle');
+  if (toggle) toggle.checked = false;
+  const label = getHealthVulnerabilityToggleLabel();
+  if (label) {
+    label.textContent = `${HEALTH_VULNERABILITY_LABEL} (unavailable)`;
+    setTimeout(() => {
+      label.textContent = HEALTH_VULNERABILITY_LABEL;
+    }, 4000);
+  }
+}
+
+/**
+ * Only one choropleth at a time. Each dashboard owns one, so switching
+ * dashboards or turning one on clears the others.
+ */
+const CHOROPLETHS = {
+  food: {
+    toggleId: 'food-desert-toggle',
+    legendId: 'food-desert-legend',
+    label: () => SCARCITY_TRACKER_LABEL,
+    labelEl: () => getFoodDesertToggleLabel(),
+    remove: () => removeFoodDesertOverlay(),
+  },
+  water: {
+    toggleId: 'water-quality-toggle',
+    legendId: 'water-quality-legend',
+    label: () => WATER_QUALITY_LABEL,
+    labelEl: () => getWaterQualityToggleLabel(),
+    remove: () => removeWaterQualityOverlay(),
+  },
+  health: {
+    toggleId: 'health-vulnerability-toggle',
+    legendId: 'health-vulnerability-legend',
+    label: () => HEALTH_VULNERABILITY_LABEL,
+    labelEl: () => getHealthVulnerabilityToggleLabel(),
+    remove: () => removeHealthVulnerabilityOverlay(),
+  },
+};
+
+/**
+ * @param {string} which the choropleth being turned on
+ */
+function deactivateOtherChoropleth(which) {
+  for (const [key, config] of Object.entries(CHOROPLETHS)) {
+    if (key === which) continue;
+
+    const toggle = document.getElementById(config.toggleId);
+    if (toggle) toggle.checked = false;
+    config.remove();
+
+    const legend = document.getElementById(config.legendId);
+    if (legend) {
+      legend.classList.add('hidden');
+      legend.hidden = true;
+    }
+    const labelEl = config.labelEl();
+    if (labelEl) labelEl.textContent = config.label();
   }
 }
 
@@ -2971,6 +3219,12 @@ function renderMarkers(activeFilterIds) {
   if (waterQualityLayer && typeof waterQualityLayer.bringToBack === 'function') {
     waterQualityLayer.bringToBack();
   }
+  if (
+    healthVulnerabilityLayer &&
+    typeof healthVulnerabilityLayer.bringToBack === 'function'
+  ) {
+    healthVulnerabilityLayer.bringToBack();
+  }
   if (homeMarker && typeof homeMarker.bringToFront === 'function') {
     homeMarker.bringToFront();
   } else if (homeMarker && typeof homeMarker.setZIndexOffset === 'function') {
@@ -3616,6 +3870,40 @@ if (foodDesertToggle) {
         legend.hidden = true;
       }
       if (label) label.textContent = SCARCITY_TRACKER_LABEL;
+    }
+  });
+}
+
+const healthVulnerabilityToggle = document.getElementById(
+  'health-vulnerability-toggle'
+);
+if (healthVulnerabilityToggle) {
+  healthVulnerabilityToggle.addEventListener('change', async (e) => {
+    const toggle = e.target;
+    const legend = document.getElementById('health-vulnerability-legend');
+    const label = getHealthVulnerabilityToggleLabel();
+
+    if (toggle.checked) {
+      deactivateOtherChoropleth('health');
+      if (label) label.textContent = 'Loading...';
+      try {
+        await renderHealthVulnerabilityOverlay();
+      } finally {
+        if (toggle.checked && label) {
+          label.textContent = HEALTH_VULNERABILITY_LABEL;
+        }
+      }
+      if (toggle.checked && legend) {
+        legend.classList.remove('hidden');
+        legend.hidden = false;
+      }
+    } else {
+      removeHealthVulnerabilityOverlay();
+      if (legend) {
+        legend.classList.add('hidden');
+        legend.hidden = true;
+      }
+      if (label) label.textContent = HEALTH_VULNERABILITY_LABEL;
     }
   });
 }

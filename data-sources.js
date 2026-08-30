@@ -54,6 +54,7 @@
   const FREE_CLINICS_NC_JSON = 'data/free-clinics-nc.json';
   const PHARMACIES_NC_JSON = 'data/pharmacies-nc.json';
   const URGENT_CARE_NC_JSON = 'data/urgent-care-nc.json';
+  const NC_HEALTH_VULNERABILITY_JSON = 'data/nc-health-vulnerability.geojson';
   const CEP_SCHOOLS_NC_JSON = 'data/cep-schools-nc.json';
   const SUMMER_MEALS_NC_JSON = 'data/summer-meals-nc.json';
   const OVERPASS_URL = 'https://overpass-api.de/api/interpreter';
@@ -71,6 +72,7 @@
   let foodFinderCache = null;
   let transitDataCache = null;
   let waterQualityCache = null;
+  let healthVulnerabilityCache = null;
   let waterAccessCache = null;
   let wellTestingCache = null;
   let waterAssistanceCache = null;
@@ -2667,6 +2669,56 @@ out center tags;
     }
   }
 
+  /**
+   * CDC/ATSDR Social Vulnerability Index by census tract, with the count of
+   * safety-net healthcare providers Provide maps inside each one.
+   * @returns {Promise<object | null>}
+   */
+  async function loadHealthVulnerabilityData() {
+    if (healthVulnerabilityCache) return healthVulnerabilityCache;
+
+    try {
+      const res = await fetch(NC_HEALTH_VULNERABILITY_JSON);
+      if (!res.ok) {
+        throw new Error(`Health vulnerability failed to load: ${res.status}`);
+      }
+      const geojson = await res.json();
+      if (
+        !geojson ||
+        geojson.type !== 'FeatureCollection' ||
+        !Array.isArray(geojson.features)
+      ) {
+        throw new Error('Invalid health vulnerability GeoJSON');
+      }
+      healthVulnerabilityCache = geojson;
+      console.log(
+        `Loaded ${geojson.features.length} NC tracts (CDC SVI + provider counts)`
+      );
+      return healthVulnerabilityCache;
+    } catch (err) {
+      console.error('loadHealthVulnerabilityData failed:', err);
+      return null;
+    }
+  }
+
+  /**
+   * Violet ramp over the SVI percentile. Null when the tract is unscored,
+   * which CDC does for very small populations; those render grey rather than
+   * as "low vulnerability", since no data is not the same as no problem.
+   * @param {number | null} percentile 0-1
+   * @returns {string | null}
+   */
+  function getHealthVulnerabilityColor(percentile) {
+    if (percentile == null || !Number.isFinite(Number(percentile))) return null;
+    const p = Number(percentile);
+    if (p < 0) return null;
+    if (p < 0.2) return '#f5edff';
+    if (p < 0.4) return '#e0c9fb';
+    if (p < 0.6) return '#c4a0f2';
+    if (p < 0.8) return '#a274e0';
+    return '#7c4dc4';
+  }
+
   async function loadWaterQualityData() {
     if (waterQualityCache) return waterQualityCache;
 
@@ -2828,10 +2880,12 @@ out center tags;
     loadHealthSourceByKey,
     loadTransitData,
     loadWaterQualityData,
+    loadHealthVulnerabilityData,
     getNearestStop,
     getSnapStoreCategory,
     getFoodDesertColor,
     getWaterRiskColor,
+    getHealthVulnerabilityColor,
     normalizeFoodAccessShare,
     geocodeAddress,
     reverseGeocode: reverseGeocodeWithPhoton,

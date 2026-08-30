@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=636c73f492" />
+  <link rel="stylesheet" href="style.css?v=c462fc53cb" />
   <link rel="icon" href="favicon.ico" type="image/x-icon">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-703D801SZX"></script>
@@ -407,12 +407,42 @@
         </div>
 
         <div class="tracker-group" data-domain="health" hidden>
-          <div class="tracker-empty-note">
-            <p class="scarcity-desc">
-              No healthcare overlay yet. Care-access layers (federally designated
-              primary care shortage areas, chronic disease prevalence) are the
-              next thing planned here.
-            </p>
+          <label class="scarcity-toggle">
+            <input type="checkbox" id="health-vulnerability-toggle" class="scarcity-toggle-input" />
+            <span class="health-vulnerability-label scarcity-toggle-title">Health Vulnerability Tracker</span>
+            <span class="info-tooltip align-right" tabindex="0" aria-label="CDC Social Vulnerability Index by census tract, with the number of safety-net healthcare providers inside each tract.">
+              <span class="info-icon">?</span>
+              <span class="info-bubble">CDC/ATSDR Social Vulnerability Index by census tract, built from Census estimates of income, education, disability, age, language, housing, and vehicle access. Each tract also reports how many sliding-scale or no-cost providers Provide maps inside it.</span>
+            </span>
+            <span class="scarcity-badge">CDC</span>
+          </label>
+
+          <p class="scarcity-desc">
+            Conditions that shape who gets sick and who can get care, by census tract
+          </p>
+
+          <div id="health-vulnerability-legend" class="scarcity-legend hidden" hidden>
+            <div class="food-desert-legend">
+              <div class="legend-title">Social Vulnerability</div>
+              <div class="health-legend-gradient-bar"></div>
+              <div class="legend-labels">
+                <span>Low</span>
+                <span>Moderate</span>
+                <span>High</span>
+                <span>Highest</span>
+              </div>
+              <div class="legend-items">
+                <div class="legend-item">
+                  <span class="legend-swatch" style="border: 2.5px solid #4c1d95; background: transparent;"></span>
+                  <span>Most vulnerable quartile with no safety-net provider</span>
+                </div>
+                <div class="legend-item">
+                  <span class="legend-swatch" style="background:#e5e7eb; border: 1px solid #94a3b8;"></span>
+                  <span>Not scored (population too small)</span>
+                </div>
+              </div>
+              <div class="legend-source">Source: CDC/ATSDR SVI 2022 · Census ACS 2018-2022</div>
+            </div>
           </div>
         </div>
 

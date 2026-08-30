@@ -56,6 +56,7 @@ so switching does not re-run the search.
 
 - **Food Scarcity Tracker** — USDA Food Access Research Atlas (2019) on **2,195** NC census tracts; **353** USDA-designated food deserts highlighted
 - **Water Quality Tracker** — EPA SDWIS health-based violations by NC county
+- **Health Vulnerability Tracker** — CDC/ATSDR Social Vulnerability Index on **2,660** NC census tracts; each tract also carries the number of sliding-scale or no-cost providers Provide maps inside it. **434** of the most-vulnerable-quartile tracts have none.
 - **NC bus routes** — GTFS-derived statewide transit (**820** routes, **9,226** stops); nearest stop and walk time on popups when the layer is on
 
 ### Caseworker-friendly actions
@@ -105,6 +106,7 @@ Bundled caches (refresh via `scripts/` and `npm run`):
 | Campus water (inferred) | `data/campus-water-nc.json` | 58 |
 | Food access overlay | `data/nc-food-desert.geojson` | 2,195 tracts (353 deserts) |
 | Water quality overlay | `data/nc-water-systems.geojson` | 100 counties |
+| Health vulnerability overlay | `data/nc-health-vulnerability.geojson` | 2,660 tracts |
 | NC transit | `data/gtfs-nc-routes.geojson` | 820 routes, 9,226 stops |
 
 At search time, live public APIs supplement caches (USDA ArcGIS, NC 211, Feeding America, summer meals, Overpass/OSM). Geocoding uses **Nominatim** (OpenStreetMap).
@@ -123,6 +125,7 @@ At search time, live public APIs supplement caches (USDA ArcGIS, NC 211, Feeding
 | Water utility offices | [EPA Envirofacts SDWIS](https://data.epa.gov/efservice/) community water system records |
 | Food access | USDA Food Access Research Atlas 2019 + NC census tracts |
 | Water quality | [EPA Envirofacts SDWIS](https://www.epa.gov/enviro/envirofacts-data-service-api) (community water systems) |
+| Health vulnerability | [CDC/ATSDR SVI 2022](https://www.atsdr.cdc.gov/place-health/php/svi/) + Census TIGERweb 2020 tracts |
 | Transit | NC GTFS feeds |
 | Community health centers | [HRSA Health Center Service Delivery and LookAlike Sites](https://data.hrsa.gov/) |
 | Free & charitable clinics | [NC Association of Free & Charitable Clinics](https://ncafcc.org/our-clinics/) member directory |
@@ -164,6 +167,9 @@ npm run prepare-food-desert
 
 # Water quality county choropleth (EPA SDWIS)
 npm run prepare-water-quality
+
+# Health vulnerability tracts (CDC SVI + provider counts)
+npm run prepare-health-vulnerability
 
 # Drinking water access points (OpenStreetMap / Overpass)
 npm run fetch-water-access
