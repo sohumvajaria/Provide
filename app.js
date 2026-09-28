@@ -1147,7 +1147,7 @@ function handleMapClickToSearch(e) {
   if (!addressInput) return;
 
   if (!window.ProvideDataSources) {
-    showResultsMessage('<p>Data layer failed to load. Refresh the page.</p>');
+    showResultsMessage('<div class="results-state results-error-state"><p>Data layer failed to load. Refresh the page.</p></div>');
     return;
   }
 
@@ -2655,7 +2655,7 @@ async function doSearch() {
   shareApproxLng = null;
 
   if (!window.ProvideDataSources) {
-    showResultsMessage('<p>Data layer failed to load. Refresh the page.</p>');
+    showResultsMessage('<div class="results-state results-error-state"><p>Data layer failed to load. Refresh the page.</p></div>');
     return;
   }
 

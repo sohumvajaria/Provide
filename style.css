@@ -2146,6 +2146,12 @@ body.page-explorer {
 }
 
 body.page-explorer #sidebar {
+  /* One horizontal inset for every sidebar row. Sections inside
+     #sidebar-body use --sidebar-body-pad-x, which subtracts the scrollbar
+     gutter reserved on each edge so both land on the same x. */
+  --sidebar-pad-x: var(--explorer-pad);
+  --sidebar-scrollbar-w: 6px;
+  --sidebar-body-pad-x: calc(var(--sidebar-pad-x) - var(--sidebar-scrollbar-w));
   width: var(--sidebar-w);
   min-width: var(--sidebar-w);
   box-shadow: 2px 0 24px rgba(45, 106, 79, 0.07);
@@ -2161,20 +2167,37 @@ body.page-explorer #sidebar-body {
   -webkit-overflow-scrolling: touch;
   display: flex;
   flex-direction: column;
+  padding-left: 0;
+  padding-right: 0;
+  scrollbar-gutter: stable both-edges;
+}
+
+body.page-explorer #sidebar-body::-webkit-scrollbar { width: var(--sidebar-scrollbar-w); }
+body.page-explorer #sidebar-body::-webkit-scrollbar-track { background: transparent; }
+body.page-explorer #sidebar-body::-webkit-scrollbar-thumb { background: var(--border-lt); border-radius: 3px; }
+
+/* Chromium ignores ::-webkit-scrollbar (and its fixed 6px width) whenever
+   scrollbar-width is set, so the standard properties are for browsers
+   without the pseudo-element. */
+@supports not selector(::-webkit-scrollbar) {
+  body.page-explorer #sidebar-body {
+    scrollbar-width: thin;
+    scrollbar-color: var(--border-lt) transparent;
+  }
 }
 
 body.page-explorer #sidebar-header {
-  padding: 14px var(--explorer-pad) 12px;
+  padding: 14px var(--sidebar-pad-x) 12px;
   flex-shrink: 0;
 }
 
 body.page-explorer #search-section {
-  padding: 14px var(--explorer-pad) 12px;
+  padding: 14px var(--sidebar-pad-x) 12px;
   flex-shrink: 0;
 }
 
 body.page-explorer #filter-section {
-  padding: 12px var(--explorer-pad) 14px;
+  padding: 12px var(--sidebar-body-pad-x) 14px;
   flex-shrink: 0;
   border-bottom: 1px solid var(--border);
 }
@@ -2206,7 +2229,7 @@ body.page-explorer .filter-item {
 
 body.page-explorer .scarcity-section {
   flex: 0 0 auto;
-  padding: 12px var(--explorer-pad);
+  padding: 12px var(--sidebar-body-pad-x);
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
   overflow: visible;
@@ -2225,6 +2248,7 @@ body.page-explorer .scarcity-toggle-title {
 body.page-explorer .scarcity-desc {
   margin-top: 6px;
   margin-left: 0;
+  padding-left: 0;
   font-size: 0.714em;
   line-height: 1.4;
 }
@@ -2246,7 +2270,7 @@ body.page-explorer .overlay-toggle-row {
 body.page-explorer #results-section {
   flex: 1 1 auto;
   min-height: 220px;
-  padding: 12px var(--explorer-pad) 16px;
+  padding: 12px var(--sidebar-body-pad-x) 16px;
   display: flex;
   flex-direction: column;
   overflow: visible;
@@ -2288,6 +2312,7 @@ body.page-explorer #results-count {
 body.page-explorer .results-utility-btns {
   display: none;
   flex-wrap: wrap;
+  justify-content: space-between;
   gap: 6px;
 }
 
@@ -2295,7 +2320,7 @@ body.page-explorer #results-list {
   flex: 0 0 auto;
   min-height: 0;
   overflow: visible;
-  padding-right: 2px;
+  padding-right: 0;
   padding-bottom: 4px;
 }
 
@@ -2305,6 +2330,8 @@ body.page-explorer #results-placeholder {
 }
 
 body.page-explorer .result-card {
+  width: 100%;
+  box-sizing: border-box;
   padding: 10px 12px;
   margin-bottom: 6px;
 }
@@ -2439,10 +2466,16 @@ body.page-explorer .search-status {
 
 body.page-explorer #search-btn {
   font-size: 0.857em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
 }
 
 body.page-explorer .radius-btn {
   font-size: 0.786em;
+  flex: 1 1 0;
+  min-width: 0;
 }
 
 body.page-explorer .result-badge {
@@ -3019,22 +3052,17 @@ body.page-explorer #results-count {
   transition: border-color var(--transition), transform 0.1s;
   position: relative;
   overflow: hidden;
+  /* Accent is an inset shadow rather than a border so it takes no layout
+     width and the card's left and right padding stay equal. */
+  --card-accent: transparent;
+  box-shadow: inset 3px 0 0 var(--card-accent);
 }
 
-.result-card::before {
-  content: '';
-  position: absolute;
-  left: 0;
-  top: 0;
-  bottom: 0;
-  width: 3px;
-}
-
-.result-card.snap::before     { background: var(--snap); }
-.result-card.foodbank::before { background: var(--foodbank); }
-.result-card.meal-all::before      { background: var(--meal); }
-.result-card.meal-under18::before  { background: var(--meal-under18); }
-.result-card.cep::before           { background: var(--cep); }
+.result-card.snap     { --card-accent: var(--snap); }
+.result-card.foodbank { --card-accent: var(--foodbank); }
+.result-card.meal-all      { --card-accent: var(--meal); }
+.result-card.meal-under18  { --card-accent: var(--meal-under18); }
+.result-card.cep           { --card-accent: var(--cep); }
 .result-card.seasonal-inactive {
   opacity: 0.72;
 }
@@ -3057,20 +3085,24 @@ body.page-explorer #results-count {
 .summer-meals-unavailable strong {
   font-weight: 600;
 }
-.result-card.wic::before           { background: var(--wic); }
-.result-card.water::before,
-.result-card.water-well::before,
-.result-card.water-bill::before    { background: var(--water); }
-.result-card.health-center::before { background: var(--health-center); }
-.result-card.free-clinic::before   { background: var(--free-clinic); }
-.result-card.health-dept::before   { background: var(--health-dept); }
-.result-card.pharmacy::before      { background: var(--pharmacy); }
-.result-card.urgent-care::before   { background: var(--urgent-care); }
-.result-card.hospital::before      { background: var(--hospital); }
+body.page-explorer #results-section > .summer-meals-unavailable {
+  margin-left: 0;
+  margin-right: 0;
+}
+.result-card.wic           { --card-accent: var(--wic); }
+.result-card.water,
+.result-card.water-well,
+.result-card.water-bill    { --card-accent: var(--water); }
+.result-card.health-center { --card-accent: var(--health-center); }
+.result-card.free-clinic   { --card-accent: var(--free-clinic); }
+.result-card.health-dept   { --card-accent: var(--health-dept); }
+.result-card.pharmacy      { --card-accent: var(--pharmacy); }
+.result-card.urgent-care   { --card-accent: var(--urgent-care); }
+.result-card.hospital      { --card-accent: var(--hospital); }
 
 body.page-explorer .result-card {
   background: #ffffff;
-  box-shadow: 0 2px 10px rgba(45, 106, 79, 0.06);
+  box-shadow: inset 3px 0 0 var(--card-accent), 0 2px 10px rgba(45, 106, 79, 0.06);
 }
 
 .result-card:hover {
@@ -3940,10 +3972,6 @@ body.page-explorer .leaflet-bottom.leaflet-right {
     font-size: 12px;
   }
 
-  .result-card::before {
-    display: none !important;
-  }
-
   .result-name {
     font-size: 13px;
     color: #000;
@@ -4037,7 +4065,7 @@ html[data-theme="dark"] body.page-explorer #sidebar {
 
 html[data-theme="dark"] body.page-explorer .result-card {
   background: var(--surface);
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+  box-shadow: inset 3px 0 0 var(--card-accent), 0 2px 10px rgba(0, 0, 0, 0.25);
 }
 
 html[data-theme="dark"] body.page-explorer #search-section,
@@ -4159,7 +4187,7 @@ body.page-explorer #sidebar-footer {
   flex-shrink: 0;
   position: relative;
   z-index: 5;
-  padding: 12px var(--explorer-pad);
+  padding: 12px var(--sidebar-pad-x);
   border-top: 1px solid var(--border);
   background: var(--surface);
 }
@@ -4294,7 +4322,22 @@ html[data-theme="dark"] .explorer-help-btn:focus-visible {
 /* ─── Results loading / empty states ────────────────────────── */
 .results-state {
   padding: 28px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   text-align: center;
+}
+
+.results-state > * {
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* Bare error messages keep the placeholder's own spacing. */
+.results-error-state {
+  padding: 0;
 }
 
 .results-state-spinner {
@@ -5835,7 +5878,7 @@ html[data-theme="dark"] .howto-resource-item:hover {
     flex-direction: column;
     align-items: stretch;
     justify-content: flex-start;
-    padding: 8px 16px 10px;
+    padding: 8px var(--sidebar-pad-x, 16px) 10px;
     border-bottom: 1px solid var(--border);
     position: sticky;
     top: 0;
@@ -5845,6 +5888,15 @@ html[data-theme="dark"] .howto-resource-item:hover {
 
   .mobile-drawer-header-row {
     display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  /* The filters sheet has no grab handle or header row wrapper, so lay its
+     title and Done button out on one row like the results sheet. */
+  #filters-drawer-panel > .mobile-drawer-header {
+    flex-direction: row;
     align-items: center;
     justify-content: space-between;
     gap: 8px;
@@ -5901,6 +5953,9 @@ html[data-theme="dark"] .howto-resource-item:hover {
     border: none;
     cursor: pointer;
     padding: 8px 4px;
+    /* Pull the tap-target padding past the edge so "Done" lines up with
+       the sheet's content edge. */
+    margin-right: -4px;
     min-height: 44px;
   }
 
@@ -5919,6 +5974,8 @@ html[data-theme="dark"] .howto-resource-item:hover {
   }
 
   body.page-explorer #sidebar {
+    /* #sidebar-body is display: contents here, so no gutter is reserved. */
+    --sidebar-scrollbar-w: 0px;
     position: relative;
     width: 100%;
     min-width: 0;
@@ -5937,7 +5994,7 @@ html[data-theme="dark"] .howto-resource-item:hover {
   }
 
   body.page-explorer #sidebar-header {
-    padding: 10px var(--explorer-pad) 8px;
+    padding: 10px var(--sidebar-pad-x) 8px;
     border-bottom: none;
     flex-direction: row;
     align-items: center;
@@ -6013,7 +6070,7 @@ html[data-theme="dark"] .howto-resource-item:hover {
 
   body.page-explorer .mobile-filters-prefs {
     display: none;
-    margin: 8px var(--explorer-pad) 4px;
+    margin: 8px var(--sidebar-pad-x) 4px;
     padding: 12px 0 4px;
     border-top: 1px solid var(--border);
   }
@@ -6211,7 +6268,7 @@ html[data-theme="dark"] .howto-resource-item:hover {
   }
 
   body.page-explorer .result-card {
-    padding: 14px 14px 14px 16px;
+    padding: 14px 16px;
     margin-bottom: 10px;
     min-height: 72px;
   }
@@ -6491,14 +6548,20 @@ html[data-theme="dark"] .howto-resource-item:hover {
     min-height: 0;
     display: flex;
     flex-direction: column;
-    padding: 12px var(--explorer-pad) 16px;
+    padding: 12px var(--sidebar-body-pad-x) 16px;
   }
 
+  /* The list scrolls on its own here. Reserve its 4px scrollbar on both
+     edges and pull the box out by the same amount so cards keep the
+     sidebar's shared left and right edges. */
   body.page-explorer.results-expanded #results-list {
     flex: 1 1 auto;
     min-height: 0;
     max-height: none;
     overflow-y: auto;
+    scrollbar-gutter: stable both-edges;
+    margin-left: -4px;
+    margin-right: -4px;
   }
 
   body.page-explorer.results-expanded .results-utility-btns {
@@ -7134,7 +7197,7 @@ body.page-home .site-footer {
   z-index: 1003;
   /* Padding, not margin, to match the sibling sidebar sections and to keep the
      trigger off the header's bottom rule. */
-  padding: 14px var(--sidebar-pad, 20px) 12px;
+  padding: 14px var(--sidebar-pad-x, 20px) 12px;
   margin: 0;
 }
 
@@ -7206,8 +7269,8 @@ body.page-home .site-footer {
 .domain-menu {
   position: absolute;
   z-index: 900;
-  left: var(--sidebar-pad, 20px);
-  right: var(--sidebar-pad, 20px);
+  left: var(--sidebar-pad-x, 20px);
+  right: var(--sidebar-pad-x, 20px);
   margin-top: 6px;
   padding: 6px;
   border: 1px solid var(--line, #e2e8f0);
@@ -7340,7 +7403,7 @@ body.page-home .site-footer {
 /* Water utility offices: same family as the other water dots, one step
    darker so a "who do I call" pin reads apart from a drinking fountain. */
 .water-utility-dot { background: var(--water-utility, #0369a1); }
-.result-card.water-utility::before { background: var(--water-utility, #0369a1); }
+.result-card.water-utility { --card-accent: var(--water-utility, #0369a1); }
 
 /* ─── Home: healthcare ───────────────────────────────────────────────────
    Deliberately not the alternating photo rows the water section uses. This
