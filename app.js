@@ -183,6 +183,8 @@ let allResources = [];
 let searchCenter = null;
 let searchGeneration = 0;
 let foodDesertLayer = null;
+let foodDesertFillLayer = null;
+let foodDesertOutlineLayer = null;
 let foodDesertData = null;
 let waterQualityLayer = null;
 let waterQualityData = null;
@@ -1334,6 +1336,116 @@ function buildTractPopupHtml(p) {
   `;
 }
 
+// ─── Choropleth feature highlight ─────────────────────────────
+// One selected feature per overlay. The highlight is a thicker stroke on the
+// path itself, so it follows the polygon's real boundary.
+const selectedOverlayLayer = { food: null, water: null, health: null };
+
+const OVERLAY_HIGHLIGHT_MAX_FILL_OPACITY = 0.9;
+
+function getOverlayGeoJsonLayer(key) {
+  if (key === 'food') return foodDesertFillLayer;
+  if (key === 'water') return waterQualityLayer;
+  if (key === 'health') return healthVulnerabilityLayer;
+  return null;
+}
+
+function getOverlayBaseStyle(key, feature) {
+  if (key === 'food') return getFoodDesertStyle(feature);
+  if (key === 'water') return getWaterQualityStyle(feature);
+  if (key === 'health') return getHealthVulnerabilityStyle(feature);
+  return {};
+}
+
+function getOverlayHighlightColor() {
+  return document.documentElement.getAttribute('data-theme') === 'dark' ? '#f8fafc' : '#1f2937';
+}
+
+function resetOverlayFeatureStyle(key, layer) {
+  const geojsonLayer = getOverlayGeoJsonLayer(key);
+  if (geojsonLayer && geojsonLayer.hasLayer(layer)) {
+    geojsonLayer.resetStyle(layer);
+  } else if (layer.feature) {
+    layer.setStyle(getOverlayBaseStyle(key, layer.feature));
+  }
+}
+
+/** Put layers that sat above the choropleth back on top of a raised feature. */
+function restoreOverlayZOrder() {
+  if (foodDesertOutlineLayer && map.hasLayer(foodDesertOutlineLayer)) {
+    foodDesertOutlineLayer.bringToFront();
+  }
+  [transitLayer, transitStopLayer].forEach((group) => {
+    if (!group || !map.hasLayer(group)) return;
+    group.eachLayer((l) => {
+      if (typeof l.bringToFront === 'function') l.bringToFront();
+    });
+  });
+  if (radiusCircle && map.hasLayer(radiusCircle)) {
+    radiusCircle.bringToFront();
+  }
+  if (homeMarker && typeof homeMarker.bringToFront === 'function') {
+    homeMarker.bringToFront();
+  }
+}
+
+function selectOverlayFeature(key, layer) {
+  const prev = selectedOverlayLayer[key];
+  if (prev === layer) return;
+  if (prev) resetOverlayFeatureStyle(key, prev);
+
+  const base = getOverlayBaseStyle(key, layer.feature);
+  const baseFill = typeof base.fillOpacity === 'number' ? base.fillOpacity : 0.2;
+  layer.setStyle({
+    weight: 3,
+    color: getOverlayHighlightColor(),
+    opacity: 1,
+    fillOpacity: Math.min(baseFill + 0.1, OVERLAY_HIGHLIGHT_MAX_FILL_OPACITY),
+  });
+  layer.bringToFront();
+  selectedOverlayLayer[key] = layer;
+  restoreOverlayZOrder();
+}
+
+function clearOverlaySelection(key, layer) {
+  const current = selectedOverlayLayer[key];
+  if (!current || (layer && current !== layer)) return;
+  resetOverlayFeatureStyle(key, current);
+  selectedOverlayLayer[key] = null;
+}
+
+/** Call when an overlay's GeoJSON layer is removed or rebuilt. */
+function forgetOverlaySelection(key) {
+  selectedOverlayLayer[key] = null;
+}
+
+function bindOverlayFeatureHighlight(key, layer) {
+  layer.on('click', () => selectOverlayFeature(key, layer));
+  layer.on('popupclose', () => clearOverlaySelection(key, layer));
+
+  // Chrome also focuses paths on mousedown; only keyboard-style focus
+  // (:focus-visible) should move the highlight.
+  const onFocus = (e) => {
+    if (e.target.matches(':focus-visible')) selectOverlayFeature(key, layer);
+  };
+  const onBlur = () => {
+    if (typeof layer.isPopupOpen === 'function' && layer.isPopupOpen()) return;
+    clearOverlaySelection(key, layer);
+  };
+  layer.on('add', () => {
+    const el = layer.getElement && layer.getElement();
+    if (!el) return;
+    el.addEventListener('focus', onFocus);
+    el.addEventListener('blur', onBlur);
+  });
+  layer.on('remove', () => {
+    const el = layer.getElement && layer.getElement();
+    if (!el) return;
+    el.removeEventListener('focus', onFocus);
+    el.removeEventListener('blur', onBlur);
+  });
+}
+
 function onEachTract(feature, layer) {
   const p = feature.properties;
   const tooltipHtml = buildTractTooltipHtml(p);
@@ -1349,6 +1461,7 @@ function onEachTract(feature, layer) {
   if (popupHtml) {
     layer.bindPopup(popupHtml);
   }
+  bindOverlayFeatureHighlight('food', layer);
 }
 
 async function renderFoodDesertOverlay() {
@@ -1370,6 +1483,7 @@ async function renderFoodDesertOverlay() {
     style: getFoodDesertStyle,
     onEachFeature: onEachTract,
   });
+  foodDesertFillLayer = fillLayer;
 
   const desertFeatures = foodDesertData.features.filter(
     (feature) => feature.properties.LILATracts_1And10 === 1
@@ -1382,6 +1496,7 @@ async function renderFoodDesertOverlay() {
       interactive: false,
     }
   );
+  foodDesertOutlineLayer = outlineLayer;
 
   foodDesertLayer = L.layerGroup();
   fillLayer.addTo(foodDesertLayer);
@@ -1396,10 +1511,13 @@ async function renderFoodDesertOverlay() {
 }
 
 function removeFoodDesertOverlay() {
+  forgetOverlaySelection('food');
   if (foodDesertLayer) {
     map.removeLayer(foodDesertLayer);
     foodDesertLayer = null;
   }
+  foodDesertFillLayer = null;
+  foodDesertOutlineLayer = null;
 }
 
 function getWaterQualityToggleLabel() {
@@ -1643,6 +1761,7 @@ function onEachWaterFeature(feature, layer) {
   if (popupHtml) {
     layer.bindPopup(popupHtml);
   }
+  bindOverlayFeatureHighlight('water', layer);
 }
 
 async function renderWaterQualityOverlay() {
@@ -1674,6 +1793,7 @@ async function renderWaterQualityOverlay() {
 }
 
 function removeWaterQualityOverlay() {
+  forgetOverlaySelection('water');
   if (waterQualityLayer) {
     map.removeLayer(waterQualityLayer);
     waterQualityLayer = null;
@@ -1879,6 +1999,7 @@ function onEachVulnerabilityTract(feature, layer) {
     className: 'food-desert-tooltip',
   });
   layer.bindPopup(buildHealthVulnerabilityPopupHtml(p));
+  bindOverlayFeatureHighlight('health', layer);
 }
 
 async function renderHealthVulnerabilityOverlay() {
@@ -1907,6 +2028,7 @@ async function renderHealthVulnerabilityOverlay() {
 }
 
 function removeHealthVulnerabilityOverlay() {
+  forgetOverlaySelection('health');
   if (healthVulnerabilityLayer) {
     map.removeLayer(healthVulnerabilityLayer);
     healthVulnerabilityLayer = null;

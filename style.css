@@ -3889,6 +3889,14 @@ body.page-explorer .leaflet-bottom.leaflet-right {
   font-style: italic;
 }
 
+/* Chrome draws a focused SVG path's outline as its bounding box. The overlay
+   highlight in app.js (a stroke on the path) replaces it, including for
+   keyboard focus. */
+.leaflet-container .leaflet-interactive:focus,
+.leaflet-container .leaflet-interactive:focus-visible {
+  outline: none;
+}
+
 /* ─── Print export ────────────────────────────────────────────── */
 @media print {
   #map-container,

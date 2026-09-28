@@ -16,7 +16,6 @@ import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
 
 import * as cervis from './adapters/cervis.mjs';
-import * as galaxy from './adapters/galaxy.mjs';
 import * as htmlLlm from './adapters/html-llm.mjs';
 import * as icalAdapter from './adapters/ical.mjs';
 import * as jsonld from './adapters/jsonld.mjs';
@@ -42,9 +41,9 @@ export const PATHS = {
   pending: join(ROOT, 'data', 'volunteer-pending.json'),
   report: join(HERE, 'reports', 'last-run.json'),
 };
-const MAX_PER_SOURCE = 50;
+const MAX_PER_SOURCE = 10;
 
-export const ADAPTERS = { cervis, galaxy, ical: icalAdapter, jsonld, 'html-llm': htmlLlm };
+export const ADAPTERS = { cervis, ical: icalAdapter, jsonld, 'html-llm': htmlLlm };
 
 const SourceEntry = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/),

@@ -10,7 +10,6 @@ import { describe, it } from 'node:test';
 import { fileURLToPath } from 'node:url';
 
 import * as cervis from './adapters/cervis.mjs';
-import * as galaxy from './adapters/galaxy.mjs';
 import * as htmlLlm from './adapters/html-llm.mjs';
 import * as icalAdapter from './adapters/ical.mjs';
 import * as jsonld from './adapters/jsonld.mjs';
@@ -63,70 +62,6 @@ describe('cervis adapter', () => {
     assert.equal(s.start.toISOString(), '2026-10-17T16:30:00.000Z');
     assert.equal(s.end.toISOString(), '2026-10-17T18:30:00.000Z');
     assert.equal(cervis.parseSlot('no date here'), null);
-  });
-});
-
-describe('galaxy adapter', () => {
-  const source = {
-    id: 'iffs-food-shuttle-farm',
-    orgName: 'Inter-Faith Food Shuttle',
-    url: 'https://foodshuttle.galaxydigital.com/need/detail/?need_id=666535',
-    adapter: 'galaxy',
-  };
-
-  it('extracts every shift row with page details', async () => {
-    const http = fakeHttp(read('galaxy-iffs-666535.html'));
-    const items = await galaxy.extract(source, { http });
-    assert.deepEqual(http.crawled, [source.url]);
-    assert.equal(items.length, 2);
-
-    const first = items[0];
-    assert.equal(first.adapter, 'galaxy');
-    assert.equal(first.title, 'Farm Morning');
-    assert.equal(first.address, '2300 Dover Farm Road, Raleigh, NC 27606');
-    assert.equal(first.start, '2026-09-29T08:00:00-04:00');
-    assert.equal(first.end, '2026-09-29T11:00:00-04:00');
-    assert.equal(first.availability, 'full');
-    assert.equal(first.availabilityText, '0 of 1');
-    assert.equal(first.signupUrl, source.url);
-    assert.ok(first.description.startsWith('*This opportunity is approved for Court Ordered'));
-    assert.equal(items[1].start, '2026-09-30T08:00:00-04:00');
-  });
-
-  it('takes the contact from the description, not the site-wide Contact Us link', async () => {
-    const items = await galaxy.extract(source, { http: fakeHttp(read('galaxy-iffs-666535.html')) });
-    assert.equal(items[0].contactEmail, 'VolunteerTeam@foodshuttle.org');
-    assert.equal(items[0].contactPhone, '919.390.1968');
-    assert.ok(!items.some((i) => i.contactEmail === 'volunteers@foodshuttle.org'));
-  });
-
-  it('parses slot labels, including DST, duration fallback, and overnight shifts', () => {
-    const edt = galaxy.parseSlot('Tue Sep 29, 2026 @ 8:00am to 11:00am');
-    assert.equal(edt.start.toISOString(), '2026-09-29T12:00:00.000Z');
-    assert.equal(edt.end.toISOString(), '2026-09-29T15:00:00.000Z');
-
-    // Same wall-clock time in November is EST, an hour later in UTC.
-    assert.equal(galaxy.parseSlot('Tue Nov 10, 2026 @ 8:00am to 11:00am').start.toISOString(), '2026-11-10T13:00:00.000Z');
-
-    // No end time on the page: fall back to the Duration column.
-    const dur = galaxy.parseSlot('Tue Sep 29, 2026 @ 8:00am', 2.5);
-    assert.equal(dur.end.toISOString(), '2026-09-29T14:30:00.000Z');
-    assert.equal(galaxy.parseSlot('Tue Sep 29, 2026 @ 8:00am').end, null);
-
-    // An end before the start is the next morning.
-    const overnight = galaxy.parseSlot('Tue Sep 29, 2026 @ 10:00pm to 2:00am');
-    assert.equal(overnight.end.toISOString(), '2026-09-30T06:00:00.000Z');
-
-    assert.equal(galaxy.parseSlot('Begins'), null);
-    assert.equal(galaxy.parseSlot('no date here'), null);
-  });
-
-  it('reads open spots, falling back to the respond button', () => {
-    assert.equal(galaxy.parseAvailability('0 of 1', 'Waitlist'), 'full');
-    assert.equal(galaxy.parseAvailability('3 of 5', 'Respond'), 'open');
-    assert.equal(galaxy.parseAvailability('', 'Sign Up'), 'open');
-    assert.equal(galaxy.parseAvailability('', 'Waitlist'), 'full');
-    assert.equal(galaxy.parseAvailability('', ''), 'unknown');
   });
 });
 

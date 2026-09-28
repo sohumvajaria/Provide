@@ -3,7 +3,7 @@
  * volunteer-find.js reads, plus source / sourceUrl / verifiedAt.
  *
  * @typedef {object} RawOpportunity
- * @property {'ical'|'jsonld'|'html-llm'|'cervis'|'galaxy'} adapter
+ * @property {'ical'|'jsonld'|'html-llm'|'cervis'} adapter
  * @property {string} title
  * @property {string} description
  * @property {string|null} start   ISO 8601 with offset, null when unknown or ongoing
