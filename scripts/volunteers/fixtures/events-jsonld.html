@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Fixture events page</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "Organization", "name": "Fixture Food Bank" },
+    {
+      "@type": "Event",
+      "name": "Fixture Mobile Pantry Volunteers",
+      "description": "<p>Help distribute <b>fresh produce</b> to neighbors.</p>",
+      "startDate": "2026-10-20T14:00:00-04:00",
+      "endDate": "2026-10-20T16:00:00-04:00",
+      "url": "https://example.org/events/mobile-pantry",
+      "location": {
+        "@type": "Place",
+        "name": "Fixture Church",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "40 Test Street",
+          "addressLocality": "Charlotte",
+          "addressRegion": "NC",
+          "postalCode": "28202"
+        }
+      },
+      "organizer": { "@type": "Organization", "name": "Fixture Food Bank", "email": "mailto:help@example.org", "telephone": "(704) 555-0100" }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Fixture Gala Dinner",
+    "startDate": "2026-10-22T18:00",
+    "endDate": "2026-10-22T21:00",
+    "location": "50 Test Avenue, Raleigh, NC 27601",
+    "offers": { "@type": "Offer", "price": "150", "priceCurrency": "USD" }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Fixture Cancelled Event",
+    "eventStatus": "https://schema.org/EventCancelled",
+    "startDate": "2026-10-23T09:00:00-04:00"
+  }
+]
+</script>
+<script type="application/ld+json">{ not valid json </script>
+</head>
+<body><h1>Events</h1></body>
+</html>

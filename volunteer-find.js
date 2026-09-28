@@ -61,6 +61,20 @@
     return [...document.querySelectorAll(`input[name="${name}"]:checked`)].map((el) => el.value);
   }
 
+  function isUpcoming(item) {
+    if (!item.scheduleEnd) return true;
+    const end = Date.parse(item.scheduleEnd);
+    return Number.isNaN(end) || end > Date.now();
+  }
+
+  function sourceHost(url) {
+    try {
+      return new URL(url).hostname.replace(/^www\./, '');
+    } catch {
+      return '';
+    }
+  }
+
   function escapeHtml(value) {
     return String(value)
       .replace(/&/g, '&amp;')
@@ -140,6 +154,10 @@
       const phone = item.contactPhone
         ? `<a class="vol-result-link" href="tel:${escapeHtml(item.contactPhone)}">Call</a>`
         : '';
+      const foundOnHost = item.source === 'auto' && item.sourceUrl ? sourceHost(item.sourceUrl) : '';
+      const foundOn = foundOnHost
+        ? `<p class="vol-result-meta"><strong>Found on:</strong> <a class="vol-result-link" href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(foundOnHost)}</a></p>`
+        : '';
 
       li.innerHTML = `
         <div class="vol-result-top">
@@ -156,6 +174,7 @@
         <p class="vol-result-desc">${escapeHtml(item.description)}</p>
         <p class="vol-result-meta"><strong>When:</strong> ${escapeHtml(item.scheduleSummary)}</p>
         <p class="vol-result-meta"><strong>Where:</strong> ${escapeHtml(item.address)}</p>
+        ${foundOn}
         ${item.notes ? `<p class="vol-result-notes">${escapeHtml(item.notes)}</p>` : ''}
         <div class="vol-result-actions">
           <a class="vol-result-link" href="${mapsUrl}" target="_blank" rel="noopener noreferrer">Directions</a>
@@ -236,7 +255,7 @@
       return res.json();
     })
     .then((data) => {
-      opportunities = Array.isArray(data.opportunities) ? data.opportunities : [];
+      opportunities = (Array.isArray(data.opportunities) ? data.opportunities : []).filter(isUpcoming);
       render();
     })
     .catch(() => {

@@ -4,16 +4,33 @@ on:
   push:
     branches:
       - main
+  workflow_call:
+    inputs:
+      ref:
+        description: Commit to deploy (defaults to the triggering commit)
+        type: string
+        required: false
+        default: ''
 
 jobs:
   ftp-deploy:
     runs-on: ubuntu-latest
+    concurrency:
+      group: ftp-deploy
+      cancel-in-progress: false
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref }}
 
       - name: Install lftp
         run: sudo apt-get install -y lftp
+
+      # data/volunteer-pending.json holds unreviewed listings and must never
+      # be public: removed from the checkout here and excluded below.
+      - name: Remove non-public files
+        run: rm -f data/volunteer-pending.json
 
       - name: Deploy via lftp
         env:
@@ -29,5 +46,12 @@ jobs:
           set net:reconnect-interval-base 5
           set net:persist-retries 3
           open -u '$FTP_USERNAME','$FTP_PASSWORD' '$FTP_SERVER'
-          mirror --reverse --delete --verbose ./ /
+          mirror --reverse --delete --verbose \
+            --exclude '^\.git/' \
+            --exclude '^\.github/' \
+            --exclude '^\.cursor/' \
+            --exclude '^scripts/' \
+            --exclude '^node_modules/' \
+            --exclude '^data/volunteer-pending\.json\$' \
+            ./ /
           "

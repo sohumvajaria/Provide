@@ -1,0 +1,72 @@
+[
+  {
+    "id": "shfbm-weekday-inspect-sort",
+    "orgName": "Second Harvest Food Bank of Metrolina",
+    "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
+    "adapter": "cervis",
+    "trusted": false,
+    "defaultType": "packing",
+    "defaultAddress": "500-B Spratt Street, Charlotte, NC 28206",
+    "defaultContactEmail": "bvandyne@secondharvestmetrolina.org"
+  },
+  {
+    "id": "shfbm-senior-box-packing",
+    "orgName": "Second Harvest Food Bank of Metrolina",
+    "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=57&org_id=0182&console_mode=console",
+    "adapter": "cervis",
+    "trusted": false,
+    "defaultType": "packing",
+    "defaultAddress": "500-B Spratt Street, Charlotte, NC 28206",
+    "defaultContactEmail": "bvandyne@secondharvestmetrolina.org"
+  },
+  {
+    "id": "shfbm-saturday-inspect-sort",
+    "orgName": "Second Harvest Food Bank of Metrolina",
+    "url": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=20&org_id=0182&console_mode=console",
+    "adapter": "cervis",
+    "trusted": false,
+    "defaultType": "packing",
+    "defaultAddress": "500-B Spratt Street, Charlotte, NC 28206",
+    "defaultContactEmail": "bvandyne@secondharvestmetrolina.org"
+  },
+  {
+    "id": "fbcenc-warehouse-raleigh",
+    "orgName": "Food Bank of Central & Eastern NC",
+    "url": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
+    "adapter": "cervis",
+    "trusted": false,
+    "defaultType": "packing",
+    "defaultAddress": "1924 Capital Boulevard, Raleigh, NC 27604",
+    "defaultContactEmail": "volunteerservices@foodbankcenc.org"
+  },
+  {
+    "id": "fbcenc-food-drive-client-services-raleigh",
+    "orgName": "Food Bank of Central & Eastern NC",
+    "url": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=22&org_id=0225&console_mode=console",
+    "adapter": "cervis",
+    "trusted": false,
+    "defaultType": "food-drive",
+    "defaultAddress": "1924 Capital Boulevard, Raleigh, NC 27604",
+    "defaultContactEmail": "volunteerservices@foodbankcenc.org"
+  },
+  {
+    "id": "fbcenc-warehouse-durham",
+    "orgName": "Food Bank of Central & Eastern NC",
+    "url": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
+    "adapter": "cervis",
+    "trusted": false,
+    "defaultType": "packing",
+    "defaultAddress": "1607 Hamlin Road, Durham, NC",
+    "defaultContactEmail": "volunteerservices@foodbankcenc.org"
+  },
+  {
+    "id": "iffs-food-shuttle-farm",
+    "orgName": "Inter-Faith Food Shuttle",
+    "url": "https://foodshuttle.galaxydigital.com/need/detail/?need_id=666535",
+    "adapter": "html-llm",
+    "trusted": false,
+    "defaultType": "other",
+    "defaultAddress": "2300 Dover Farm Road, Raleigh, NC 27606",
+    "defaultContactEmail": "VolunteerTeam@foodshuttle.org"
+  }
+]

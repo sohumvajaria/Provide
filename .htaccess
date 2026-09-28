@@ -1,0 +1,5 @@
+Options -Indexes
+
+# /.well-known/ must stay reachable for SSL certificate validation (AutoSSL / Let's Encrypt).
+RedirectMatch 403 ^/(\.github|\.cursor|\.git|scripts)(/|$)
+RedirectMatch 403 /\.(?!well-known(/|$))

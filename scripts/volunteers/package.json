@@ -1,0 +1,20 @@
+{
+  "name": "provide-volunteer-pipeline",
+  "private": true,
+  "type": "module",
+  "description": "Scheduled discovery, validation, and publishing of NC volunteer opportunities for data/volunteer-opportunities.json.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "run": "node run.mjs",
+    "dry-run": "node run.mjs --dry-run",
+    "approve": "node approve.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "node-ical": "^0.26.1",
+    "zod": "^4.6.5"
+  }
+}

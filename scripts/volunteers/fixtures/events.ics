@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Provide fixture//NONSGML v1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fixture Food Bank
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20260308T070000
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20261101T060000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fixture-1@example.org
+DTSTART;TZID=America/New_York:20261014T093000
+DTEND;TZID=America/New_York:20261014T113000
+SUMMARY:Fixture Warehouse Sort Shift
+DESCRIPTION:Sort and pack donated food for partner pantries.
+LOCATION:Fixture Warehouse\, 500 Test Street\, Charlotte\, NC\, 28206\, United States
+URL:https://example.org/event/sort-shift/
+ORGANIZER;CN="Fixture Coordinator":mailto:volunteer@example.org
+CATEGORIES:Volunteer
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-2@example.org
+DTSTART;TZID=America/New_York:20261105T180000
+DTEND;TZID=America/New_York:20261105T200000
+SUMMARY:Fixture Evening Meal Service
+DESCRIPTION:Serve dinner to guests.
+LOCATION:Fixture Kitchen\, 10 Test Avenue\, Raleigh\, NC\, 27601
+URL:https://example.org/event/meal/
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-3@example.org
+DTSTART;TZID=America/New_York:20261003T090000
+DTEND;TZID=America/New_York:20261003T120000
+RRULE:FREQ=WEEKLY;COUNT=3
+SUMMARY:Fixture Saturday Pantry
+DESCRIPTION:Help run the client choice pantry.
+LOCATION:Fixture Pantry\, 20 Test Road\, Durham\, NC\, 27701
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-4@example.org
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:Fixture All-Day Food Drive
+LOCATION:30 Test Lane\, Cary\, NC 27511
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-5@example.org
+STATUS:CANCELLED
+DTSTART;TZID=America/New_York:20261012T090000
+DTEND;TZID=America/New_York:20261012T110000
+SUMMARY:Fixture Cancelled Shift
+END:VEVENT
+BEGIN:VEVENT
+UID:fixture-6@example.org
+DTSTART;TZID=America/New_York:20260601T090000
+DTEND;TZID=America/New_York:20260601T110000
+SUMMARY:Fixture Old Shift
+END:VEVENT
+END:VCALENDAR
