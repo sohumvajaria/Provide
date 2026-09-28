@@ -1050,6 +1050,69 @@ function restoreSearchFromHash() {
   doSearch();
 }
 
+/**
+ * NC state outline as [lat, lng], built from the outer edges of
+ * data/nc-counties.geojson and simplified (Douglas-Peucker) to 89 points.
+ * The simplified edge is within 1.56 km of the real border, so points within
+ * NC_BOUNDARY_MARGIN_KM of it also count as NC: a real NC click is never
+ * rejected, at the cost of a thin sliver just past the border being accepted.
+ */
+const NC_BOUNDARY = [
+  [36.542, -79.1383], [36.544, -80.2941], [36.5881, -81.6775], [36.5357, -81.7081], [36.4675, -81.695],
+  [36.4112, -81.7419], [36.3352, -81.7075], [36.3624, -81.7931], [36.3372, -81.855], [36.302, -81.9082],
+  [36.1205, -82.0338], [36.1041, -82.1292], [36.1499, -82.1486], [36.1591, -82.2132], [36.1312, -82.2451],
+  [36.1165, -82.3528], [36.083, -82.4098], [36.0077, -82.4606], [35.9539, -82.558], [35.9672, -82.6107],
+  [36.0336, -82.5908], [36.0658, -82.6372], [36.0011, -82.7758], [35.9271, -82.8051], [35.9528, -82.8743],
+  [35.9289, -82.9198], [35.8792, -82.8962], [35.7739, -82.9921], [35.7901, -83.0743], [35.7647, -83.1596],
+  [35.7301, -83.1859], [35.7198, -83.2515], [35.6573, -83.2982], [35.6605, -83.3508], [35.5629, -83.4985],
+  [35.58, -83.6083], [35.5646, -83.755], [35.5188, -83.8802], [35.4116, -84.0234], [35.3014, -84.0214],
+  [35.2702, -84.0525], [35.24, -84.1835], [35.269, -84.2241], [35.2254, -84.2902], [34.9884, -84.3218],
+  [35.0007, -83.1086], [35.0859, -82.7832], [35.0653, -82.7817], [35.0674, -82.7565], [35.128, -82.6817],
+  [35.176, -82.4782], [35.1657, -82.4399], [35.2154, -82.3921], [35.1806, -82.3712], [35.2001, -82.2911],
+  [35.1493, -81.0343], [35.0857, -81.0571], [35.0447, -81.0415], [35.1073, -80.9347], [34.9358, -80.7819],
+  [34.8198, -80.7975], [34.8051, -79.6765], [33.8129, -78.4993], [33.8553, -78.3412], [33.8627, -78.1454],
+  [33.848, -78.0666], [33.7671, -77.9997], [33.7529, -77.9538], [33.7875, -77.8967], [33.8787, -77.8942],
+  [34.1252, -77.7856], [34.2457, -77.6911], [34.3824, -77.5162], [34.569, -77.1606], [34.6323, -76.9046],
+  [34.6429, -76.6928], [34.6183, -76.6147], [34.5425, -76.5721], [34.5351, -76.5149], [34.776, -76.3157],
+  [35.0002, -76.0326], [35.1159, -75.8077], [35.1828, -75.5954], [35.1691, -75.5192], [35.2087, -75.4709],
+  [35.5442, -75.4024], [35.6601, -75.4114], [36.245, -75.7091], [36.5509, -75.7975],
+];
+const NC_BOUNDARY_MARGIN_KM = 1.6;
+const KM_PER_DEG_LAT = 110.57;
+const KM_PER_DEG_LNG = 111.32 * Math.cos((35.5 * Math.PI) / 180);
+
+function isInNorthCarolina(lat, lng) {
+  let inside = false;
+  let nearestKm = Infinity;
+  const px = lng * KM_PER_DEG_LNG;
+  const py = lat * KM_PER_DEG_LAT;
+  for (let i = 0, j = NC_BOUNDARY.length - 1; i < NC_BOUNDARY.length; j = i++) {
+    const [yi, xi] = NC_BOUNDARY[i];
+    const [yj, xj] = NC_BOUNDARY[j];
+    if (yi > lat !== yj > lat && lng < ((xj - xi) * (lat - yi)) / (yj - yi) + xi) {
+      inside = !inside;
+    }
+    const ax = xj * KM_PER_DEG_LNG;
+    const ay = yj * KM_PER_DEG_LAT;
+    const dx = xi * KM_PER_DEG_LNG - ax;
+    const dy = yi * KM_PER_DEG_LAT - ay;
+    const len2 = dx * dx + dy * dy;
+    const t = len2 ? Math.max(0, Math.min(1, ((px - ax) * dx + (py - ay) * dy) / len2)) : 0;
+    nearestKm = Math.min(nearestKm, Math.hypot(px - ax - t * dx, py - ay - t * dy));
+  }
+  return inside || nearestKm <= NC_BOUNDARY_MARGIN_KM;
+}
+
+function isProvideDebug() {
+  try {
+    return window.localStorage.getItem('provideDebug') === '1';
+  } catch {
+    return false;
+  }
+}
+
+let mapClickToken = 0;
+
 async function reverseGeocodeZip(lat, lng) {
   try {
     if (!window.ProvideDataSources?.reverseGeocode) {
@@ -1064,8 +1127,9 @@ async function reverseGeocodeZip(lat, lng) {
   }
 }
 
-async function handleMapClickToSearch(e) {
+function handleMapClickToSearch(e) {
   if (!mapClickToSearchEnabled) return;
+  const clickStart = performance.now();
   const target = e.originalEvent?.target;
   if (
     target?.closest?.(
@@ -1087,44 +1151,51 @@ async function handleMapClickToSearch(e) {
     return;
   }
 
-  let zip = null;
-  let inNC = true;
-  try {
-    const res = await reverseGeocodeZip(lat, lng);
-    zip = res.zip;
-    inNC = res.inNC;
-  } catch {
-    zip = null;
-    inNC = true;
-  }
-
-  if (!inNC) {
+  if (!isInNorthCarolina(lat, lng)) {
     showAddressError(
       'This location is outside NC - please click on a North Carolina address or ZIP.'
     );
     return;
   }
 
-  shareApproxLat = null;
-  shareApproxLng = null;
-
+  const token = ++mapClickToken;
+  const approxLabel = 'Approx location';
   hideAddressError();
-  if (zip) {
-    addressInput.value = zip;
-  } else {
-    addressInput.value = 'Approx location';
-    shareApproxLat = lat;
-    shareApproxLng = lng;
+  addressInput.value = approxLabel;
+  shareApproxLat = lat;
+  shareApproxLng = lng;
+  syncSearchMapCenter(lat, lng);
+  setHomeMarker(lat, lng);
+  // A radius-change load still waiting on its debounce would overwrite this click.
+  window.clearTimeout(resourceLoadTimer);
+  loadResourcesAt(lat, lng);
+
+  const debug = isProvideDebug();
+  if (debug) {
+    const syncMs = performance.now() - clickStart;
+    requestAnimationFrame(() => {
+      console.log(
+        `[provide] map click: visible work ${syncMs.toFixed(1)} ms, next frame ${(performance.now() - clickStart).toFixed(1)} ms`
+      );
+    });
   }
 
-  const showHomeMarker = !isZipOnlyQuery(addressInput.value);
-  syncSearchMapCenter(lat, lng);
-  if (showHomeMarker) {
-    setHomeMarker(lat, lng);
-  } else {
-    clearHomeMarker();
-  }
-  scheduleResourceLoad(lat, lng);
+  reverseGeocodeZip(lat, lng).then(({ zip, inNC }) => {
+    if (debug) {
+      console.log(`[provide] map click: reverse geocode ${(performance.now() - clickStart).toFixed(0)} ms, zip=${zip}`);
+    }
+    if (token !== mapClickToken) return;
+    if (searchCenter?.lat !== lat || searchCenter?.lng !== lng) return;
+    if (addressInput.value !== approxLabel) return;
+    // Near the border Photon may disagree with the outline; results are already showing, so leave them.
+    if (!inNC || !zip) return;
+
+    addressInput.value = zip;
+    shareApproxLat = null;
+    shareApproxLng = null;
+    if (isZipOnlyQuery(zip)) clearHomeMarker();
+    if (window.location.hash) updateShareableHash();
+  });
 }
 
 function escapeHtml(text) {

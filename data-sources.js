@@ -678,10 +678,17 @@
     url.searchParams.set('lat', String(lat));
     url.searchParams.set('lon', String(lng));
 
-    const res = await fetch(url.toString());
-    if (!res.ok) return null;
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 3000);
+    let data;
+    try {
+      const res = await fetch(url.toString(), { signal: controller.signal });
+      if (!res.ok) return null;
+      data = await res.json();
+    } finally {
+      clearTimeout(timer);
+    }
 
-    const data = await res.json();
     const feature = Array.isArray(data.features) ? data.features[0] : null;
     if (!feature) return null;
 
