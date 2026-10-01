@@ -8,6 +8,10 @@
  *   node scripts/volunteers/discover.mjs             append to sources.json, write reports/discovered.json
  *   node scripts/volunteers/discover.mjs --dry-run   print what would be added, write nothing
  *
+ * A candidate is only added when its page (static, platform shortcut, or
+ * Playwright render, same as the html-llm adapter) shows at least 2 dates in
+ * the next 60 days and the word "volunteer" or "shift".
+ *
  * New sources are always trusted:false, so their shifts only reach
  * data/volunteer-pending.json. This script never changes an existing entry.
  */
@@ -17,9 +21,10 @@ import { fileURLToPath } from 'node:url';
 import * as cheerio from 'cheerio';
 import { z } from 'zod';
 
-import { pageToText } from './adapters/html-llm.mjs';
-import { TYPES, cleanText, createHttp, hostOf, nyDateString, slugify } from './lib.mjs';
+import { loadPageText, pageToText } from './adapters/html-llm.mjs';
+import { TYPES, cleanText, createHttp, hostOf, nyDateString, nyParts, slugify } from './lib.mjs';
 import { inferType } from './normalize.mjs';
+import { createRenderer } from './render.mjs';
 import { PATHS as RUN_PATHS, readJson, writeJson } from './run.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -38,6 +43,8 @@ export const MAX_SEARCHES = 5;
 const MAX_OUTPUT_TOKENS = 2000;
 export const MAX_NEW_SOURCES = 5;
 const MIN_QUOTE_CHARS = 20;
+export const MIN_FUTURE_DATES = 2;
+export const DATE_WINDOW_DAYS = 60;
 export const BUDGET_USD = 0.1;
 const PRICE = { inputPerMTok: 1, outputPerMTok: 5, cacheWritePerMTok: 1.25, cacheReadPerMTok: 0.1, perSearch: 0.01 };
 
@@ -181,13 +188,58 @@ const squash = (s) =>
     .replace(/\u2026/g, '...')
     .replace(/\s+/g, '');
 
-/** True when the quote appears in the page's visible text (whitespace and typographic quotes ignored). */
-export function quoteOnPage(html, quote) {
+/** True when the quote appears in the text (whitespace and typographic quotes ignored). */
+export function quoteInText(text, quote) {
   const needle = squash(quote);
-  if (needle.length < MIN_QUOTE_CHARS) return false;
+  return needle.length >= MIN_QUOTE_CHARS && squash(text).includes(needle);
+}
+
+/** True when the quote appears in the page's visible text. */
+export function quoteOnPage(html, quote) {
   const $ = cheerio.load(html);
   $('script, style, noscript, template').remove();
-  return squash($.root().text()).includes(needle);
+  return quoteInText($.root().text(), quote);
+}
+
+const MONTH_INDEX = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
+const MONTH_NAME_DATE_RE =
+  /\b(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\.?\s+(\d{1,2})(?:st|nd|rd|th)?(?!\d)(?:,?\s+(\d{4}))?/gi;
+const NUMERIC_DATE_RE = /(?<![\d/])(1[0-2]|0?[1-9])\/(3[01]|[12]\d|0?[1-9])(?:\/(\d{4}|\d{2}))?(?![\d/])/g;
+const ISO_DATE_RE = /\b(20\d{2})-([01]\d)-([0-3]\d)\b/g;
+
+const dayNumber = (y, m, d) => {
+  const t = Date.UTC(y, m - 1, d);
+  const back = new Date(t);
+  return back.getUTCFullYear() === y && back.getUTCMonth() === m - 1 && back.getUTCDate() === d ? t / 86400000 : null;
+};
+
+/**
+ * Distinct calendar dates written in the text that fall from today through
+ * today + `days` (New York). Dates without a year take the next occurrence.
+ */
+export function futureDates(text, now, days = DATE_WINDOW_DAYS) {
+  const p = nyParts(now);
+  const today = dayNumber(p.year, p.month, p.day);
+  const found = new Set();
+  const consider = (y, m, d) => {
+    const years = y ? [y < 100 ? 2000 + y : y] : [p.year, p.year + 1];
+    for (const year of years) {
+      const n = dayNumber(year, m, d);
+      if (n !== null && n >= today && n <= today + days) {
+        found.add(`${year}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`);
+        return;
+      }
+    }
+  };
+  for (const m of text.matchAll(MONTH_NAME_DATE_RE)) consider(m[3] ? Number(m[3]) : null, MONTH_INDEX[m[1].slice(0, 3).toLowerCase()], Number(m[2]));
+  for (const m of text.matchAll(NUMERIC_DATE_RE)) consider(m[3] ? Number(m[3]) : null, Number(m[1]), Number(m[2]));
+  for (const m of text.matchAll(ISO_DATE_RE)) consider(Number(m[1]), Number(m[2]), Number(m[3]));
+  return [...found].sort();
+}
+
+/** At least MIN_FUTURE_DATES upcoming dates and the word "volunteer" or "shift". */
+export function hasDatedShifts(text, now) {
+  return /\b(volunteer|shift)/i.test(text) && futureDates(text, now).length >= MIN_FUTURE_DATES;
 }
 
 const ADDRESS_RE =
@@ -254,7 +306,7 @@ export function toSourceEntry(candidate, html, takenIds, now) {
  * Filter, verify, and cap the model's candidates. Never mutates `sources`.
  * Returns { added: sourceEntry[], dropped: {orgName,url,reason}[] }.
  */
-export async function verifyCandidates(candidates, { sources, http, now, cap = MAX_NEW_SOURCES, log = () => {} }) {
+export async function verifyCandidates(candidates, { sources, http, render, now, cap = MAX_NEW_SOURCES, log = () => {} }) {
   const knownUrls = new Set(sources.map((s) => s.url));
   const knownHosts = new Set(sources.map((s) => hostOf(s.url)).filter(Boolean));
   const takenIds = new Set(sources.map((s) => s.id));
@@ -291,12 +343,17 @@ export async function verifyCandidates(candidates, { sources, http, now, cap = M
       drop(c, `GET failed: ${err.message}`);
       continue;
     }
-    if (!quoteOnPage(html, c.evidenceQuote)) {
+    const page = await loadPageText(c.url, { http, render, now, log, html });
+    if (!quoteOnPage(html, c.evidenceQuote) && !quoteInText(page.text, c.evidenceQuote)) {
       drop(c, 'evidenceQuote not found on page');
       continue;
     }
+    if (!hasDatedShifts(page.text, now)) {
+      drop(c, 'no dated shifts');
+      continue;
+    }
     runHosts.add(host);
-    const entry = toSourceEntry(c, html, takenIds, now);
+    const entry = toSourceEntry(c, page.html, takenIds, now);
     added.push(entry);
     log(`  add  ${entry.id} (${entry.adapter}) ${entry.url}`);
   }
@@ -336,7 +393,14 @@ export async function main(argv = process.argv.slice(2), deps = {}) {
   log(`  ${candidates.length} candidate(s), ${malformed.length} malformed`);
 
   const http = deps.http || createHttp({ log });
-  const { added, dropped } = await verifyCandidates(candidates, { sources, http, now, log });
+  const renderer = deps.render ? null : createRenderer();
+  let added;
+  let dropped;
+  try {
+    ({ added, dropped } = await verifyCandidates(candidates, { sources, http, render: deps.render || renderer.render, now, log }));
+  } finally {
+    await renderer?.close();
+  }
   const allDropped = [...malformed, ...dropped];
 
   const report = {

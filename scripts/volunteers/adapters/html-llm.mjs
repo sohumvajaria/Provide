@@ -3,15 +3,26 @@
  * readable text and ask Claude Haiku to extract only the shifts the page
  * explicitly states. Every returned item is schema-checked; anything
  * malformed is dropped. Requires ANTHROPIC_API_KEY.
+ *
+ * Page text comes from loadPageText(), tried in this order:
+ *   1. Galaxy Digital need pages: the server-rendered #shifts-table (the
+ *      portal's RSS feed lists needs but no shift times, and the rendered
+ *      DOM paginates the table, so the static HTML is the best source).
+ *   2. VolunteerMatters project pages: the public shifts.json the page calls.
+ *   3. Static HTML, unless it has < 3000 chars of visible text or no
+ *      date-like strings; then the page is rendered in headless Chromium.
  */
 import * as cheerio from 'cheerio';
 import { z } from 'zod';
 import { TYPES, cleanText, createHttp, nyDateString, parseDateTime, toNyIso, truncate } from '../lib.mjs';
+import { createRenderer } from '../render.mjs';
+import { parseGalaxyDetail } from './galaxy.mjs';
 
 export const MODEL = 'claude-haiku-4-5';
 const API_URL = 'https://api.anthropic.com/v1/messages';
 const MAX_PAGE_CHARS = 40000;
 const MAX_ITEMS = 30;
+export const MIN_VISIBLE_CHARS = 3000;
 
 /** Strip scripts, styles, navigation, and footers; keep link targets inline so signup URLs survive. */
 export function pageToText(html, pageUrl) {
@@ -39,6 +50,111 @@ export function pageToText(html, pageUrl) {
     .filter(Boolean)
     .join('\n')
     .slice(0, MAX_PAGE_CHARS);
+}
+
+const MONTH_DAY_RE =
+  /\b(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\.?\s+\d{1,2}(?!\d)/i;
+const NUMERIC_DATE_RE = /(?<![\d/])(?:1[0-2]|0?[1-9])\/(?:3[01]|[12]\d|0?[1-9])(?:\/(?:\d{4}|\d{2}))?(?![\d/])/;
+const ISO_DATE_RE = /\b20\d{2}-[01]\d-[0-3]\d\b/;
+
+/** True when the text has a month-name date ("Oct 7"), an M/D date ("10/7"), or an ISO date. */
+export function hasDateLike(text) {
+  return MONTH_DAY_RE.test(text) || NUMERIC_DATE_RE.test(text) || ISO_DATE_RE.test(text);
+}
+
+export function needsRender(visibleText) {
+  return visibleText.length < MIN_VISIBLE_CHARS || !hasDateLike(visibleText);
+}
+
+function isHost(url, suffix) {
+  try {
+    return new URL(url).hostname.toLowerCase().endsWith(suffix);
+  } catch {
+    return false;
+  }
+}
+
+/** Shifts from a Galaxy Digital need page's server-rendered table, or null when it is not one or has none. */
+export function galaxyShifts(html, url) {
+  if (!isHost(url, '.galaxydigital.com')) return null;
+  const items = parseGalaxyDetail(html, url);
+  return items.length ? items : null;
+}
+
+/** The public shifts.json a VolunteerMatters project page loads, or null for other URLs. */
+export function volunteerMattersShiftsUrl(url, now) {
+  if (!isHost(url, '.volunteermatters.org')) return null;
+  const u = new URL(url);
+  const m = u.pathname.match(/^\/project-catalog\/(\d+)\/?$/);
+  return m ? `${u.origin}/project-catalog/${m[1]}/shifts.json?date=${nyDateString(now)}` : null;
+}
+
+const WEEKDAY_NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+
+/** "2026-10-07 10:00 AM" -> { day: "Wednesday, October 7, 2026", time: "10:00 AM" } */
+function vmDateTime(value) {
+  const m = String(value || '').match(/^(\d{4})-(\d{2})-(\d{2})\s+(\d{1,2}:\d{2}\s*[AP]M)$/i);
+  if (!m) return null;
+  const [y, mo, d] = [Number(m[1]), Number(m[2]), Number(m[3])];
+  const date = new Date(Date.UTC(y, mo - 1, d));
+  if (date.getUTCMonth() !== mo - 1) return null;
+  return { day: `${WEEKDAY_NAMES[date.getUTCDay()]}, ${MONTH_NAMES[mo - 1]} ${d}, ${y}`, time: m[4].toUpperCase() };
+}
+
+/** One readable line per shift in a VolunteerMatters shifts.json response. */
+export function volunteerMattersShiftLines(json) {
+  if (!Array.isArray(json)) return [];
+  const lines = [];
+  for (const s of json) {
+    const start = vmDateTime(s?.startDateTime);
+    if (!start) continue;
+    const end = vmDateTime(s?.endDateTime);
+    let when = `${start.day} ${start.time}`;
+    if (end) when += end.day === start.day ? ` to ${end.time}` : ` to ${end.day} ${end.time}`;
+    const max = Number(s.maxRequired);
+    const open = Number(s.currentRequired);
+    let spots = '';
+    if (Number.isFinite(max) && Number.isFinite(open)) spots = open > 0 ? `${open} of ${max} spots open` : `full, 0 of ${max} spots open`;
+    const age = Number(s.minimumAge) > 0 ? `minimum age ${Number(s.minimumAge)}` : '';
+    lines.push([`Shift: ${when}`, cleanText(s.name), spots, age].filter(Boolean).join(' | '));
+  }
+  return lines;
+}
+
+/**
+ * Visible text for the model: platform shortcut, then static HTML, then a
+ * Playwright render. `html` skips the first fetch when the caller already has
+ * the page. Returns { text, via, html } where html is what the text came from.
+ */
+export async function loadPageText(url, { http, render, now = new Date(), log = () => {}, html } = {}) {
+  const staticHtml = html ?? (await http.crawl(url));
+  const staticText = pageToText(staticHtml, url);
+
+  if (galaxyShifts(staticHtml, url)) return { text: staticText, via: 'galaxy-table', html: staticHtml };
+
+  const shiftsUrl = volunteerMattersShiftsUrl(url, now);
+  if (shiftsUrl) {
+    try {
+      const lines = volunteerMattersShiftLines(JSON.parse(await http.crawl(shiftsUrl)));
+      if (lines.length) {
+        const text = `Shifts (from ${shiftsUrl}):\n${lines.join('\n')}\n\n${staticText}`.slice(0, MAX_PAGE_CHARS);
+        return { text, via: 'volunteermatters-json', html: staticHtml };
+      }
+      log(`  ${shiftsUrl} listed no shifts; falling back`);
+    } catch (err) {
+      log(`  ${shiftsUrl} unavailable (${err.message}); falling back`);
+    }
+  }
+
+  if (!needsRender(staticText) || !render) return { text: staticText, via: 'static', html: staticHtml };
+  try {
+    const rendered = await render(url);
+    return { text: pageToText(rendered, url), via: 'playwright', html: rendered };
+  } catch (err) {
+    log(`  render failed (${err.message}); using static HTML`);
+    return { text: staticText, via: 'static (render failed)', html: staticHtml };
+  }
 }
 
 const localDateTime = z
@@ -175,10 +291,16 @@ export async function extract(source, ctx = {}) {
   const http = ctx.http || createHttp();
   const now = ctx.now || new Date();
   const callModel = ctx.callModel || callAnthropic;
-  const html = await http.crawl(source.url);
-  const pageText = pageToText(html, source.url);
-  const reply = await callModel(buildPrompt(source, pageText, now));
-  const { items, dropped } = parseModelReply(reply, source, pageText);
-  if (ctx.onDropped) for (const d of dropped) ctx.onDropped(d);
-  return items;
+  const log = ctx.log || (() => {});
+  const own = ctx.render ? null : createRenderer();
+  try {
+    const { text: pageText, via } = await loadPageText(source.url, { http, render: ctx.render || own.render, now, log });
+    log(`  page text: ${pageText.length} chars via ${via}`);
+    const reply = await callModel(buildPrompt(source, pageText, now));
+    const { items, dropped } = parseModelReply(reply, source, pageText);
+    if (ctx.onDropped) for (const d of dropped) ctx.onDropped(d);
+    return items;
+  } finally {
+    await own?.close();
+  }
 }

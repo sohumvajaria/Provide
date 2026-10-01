@@ -22,6 +22,7 @@ import * as jsonld from './adapters/jsonld.mjs';
 import { TYPES, createGeocoder, createHttp, nyDateString } from './lib.mjs';
 import { diff, mergeRun, sortItems, withProvenance } from './merge.mjs';
 import { toItem } from './normalize.mjs';
+import { createRenderer } from './render.mjs';
 import {
   PublishedFile,
   checkDuplicate,
@@ -90,13 +91,15 @@ function parseArgs(argv) {
 }
 
 async function processSource(source, ctx) {
-  const { http, geocode, linkWorks, now, sources, existingElsewhere, log } = ctx;
+  const { http, geocode, linkWorks, now, sources, existingElsewhere, log, render } = ctx;
   const rejected = [];
   const reject = (title, reason) => rejected.push({ sourceId: source.id, title, reason });
 
   const raws = await ADAPTERS[source.adapter].extract(source, {
     http,
     now,
+    render,
+    log,
     onDropped: (d) => reject(d.title, d.reason),
   });
   log(`  ${raws.length} raw listing(s) extracted`);
@@ -198,20 +201,34 @@ export async function main(argv = process.argv.slice(2)) {
 
   const results = [];
   const rejected = [];
-  for (const source of sources) {
-    log(`\n[${source.id}] ${source.adapter} ${source.url}`);
-    const existingElsewhere = [...liveBefore, ...pendingBefore, ...results.flatMap((r) => r.valid)].filter(
-      (i) => i.source === 'manual' || i.sourceUrl !== source.url
-    );
-    try {
-      const out = await processSource(source, { http, geocode, linkWorks, now, sources: allSources, existingElsewhere, log });
-      results.push({ source, ok: true, valid: out.valid });
-      rejected.push(...out.rejected);
-      log(`  ${out.valid.length} valid -> ${source.trusted ? 'live' : 'pending'}; ${out.rejected.length} rejected`);
-    } catch (err) {
-      results.push({ source, ok: false, valid: [], error: err.message });
-      log(`  FAILED: ${err.message}`);
+  const renderer = createRenderer();
+  try {
+    for (const source of sources) {
+      log(`\n[${source.id}] ${source.adapter} ${source.url}`);
+      const existingElsewhere = [...liveBefore, ...pendingBefore, ...results.flatMap((r) => r.valid)].filter(
+        (i) => i.source === 'manual' || i.sourceUrl !== source.url
+      );
+      try {
+        const out = await processSource(source, {
+          http,
+          geocode,
+          linkWorks,
+          now,
+          sources: allSources,
+          existingElsewhere,
+          log,
+          render: renderer.render,
+        });
+        results.push({ source, ok: true, valid: out.valid });
+        rejected.push(...out.rejected);
+        log(`  ${out.valid.length} valid -> ${source.trusted ? 'live' : 'pending'}; ${out.rejected.length} rejected`);
+      } catch (err) {
+        results.push({ source, ok: false, valid: [], error: err.message });
+        log(`  FAILED: ${err.message}`);
+      }
     }
+  } finally {
+    await renderer.close();
   }
 
   const failedAll = results.every((r) => !r.ok);

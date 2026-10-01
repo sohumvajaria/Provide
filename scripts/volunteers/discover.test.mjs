@@ -1,7 +1,8 @@
 /**
  * discover.mjs tests, fully offline. The Anthropic reply
- * (discover-api-response.json) and both pages (discover-cervis.html,
- * discover-pantry.html) are synthetic (example.org hosts, "Test" streets).
+ * (discover-api-response.json) and the pages (discover-*.html,
+ * jsrender-*.html) are synthetic (example.org hosts, "Test" streets).
+ * Playwright is never launched: rendering is a mock.
  */
 import assert from 'node:assert/strict';
 import { existsSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
@@ -55,6 +56,17 @@ const fakeHttp = (pages = PAGES) => ({
     return pages[url];
   },
 });
+
+/** Stand-in for Playwright: returns the page as if rendering changed nothing. */
+const staticRender = (pages = PAGES) => {
+  const fn = async (url) => {
+    fn.calls.push(url);
+    if (!(url in pages)) throw new Error(`render failed for ${url}`);
+    return pages[url];
+  };
+  fn.calls = [];
+  return fn;
+};
 
 const apiFetch = (body = JSON.parse(read('discover-api-response.json'))) => {
   const calls = [];
@@ -122,7 +134,7 @@ describe('discover verification', () => {
     const { text } = await discover.callModel('x', { apiKey: 'k', fetchImpl: apiFetch() });
     const { candidates } = discover.parseReply(text);
     const http = fakeHttp();
-    const out = await discover.verifyCandidates(candidates, { sources: SOURCES, http, now: NOW, cap });
+    const out = await discover.verifyCandidates(candidates, { sources: SOURCES, http, render: staticRender(), now: NOW, cap });
     return { ...out, http };
   }
 
@@ -180,8 +192,82 @@ describe('discover verification', () => {
   });
 });
 
+describe('discover dated-shift check', () => {
+  it('counts distinct dates from today through 60 days out', () => {
+    const now = new Date('2026-10-01T16:00:00-04:00');
+    const text = [
+      'Wed Oct 7, 2026 and Wednesday, October 7, 2026 (same day)',
+      'Oct 12 (no year)',
+      '10/14/2026, 10/21/26, 11/2',
+      '2026-11-04',
+      'Sept 30, 2026 (yesterday)',
+      'December 31, 2026 (past the window)',
+      'Mondays 9:00AM - 12:00PM',
+      '1/2 cup (a fraction, and in January)',
+    ].join('\n');
+    assert.deepEqual(discover.futureDates(text, now), [
+      '2026-10-07',
+      '2026-10-12',
+      '2026-10-14',
+      '2026-10-21',
+      '2026-11-02',
+      '2026-11-04',
+    ]);
+    assert.deepEqual(discover.futureDates('Jan 5', new Date('2026-12-20T12:00:00-05:00')), ['2027-01-05'], 'year rolls over');
+  });
+
+  it('needs two future dates and the word volunteer or shift', () => {
+    const now = new Date('2026-10-01T16:00:00-04:00');
+    assert.equal(discover.hasDatedShifts('Volunteer shifts: Oct 7, Oct 14', now), true);
+    assert.equal(discover.hasDatedShifts('Volunteer shift: Oct 7', now), false, 'one date');
+    assert.equal(discover.hasDatedShifts('Pantry open Oct 7 and Oct 14', now), false, 'no volunteer or shift');
+  });
+
+  const candidate = (url, evidenceQuote, orgName = 'Fixture Org') => ({ orgName, url, platform: 'other', city: 'Durham', evidenceQuote });
+
+  it('drops a page with only weekly hours as "no dated shifts", even after rendering', async () => {
+    const url = 'https://hours.example.org/pantry';
+    const pages = { [url]: read('discover-hours-only.html') };
+    const render = staticRender(pages);
+    const { added, dropped } = await discover.verifyCandidates([candidate(url, 'Wednesdays: 10:00AM - 1:00PM at the pantry')], {
+      sources: SOURCES,
+      http: fakeHttp(pages),
+      render,
+      now: new Date('2026-10-01T16:00:00-04:00'),
+    });
+    assert.deepEqual(added, []);
+    assert.equal(dropped.length, 1);
+    assert.equal(dropped[0].reason, 'evidenceQuote not found on page');
+
+    const again = await discover.verifyCandidates([candidate(url, 'Wednesdays: 10:00AM - 1:00PM')], {
+      sources: SOURCES,
+      http: fakeHttp(pages),
+      render,
+      now: new Date('2026-10-01T16:00:00-04:00'),
+    });
+    assert.deepEqual(again.added, []);
+    assert.deepEqual(again.dropped.map((d) => d.reason), ['no dated shifts']);
+    assert.deepEqual(render.calls, [url, url], 'short static page was rendered before judging');
+  });
+
+  it('adds a JS-rendered page whose shifts only appear after rendering', async () => {
+    const url = 'https://kitchen.example.org/volunteer';
+    const render = staticRender({ [url]: read('jsrender-rendered.html') });
+    const { added, dropped } = await discover.verifyCandidates(
+      [candidate(url, 'Sat Oct 10, 2026 @ 10:00am to 1:00pm | Lunch Service', 'Fixture Soup Kitchen')],
+      { sources: SOURCES, http: fakeHttp({ [url]: read('jsrender-shell.html') }), render, now: NOW },
+    );
+    assert.deepEqual(dropped, []);
+    assert.equal(added.length, 1);
+    assert.equal(added[0].trusted, false);
+    assert.equal(added[0].adapter, 'html-llm');
+    assert.equal(added[0].defaultAddress, '300 Test Road, Asheville, NC 28801', 'defaults come from the rendered page');
+    assert.equal(added[0].defaultContactEmail, 'serve@fixture-kitchen.test');
+  });
+});
+
 describe('discover main', () => {
-  const deps = (paths) => ({ paths, fetchImpl: apiFetch(), http: fakeHttp(), apiKey: 'k', log: () => {} });
+  const deps = (paths) => ({ paths, fetchImpl: apiFetch(), http: fakeHttp(), render: staticRender(), apiKey: 'k', log: () => {} });
 
   it('appends untrusted sources that run.mjs can load, and writes the report', async () => {
     const paths = tempPaths();

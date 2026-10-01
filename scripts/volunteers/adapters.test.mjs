@@ -1,7 +1,10 @@
 /**
  * Adapter fixture tests, fully offline. cervis-fbcenc-21.html and
- * galaxy-iffs-666535.html are real pages saved on 2026-09-27; events.ics and
- * events-jsonld.html are synthetic (example.org, "Test" streets).
+ * galaxy-iffs-666535.html are real pages saved on 2026-09-27;
+ * volunteermatters-457.html and volunteermatters-457-shifts.json are real
+ * responses saved on 2026-10-01; events.ics, events-jsonld.html, and
+ * jsrender-*.html are synthetic (example.org, "Test" streets). Playwright is
+ * never launched: rendering is a mock passed as ctx.render.
  */
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -208,5 +211,135 @@ describe('html-llm adapter', () => {
     });
     assert.deepEqual(items, []);
     await assert.rejects(htmlLlm.callAnthropic('x', { apiKey: '' }), /ANTHROPIC_API_KEY/);
+  });
+});
+
+describe('html-llm page loading', () => {
+  const mapHttp = (pages) => ({
+    crawled: [],
+    async crawl(url) {
+      this.crawled.push(url);
+      if (!(url in pages)) throw new Error(`HTTP 404 for ${url}`);
+      return pages[url];
+    },
+  });
+  const mockRender = (html) => {
+    const fn = async (url) => {
+      fn.calls.push(url);
+      return html;
+    };
+    fn.calls = [];
+    return fn;
+  };
+  const neverRender = async () => {
+    throw new Error('render should not be called');
+  };
+  const promptFor = async (source, ctx) => {
+    let prompt = '';
+    await htmlLlm.extract(source, {
+      now: NOW,
+      ...ctx,
+      callModel: async (p) => {
+        prompt = p;
+        return '{"opportunities":[]}';
+      },
+    });
+    return prompt;
+  };
+
+  it('flags short or dateless text for rendering', () => {
+    assert.equal(htmlLlm.hasDateLike('Shifts on Oct 7 and 10/14'), true);
+    assert.equal(htmlLlm.hasDateLike('Open Mondays 9 to noon'), false);
+    assert.equal(htmlLlm.needsRender('Sat Oct 10, 2026'), true, 'too short');
+    assert.equal(htmlLlm.needsRender(`${'Pantry help. '.repeat(300)}`), true, 'long but no dates');
+    assert.equal(htmlLlm.needsRender(`${'Pantry help. '.repeat(300)} Sat Oct 10, 2026`), false);
+  });
+
+  it('renders a JS shell page once and sends the rendered text to the model', async () => {
+    const source = { id: 'fixture-js', orgName: 'Fixture Soup Kitchen', url: 'https://kitchen.example.org/volunteer', adapter: 'html-llm' };
+    const render = mockRender(read('jsrender-rendered.html'));
+    const prompt = await promptFor(source, { http: mapHttp({ [source.url]: read('jsrender-shell.html') }), render });
+    assert.deepEqual(render.calls, [source.url]);
+    assert.match(prompt, /Sat Oct 10, 2026 @ 10:00am to 1:00pm \| Lunch Service \| 3 of 8 spots open/);
+    assert.match(prompt, /300 Test Road, Asheville, NC 28801/);
+    assert.doesNotMatch(prompt, /Loading\.\.\./);
+  });
+
+  it('keeps the evidence check against the rendered text', async () => {
+    const source = { id: 'fixture-js', orgName: 'Fixture Soup Kitchen', url: 'https://kitchen.example.org/volunteer', adapter: 'html-llm' };
+    const reply = JSON.stringify({
+      opportunities: [
+        {
+          title: 'Lunch Service',
+          start: '2026-10-10T10:00',
+          end: '2026-10-10T13:00',
+          address: '300 Test Road, Asheville, NC 28801',
+          availability: 'open',
+          type: 'meal-service',
+          relevance: 0.9,
+          evidence: 'Sat Oct 10, 2026 @ 10:00am to 1:00pm',
+        },
+      ],
+    });
+    const items = await htmlLlm.extract(source, {
+      http: mapHttp({ [source.url]: read('jsrender-shell.html') }),
+      render: mockRender(read('jsrender-rendered.html')),
+      now: NOW,
+      callModel: async () => reply,
+    });
+    assert.deepEqual(items.map((i) => i.start), ['2026-10-10T10:00:00-04:00']);
+  });
+
+  it('falls back to the static text when rendering fails', async () => {
+    const url = 'https://kitchen.example.org/volunteer';
+    const logs = [];
+    const page = await htmlLlm.loadPageText(url, {
+      http: mapHttp({ [url]: read('jsrender-shell.html') }),
+      render: async () => {
+        throw new Error('browser missing');
+      },
+      log: (m) => logs.push(m),
+    });
+    assert.equal(page.via, 'static (render failed)');
+    assert.match(page.text, /Loading\.\.\./);
+    assert.match(logs.join('\n'), /browser missing/);
+  });
+
+  it('uses the server-rendered Galaxy shift table without rendering', async () => {
+    const url = 'https://foodshuttle.galaxydigital.com/need/detail/?need_id=666535';
+    const page = await htmlLlm.loadPageText(url, { http: mapHttp({ [url]: read('galaxy-iffs-666535.html') }), render: neverRender });
+    assert.equal(page.via, 'galaxy-table');
+    assert.match(page.text, /Tue Sep 29, 2026 @ 8:00am/);
+  });
+
+  it('uses the public VolunteerMatters shifts.json before rendering', async () => {
+    const source = {
+      id: 'ymca-fixture',
+      orgName: 'YMCA of Greater Charlotte - Food Shares',
+      url: 'https://ymcacharlotte.volunteermatters.org/project-catalog/457',
+      adapter: 'html-llm',
+    };
+    const shiftsUrl = 'https://ymcacharlotte.volunteermatters.org/project-catalog/457/shifts.json?date=2026-10-01';
+    assert.equal(htmlLlm.volunteerMattersShiftsUrl(source.url, new Date('2026-10-01T16:00:00-04:00')), shiftsUrl);
+    assert.equal(htmlLlm.volunteerMattersShiftsUrl('https://ymcacharlotte.volunteermatters.org/volunteer/sign-up/', NOW), null);
+
+    const now = new Date('2026-10-01T16:00:00-04:00');
+    const http = mapHttp({ [source.url]: read('volunteermatters-457.html'), [shiftsUrl]: read('volunteermatters-457-shifts.json') });
+    const prompt = await promptFor(source, { http, render: neverRender, now });
+    assert.deepEqual(http.crawled, [source.url, shiftsUrl]);
+    assert.match(
+      prompt,
+      /Shift: Wednesday, October 7, 2026 10:00 AM to 12:00 PM \| Food Share Volunteer - Johnston YMCA \(in partnership with Nourish Up\) - Reserved Kraft Heinz \| full, 0 of 15 spots open \| minimum age 12/,
+    );
+    assert.match(prompt, /Shift: Wednesday, October 14, 2026 10:00 AM to 12:00 PM \| [^\n]*Steele Creek[^\n]* \| 8 of 15 spots open/);
+    assert.equal((prompt.match(/^Shift: /gm) || []).length, 7);
+  });
+
+  it('renders a VolunteerMatters page when shifts.json is unavailable', async () => {
+    const url = 'https://ymcacharlotte.volunteermatters.org/project-catalog/457';
+    const render = mockRender(read('jsrender-rendered.html'));
+    const page = await htmlLlm.loadPageText(url, { http: mapHttp({ [url]: read('volunteermatters-457.html') }), render, now: NOW });
+    assert.equal(page.via, 'playwright');
+    assert.deepEqual(render.calls, [url]);
   });
 });

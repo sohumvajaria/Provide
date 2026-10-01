@@ -37,6 +37,10 @@ jobs:
       - name: Install pipeline dependencies
         run: npm ci --prefix scripts/volunteers
 
+      - name: Install Chromium for JS-rendered pages
+        working-directory: scripts/volunteers
+        run: npx playwright install --with-deps chromium
+
       - name: Test
         working-directory: scripts/volunteers
         run: node --test

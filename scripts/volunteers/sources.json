@@ -85,22 +85,5 @@
       "city": "Charlotte",
       "evidenceQuote": "Days/Times: Every other Monday and every Wednesday from 10 a.m. to Noon"
     }
-  },
-  {
-    "id": "durham-community-food-pantry-durham",
-    "orgName": "Durham Community Food Pantry",
-    "url": "https://www.catholiccharitiesraleigh.org/programs/durham-community-food-pantry/",
-    "adapter": "html-llm",
-    "trusted": false,
-    "defaultType": "pantry",
-    "defaultAddress": "",
-    "defaultContactEmail": "Ruth.DeVito@ccharitiesdor.org",
-    "discovered": {
-      "at": "2026-10-01T20:04:32.328Z",
-      "by": "discover.mjs",
-      "platform": "other",
-      "city": "Durham",
-      "evidenceQuote": "Mondays: 9:00AM – 12:00PM"
-    }
   }
 ]
