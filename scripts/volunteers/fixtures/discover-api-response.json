@@ -1,0 +1,52 @@
+{
+  "id": "msg_fixture_discover",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-haiku-4-5",
+  "content": [
+    { "type": "text", "text": "I'll search for North Carolina volunteer shift signup pages." },
+    {
+      "type": "server_tool_use",
+      "id": "srvtoolu_fixture_1",
+      "name": "web_search",
+      "input": { "query": "Charlotte NC food bank volunteer shift signup" }
+    },
+    {
+      "type": "web_search_tool_result",
+      "tool_use_id": "srvtoolu_fixture_1",
+      "content": [
+        {
+          "type": "web_search_result",
+          "url": "https://volunteer.example.org/acts/webreg/eventdetail.php?event_id=7&org_id=0999&console_mode=console",
+          "title": "Fixture Food Bank - Volunteer Registration",
+          "encrypted_content": "fixture",
+          "page_age": "September 30, 2026"
+        }
+      ]
+    },
+    { "type": "text", "text": "Here are the pages I found:\n\n```json\n[\n" },
+    {
+      "type": "text",
+      "text": "{\"orgName\":\"Second Harvest Food Bank of Metrolina\",\"url\":\"https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console\",\"platform\":\"cervis\",\"city\":\"Charlotte\",\"evidenceQuote\":\"Weekday Inspect and Sort\"},\n{\"orgName\":\"Inter-Faith Food Shuttle\",\"url\":\"https://foodshuttle.galaxydigital.com/need/detail/?need_id=999999\",\"platform\":\"galaxydigital\",\"city\":\"Raleigh\",\"evidenceQuote\":\"Tue Sep 29, 2026 @ 8:00am to 11:00am\"},\n",
+      "citations": [
+        {
+          "type": "web_search_result_location",
+          "url": "https://foodshuttle.galaxydigital.com/need/detail/?need_id=999999",
+          "title": "Inter-Faith Food Shuttle",
+          "encrypted_index": "fixture",
+          "cited_text": "Tue Sep 29, 2026 @ 8:00am to 11:00am"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "{\"orgName\":\"Fixture Food Bank\",\"url\":\"https://volunteer.example.org/acts/webreg/eventdetail.php?event_id=7&org_id=0999&console_mode=console\",\"platform\":\"cervis\",\"city\":\"Charlotte\",\"evidenceQuote\":\"Sat, Oct 10, 2026 - 09:00 AM to 12:00 PM (EST)\"},\n{\"orgName\":\"Fixture Community Pantry\",\"url\":\"https://pantry.example.net/volunteer\",\"platform\":\"other\",\"city\":\"Durham\",\"evidenceQuote\":\"Thursday, October 15, 2026 from 4:00 \u2013 6:00 PM\"},\n{\"orgName\":\"Fixture Pantry Again\",\"url\":\"https://pantry.example.net/volunteer/october\",\"platform\":\"other\",\"city\":\"Durham\",\"evidenceQuote\":\"Thursday, October 22, 2026 from 4:00 - 6:00 PM\"},\n{\"orgName\":\"Fixture Gone Clinic\",\"url\":\"https://gone.example.com/shifts\",\"platform\":\"signupgenius\",\"city\":\"Greensboro\",\"evidenceQuote\":\"Saturday, October 17, 2026 9:00 AM - 1:00 PM\"},\n{\"orgName\":\"Fixture Invented Kitchen\",\"url\":\"https://kitchen.example.com/serve\",\"platform\":\"volunteerhub\",\"city\":\"Asheville\",\"evidenceQuote\":\"Friday, October 16, 2026 lunch service 11:00 AM\"},\n{\"orgName\":\"Fixture Social Page\",\"url\":\"https://social.example.com/fixture\",\"platform\":\"facebook\",\"city\":\"Wilmington\",\"evidenceQuote\":\"Volunteer with us this Saturday at noon\"}\n]\n```"
+    }
+  ],
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 21450,
+    "output_tokens": 612,
+    "server_tool_use": { "web_search_requests": 3 }
+  }
+}
