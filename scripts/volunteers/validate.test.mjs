@@ -16,6 +16,7 @@ import {
 import { cleanAddress, inferType, toItem } from './normalize.mjs';
 import {
   PublishedItem,
+  checkAddress,
   checkDuplicate,
   checkNorthCarolina,
   checkRedFlags,
@@ -129,6 +130,13 @@ describe('source domain and signup link', () => {
     assert.equal(checkSourceDomain('https://volunteer.example.org/other', [SOURCE]), null);
     assert.match(checkSourceDomain('https://evil.example.net/shifts', [SOURCE]), /not in sources\.json/);
     assert.match(checkSourceDomain('not a url', [SOURCE]), /not a valid URL/);
+  });
+
+  it('rejects a listing with no address after the source default is applied', () => {
+    assert.equal(checkAddress(item()), null);
+    assert.equal(checkAddress(item({ address: '' })), 'no address');
+    const withDefault = toItem(raw({ address: '' }), { ...SOURCE, defaultAddress: '1924 Capital Boulevard, Raleigh, NC 27604' }, GEO_NC, NOW);
+    assert.equal(checkAddress(withDefault), null);
   });
 
   it('rejects a dead link when there is no email or phone', () => {

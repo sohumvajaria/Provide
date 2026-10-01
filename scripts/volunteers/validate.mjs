@@ -4,7 +4,7 @@
  * are passed in so everything here is unit-testable offline.
  */
 import { z } from 'zod';
-import { DAY_TYPES, TIMES_OF_DAY, TYPES, hostOf, parseDateTime, slugify } from './lib.mjs';
+import { DAY_TYPES, TIMES_OF_DAY, TYPES, cleanText, hostOf, parseDateTime, slugify } from './lib.mjs';
 
 export const WINDOW_DAYS = 60;
 export const MAX_HOURS = 12;
@@ -37,6 +37,10 @@ export function checkSourceDomain(sourceUrl, sources) {
   if (!host) return 'source URL is not a valid URL';
   const allowed = new Set(sources.map((s) => hostOf(s.url)));
   return allowed.has(host) ? null : `source domain ${host} is not in sources.json`;
+}
+
+export function checkAddress(item) {
+  return cleanText(item.address) ? null : 'no address';
 }
 
 export function checkSchedule(item, raw, now) {
@@ -165,6 +169,7 @@ export function checkDuplicate(item, existing) {
 export function validateOpportunity(item, raw, ctx) {
   return (
     checkSourceDomain(item.sourceUrl, ctx.sources) ||
+    checkAddress(item) ||
     checkRedFlags(item, raw) ||
     checkSchedule(item, raw, ctx.now) ||
     checkRelevance(item, raw) ||

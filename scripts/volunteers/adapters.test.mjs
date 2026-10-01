@@ -141,6 +141,7 @@ describe('html-llm adapter', () => {
     });
     assert.match(prompt, /Never invent or infer dates, times, addresses, contacts, or URLs/);
     assert.match(prompt, /return an empty list/i);
+    assert.match(prompt, /repeating weekly pattern/);
     assert.match(prompt, /Today is 2026-09-27/);
     assert.match(prompt, /Tue Sep 29, 2026 @ 8:00am/);
     assert.match(prompt, /2300 Dover Farm Road/);
@@ -211,6 +212,128 @@ describe('html-llm adapter', () => {
     });
     assert.deepEqual(items, []);
     await assert.rejects(htmlLlm.callAnthropic('x', { apiKey: '' }), /ANTHROPIC_API_KEY/);
+  });
+});
+
+describe('html-llm recurrence', () => {
+  const NOW_REC = new Date('2026-10-01T16:00:00-04:00');
+  const source = {
+    id: 'fixture-food-shares',
+    orgName: 'Fixture Food Shares',
+    url: 'https://volunteer.example.org/project',
+    adapter: 'html-llm',
+    defaultAddress: '100 Test Street, Charlotte, NC 28206',
+    defaultType: 'packing',
+  };
+  const PAGE = [
+    'Volunteer at the pop-up food share.',
+    'Days/Times: Every other Monday and every Wednesday from 10 a.m. to Noon',
+    'Location: 100 Test Street, Charlotte, NC 28206',
+  ].join('\n');
+
+  const recItem = (overrides = {}) => ({
+    title: 'Food Share Volunteer',
+    description: 'Help pack and hand out food boxes.',
+    start: null,
+    end: null,
+    recurrence: { days: ['Monday'], interval: 2, startTime: '10:00', endTime: '12:00' },
+    ongoing: false,
+    address: '100 Test Street, Charlotte, NC 28206',
+    locationName: '',
+    contactName: '',
+    contactEmail: '',
+    contactPhone: '',
+    signupUrl: '',
+    availability: 'unknown',
+    type: 'packing',
+    relevance: 0.9,
+    evidence: 'Every other Monday and every Wednesday from 10 a.m. to Noon',
+    ...overrides,
+  });
+
+  it('parses weekday names and clock strings', () => {
+    assert.deepEqual(htmlLlm.parseWeekdays(['Monday', 'wed', 'Tue.']), [1, 3, 2]);
+    assert.deepEqual(htmlLlm.parseClock('10:00'), [10, 0]);
+    assert.deepEqual(htmlLlm.parseClock('9:00 AM'), [9, 0]);
+    assert.deepEqual(htmlLlm.parseClock('noon'), [12, 0]);
+    assert.deepEqual(htmlLlm.parseClock('12:00 PM'), [12, 0]);
+    assert.equal(htmlLlm.parseClock('25:00'), null);
+  });
+
+  it('expands every-other Monday and every Wednesday over the next 30 days', () => {
+    const mondays = htmlLlm.expandRecurrence({ days: ['Monday'], interval: 2, startTime: '10:00', endTime: '12:00' }, NOW_REC);
+    const wednesdays = htmlLlm.expandRecurrence({ days: ['Wednesday'], interval: 1, startTime: '10:00', endTime: '12:00' }, NOW_REC);
+    assert.deepEqual(
+      mondays.map((o) => o.start.toISOString()),
+      ['2026-10-05T14:00:00.000Z', '2026-10-19T14:00:00.000Z'],
+    );
+    assert.deepEqual(
+      wednesdays.map((o) => o.start.toISOString()),
+      ['2026-10-07T14:00:00.000Z', '2026-10-14T14:00:00.000Z', '2026-10-21T14:00:00.000Z', '2026-10-28T14:00:00.000Z'],
+    );
+    assert.equal(wednesdays[0].end.toISOString(), '2026-10-07T16:00:00.000Z');
+  });
+
+  it('turns mixed recurrences into dated items, soonest 6 kept', () => {
+    const { items, dropped } = htmlLlm.parseModelReply(
+      JSON.stringify({
+        opportunities: [
+          recItem({ title: 'Food Share Monday', recurrence: { days: ['Monday'], interval: 2, startTime: '10:00', endTime: '12:00' } }),
+          recItem({ title: 'Food Share Wednesday', recurrence: { days: ['Wednesday'], interval: 1, startTime: '10:00', endTime: '12:00' } }),
+        ],
+      }),
+      source,
+      PAGE,
+      NOW_REC,
+    );
+    assert.deepEqual(
+      items.map((i) => [i.title, i.start, i.end]),
+      [
+        ['Food Share Monday', '2026-10-05T10:00:00-04:00', '2026-10-05T12:00:00-04:00'],
+        ['Food Share Wednesday', '2026-10-07T10:00:00-04:00', '2026-10-07T12:00:00-04:00'],
+        ['Food Share Wednesday', '2026-10-14T10:00:00-04:00', '2026-10-14T12:00:00-04:00'],
+        ['Food Share Monday', '2026-10-19T10:00:00-04:00', '2026-10-19T12:00:00-04:00'],
+        ['Food Share Wednesday', '2026-10-21T10:00:00-04:00', '2026-10-21T12:00:00-04:00'],
+        ['Food Share Wednesday', '2026-10-28T10:00:00-04:00', '2026-10-28T12:00:00-04:00'],
+      ],
+    );
+    assert.equal(dropped.length, 0);
+    assert.match(items[0].notes, /every 2 weeks on Monday/);
+    assert.equal(items[0].address, '100 Test Street, Charlotte, NC 28206');
+  });
+
+  it('caps weekday recurrences at 6 and drops a pattern that matches no future dates', () => {
+    const { items, dropped } = htmlLlm.parseModelReply(
+      JSON.stringify({
+        opportunities: [
+          recItem({
+            recurrence: { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], interval: 1, startTime: '09:00', endTime: '11:00' },
+          }),
+          recItem({ title: 'No Match', recurrence: { days: ['Notaday'], interval: 1, startTime: '09:00', endTime: '11:00' } }),
+        ],
+      }),
+      source,
+      PAGE,
+      NOW_REC,
+    );
+    assert.deepEqual(
+      items.map((i) => i.start),
+      [
+        '2026-10-02T09:00:00-04:00',
+        '2026-10-05T09:00:00-04:00',
+        '2026-10-06T09:00:00-04:00',
+        '2026-10-07T09:00:00-04:00',
+        '2026-10-08T09:00:00-04:00',
+        '2026-10-09T09:00:00-04:00',
+      ],
+    );
+    assert.ok(dropped.some((d) => d.title === 'No Match' && /no dates/.test(d.reason)));
+    assert.ok(dropped.some((d) => /over the recurrence limit of 6/.test(d.reason)));
+  });
+
+  it('leaves a missing page address empty so defaultAddress or "no address" applies later', () => {
+    const { items } = htmlLlm.parseModelReply(JSON.stringify({ opportunities: [recItem({ address: '' })] }), source, PAGE, NOW_REC);
+    assert.equal(items[0].address, '');
   });
 });
 

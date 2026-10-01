@@ -14,7 +14,7 @@
  */
 import * as cheerio from 'cheerio';
 import { z } from 'zod';
-import { TYPES, cleanText, createHttp, nyDateString, parseDateTime, toNyIso, truncate } from '../lib.mjs';
+import { TYPES, cleanText, createHttp, nyDateString, nyLocalToDate, nyParts, parseDateTime, toNyIso, truncate } from '../lib.mjs';
 import { createRenderer } from '../render.mjs';
 import { parseGalaxyDetail } from './galaxy.mjs';
 
@@ -23,6 +23,8 @@ const API_URL = 'https://api.anthropic.com/v1/messages';
 const MAX_PAGE_CHARS = 40000;
 const MAX_ITEMS = 30;
 export const MIN_VISIBLE_CHARS = 3000;
+export const RECURRENCE_WINDOW_DAYS = 30;
+export const MAX_RECURRENCE_OCCURRENCES = 6;
 
 /** Strip scripts, styles, navigation, and footers; keep link targets inline so signup URLs survive. */
 export function pageToText(html, pageUrl) {
@@ -161,12 +163,20 @@ const localDateTime = z
   .string()
   .regex(/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/, 'expected YYYY-MM-DDTHH:MM');
 
+export const Recurrence = z.object({
+  days: z.array(z.string()).min(1).max(7),
+  interval: z.number().int().min(1).max(8).default(1),
+  startTime: z.string().min(1).max(20),
+  endTime: z.string().min(1).max(20),
+});
+
 export const LlmItem = z
   .object({
     title: z.string().min(3).max(200),
     description: z.string().max(2000).default(''),
-    start: localDateTime.nullable(),
-    end: localDateTime.nullable(),
+    start: localDateTime.nullable().default(null),
+    end: localDateTime.nullable().default(null),
+    recurrence: Recurrence.nullable().default(null),
     ongoing: z.boolean().default(false),
     address: z.string().max(300).default(''),
     locationName: z.string().max(200).default(''),
@@ -181,6 +191,101 @@ export const LlmItem = z
   })
   .strict();
 
+const WEEKDAY_INDEX = {
+  sun: 0,
+  sunday: 0,
+  mon: 1,
+  monday: 1,
+  tue: 2,
+  tues: 2,
+  tuesday: 2,
+  wed: 3,
+  weds: 3,
+  wednesday: 3,
+  thu: 4,
+  thur: 4,
+  thurs: 4,
+  thursday: 4,
+  fri: 5,
+  friday: 5,
+  sat: 6,
+  saturday: 6,
+};
+
+/** Weekday numbers (0=Sunday) from names like "Monday" or "wed". Drops unknown values. */
+export function parseWeekdays(days) {
+  const out = [];
+  const seen = new Set();
+  for (const raw of days || []) {
+    const key = String(raw)
+      .trim()
+      .toLowerCase()
+      .replace(/\./g, '');
+    const n = WEEKDAY_INDEX[key] ?? WEEKDAY_INDEX[key.slice(0, 3)];
+    if (n === undefined || seen.has(n)) continue;
+    seen.add(n);
+    out.push(n);
+  }
+  return out;
+}
+
+/** "09:00", "9:00 AM", "noon" -> [hour, minute] in 24-hour local time, or null. */
+export function parseClock(value) {
+  const s = cleanText(value).toLowerCase();
+  if (!s) return null;
+  if (s === 'noon' || s === '12 noon') return [12, 0];
+  if (s === 'midnight') return [0, 0];
+  const m = s.match(/^(\d{1,2})(?::(\d{2}))?\s*(a\.?m\.?|p\.?m\.?)?$/i);
+  if (!m) return null;
+  let hour = Number(m[1]);
+  const minute = Number(m[2] || 0);
+  const ap = m[3];
+  if (ap) {
+    if (hour === 12) hour = 0;
+    if (/^p/i.test(ap)) hour += 12;
+  }
+  if (hour > 23 || minute > 59) return null;
+  return [hour, minute];
+}
+
+function nyDayNumber(date) {
+  const p = nyParts(date);
+  return Date.UTC(p.year, p.month - 1, p.day) / 86400000;
+}
+
+/**
+ * Concrete start/end instants in the next `windowDays` days matching a weekly
+ * (or every-N-weeks) pattern. The first future matching weekday is week 0;
+ * later matches on that weekday are kept when their week offset is a multiple
+ * of interval. Sorted soonest first. Does not cap the list.
+ */
+export function expandRecurrence(recurrence, now, { windowDays = RECURRENCE_WINDOW_DAYS } = {}) {
+  const weekdays = new Set(parseWeekdays(recurrence?.days));
+  const startClock = parseClock(recurrence?.startTime);
+  const endClock = parseClock(recurrence?.endTime);
+  const interval = recurrence?.interval || 1;
+  if (!weekdays.size || !startClock || !endClock) return [];
+  const origin = nyParts(now);
+  const firstByWeekday = new Map();
+  const out = [];
+  for (let i = 0; i <= windowDays; i += 1) {
+    const start = nyLocalToDate(origin.year, origin.month, origin.day + i, startClock[0], startClock[1]);
+    if (start.getTime() <= now.getTime()) continue;
+    const p = nyParts(start);
+    if (nyDayNumber(start) - nyDayNumber(now) > windowDays) continue;
+    if (!weekdays.has(p.weekday)) continue;
+    if (!firstByWeekday.has(p.weekday)) firstByWeekday.set(p.weekday, start);
+    const weeks = Math.round((nyDayNumber(start) - nyDayNumber(firstByWeekday.get(p.weekday))) / 7);
+    if (weeks % interval !== 0) continue;
+    let end = nyLocalToDate(p.year, p.month, p.day, endClock[0], endClock[1]);
+    if (end.getTime() <= start.getTime()) {
+      end = nyLocalToDate(p.year, p.month, p.day + 1, endClock[0], endClock[1]);
+    }
+    out.push({ start, end });
+  }
+  return out;
+}
+
 export function buildPrompt(source, pageText, now) {
   return [
     `You extract volunteer shifts from one web page for Provide, a North Carolina food, water, and health access site.`,
@@ -190,8 +295,9 @@ export function buildPrompt(source, pageText, now) {
     '- Only extract volunteer shifts or roles that are explicitly stated on the page. Never invent or infer dates, times, addresses, contacts, or URLs.',
     '- If a field is not written on the page, use an empty string (or null for start/end). Do not fill gaps with plausible values.',
     '- start/end are local wall-clock times in America/New_York, formatted YYYY-MM-DDTHH:MM, copied from the page. If the page gives no time for a shift, set start and end to null.',
-    '- Set ongoing=true only for roles the page describes as ongoing or flexible with no fixed shift time.',
-    '- Skip shifts in the past or more than 60 days from today. Return at most ' + MAX_ITEMS + ' items, soonest first.',
+    '- If the page states a repeating weekly pattern instead of specific dates (for example "every other Monday and every Wednesday, 9-11 AM"), do not invent dated start/end. Set start and end to null and fill recurrence: {days: weekday names, interval: 1 for every week or 2 for every other week, startTime: "HH:MM" 24-hour, endTime: "HH:MM" 24-hour}. Use a separate opportunity per distinct interval (every-other Monday is interval 2; every Wednesday is interval 1).',
+    '- Set ongoing=true only for roles the page describes as ongoing or flexible with no fixed shift time, and no repeating weekly hours.',
+    '- Skip dated shifts in the past or more than 60 days from today. Return at most ' + MAX_ITEMS + ' items, soonest first.',
     '- availability: "full" if the page says full, waitlist, closed, or no spots; "open" if it shows open spots; otherwise "unknown".',
     `- type must be one of: ${TYPES.join(', ')}.`,
     '- relevance is 0 to 1: how clearly this is a hands-on volunteer role involving food, water, or health access. Fundraisers, galas, walks, donation drives for money, paid events, and member-only events score below 0.3.',
@@ -199,7 +305,8 @@ export function buildPrompt(source, pageText, now) {
     '- If you are unsure, return an empty list.',
     '',
     'Respond with JSON only, no prose, exactly this shape:',
-    '{"opportunities":[{"title":"","description":"","start":"YYYY-MM-DDTHH:MM"|null,"end":"YYYY-MM-DDTHH:MM"|null,"ongoing":false,"address":"","locationName":"","contactName":"","contactEmail":"","contactPhone":"","signupUrl":"","availability":"open|full|unknown","type":"","relevance":0.0,"evidence":""}]}',
+    '{"opportunities":[{"title":"","description":"","start":"YYYY-MM-DDTHH:MM"|null,"end":"YYYY-MM-DDTHH:MM"|null,"recurrence":null,"ongoing":false,"address":"","locationName":"","contactName":"","contactEmail":"","contactPhone":"","signupUrl":"","availability":"open|full|unknown","type":"","relevance":0.0,"evidence":""}]}',
+    'recurrence when used: {"days":["Monday","Wednesday"],"interval":1,"startTime":"09:00","endTime":"11:00"}',
     '',
     '<page>',
     pageText,
@@ -240,13 +347,46 @@ function firstJsonObject(text) {
   }
 }
 
-/** Validate the model reply; returns { items, dropped }. */
-export function parseModelReply(replyText, source, pageText) {
+function rawFromLlm(it, source, { start, end, notes = '' }) {
+  return {
+    adapter: 'html-llm',
+    title: cleanText(it.title),
+    description: truncate(it.description, 480),
+    start: start ? toNyIso(start) : null,
+    end: end ? toNyIso(end) : null,
+    allDay: !it.ongoing && !start,
+    ongoing: it.ongoing && !start,
+    address: cleanText(it.address),
+    locationName: cleanText(it.locationName),
+    contactName: cleanText(it.contactName),
+    contactEmail: cleanText(it.contactEmail),
+    contactPhone: cleanText(it.contactPhone),
+    signupUrl: cleanText(it.signupUrl),
+    sourceUrl: source.url,
+    availability: it.availability,
+    typeHint: it.type,
+    relevance: it.relevance,
+    price: null,
+    notes,
+  };
+}
+
+function recurrenceNote(recurrence) {
+  const days = parseWeekdays(recurrence.days)
+    .map((d) => WEEKDAY_NAMES[d])
+    .join(', ');
+  const every = recurrence.interval > 1 ? `every ${recurrence.interval} weeks` : 'every week';
+  return `Repeating schedule expanded from "${every} on ${days}, ${recurrence.startTime}-${recurrence.endTime}".`;
+}
+
+/** Validate the model reply; returns { items, dropped }. Recurrence items are expanded into dated occurrences. */
+export function parseModelReply(replyText, source, pageText, now = new Date()) {
   const json = firstJsonObject(replyText);
   const list = Array.isArray(json?.opportunities) ? json.opportunities : [];
   const items = [];
   const dropped = [];
   const haystack = cleanText(pageText).toLowerCase();
+  const expanded = [];
   for (const candidate of list) {
     const parsed = LlmItem.safeParse(candidate);
     if (!parsed.success) {
@@ -254,34 +394,31 @@ export function parseModelReply(replyText, source, pageText) {
       continue;
     }
     const it = parsed.data;
-    // The quoted evidence must really appear on the page.
     const quote = cleanText(it.evidence).toLowerCase().slice(0, 60);
     if (!haystack.includes(quote)) {
       dropped.push({ title: it.title, reason: 'model evidence quote not found on page' });
       continue;
     }
+    if (it.recurrence && !it.start) {
+      const occ = expandRecurrence(it.recurrence, now);
+      if (!occ.length) {
+        dropped.push({ title: it.title, reason: 'recurrence produced no dates in the next 30 days' });
+        continue;
+      }
+      const note = recurrenceNote(it.recurrence);
+      for (const o of occ) expanded.push(rawFromLlm(it, source, { start: o.start, end: o.end, notes: note }));
+      continue;
+    }
     const start = it.start ? parseDateTime(it.start) : null;
     const end = it.end ? parseDateTime(it.end) : null;
-    items.push({
-      adapter: 'html-llm',
-      title: cleanText(it.title),
-      description: truncate(it.description, 480),
-      start: start ? toNyIso(start) : null,
-      end: end ? toNyIso(end) : null,
-      allDay: !it.ongoing && !start,
-      ongoing: it.ongoing && !start,
-      address: cleanText(it.address),
-      locationName: cleanText(it.locationName),
-      contactName: cleanText(it.contactName),
-      contactEmail: cleanText(it.contactEmail),
-      contactPhone: cleanText(it.contactPhone),
-      signupUrl: cleanText(it.signupUrl),
-      sourceUrl: source.url,
-      availability: it.availability,
-      typeHint: it.type,
-      relevance: it.relevance,
-      price: null,
-      notes: '',
+    items.push(rawFromLlm(it, source, { start, end }));
+  }
+  expanded.sort((a, b) => String(a.start).localeCompare(String(b.start)));
+  items.push(...expanded.slice(0, MAX_RECURRENCE_OCCURRENCES));
+  for (const extra of expanded.slice(MAX_RECURRENCE_OCCURRENCES)) {
+    dropped.push({
+      title: extra.title,
+      reason: `valid, but over the recurrence limit of ${MAX_RECURRENCE_OCCURRENCES} (soonest kept): ${extra.start}`,
     });
   }
   return { items, dropped };
@@ -297,7 +434,7 @@ export async function extract(source, ctx = {}) {
     const { text: pageText, via } = await loadPageText(source.url, { http, render: ctx.render || own.render, now, log });
     log(`  page text: ${pageText.length} chars via ${via}`);
     const reply = await callModel(buildPrompt(source, pageText, now));
-    const { items, dropped } = parseModelReply(reply, source, pageText);
+    const { items, dropped } = parseModelReply(reply, source, pageText, now);
     if (ctx.onDropped) for (const d of dropped) ctx.onDropped(d);
     return items;
   } finally {

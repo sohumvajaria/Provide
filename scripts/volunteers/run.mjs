@@ -25,6 +25,7 @@ import { toItem } from './normalize.mjs';
 import { createRenderer } from './render.mjs';
 import {
   PublishedFile,
+  checkAddress,
   checkDuplicate,
   checkNorthCarolina,
   checkRedFlags,
@@ -109,6 +110,7 @@ async function processSource(source, ctx) {
     let item = toItem(raw, source, null, now);
     const cheap =
       checkSourceDomain(item.sourceUrl, sources) ||
+      checkAddress(item) ||
       checkRedFlags(item, raw) ||
       checkSchedule(item, raw, now) ||
       checkRelevance(item, raw);

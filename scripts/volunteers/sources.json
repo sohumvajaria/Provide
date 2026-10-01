@@ -64,7 +64,7 @@
     "orgName": "Inter-Faith Food Shuttle",
     "url": "https://foodshuttle.galaxydigital.com/need/detail/?need_id=666535",
     "adapter": "html-llm",
-    "trusted": false,
+    "trusted": true,
     "defaultType": "other",
     "defaultAddress": "2300 Dover Farm Road, Raleigh, NC 27606",
     "defaultContactEmail": "VolunteerTeam@foodshuttle.org"
@@ -74,7 +74,7 @@
     "orgName": "YMCA of Greater Charlotte - Food Shares",
     "url": "https://ymcacharlotte.volunteermatters.org/project-catalog/457",
     "adapter": "html-llm",
-    "trusted": false,
+    "trusted": true,
     "defaultType": "packing",
     "defaultAddress": "",
     "defaultContactEmail": "",
