@@ -1,7 +1,7 @@
 {
-  "ranAt": "2026-10-02T02:30:52.563Z",
-  "rawTrusted": 514,
-  "lastSuccessfulRawTrusted": 514,
+  "ranAt": "2026-10-02T03:54:16.433Z",
+  "rawTrusted": 518,
+  "lastSuccessfulRawTrusted": 518,
   "aborted": null,
   "sources": [
     {
@@ -10,7 +10,11 @@
       "stale": false,
       "error": null,
       "raw": 90,
-      "valid": 12
+      "valid": 12,
+      "published": 12,
+      "rejections": {
+        "full / no open spots": 78
+      }
     },
     {
       "sourceId": "shfbm-senior-box-packing",
@@ -18,7 +22,11 @@
       "stale": false,
       "error": null,
       "raw": 15,
-      "valid": 2
+      "valid": 2,
+      "published": 2,
+      "rejections": {
+        "full / no open spots": 13
+      }
     },
     {
       "sourceId": "shfbm-saturday-inspect-sort",
@@ -26,7 +34,11 @@
       "stale": false,
       "error": null,
       "raw": 22,
-      "valid": 0
+      "valid": 0,
+      "published": 0,
+      "rejections": {
+        "full / no open spots": 22
+      }
     },
     {
       "sourceId": "fbcenc-warehouse-raleigh",
@@ -34,7 +46,11 @@
       "stale": false,
       "error": null,
       "raw": 130,
-      "valid": 13
+      "valid": 14,
+      "published": 14,
+      "rejections": {
+        "full / no open spots": 116
+      }
     },
     {
       "sourceId": "fbcenc-food-drive-client-services-raleigh",
@@ -42,7 +58,11 @@
       "stale": false,
       "error": null,
       "raw": 132,
-      "valid": 0
+      "valid": 0,
+      "published": 0,
+      "rejections": {
+        "full / no open spots": 132
+      }
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
@@ -50,7 +70,12 @@
       "stale": false,
       "error": null,
       "raw": 122,
-      "valid": 20
+      "valid": 20,
+      "published": 20,
+      "rejections": {
+        "full / no open spots": 94,
+        ">60 days": 8
+      }
     },
     {
       "sourceId": "iffs-food-shuttle-farm",
@@ -58,23 +83,75 @@
       "stale": false,
       "error": null,
       "raw": 0,
-      "valid": 0
+      "valid": 0,
+      "published": 0,
+      "rejections": {}
     },
     {
       "sourceId": "ymca-of-greater-charlotte-food-shares-charlotte",
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 3,
-      "valid": 0
+      "raw": 7,
+      "valid": 0,
+      "published": 0,
+      "rejections": {
+        "no address": 7
+      }
     },
     {
       "sourceId": "samaritan-ministries-winston-salem",
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 6,
-      "valid": 0
+      "raw": 40,
+      "valid": 40,
+      "published": 21,
+      "rejections": {
+        "duplicate": 19
+      }
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "ok": true,
+      "stale": false,
+      "error": null,
+      "raw": 0,
+      "valid": 0,
+      "published": 0,
+      "rejections": {}
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "ok": true,
+      "stale": false,
+      "error": null,
+      "raw": 84,
+      "valid": 10,
+      "published": 0,
+      "rejections": {
+        ">60 days": 57,
+        "full / no open spots": 15,
+        "org score below 40": 10,
+        "geocode failed": 2
+      }
+    },
+    {
+      "sourceId": "idealist-nc",
+      "ok": true,
+      "stale": false,
+      "error": null,
+      "raw": 101,
+      "valid": 1,
+      "published": 0,
+      "rejections": {
+        "out of scope": 52,
+        "remote": 40,
+        "no address": 6,
+        "not NC": 1,
+        "org score below 40": 1,
+        "other": 1
+      }
     }
   ],
   "rejected": [
@@ -1224,11 +1301,6 @@
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
       "sourceId": "fbcenc-food-drive-client-services-raleigh",
       "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
       "reason": "no open spots (full, waitlist, or closed)"
@@ -2400,578 +2472,1058 @@
     },
     {
       "sourceId": "ymca-of-greater-charlotte-food-shares-charlotte",
-      "title": "YMCA of Greater Charlotte - Food Shares: Food Share Volunteer - Johnston YMCA",
+      "title": "YMCA of Greater Charlotte - Food Shares: Food Share Volunteer - Johnston YMCA (in partnership with Nourish Up) - Reserved Kraft Heinz",
       "reason": "no address"
     },
     {
       "sourceId": "ymca-of-greater-charlotte-food-shares-charlotte",
-      "title": "YMCA of Greater Charlotte - Food Shares: Food Share Volunteer - Steele Creek YMCA @ Christ the King Church",
+      "title": "YMCA of Greater Charlotte - Food Shares: Food Share Volunteer - Simmons YMCA (in partnership with Nourish Up) - Pi Kappa Alpha",
       "reason": "no address"
     },
     {
       "sourceId": "ymca-of-greater-charlotte-food-shares-charlotte",
-      "title": "YMCA of Greater Charlotte - Food Shares: Food Share Volunteer - Keith Family YMCA",
+      "title": "YMCA of Greater Charlotte - Food Shares: Food Share Volunteer - Steele Creek YMCA @ Christ the King Church (in partnership with Nourish Up)",
       "reason": "no address"
     },
     {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "On-Call Volunteer",
-      "reason": "model evidence quote not found on page"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Check-In Assistant",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-03T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Lunch Shift - Sunday",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-04T10:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Dinner Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-04T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Check-In Assistant",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-04T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Lunch Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-05T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Grocery Store Pickup",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-05T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Dinner Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-05T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Check-In Assistant",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-05T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Lunch Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-06T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Grocery Store Pickup",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-06T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Dinner Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-06T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Check-In Assistant",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-06T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Lunch Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-07T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Grocery Store Pickup",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-07T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Dinner Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-07T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Check-In Assistant",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-07T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Lunch Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-08T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Grocery Store Pickup",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-08T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Dinner Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-08T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Check-In Assistant",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-08T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Lunch Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-09T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Grocery Store Pickup",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-09T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Dinner Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-09T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Check-In Assistant",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-09T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Lunch Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-10T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Dinner Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-10T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Check-In Assistant",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-10T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Lunch Shift - Sunday",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-11T10:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Dinner Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-11T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Check-In Assistant",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-11T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Lunch Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-12T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Grocery Store Pickup",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-12T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Dinner Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-12T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Check-In Assistant",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-12T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Lunch Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-13T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Grocery Store Pickup",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-13T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Dinner Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-13T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Check-In Assistant",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-13T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Lunch Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-14T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Grocery Store Pickup",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-14T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Dinner Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-14T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Check-In Assistant",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-14T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Lunch Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-15T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Grocery Store Pickup",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-15T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Dinner Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-15T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Check-In Assistant",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-15T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Lunch Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-16T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Grocery Store Pickup",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-16T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Dinner Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-16T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Check-In Assistant",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-16T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Lunch Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-17T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Dinner Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-17T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Check-In Assistant",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-17T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Lunch Shift - Sunday",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-18T10:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Dinner Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-18T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Check-In Assistant",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-18T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Lunch Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-19T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Grocery Store Pickup",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-19T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Dinner Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-19T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Check-In Assistant",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-19T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Lunch Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-20T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Grocery Store Pickup",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-20T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Dinner Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-20T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Check-In Assistant",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-20T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Lunch Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-21T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Grocery Store Pickup",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-21T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Dinner Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-21T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Check-In Assistant",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-21T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Lunch Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-22T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Grocery Store Pickup",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-22T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Dinner Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-22T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Check-In Assistant",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-22T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Lunch Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-23T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Grocery Store Pickup",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-23T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Dinner Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-23T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Check-In Assistant",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-23T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Lunch Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-24T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Dinner Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-24T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Check-In Assistant",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-24T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Lunch Shift - Sunday",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-25T10:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Dinner Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-25T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Check-In Assistant",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-25T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Lunch Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-26T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Grocery Store Pickup",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-26T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Dinner Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-26T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Check-In Assistant",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-26T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Lunch Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-27T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Grocery Store Pickup",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-27T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Dinner Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-27T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Check-In Assistant",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-27T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Lunch Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-28T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Grocery Store Pickup",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-28T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Dinner Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-28T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Check-In Assistant",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-28T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Lunch Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-29T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Grocery Store Pickup",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-29T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Dinner Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-29T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Check-In Assistant",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-29T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Lunch Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-30T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Grocery Store Pickup",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-30T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Dinner Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-30T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Check-In Assistant",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-30T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Lunch Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-31T09:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Dinner Shift",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-31T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Check-In Assistant",
-      "reason": "valid, but over the recurrence limit of 6 (soonest kept): 2026-10-31T17:00:00-04:00"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Lunch Shift",
+      "sourceId": "ymca-of-greater-charlotte-food-shares-charlotte",
+      "title": "YMCA of Greater Charlotte - Food Shares: Food Share Volunteer - Keith Family YMCA (in partnership with Nourish Up) - Reserved for Cleveland Clinic",
       "reason": "no address"
     },
     {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Grocery Store Pickup",
-      "reason": "address did not geocode (US Census, no match): \"Winston-Salem, NC\""
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Dinner Shift",
+      "sourceId": "ymca-of-greater-charlotte-food-shares-charlotte",
+      "title": "YMCA of Greater Charlotte - Food Shares: Food Share Volunteer - Stratford Richardson YMCA (in partnership with Nourish Up) - Pi Kappa Alpha",
       "reason": "no address"
     },
     {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Check-In Assistant",
+      "sourceId": "ymca-of-greater-charlotte-food-shares-charlotte",
+      "title": "YMCA of Greater Charlotte - Food Shares: Food Share Volunteer - Steele Creek YMCA @ Christ the King Church (in partnership with Nourish Up) WellsFargo",
       "reason": "no address"
     },
     {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Lunch Shift",
+      "sourceId": "ymca-of-greater-charlotte-food-shares-charlotte",
+      "title": "YMCA of Greater Charlotte - Food Shares: Food Share Volunteer - Harris YMCA (in partnership with NourishUp) - Reserved for Wells Fargo",
       "reason": "no address"
     },
     {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Dinner Shift",
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "25th Annual Phoenix Fest",
+      "reason": "address did not geocode (US Census, no match): \"908 Fayetteville Street, Phoenix Crossing Parking Lot - By Festival Sign, Durham, NC 27701\""
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "25th Annual Phoenix Fest",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "25th Annual Phoenix Fest",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "25th Annual Phoenix Fest",
+      "reason": "address did not geocode (US Census, no match): \"908 Fayetteville Street, Phoenix Crossing Parking Lot - By Festival Sign, Durham, NC 27701\""
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Host an International High School Exchange Student (Rock Hill, SC)",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Concord Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Charlotte Court Order Community Service ANYDAY Nobel, Prize Winner Library. FLNC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "National Chapter President",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Community Counselor needed in Charlotte, NC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Receptionist / Greeter Difference Maker",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Clothing Closet Difference Maker",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Host an International High School Exchange Student (Tega Cay, SC)",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Host an International High School Exchange Student (Fort Mill, SC)",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Host an International High School Exchange Student (Indian Land, SC)",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Helping Elders is Awesome!",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Volunteer Online as a Conversation Partner - Teen Volunteer Opportunity",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "College STEM Chapter President Needed at UNC Charlotte",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "🏈 Volunteer with us the North Carolina State home games 🏟️",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Emergency Child Care Volunteers for Families in Crisis",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Help Set-Up the Mighty Giveback Concert (10/10)",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Tear Down the Mighty Giveback Concert (10/11)",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Help Set-Up the Mighty Giveback Concert (10/9)",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Raleigh-Durham: Help solve America's pollution problem.",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Durham Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Raleigh Court Order Community Service ANYDAY. Nobel, Prize Winners Library FLNC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Cary Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Data Entry",
+      "reason": "out of scope (admin-only)"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Community Project Developers",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Grant Researcher",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Music and Stories Under the Stars",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Annual International Tennis Carnival",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Carrboro Halloween Carnival",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Business Development & Strategic Growth Volunteer",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Fall 2026 Reindeer Romp 5K Volunteers",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Winston-Salem: Help solve America's pollution problem.",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Greensboro: Help solve America's pollution problem.",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC High Point Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Winston-Salem Court Order Community Service ANYDAY. Nobel & Prize Winners Library. FLNC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Greensboro Court Order Community Service ANYDAY Nobel, Prize Winner Library. FLNC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Gentiva Hospice - We Honor Hospice Veterans",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Companionship Volunteers NEEDED",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Hospice Volunteer - We Honor Hospice Veterans",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Fayetteville Court Order Community Service ANYDAY Nobel, Prize Winner Library. FLNC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Community Counselor needed in Fayetteville, NC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Fayetteville: Help solve America's pollution problem.",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Court Monitor Volunteer - Robeson County",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "STEM Mentors Needed in Fayetteville, NC Area",
+      "reason": "out of scope (tutoring)"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "An hour or two a week can help socially isolated older adults connect with the world around them again. Become a compani",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Share life. Become a Senior Companion.",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Help Your Students Connect: Host an International Exchange Student!",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Disaster Tech Response Team - Fayetteville, NC",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Volunteer Adult Mentor for Long-Term Youth Mentoring Program",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Shelter Volunteer- Rockfish, NC",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Wilmington: Help solve America's pollution problem.",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Wilmington Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Community Counselor needed in Wilmington, NC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Student Volunteers Needed - Amedisys Hospice",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Do you have a special therapy dog who loves visiting people? We'd love to work with you!",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Remote Administrative Volunteer - Community Research & Outreach",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Hospice Office Volunteer Needed - Help Make a Difference with Amedisys (Bolivia, NC)",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Hospice Office Volunteer Needed - Help Make a Difference with Amedisys (Bolivia, NC)",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Remote \"Tuck-In Call\" Volunteer",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Become a Hospice Pen Pal Volunteer: Share Kindness and Comfort Through Letters",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Hospice Office Volunteer Needed - Help Make a Difference with Amedisys (Bolivia, NC)",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Hospice Office Volunteer Needed - Help Make a Difference with Amedisys (Bolivia, NC)",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Do you have a special therapy dog who loves visiting people? We'd love to work with you!",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Do you have a special therapy dog who loves visiting people? We'd love to work with you!",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Hospice Office Volunteer Needed - Help Make a Difference with Amedisys (Bolivia, NC)",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Remote \"Tuck-In Call\" Volunteer",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Hospice Office Volunteer Needed - Help Make a Difference with Amedisys (Bolivia, NC)",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Remote Administrative Volunteer - Community Research & Outreach",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Hospice Volunteer – Veterans Honoring Veterans",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Everyone has a story. Would you like to help our patients tell theirs? You'll be amazed!",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Winter Weather Shelter Volunteers November 1st to March 31st",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Community Counselor needed in Asheville, NC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Volunteer with Helene Disaster Recovery - Housing Assistance Corporation",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Asheville: Help solve America's pollution problem.",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Shelter Volunteer- Chocowinity, NC",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Tuck-In Calls Hospice Volunteer",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Volunteers do not necessarily have the time; they just have the heart- Are you that person?",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Remote Administrative Volunteer - Community Research & Outreach",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Volunteers do not necessarily have the time; they just have the heart- Are you that person?",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Student Volunteers Needed - Amedisys Hospice",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Remote \"Tuck-In Call\" Volunteer",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Bereavement Mailing Volunteer",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Remote \"Tuck-In Call\" Volunteer",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Hospice Volunteer – Veterans Honoring Veterans",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Bereavement Mailing Volunteer",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Student Volunteers Needed - Amedisys Hospice",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Remote Administrative Volunteer - Community Research & Outreach",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Shelter Volunteer- Tarboro, NC",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Shelter Volunteer- Elm City, NC",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "We Honor Hospice Veterans",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "We Honor Hospice Veterans",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Volunteer Facebook Lead | Run Our Community Town Square | Remote | 3–5 hrs/week",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Volunteer TikTok Lead | Run Our Chaos Department | Remote | 3–5 hrs/week",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Elizabethton - Non-medical Hospice Volunteer - Administrative",
+      "reason": "not an NC listing"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Band Together NC: Support the Mighty Giveback Concert (10/10)",
+      "reason": "listed twice on the source page (band-together-nc-support-the-mighty-giveback-concert-10-raleigh-ongoing)"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Cape Fear Botanical Garden: Volunteer in the Vegetable Garden!",
       "reason": "no address"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Cumberland County Council on Older Adults: Meals on Wheels of Cumberland County- Delivering Meals and Much More",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "American Red Cross- North Carolina: Shelter Volunteer- Washington, NC",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "American Red Cross- North Carolina: Help with life-saving blood drives - Washington, NC",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "American Red Cross- North Carolina: Help with life-saving blood drives - Washington, NC",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "American Red Cross- North Carolina: Shelter Volunteer- Washington, NC",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "org verification score 20 below 40"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "org verification score 20 below 40"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "org verification score 20 below 40"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "org verification score 20 below 40"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "org verification score 20 below 40"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "org verification score 20 below 40"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "org verification score 20 below 40"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "org verification score 20 below 40"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "org verification score 20 below 40"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "org verification score 20 below 40"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Band Together NC: Support the Mighty Giveback Concert (10/10)",
+      "reason": "org verification score 20 below 40"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries Monday – Saturday from 9:00 a.m. to 1:30 p.m.",
+      "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-friday-from-9-00-a-m-to-11-00-a-m-winston-salem-20261002-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries Monday – Sunday from 5pm to 7pm",
+      "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261002-1700 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries Monday – Sunday from 5pm to 7pm",
+      "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261003-1700 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries Monday – Sunday from 5pm to 7pm",
+      "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261004-1700 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries Monday – Saturday from 9:00 a.m. to 1:30 p.m.",
+      "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-friday-from-9-00-a-m-to-11-00-a-m-winston-salem-20261005-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries Monday – Sunday from 5pm to 7pm",
+      "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261005-1700 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries Monday – Saturday from 9:00 a.m. to 1:30 p.m.",
+      "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-friday-from-9-00-a-m-to-11-00-a-m-winston-salem-20261006-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries Monday – Sunday from 5pm to 7pm",
+      "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261006-1700 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries Monday – Saturday from 9:00 a.m. to 1:30 p.m.",
+      "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-friday-from-9-00-a-m-to-11-00-a-m-winston-salem-20261007-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries Monday – Sunday from 5pm to 7pm",
+      "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261007-1700 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries Monday – Saturday from 9:00 a.m. to 1:30 p.m.",
+      "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-friday-from-9-00-a-m-to-11-00-a-m-winston-salem-20261008-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries Monday – Sunday from 5pm to 7pm",
+      "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261008-1700 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries Monday – Saturday from 9:00 a.m. to 1:30 p.m.",
+      "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-friday-from-9-00-a-m-to-11-00-a-m-winston-salem-20261009-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries Monday – Sunday from 5pm to 7pm",
+      "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261009-1700 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries Monday – Sunday from 5pm to 7pm",
+      "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261010-1700 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries Monday – Sunday from 5pm to 7pm",
+      "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261011-1700 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries Monday – Saturday from 9:00 a.m. to 1:30 p.m.",
+      "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-friday-from-9-00-a-m-to-11-00-a-m-winston-salem-20261012-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries Monday – Sunday from 5pm to 7pm",
+      "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261012-1700 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries Monday – Saturday from 9:00 a.m. to 1:30 p.m.",
+      "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-friday-from-9-00-a-m-to-11-00-a-m-winston-salem-20261013-0900 (same place and time at another listing)"
     }
   ]
 }
