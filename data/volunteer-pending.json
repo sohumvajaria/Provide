@@ -1,30 +1,7 @@
 {
-  "updated": "2026-10-01",
+  "updated": "2026-10-02",
   "note": "Auto-discovered listings awaiting human review. This file is never deployed. Approve with: node scripts/volunteers/approve.mjs <id|--all>",
   "opportunities": [
-    {
-      "id": "samaritan-ministries-samaritan-ministries-monday-friday-from-9-00-a-m-to-11-00-a-m-winston-salem-20261002-0900",
-      "name": "Samaritan Ministries Monday – Friday from 9:00 a.m. to 11:00 a.m.",
-      "description": "Monday – Friday from 9:00 a.m. to 11:00 a.m.",
-      "type": "food-drive",
-      "address": "414 E. Northwest Blvd., Winston-Salem, NC 27105",
-      "lat": 36.1106,
-      "lng": -80.2403,
-      "city": "Winston Salem",
-      "scheduleSummary": "Friday, October 2 · 9:00 AM – 11:00 AM",
-      "scheduleStart": "2026-10-02T09:00:00-04:00",
-      "scheduleEnd": "2026-10-02T11:00:00-04:00",
-      "timeOfDay": "morning",
-      "dayType": "weekday",
-      "contactName": "",
-      "contactEmail": "volunteer@samaritanforsyth.org",
-      "contactPhone": "",
-      "website": "https://www.samaritanforsyth.org/volunteer/",
-      "notes": "Monday – Friday from 9:00 a.m. to 11:00 a.m.",
-      "source": "auto",
-      "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-02T03:54:16.433Z"
-    },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261002-1700",
       "name": "Samaritan Ministries Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
@@ -46,7 +23,7 @@
       "notes": "Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-02T03:54:16.433Z"
+      "verifiedAt": "2026-10-02T16:16:37.199Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-saturday-from-9-00-a-m-to-1-30-p-m-winston-salem-20261003-0900",
@@ -69,7 +46,7 @@
       "notes": "Monday – Saturday from 9:00 a.m. to 1:30 p.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-02T03:54:16.433Z"
+      "verifiedAt": "2026-10-02T16:16:37.199Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261003-1700",
@@ -92,7 +69,7 @@
       "notes": "Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-02T03:54:16.433Z"
+      "verifiedAt": "2026-10-02T16:16:37.199Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261004-1700",
@@ -115,7 +92,7 @@
       "notes": "Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-02T03:54:16.433Z"
+      "verifiedAt": "2026-10-02T16:16:37.199Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-friday-from-9-00-a-m-to-11-00-a-m-winston-salem-20261005-0900",
@@ -138,7 +115,7 @@
       "notes": "Monday – Friday from 9:00 a.m. to 11:00 a.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-02T03:54:16.433Z"
+      "verifiedAt": "2026-10-02T16:16:37.199Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261005-1700",
@@ -161,7 +138,7 @@
       "notes": "Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-02T03:54:16.433Z"
+      "verifiedAt": "2026-10-02T16:16:37.199Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-friday-from-9-00-a-m-to-11-00-a-m-winston-salem-20261006-0900",
@@ -184,7 +161,7 @@
       "notes": "Monday – Friday from 9:00 a.m. to 11:00 a.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-02T03:54:16.433Z"
+      "verifiedAt": "2026-10-02T16:16:37.199Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261006-1700",
@@ -207,7 +184,7 @@
       "notes": "Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-02T03:54:16.433Z"
+      "verifiedAt": "2026-10-02T16:16:37.199Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-friday-from-9-00-a-m-to-11-00-a-m-winston-salem-20261007-0900",
@@ -230,7 +207,7 @@
       "notes": "Monday – Friday from 9:00 a.m. to 11:00 a.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-02T03:54:16.433Z"
+      "verifiedAt": "2026-10-02T16:16:37.199Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261007-1700",
@@ -253,7 +230,7 @@
       "notes": "Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-02T03:54:16.433Z"
+      "verifiedAt": "2026-10-02T16:16:37.199Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-friday-from-9-00-a-m-to-11-00-a-m-winston-salem-20261008-0900",
@@ -276,7 +253,7 @@
       "notes": "Monday – Friday from 9:00 a.m. to 11:00 a.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-02T03:54:16.433Z"
+      "verifiedAt": "2026-10-02T16:16:37.199Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261008-1700",
@@ -299,7 +276,7 @@
       "notes": "Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-02T03:54:16.433Z"
+      "verifiedAt": "2026-10-02T16:16:37.199Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-friday-from-9-00-a-m-to-11-00-a-m-winston-salem-20261009-0900",
@@ -322,7 +299,7 @@
       "notes": "Monday – Friday from 9:00 a.m. to 11:00 a.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-02T03:54:16.433Z"
+      "verifiedAt": "2026-10-02T16:16:37.199Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261009-1700",
@@ -345,7 +322,7 @@
       "notes": "Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-02T03:54:16.433Z"
+      "verifiedAt": "2026-10-02T16:16:37.199Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-saturday-from-9-00-a-m-to-1-30-p-m-winston-salem-20261010-0900",
@@ -368,7 +345,7 @@
       "notes": "Monday – Saturday from 9:00 a.m. to 1:30 p.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-02T03:54:16.433Z"
+      "verifiedAt": "2026-10-02T16:16:37.199Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261010-1700",
@@ -391,7 +368,7 @@
       "notes": "Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-02T03:54:16.433Z"
+      "verifiedAt": "2026-10-02T16:16:37.199Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261011-1700",
@@ -414,7 +391,7 @@
       "notes": "Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-02T03:54:16.433Z"
+      "verifiedAt": "2026-10-02T16:16:37.199Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-friday-from-9-00-a-m-to-11-00-a-m-winston-salem-20261012-0900",
@@ -437,7 +414,7 @@
       "notes": "Monday – Friday from 9:00 a.m. to 11:00 a.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-02T03:54:16.433Z"
+      "verifiedAt": "2026-10-02T16:16:37.199Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261012-1700",
@@ -460,7 +437,7 @@
       "notes": "Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-02T03:54:16.433Z"
+      "verifiedAt": "2026-10-02T16:16:37.199Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-friday-from-9-00-a-m-to-11-00-a-m-winston-salem-20261013-0900",
@@ -483,7 +460,30 @@
       "notes": "Monday – Friday from 9:00 a.m. to 11:00 a.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-02T03:54:16.433Z"
+      "verifiedAt": "2026-10-02T16:16:37.199Z"
+    },
+    {
+      "id": "samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261013-1700",
+      "name": "Samaritan Ministries Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
+      "description": "Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
+      "type": "food-drive",
+      "address": "414 E. Northwest Blvd., Winston-Salem, NC 27105",
+      "lat": 36.1106,
+      "lng": -80.2403,
+      "city": "Winston Salem",
+      "scheduleSummary": "Tuesday, October 13 · 5:00 PM – 7:30 PM",
+      "scheduleStart": "2026-10-13T17:00:00-04:00",
+      "scheduleEnd": "2026-10-13T19:30:00-04:00",
+      "timeOfDay": "evening",
+      "dayType": "weekday",
+      "contactName": "",
+      "contactEmail": "volunteer@samaritanforsyth.org",
+      "contactPhone": "",
+      "website": "https://www.samaritanforsyth.org/volunteer/",
+      "notes": "Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
+      "source": "auto",
+      "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
+      "verifiedAt": "2026-10-02T16:16:37.199Z"
     }
   ]
 }
