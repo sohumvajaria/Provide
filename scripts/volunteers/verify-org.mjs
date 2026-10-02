@@ -2,14 +2,17 @@
 /**
  * Corroborate volunteer sources before they are trusted.
  *
- *   node scripts/volunteers/verify-org.mjs --new       score sources that have no verification yet
+ *   node scripts/volunteers/verify-org.mjs --new       score provisional sources discover just added
  *   node scripts/volunteers/verify-org.mjs --reverify  Mondays: trusted:false. The 1st: auto-verified.
  *   node scripts/volunteers/verify-org.mjs --dry-run   score, write nothing
  *
  * A source is auto-trusted only at score >= 70, with at least 3 passing checks,
  * including the nonprofit or government check. One web search is never enough.
- * Sources with trustSource missing or "manual" are never auto-untrusted.
- * Auto-verified sources are re-checked monthly and flipped back below 60.
+ * Hand-trusted sources (trustSource missing or "manual") are never scored.
+ * Score under 40 drops only a provisional candidate that is not in the file yet.
+ * Existing sources are never deleted. Auto-verified sources can be set back to
+ * trusted:false below 60 on the monthly re-check, and that is the only way the
+ * trusted count may fall.
  */
 import { createHash } from 'node:crypto';
 import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -180,9 +183,29 @@ export function decideTrust(checks) {
   return { score, passed, outcome };
 }
 
+/** A person marked this source trusted. Discovery and verification leave it alone. */
+export function isHandTrusted(source) {
+  return source.trusted === true && (!source.trustSource || source.trustSource === 'manual');
+}
+
+/** True when discover.mjs appended this source and verification has not accepted it yet. */
+export function isNewCandidate(source) {
+  return source.provisional === true && !isHandTrusted(source);
+}
+
+/**
+ * Trusted ids present in `before` and missing from `after`, ignoring ids in
+ * `allowedIds` (auto-verified sources set back to trusted:false below 60).
+ */
+export function lostTrustedSources(before, after, allowedIds = new Set()) {
+  const still = new Set((after || []).filter((s) => s.trusted).map((s) => s.id));
+  const allowed = allowedIds instanceof Set ? allowedIds : new Set(allowedIds || []);
+  return (before || []).filter((s) => s.trusted && !still.has(s.id) && !allowed.has(s.id)).map((s) => s.id);
+}
+
 /** Monday re-check for untrusted sources. The 1st re-checks auto-verified sources. Manual trust is never selected. */
 export function reverifyKind(source, now) {
-  if (source.trusted && (!source.trustSource || source.trustSource === 'manual')) return null;
+  if (isHandTrusted(source)) return null;
   const parts = nyParts(now);
   if (!source.trusted && parts.weekday === 1) return 'weekly';
   if (source.trusted && source.trustSource === 'auto-verified' && parts.day === 1) return 'monthly';
@@ -379,8 +402,9 @@ export async function main(argv = process.argv.slice(2), deps = {}) {
   if (!Array.isArray(sources)) throw new Error(`${paths.sources} must be a JSON array`);
 
   const targets = sources.filter((source) => {
+    if (isHandTrusted(source)) return false;
     if (checkedToday(source, now)) return false;
-    if (args.mode === 'new') return !source.verification;
+    if (args.mode === 'new') return isNewCandidate(source);
     return reverifyKind(source, now) != null;
   });
   log(`verify-org ${args.mode}: ${targets.length} source(s)`);
@@ -488,11 +512,15 @@ export async function main(argv = process.argv.slice(2), deps = {}) {
       source.trusted = true;
       source.trustSource = 'auto-verified';
       source.autoTrustedOn = nyDateString(now);
+      delete source.provisional;
       action = 'auto-trusted';
-    } else if (decision.outcome === 'drop' && args.mode === 'new') {
+    } else if (decision.outcome === 'drop' && source.provisional) {
       action = 'rejected';
+    } else if (decision.outcome === 'drop') {
+      delete source.provisional;
+      action = 'removal-candidate';
     } else {
-      source.trusted = false;
+      delete source.provisional;
       action = 'pending';
     }
     source.verification = verification;
@@ -501,24 +529,38 @@ export async function main(argv = process.argv.slice(2), deps = {}) {
   }
 
   const rejectedIds = new Set(decisions.filter((d) => d.action === 'rejected').map((d) => d.id));
+  const allowedUntrust = new Set(decisions.filter((d) => d.action === 'untrusted').map((d) => d.id));
   const next = sources.filter((s) => !rejectedIds.has(s.id));
+  const lost = lostTrustedSources(sources, next, allowedUntrust);
   const counts = {
     autoTrusted: decisions.filter((d) => d.action === 'auto-trusted').length,
     pending: decisions.filter((d) => d.action === 'pending').length,
     rejected: decisions.filter((d) => d.action === 'rejected').length,
     untrusted: decisions.filter((d) => d.action === 'untrusted').length,
     kept: decisions.filter((d) => d.action === 'kept').length,
+    removalCandidates: decisions.filter((d) => d.action === 'removal-candidate').length,
   };
   const usage = usageBox.current;
-  const report = { ranAt: now.toISOString(), mode: args.mode, dryRun: args.dryRun, usage, counts, decisions };
-  log(`auto-trusted ${counts.autoTrusted}, pending ${counts.pending}, rejected ${counts.rejected}, untrusted ${counts.untrusted}`);
+  const report = { ranAt: now.toISOString(), mode: args.mode, dryRun: args.dryRun, usage, counts, decisions, lostTrusted: lost };
+  log(`auto-trusted ${counts.autoTrusted}, pending ${counts.pending}, rejected ${counts.rejected}, untrusted ${counts.untrusted}, removal candidates ${counts.removalCandidates}`);
+  if (lost.length) {
+    const note = `Refusing to write sources.json: trusted sources would be lost (${lost.join(', ')}). An auto-verified source falling below 60 is the only trusted source that may be unset.`;
+    log(note);
+    if (process.env.GITHUB_STEP_SUMMARY && !deps.paths) {
+      appendFileSync(process.env.GITHUB_STEP_SUMMARY, `### Org verification aborted\n\n${note}\n`);
+    }
+    return 1;
+  }
   if (process.env.GITHUB_STEP_SUMMARY && !deps.paths) {
-    const lines = decisions.filter((d) => d.action === 'untrusted').map((d) => `- ${d.orgName} (${d.id}) score ${d.score}, no longer auto-trusted`);
+    const lines = [
+      ...decisions.filter((d) => d.action === 'untrusted').map((d) => `- ${d.orgName} (${d.id}) score ${d.score}, no longer auto-trusted`),
+      ...decisions.filter((d) => d.action === 'removal-candidate').map((d) => `- ${d.orgName} (${d.id}) score ${d.score}, candidate for removal`),
+    ];
     appendFileSync(
       process.env.GITHUB_STEP_SUMMARY,
       `### Org verification ${args.dryRun ? '(dry run) ' : ''}${nyDateString(now)}\n\n` +
         `New auto-trusted: ${counts.autoTrusted}. Pending: ${counts.pending}. Rejected (not added): ${counts.rejected}. ` +
-        `Auto-untrusted: ${counts.untrusted}. Est. cost: $${usage.estimatedCostUsd.toFixed(4)}.\n` +
+        `Auto-untrusted: ${counts.untrusted}. Candidates for removal: ${counts.removalCandidates}. Est. cost: $${usage.estimatedCostUsd.toFixed(4)}.\n` +
         (lines.length ? `\n${lines.join('\n')}\n` : ''),
     );
   }

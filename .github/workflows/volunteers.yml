@@ -48,6 +48,7 @@ jobs:
       # Best effort: a failed discovery should not block the daily scrape.
       # Day-of-year, not day-of-month: a */3 cron resets on the 1st of each month.
       - name: Discover new sources (every 3 days, or when requested)
+        id: discover
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -63,6 +64,7 @@ jobs:
           fi
 
       - name: Re-verify untrusted and auto-verified sources
+        id: reverify
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -86,10 +88,16 @@ jobs:
 
       - name: Commit data changes
         id: commit
+        if: success()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/volunteer-opportunities.json data/volunteer-pending.json scripts/volunteers/sources.json scripts/volunteers/reports/last-run.json
+          git add data/volunteer-opportunities.json data/volunteer-pending.json scripts/volunteers/reports/last-run.json
+          if [ "${{ steps.discover.outcome }}" = "success" ] && [ "${{ steps.reverify.outcome }}" = "success" ]; then
+            git add scripts/volunteers/sources.json
+          else
+            echo "Not committing sources.json because discovery or verification did not succeed."
+          fi
           if git diff --cached --quiet; then
             echo "No data changes."
             echo "changed=false" >> "$GITHUB_OUTPUT"

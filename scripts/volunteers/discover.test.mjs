@@ -166,6 +166,7 @@ describe('discover verification', () => {
         url: CERVIS_URL,
         adapter: 'cervis',
         trusted: false,
+        provisional: true,
         defaultType: 'packing',
         defaultAddress: '100 Test Street, Charlotte, NC 28206',
         defaultContactEmail: 'volunteer@fixture-foodbank.test',

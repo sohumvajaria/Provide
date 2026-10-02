@@ -26,6 +26,7 @@ import { loadPageText, pageToText } from './adapters/html-llm.mjs';
 import { TYPES, cleanText, createHttp, hostOf, nyDateString, nyParts, slugify } from './lib.mjs';
 import { inferType } from './normalize.mjs';
 import { createRenderer } from './render.mjs';
+import { lostTrustedSources } from './verify-org.mjs';
 import { PATHS as RUN_PATHS, readJson, writeJson } from './run.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -362,6 +363,7 @@ export function toSourceEntry(candidate, html, takenIds, now) {
     ...(orgWebsite ? { orgWebsite } : {}),
     adapter: isCervis ? 'cervis' : 'html-llm',
     trusted: false,
+    provisional: true,
     defaultType: typeFromPage(html, pageText),
     defaultAddress: pageAddress || quotedAddress,
     defaultContactEmail: pageEmail || quotedEmail,
@@ -545,13 +547,24 @@ export async function main(argv = process.argv.slice(2), deps = {}) {
     );
   }
 
+  const nextSources = [...sources, ...added];
+  const lost = lostTrustedSources(sources, nextSources);
+  if (lost.length) {
+    const note = `Refusing to write sources.json: trusted sources would be lost (${lost.join(', ')}).`;
+    log(note);
+    if (process.env.GITHUB_STEP_SUMMARY && !deps.paths) {
+      appendFileSync(process.env.GITHUB_STEP_SUMMARY, `### Source discovery aborted\n\n${note}\n`);
+    }
+    return 1;
+  }
+
   if (args.dryRun) {
     if (added.length) log(`\nWould append:\n${JSON.stringify(added, null, 2)}`);
     log('\nDry run: no files written.');
     return 0;
   }
 
-  if (added.length) writeJson(paths.sources, [...sources, ...added]);
+  if (added.length) writeJson(paths.sources, nextSources);
   writeJson(paths.report, report);
   log(`Wrote: ${[added.length && 'sources.json', 'reports/discovered.json'].filter(Boolean).join(', ')}`);
   return 0;
