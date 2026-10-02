@@ -12,7 +12,7 @@ export const MIN_LLM_RELEVANCE = 0.8;
 const DUP_WINDOW_MS = 30 * 60000;
 
 const MISSION_RE =
-  /\b(food|foods|meal|meals|pantry|pantries|hunger|nutrition|grocer\w*|produce|farm|garden|harvest|kitchen|water|well|health|clinic|medical|screening|wellness)\b/i;
+  /\b(food|foods|meal|meals|pantry|pantries|hunger|nutrition|grocer\w*|produce|farm|garden|harvest|kitchen|water|well|health|clinic|medical|screening|wellness|blood|hospital)\b/i;
 
 const RED_FLAGS = [
   [
@@ -88,8 +88,27 @@ export function checkRedFlags(item, raw) {
   if (raw?.availability === 'full') return 'no open spots (full, waitlist, or closed)';
   if (typeof raw?.price === 'number' && raw.price > 0) return 'asks for payment or fees';
   const text = `${item.name} ${item.description} ${item.notes}`;
+  if (/\b(remote|virtual|online only|work from home)\b/i.test(text)) return 'remote or virtual role';
+  if (/\bcourt[- ]ordered\b|\bcommunity service hours only\b/i.test(text)) return 'court-ordered community service only';
   for (const [reason, re] of RED_FLAGS) if (re.test(text)) return reason;
   return null;
+}
+
+const OUT_OF_SCOPE = [
+  [/\b(tutor(?:ing)?|homework help)\b/i, 'tutoring'],
+  [/\b(animal shelter|pet adoption|humane society)\b/i, 'animal shelter'],
+  [/\b(theater|theatre|art class|gallery docent|concert choir)\b/i, 'arts'],
+  [/\b(administrative assistant|data entry|office admin)\b/i, 'admin-only'],
+];
+
+/** Null when a listing is food, water, or health work. Aggregator adapters use this before validation. */
+export function missionBlock(text) {
+  const blob = cleanText(text);
+  if (/\b(remote|virtual|online only|work from home)\b/i.test(blob)) return 'remote or virtual role';
+  if (/\bcourt[- ]ordered\b|\bcommunity service hours only\b/i.test(blob)) return 'court-ordered community service only';
+  if (MISSION_RE.test(blob)) return null;
+  for (const [re, label] of OUT_OF_SCOPE) if (re.test(blob)) return `out of scope (${label})`;
+  return 'not food, water, or health';
 }
 
 /* ------------------------------------------------------------------ */

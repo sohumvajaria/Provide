@@ -88,6 +88,43 @@ export function querySetFor(now) {
     platforms: PLATFORM_QUERIES.filter((_, i) => i % 7 === day),
   };
 }
+
+const CITY_COUNTY = {
+  Charlotte: 'Mecklenburg',
+  Raleigh: 'Wake',
+  Durham: 'Durham',
+  Greensboro: 'Guilford',
+  'Winston-Salem': 'Forsyth',
+  Fayetteville: 'Cumberland',
+  Wilmington: 'New Hanover',
+  Asheville: 'Buncombe',
+  Cary: 'Wake',
+  'High Point': 'Guilford',
+  Concord: 'Cabarrus',
+  Gastonia: 'Gaston',
+  'Chapel Hill': 'Orange',
+  'Rocky Mount': 'Nash',
+  Greenville: 'Pitt',
+  Hickory: 'Catawba',
+  Boone: 'Watauga',
+  Jacksonville: 'Onslow',
+};
+
+/** Plain queries that sit beside the site: queries for today's cities. */
+export function openWebQueries(now) {
+  const { cities } = querySetFor(now);
+  const lines = [];
+  for (const city of cities) {
+    lines.push(`volunteer opportunities ${city} NC`);
+    lines.push(`food pantry volunteer ${city} NC`);
+    lines.push(`free clinic volunteer ${city} NC`);
+    lines.push(`community garden volunteer ${city} NC`);
+  }
+  for (const county of [...new Set(cities.map((city) => CITY_COUNTY[city] || city))]) {
+    lines.push(`meals on wheels volunteer ${county} County NC`);
+  }
+  return lines;
+}
 const CERVIS_PATH = /\/acts\/webreg\/eventdetail\.php/i;
 
 export const Candidate = z.object({
@@ -113,7 +150,9 @@ export function buildPrompt(sources, now) {
     `Search these cities today: ${queries.cities.join(', ') || CITIES.slice(0, 3).join(', ')}.`,
     `Search these categories today: ${queries.categories.join('; ')}.`,
     `Also run these platform queries: ${queries.platforms.join(' | ') || PLATFORM_QUERIES[0]}.`,
+    `Also search the open web: ${openWebQueries(now).join(' | ')}.`,
     'Prefer pages that list dated shifts on Galaxy Digital, CERVIS (acts/webreg), VolunteerHub, SignUpGenius, VolunteerMatters, HandsOn, JustServe, Idealist, or VolunteerMatch.',
+    'When several results fit, prefer an aggregator directory over a single organization page.',
     'Skip general "volunteer with us" pages with no dates and no repeating schedule, fundraisers, galas, races, donation drives for money, job postings, and organizations outside North Carolina.',
     `Skip anything on these domains, which are already known: ${knownHosts.join(', ') || '(none)'}.`,
     '',
@@ -392,8 +431,10 @@ export async function verifyCandidates(candidates, { sources, http, render, now,
     dropped.push({ orgName: c.orgName, url: c.url, reason });
     log(`  drop ${c.url}: ${reason}`);
   };
+  const aggregator = /idealist\.org|galaxydigital\.com|justserve\.org|volunteermatch\.org|volunteerhub\.com|handson/i;
+  const ordered = [...candidates].sort((a, b) => Number(aggregator.test(b.url || '')) - Number(aggregator.test(a.url || '')));
 
-  for (const c of candidates) {
+  for (const c of ordered) {
     const host = hostOf(c.url);
     if (knownUrls.has(c.url)) {
       drop(c, 'url already in sources.json');

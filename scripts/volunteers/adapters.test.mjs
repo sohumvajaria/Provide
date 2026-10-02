@@ -304,7 +304,7 @@ describe('html-llm recurrence', () => {
     assert.equal(items[0].address, '100 Test Street, Charlotte, NC 28206');
   });
 
-  it('caps weekday recurrences at 6 and drops a pattern that matches no future dates', () => {
+  it('expands weekday recurrences inside the window and drops a pattern that matches no future dates', () => {
     const { items, dropped } = htmlLlm.parseModelReply(
       JSON.stringify({
         opportunities: [
@@ -318,19 +318,21 @@ describe('html-llm recurrence', () => {
       PAGE,
       NOW_REC,
     );
-    assert.deepEqual(
-      items.map((i) => i.start),
-      [
-        '2026-10-02T09:00:00-04:00',
-        '2026-10-05T09:00:00-04:00',
-        '2026-10-06T09:00:00-04:00',
-        '2026-10-07T09:00:00-04:00',
-        '2026-10-08T09:00:00-04:00',
-        '2026-10-09T09:00:00-04:00',
-      ],
-    );
+    assert.ok(items.length > 6);
+    assert.equal(items[0].start, '2026-10-02T09:00:00-04:00');
+    assert.ok(items.every((i) => i.start.endsWith('T09:00:00-04:00')));
     assert.ok(dropped.some((d) => d.title === 'No Match' && /no dates/.test(d.reason)));
-    assert.ok(dropped.some((d) => /over the recurrence limit of 6/.test(d.reason)));
+    assert.ok(!dropped.some((d) => /recurrence limit/.test(d.reason)));
+  });
+
+  it('expands a Monday-Friday range and reads a footer address split by a br', () => {
+    const text = 'Monday – Friday from 9:00 a.m. to 11:00 a.m.';
+    const shifts = htmlLlm.dayRangeShifts(text, source, NOW_REC);
+    assert.ok(shifts.length > 6);
+    assert.equal(shifts[0].start, '2026-10-02T09:00:00-04:00');
+    assert.equal(shifts[0].end, '2026-10-02T11:00:00-04:00');
+    const html = '<footer>414 E. Northwest Blvd.<br> Winston-Salem, NC 27105</footer>';
+    assert.equal(htmlLlm.addressFromHtml(html), '414 E. Northwest Blvd., Winston-Salem, NC 27105');
   });
 
   it('leaves a missing page address empty so defaultAddress or "no address" applies later', () => {
@@ -450,14 +452,26 @@ describe('html-llm page loading', () => {
 
     const now = new Date('2026-10-01T16:00:00-04:00');
     const http = mapHttp({ [source.url]: read('volunteermatters-457.html'), [shiftsUrl]: read('volunteermatters-457-shifts.json') });
-    const prompt = await promptFor(source, { http, render: neverRender, now });
+    let called = false;
+    const items = await htmlLlm.extract(source, {
+      http,
+      render: neverRender,
+      now,
+      callModel: async () => {
+        called = true;
+        return '{"opportunities":[]}';
+      },
+    });
+    assert.equal(called, false);
     assert.deepEqual(http.crawled, [source.url, shiftsUrl]);
-    assert.match(
-      prompt,
-      /Shift: Wednesday, October 7, 2026 10:00 AM to 12:00 PM \| Food Share Volunteer - Johnston YMCA \(in partnership with Nourish Up\) - Reserved Kraft Heinz \| full, 0 of 15 spots open \| minimum age 12/,
-    );
-    assert.match(prompt, /Shift: Wednesday, October 14, 2026 10:00 AM to 12:00 PM \| [^\n]*Steele Creek[^\n]* \| 8 of 15 spots open/);
-    assert.equal((prompt.match(/^Shift: /gm) || []).length, 7);
+    assert.match(items[0].title, /Johnston YMCA/);
+    assert.equal(items[0].address, '');
+    assert.equal(items[0].availability, 'full');
+    assert.equal(items[0].start, '2026-10-07T10:00:00-04:00');
+    const open = items.find((i) => /Steele Creek/.test(i.title) && i.start.startsWith('2026-10-14'));
+    assert.equal(open.availability, 'open');
+    assert.equal(open.address, '');
+    assert.equal(items.length, 7);
   });
 
   it('renders a VolunteerMatters page when shifts.json is unavailable', async () => {

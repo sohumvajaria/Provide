@@ -1,15 +1,15 @@
 /**
  * Publish limits applied after per-item validation: per-source and per-org
- * caps, one ongoing role per org, nearby-org dedupe, and the same-run ramp
+ * caps, ongoing roles per org, nearby-org dedupe, and the same-run ramp
  * for sources that were just auto-trusted.
  */
 import { slugify } from './lib.mjs';
 
-export const MAX_PER_SOURCE = 25;
-export const MAX_PER_ORG = 60;
-export const MAX_PER_ORG_PER_DAY = 4;
-export const MAX_ONGOING_PER_ORG = 1;
-export const AUTO_TRUST_RAMP = 20;
+export const MAX_PER_SOURCE = 40;
+export const MAX_PER_ORG = 100;
+export const MAX_PER_LOCATION_PER_DAY = 6;
+export const MAX_ONGOING_PER_ORG = 3;
+export const AUTO_TRUST_RAMP = 60;
 export const DEDUPE_MILES = 0.1;
 
 const STOP = new Set(['inc', 'llc', 'corp', 'incorporated']);
@@ -122,13 +122,13 @@ export function applyPublishLimits(results, today) {
 
   const perSource = new Map();
   const perOrg = new Map();
-  const perOrgDay = new Map();
+  const perLocationDay = new Map();
   const perOrgOngoing = new Map();
   const dropped = [];
   const capped = [];
 
   for (const row of tagged) {
-    const org = slugify(row.source.orgName) || row.source.id;
+    const org = slugify(row.item.orgName || row.source.orgName) || row.source.id;
     const ongoing = !row.item.scheduleStart;
     const reject = (reason) => dropped.push({ sourceId: row.source.id, title: row.item.name, reason });
     if ((perSource.get(row.source.id) || 0) >= MAX_PER_SOURCE) {
@@ -140,22 +140,30 @@ export function applyPublishLimits(results, today) {
       continue;
     }
     if (ongoing) {
-      if ((perOrgOngoing.get(org) || 0) >= MAX_ONGOING_PER_ORG) {
-        reject('ongoing role cap of 1 per org');
+      const titles = perOrgOngoing.get(org) || new Set();
+      const title = slugify(row.item.name);
+      if (titles.has(title)) {
+        reject('duplicate ongoing role');
         continue;
       }
+      if (titles.size >= MAX_ONGOING_PER_ORG) {
+        reject(`ongoing role cap of ${MAX_ONGOING_PER_ORG} per org`);
+        continue;
+      }
+      titles.add(title);
+      perOrgOngoing.set(org, titles);
     } else {
       const day = String(row.item.scheduleStart).slice(0, 10);
-      const key = `${org}|${day}`;
-      if ((perOrgDay.get(key) || 0) >= MAX_PER_ORG_PER_DAY) {
-        reject(`max ${MAX_PER_ORG_PER_DAY} shifts per org on ${day}`);
+      const place = slugify(row.item.address) || org;
+      const key = `${place}|${day}`;
+      if ((perLocationDay.get(key) || 0) >= MAX_PER_LOCATION_PER_DAY) {
+        reject(`max ${MAX_PER_LOCATION_PER_DAY} shifts per location on ${day}`);
         continue;
       }
-      perOrgDay.set(key, (perOrgDay.get(key) || 0) + 1);
+      perLocationDay.set(key, (perLocationDay.get(key) || 0) + 1);
     }
     perSource.set(row.source.id, (perSource.get(row.source.id) || 0) + 1);
     perOrg.set(org, (perOrg.get(org) || 0) + 1);
-    if (ongoing) perOrgOngoing.set(org, (perOrgOngoing.get(org) || 0) + 1);
     capped.push(row);
   }
 
@@ -176,7 +184,7 @@ export function applyPublishLimits(results, today) {
   const ramped = [];
   for (const item of deduped.kept) {
     if (droppedIds.has(item.id)) continue;
-    if (newly.has(item.sourceUrl)) {
+    if (newly.has(item.sourceUrl) || item._newOrgTrust) {
       if (rampUsed >= AUTO_TRUST_RAMP) {
         const row = capped.find((r) => r.item.id === item.id);
         dropped.push({

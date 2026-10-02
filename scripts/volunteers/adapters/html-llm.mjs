@@ -24,7 +24,7 @@ const MAX_PAGE_CHARS = 40000;
 const MAX_ITEMS = 30;
 export const MIN_VISIBLE_CHARS = 3000;
 export const RECURRENCE_WINDOW_DAYS = 30;
-export const MAX_RECURRENCE_OCCURRENCES = 6;
+export const MAX_RECURRENCE_OCCURRENCES = 40;
 
 /** Strip scripts, styles, navigation, and footers; keep link targets inline so signup URLs survive. */
 export function pageToText(html, pageUrl) {
@@ -124,6 +124,49 @@ export function volunteerMattersShiftLines(json) {
   return lines;
 }
 
+/** Dated VolunteerMatters shifts. Branch names are not street addresses. */
+export function volunteerMattersItems(json, source) {
+  if (!Array.isArray(json)) return [];
+  const out = [];
+  for (const shift of json) {
+    const start = parseVmInstant(shift?.startDateTime);
+    if (!start) continue;
+    const end = parseVmInstant(shift?.endDateTime);
+    const open = Number(shift.currentRequired);
+    out.push({
+      adapter: 'html-llm',
+      title: cleanText(shift.name) || source.orgName,
+      description: cleanText(shift.name),
+      start: toNyIso(start),
+      end: end ? toNyIso(end) : null,
+      allDay: false,
+      ongoing: false,
+      address: '',
+      locationName: '',
+      contactName: '',
+      contactEmail: '',
+      contactPhone: '',
+      signupUrl: source.url,
+      sourceUrl: source.url,
+      availability: Number.isFinite(open) && open <= 0 ? 'full' : 'open',
+      typeHint: source.defaultType || '',
+      relevance: 1,
+      evidence: cleanText(shift.name),
+      price: null,
+      notes: cleanText(shift.name),
+    });
+  }
+  return out;
+}
+
+function parseVmInstant(value) {
+  const m = String(value || '').match(/^(\d{4})-(\d{2})-(\d{2})\s+(\d{1,2}):(\d{2})\s*([AP])M$/i);
+  if (!m) return null;
+  let hour = Number(m[4]) % 12;
+  if (m[6].toUpperCase() === 'P') hour += 12;
+  return nyLocalToDate(Number(m[1]), Number(m[2]), Number(m[3]), hour, Number(m[5]));
+}
+
 /**
  * Visible text for the model: platform shortcut, then static HTML, then a
  * Playwright render. `html` skips the first fetch when the caller already has
@@ -138,10 +181,11 @@ export async function loadPageText(url, { http, render, now = new Date(), log = 
   const shiftsUrl = volunteerMattersShiftsUrl(url, now);
   if (shiftsUrl) {
     try {
-      const lines = volunteerMattersShiftLines(JSON.parse(await http.crawl(shiftsUrl)));
+      const json = JSON.parse(await http.crawl(shiftsUrl));
+      const lines = volunteerMattersShiftLines(json);
       if (lines.length) {
         const text = `Shifts (from ${shiftsUrl}):\n${lines.join('\n')}\n\n${staticText}`.slice(0, MAX_PAGE_CHARS);
-        return { text, via: 'volunteermatters-json', html: staticHtml };
+        return { text, via: 'volunteermatters-json', html: staticHtml, shifts: json };
       }
       log(`  ${shiftsUrl} listed no shifts; falling back`);
     } catch (err) {
@@ -248,6 +292,74 @@ export function parseClock(value) {
   return [hour, minute];
 }
 
+const DAY_NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+const RANGE_RE =
+  /\b(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\s*[–—-]\s*(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\s+from\s+(\d{1,2}(?::\d{2})?\s*(?:a\.?m\.?|p\.?m\.?))\s+to\s+(\d{1,2}(?::\d{2})?\s*(?:a\.?m\.?|p\.?m\.?))/gi;
+
+function daysInRange(startName, endName) {
+  const a = WEEKDAY_INDEX[startName.toLowerCase()];
+  const b = WEEKDAY_INDEX[endName.toLowerCase()];
+  if (a === undefined || b === undefined) return [];
+  const days = [];
+  for (let i = 0; i < 7; i += 1) {
+    const n = (a + i) % 7;
+    days.push(DAY_NAMES[n]);
+    if (n === b) break;
+  }
+  return days;
+}
+
+/** "Monday - Friday from 9:00 a.m. to 11:00 a.m." lines, expanded soonest first. */
+export function dayRangeShifts(pageText, source, now) {
+  const found = [];
+  const seen = new Set();
+  for (const match of pageText.matchAll(RANGE_RE)) {
+    const quote = cleanText(match[0]);
+    if (seen.has(quote.toLowerCase())) continue;
+    seen.add(quote.toLowerCase());
+    const days = daysInRange(match[1], match[2]);
+    const occ = expandRecurrence({ days, interval: 1, startTime: match[3], endTime: match[4] }, now, { windowDays: 60 });
+    for (const o of occ) {
+      found.push({
+        adapter: 'html-llm',
+        title: `${source.orgName} ${quote}`,
+        description: quote,
+        start: toNyIso(o.start),
+        end: toNyIso(o.end),
+        allDay: false,
+        ongoing: false,
+        address: '',
+        locationName: '',
+        contactName: '',
+        contactEmail: '',
+        contactPhone: '',
+        signupUrl: source.url,
+        sourceUrl: source.url,
+        availability: 'unknown',
+        typeHint: source.defaultType || '',
+        relevance: 1,
+        evidence: quote,
+        price: null,
+        notes: quote,
+      });
+    }
+  }
+  found.sort((a, b) => String(a.start).localeCompare(String(b.start)));
+  return found.slice(0, MAX_RECURRENCE_OCCURRENCES);
+}
+
+/** Street address in the HTML, including a footer split across a <br>. */
+export function addressFromHtml(html) {
+  const flat = String(html || '')
+    .replace(/<br\s*\/?>/gi, ', ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\s+/g, ' ');
+  const m = flat.match(
+    /(?<![:\d])\b\d{1,6}\s+[A-Za-z0-9.'#][A-Za-z0-9.'# ]{1,60}?\b(?:Street|St|Road|Rd|Avenue|Ave|Boulevard|Blvd|Drive|Dr|Lane|Ln|Way|Court|Ct)\.?,?\s+[A-Za-z .'-]{2,40},\s*(?:NC|North Carolina)\s+\d{5}(?:-\d{4})?\b/i,
+  );
+  return m ? cleanText(m[0]) : '';
+}
+
 function nyDayNumber(date) {
   const p = nyParts(date);
   return Date.UTC(p.year, p.month - 1, p.day) / 86400000;
@@ -295,7 +407,7 @@ export function buildPrompt(source, pageText, now) {
     '- Only extract volunteer shifts or roles that are explicitly stated on the page. Never invent or infer dates, times, addresses, contacts, or URLs.',
     '- If a field is not written on the page, use an empty string (or null for start/end). Do not fill gaps with plausible values.',
     '- start/end are local wall-clock times in America/New_York, formatted YYYY-MM-DDTHH:MM, copied from the page. If the page gives no time for a shift, set start and end to null.',
-    '- If the page states a repeating weekly pattern instead of specific dates (for example "every other Monday and every Wednesday, 9-11 AM"), do not invent dated start/end. Set start and end to null and fill recurrence: {days: weekday names, interval: 1 for every week or 2 for every other week, startTime: "HH:MM" 24-hour, endTime: "HH:MM" 24-hour}. Use a separate opportunity per distinct interval (every-other Monday is interval 2; every Wednesday is interval 1).',
+    '- If the page states a repeating weekly pattern instead of specific dates (for example "every other Monday and every Wednesday, 9-11 AM", or "Monday - Friday from 9:00 a.m. to 11:00 a.m."), do not invent dated start/end. Set start and end to null and fill recurrence: {days: weekday names, interval: 1 for every week or 2 for every other week, startTime: "HH:MM" 24-hour, endTime: "HH:MM" 24-hour}. A Monday-through-Friday range lists Monday, Tuesday, Wednesday, Thursday, and Friday. Use a separate opportunity per distinct interval (every-other Monday is interval 2; every Wednesday is interval 1).',
     '- Set ongoing=true only for roles the page describes as ongoing or flexible with no fixed shift time, and no repeating weekly hours.',
     '- Skip dated shifts in the past or more than 60 days from today. Return at most ' + MAX_ITEMS + ' items, soonest first.',
     '- availability: "full" if the page says full, waitlist, closed, or no spots; "open" if it shows open spots; otherwise "unknown".',
@@ -431,8 +543,20 @@ export async function extract(source, ctx = {}) {
   const log = ctx.log || (() => {});
   const own = ctx.render ? null : createRenderer();
   try {
-    const { text: pageText, via } = await loadPageText(source.url, { http, render: ctx.render || own.render, now, log });
+    const { text: pageText, via, html, shifts } = await loadPageText(source.url, { http, render: ctx.render || own.render, now, log });
     log(`  page text: ${pageText.length} chars via ${via}`);
+    const ranged = dayRangeShifts(pageText, source, now);
+    if (ranged.length) {
+      const footer = addressFromHtml(html);
+      if (footer) for (const item of ranged) if (!item.address) item.address = footer;
+      log(`  ${ranged.length} shift(s) from weekday time ranges on the page`);
+      return ranged;
+    }
+    if (via === 'volunteermatters-json' && Array.isArray(shifts)) {
+      const items = volunteerMattersItems(shifts, source);
+      log(`  VolunteerMatters lists ${items.length} shift(s). The feed has times and branch names and no street address.`);
+      return items;
+    }
     const reply = await callModel(buildPrompt(source, pageText, now));
     const { items, dropped } = parseModelReply(reply, source, pageText, now);
     if (ctx.onDropped) for (const d of dropped) ctx.onDropped(d);

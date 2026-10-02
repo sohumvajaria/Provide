@@ -87,8 +87,13 @@ export function mergeRun({ live, pending, results, sources, now }) {
 
   for (const { source, valid } of authoritative.values()) {
     for (const item of valid) {
-      if (source.trusted || approvedIds.has(item.id)) nextLive.push(item);
-      else nextPending.push(item);
+      const pendingOnly = item._pending === true;
+      const clean = { ...item };
+      delete clean._pending;
+      delete clean._newOrgTrust;
+      delete clean.orgName;
+      if (pendingOnly || (!source.trusted && !approvedIds.has(item.id))) nextPending.push(clean);
+      else if (source.trusted || approvedIds.has(item.id)) nextLive.push(clean);
     }
   }
 

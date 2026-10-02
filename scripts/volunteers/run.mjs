@@ -16,14 +16,17 @@ import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
 
 import * as cervis from './adapters/cervis.mjs';
+import * as galaxy from './adapters/galaxy.mjs';
 import * as htmlLlm from './adapters/html-llm.mjs';
 import * as icalAdapter from './adapters/ical.mjs';
+import * as idealist from './adapters/idealist.mjs';
 import * as jsonld from './adapters/jsonld.mjs';
-import { TYPES, createGeocoder, createHttp, nyDateString } from './lib.mjs';
+import { TYPES, createGeocoder, createHttp, hostOf, nyDateString } from './lib.mjs';
 import { AUTO_TRUST_RAMP, MAX_PER_SOURCE, applyPublishLimits, verifiedViaLine } from './limits.mjs';
 import { diff, mergeRun, sortItems, withProvenance } from './merge.mjs';
 import { toItem } from './normalize.mjs';
 import { createRenderer } from './render.mjs';
+import { loadDirectories, scoreListingOrg } from './verify-org.mjs';
 import {
   PublishedFile,
   checkAddress,
@@ -47,7 +50,7 @@ export const PATHS = {
 /** Abort the live-file write when trusted raw listings fall below this fraction of the last successful run. */
 export const RAW_KEEP_FRACTION = 0.3;
 
-export const ADAPTERS = { cervis, ical: icalAdapter, jsonld, 'html-llm': htmlLlm };
+export const ADAPTERS = { cervis, galaxy, idealist, ical: icalAdapter, jsonld, 'html-llm': htmlLlm };
 
 const SourceEntry = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/),
@@ -103,9 +106,11 @@ export async function processSource(source, ctx) {
     now,
     render,
     log,
+    cacheDir: join(HERE, 'cache'),
     onDropped: (d) => reject(d.title, d.reason),
   });
   log(`  ${raws.length} raw listing(s) extracted`);
+  const adapterDropped = rejected.length;
 
   const accepted = [];
   for (const raw of raws) {
@@ -151,18 +156,10 @@ export async function processSource(source, ctx) {
   if (rejected.length) {
     log(`  first rejections: ${rejected.slice(0, 3).map((r) => r.reason).join(' | ')}`);
   }
-  return { valid: kept, rejected, rawCount: raws.length };
+  return { valid: kept, rejected, rawCount: raws.length + adapterDropped };
 }
 
-function summaryMarkdown({ now, results, liveDiff, pendingDiff, live, pending, rejected, dryRun, abortNote }) {
-  const byUrl = new Map(results.map((r) => [r.source.url, r.source]));
-  const orgNames = new Set();
-  const cityNames = new Set();
-  for (const item of live) {
-    const src = byUrl.get(item.sourceUrl);
-    orgNames.add(src?.orgName || (item.source === 'manual' ? 'Provide team' : item.sourceUrl || item.id));
-    if (item.city) cityNames.add(item.city);
-  }
+function summaryMarkdown({ now, results, liveDiff, pendingDiff, live, pending, rejected, dryRun, abortNote, orgCount, cityCount }) {
   const lines = [
     abortNote || '',
     `### Volunteer opportunities ${dryRun ? '(dry run) ' : ''}${nyDateString(now)}`,
@@ -177,15 +174,14 @@ function summaryMarkdown({ now, results, liveDiff, pendingDiff, live, pending, r
     `Live: +${liveDiff.added.length} added, ${liveDiff.updated.length} updated, -${liveDiff.removed.length} removed. ` +
       `Pending: +${pendingDiff.added.length} added, ${pendingDiff.updated.length} updated, -${pendingDiff.removed.length} removed.`,
     '',
-    `| Distinct orgs | ${orgNames.size} |`,
-    `| Distinct cities | ${cityNames.size} |`,
+    `| Distinct orgs | ${orgCount} |`,
+    `| Distinct cities | ${cityCount} |`,
     '',
-    '| Source | Trusted | Trust source | Score | Status | Raw | Valid | Published |',
-    '|---|---|---|---|---|---|---|---|',
+    '| Source | Trusted | Status | Raw | Valid | Published | Top rejection reasons |',
+    '|---|---|---|---|---|---|---|',
     ...results.map((r) => {
-      const score = r.source.verification?.score;
-      const trustSource = r.source.trustSource || (r.source.trusted ? 'manual' : '');
-      return `| ${r.source.id} | ${r.source.trusted ? 'yes' : 'no'} | ${trustSource} | ${score ?? ''} | ${sourceStatus(r)} | ${r.rawCount || 0} | ${r.validated ?? r.valid.length} | ${r.published ?? r.valid.length} |`;
+      const top = topReasons(r.rejected || [], 3).map(([name, n]) => `${name} ${n}`).join('; ');
+      return `| ${r.source.id} | ${r.source.trusted ? 'yes' : 'no'} | ${sourceStatus(r)} | ${r.rawCount || 0} | ${r.validated ?? r.valid.length} | ${r.published ?? r.valid.length} | ${top} |`;
     }),
   ];
   return `${lines.filter((line, i) => line !== '' || i > 0).join('\n')}\n`;
@@ -203,7 +199,48 @@ export function rawTrustedCollapsed(previous, current) {
 }
 
 function trustedRawCount(results) {
-  return results.filter((r) => r.source.trusted).reduce((n, r) => n + (r.rawCount || 0), 0);
+  return results.filter((r) => r.source.trusted && !r.source.aggregator).reduce((n, r) => n + (r.rawCount || 0), 0);
+}
+
+export function rejectionBucket(reason) {
+  const r = String(reason);
+  if (/no open spots|full, waitlist/i.test(r)) return 'full / no open spots';
+  if (/in the past/i.test(r)) return 'past';
+  if (/60 days/i.test(r)) return '>60 days';
+  if (/per-source limit/i.test(r)) return 'over per-source cap';
+  if (/per location/i.test(r)) return 'over per-location-per-day cap';
+  if (/per-org limit/i.test(r)) return 'over per-org cap';
+  if (/ongoing role/i.test(r)) return 'over ongoing cap';
+  if (/^no address/i.test(r)) return 'no address';
+  if (/did not geocode/i.test(r)) return 'geocode failed';
+  if (/outside North Carolina|not an NC listing/i.test(r)) return 'not NC';
+  if (/duplicate/i.test(r)) return 'duplicate';
+  if (/no start time|no shift time|no dates/i.test(r)) return 'no date';
+  if (/relevance/i.test(r)) return 'LLM low relevance';
+  if (/remote or virtual/i.test(r)) return 'remote';
+  if (/court-ordered/i.test(r)) return 'court-ordered only';
+  if (/out of scope|not food, water/i.test(r)) return 'out of scope';
+  if (/org verification score/i.test(r)) return 'org score below 40';
+  if (/evidence quote/i.test(r)) return 'evidence quote missing';
+  return 'other';
+}
+
+export function topReasons(rejected, n = 3) {
+  const counts = new Map();
+  for (const row of rejected || []) {
+    const bucket = rejectionBucket(row.reason);
+    counts.set(bucket, (counts.get(bucket) || 0) + 1);
+  }
+  return [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, n);
+}
+
+function histogram(rejected) {
+  const counts = new Map();
+  for (const row of rejected || []) {
+    const bucket = rejectionBucket(row.reason);
+    counts.set(bucket, (counts.get(bucket) || 0) + 1);
+  }
+  return Object.fromEntries([...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])));
 }
 
 function countBy(list, keyFn) {
@@ -275,6 +312,40 @@ export async function main(argv = process.argv.slice(2), deps = {}) {
     r.validated = r.valid.length;
   }
 
+  const orgUsage = { inputTokens: 0, outputTokens: 0, webSearches: 0, estimatedCostUsd: 0 };
+  let directories;
+  for (const r of results) {
+    if (!r.ok || !r.source.aggregator) continue;
+    if (!directories) directories = loadDirectories();
+    const next = [];
+    for (const item of r.valid) {
+      const scored = await scoreListingOrg(
+        {
+          orgName: item.orgName || r.source.orgName,
+          city: item.city,
+          listingUrl: item.sourceUrl,
+          address: item.address,
+          aggregatorHost: hostOf(r.source.url),
+          quote: item.name,
+          pageText: `${item.name} ${item.description}`,
+        },
+        { now, cacheDir: join(HERE, 'cache'), geocode, usage: orgUsage, log, directories },
+      );
+      if (scored.deferred || scored.outcome === 'pending') next.push({ ...item, _pending: true });
+      else if (scored.outcome === 'trust') next.push({ ...item, _newOrgTrust: !scored.cached });
+      else {
+        const reason = `org verification score ${scored.score ?? 0} below 40`;
+        const row = { sourceId: r.source.id, title: item.name, reason };
+        r.rejected.push(row);
+        rejected.push(row);
+      }
+    }
+    r.valid = next;
+  }
+  if (orgUsage.webSearches || orgUsage.estimatedCostUsd) {
+    log(`Aggregator org verification est. $${orgUsage.estimatedCostUsd.toFixed(4)} (${orgUsage.webSearches} searches)`);
+  }
+
   const limited = applyPublishLimits(results, nyDateString(now));
   for (const r of results) {
     const via = verifiedViaLine(r.source.verification?.checks);
@@ -283,6 +354,10 @@ export async function main(argv = process.argv.slice(2), deps = {}) {
     r.published = next.length;
   }
   rejected.push(...limited.dropped);
+  for (const drop of limited.dropped) {
+    const hit = results.find((r) => r.source.id === drop.sourceId);
+    if (hit) hit.rejected.push(drop);
+  }
   if (limited.publishedFromNewTrust) log(`Published ${limited.publishedFromNewTrust} item(s) from sources auto-trusted today (cap ${AUTO_TRUST_RAMP})`);
 
   const failedAll = results.every((r) => !r.ok);
@@ -305,7 +380,23 @@ export async function main(argv = process.argv.slice(2), deps = {}) {
   if (collapsed) log(`\n${abortNote}`);
   log(`Live file:    ${liveBefore.length} -> ${merged.live.length} (+${liveDiff.added.length} added, ${liveDiff.updated.length} updated, -${liveDiff.removed.length} removed)`);
   log(`Pending file: ${pendingBefore.length} -> ${merged.pending.length} (+${pendingDiff.added.length} added, ${pendingDiff.updated.length} updated, -${pendingDiff.removed.length} removed)`);
-  log(`Rejected: ${rejected.length}`);
+  const orgCount = new Set([
+    ...results.flatMap((r) => (r.valid || []).map((item) => item.orgName || r.source.orgName)),
+    ...merged.live.filter((item) => item.source === 'manual').map(() => 'Provide team'),
+  ]).size;
+  const cityCount = new Set(merged.live.map((item) => item.city).filter(Boolean)).size;
+  for (const r of results) {
+    const top = topReasons(r.rejected, 3).map(([name, n]) => `${name} (${n})`).join(', ');
+    log(`${r.source.id}: raw ${r.rawCount || 0}, valid ${r.validated ?? r.valid.length}, published ${r.published ?? r.valid.length}${top ? `, top: ${top}` : ''}`);
+    const reasons = r.rejected || [];
+    if (!r.source.defaultAddress && reasons.length && reasons.every((row) => rejectionBucket(row.reason) === 'no address')) {
+      log(`  ${r.source.id}: the page lists shifts and no street address, so each raw item was rejected for no address.`);
+    }
+    if (/volunteermatters\.org/.test(r.source.url || '')) {
+      log(`  ${r.source.id}: VolunteerMatters shifts.json has times and branch names and no street address.`);
+    }
+  }
+  log(`Distinct orgs ${orgCount}, distinct cities ${cityCount}, live ${merged.live.length}`);
   for (const [reason, n] of countBy(rejected, (r) => r.reason.replace(/: .*$/, '').replace(/ \(.*$/, ''))) {
     log(`  ${String(n).padStart(4)}  ${reason}`);
   }
@@ -314,7 +405,7 @@ export async function main(argv = process.argv.slice(2), deps = {}) {
   if (pendingDiff.added.length) log(`\nPending additions:\n${pendingDiff.added.map((id) => `  + ${id}`).join('\n')}`);
   if (pendingDiff.removed.length) log(`\nPending removals:\n${pendingDiff.removed.map((id) => `  - ${id}`).join('\n')}`);
 
-  const summary = summaryMarkdown({ now, results, liveDiff, pendingDiff, live: merged.live, pending: merged.pending, rejected, dryRun: args.dryRun, abortNote });
+  const summary = summaryMarkdown({ now, results, liveDiff, pendingDiff, live: merged.live, pending: merged.pending, rejected, dryRun: args.dryRun, abortNote, orgCount, cityCount });
   if (process.env.GITHUB_STEP_SUMMARY && !deps.paths) appendFileSync(process.env.GITHUB_STEP_SUMMARY, summary);
 
   const report = {
@@ -328,7 +419,9 @@ export async function main(argv = process.argv.slice(2), deps = {}) {
       stale: !!r.stale,
       error: r.error || null,
       raw: r.rawCount || 0,
-      valid: r.valid.length,
+      valid: r.validated ?? r.valid.length,
+      published: r.published ?? r.valid.length,
+      rejections: histogram(r.rejected),
     })),
     rejected,
   };

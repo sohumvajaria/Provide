@@ -93,8 +93,9 @@ function sameHost(host, banned) {
 }
 
 /** Independent domains mentioning the org. 2 or more is 20 points, one is 10. */
-export function mentionScore(domains, { orgHost = '', listingHost = '' } = {}) {
-  const banned = [...PLATFORM_HOSTS, orgHost, listingHost].filter(Boolean);
+export function mentionScore(domains, { orgHost = '', listingHost = '', allow = [] } = {}) {
+  const allowed = allow.filter(Boolean);
+  const banned = [...PLATFORM_HOSTS, orgHost, listingHost].filter((host) => host && !allowed.some((ok) => host === ok || host.endsWith(`.${ok}`)));
   const unique = [];
   for (const domain of domains || []) {
     const host = hostOf(domain.includes('://') ? domain : `https://${domain}`);
@@ -254,6 +255,84 @@ export function loadDirectories(root = join(ROOT, 'data')) {
     }
   }
   return out;
+}
+
+export const ORG_VERIFY_BUDGET_USD = 0.3;
+
+/**
+ * Score one organization behind an aggregator listing. Cached 30 days by
+ * normalized name and city. The aggregator host counts as a single mention.
+ * Returns { deferred: true } when this run's verification budget is spent.
+ */
+export async function scoreListingOrg(org, deps = {}) {
+  const now = deps.now || new Date();
+  const cacheDir = deps.cacheDir;
+  const key = `orgver:${slugify(`${org.orgName || ''} ${org.city || ''}`)}`;
+  if (cacheDir) {
+    const hit = cacheRead(cacheDir, key, now);
+    if (hit) return { ...hit, cached: true };
+  }
+  const usage = deps.usage || { estimatedCostUsd: 0, inputTokens: 0, outputTokens: 0, webSearches: 0 };
+  if (usage.estimatedCostUsd >= ORG_VERIFY_BUDGET_USD) return { deferred: true, score: null, outcome: 'pending' };
+
+  const listingUrl = org.listingUrl || '';
+  const orgWebsite = org.orgWebsite || '';
+  let orgs = [];
+  try {
+    orgs = deps.lookupPropublica
+      ? await deps.lookupPropublica(org.orgName)
+      : await defaultPropublica(org.orgName, { fetchImpl: deps.fetchImpl || globalThis.fetch, cacheDir, now });
+  } catch (err) {
+    deps.log?.(`  ${org.orgName} ProPublica: ${err.message}`);
+  }
+  const geo = org.address && deps.geocode ? await deps.geocode(org.address) : org.geo || null;
+  const mentionDomains = [];
+  if (org.aggregatorHost) mentionDomains.push(org.aggregatorHost);
+  const usageBox = { current: usage };
+  if (!deps.searchMentions && (deps.apiKey || process.env.ANTHROPIC_API_KEY) && usage.estimatedCostUsd < ORG_VERIFY_BUDGET_USD) {
+    try {
+      const more = await liveMentions(
+        { orgName: org.orgName, discovered: { city: org.city || '' } },
+        { fetchImpl: deps.fetchImpl || globalThis.fetch, apiKey: deps.apiKey ?? process.env.ANTHROPIC_API_KEY, cacheDir, now, usage: usageBox },
+      );
+      mentionDomains.push(...more);
+    } catch (err) {
+      deps.log?.(`  ${org.orgName} mentions: ${err.message}`);
+    }
+  } else if (deps.searchMentions) {
+    mentionDomains.push(...(await deps.searchMentions(org)));
+  }
+  const pageText = `${org.orgName} ${org.quote || ''} ${org.pageText || ''}`;
+  const checks = buildChecks({
+    orgName: org.orgName,
+    city: org.city || '',
+    listingUrl,
+    orgWebsite,
+    orgs,
+    directories: deps.directories || [],
+    geo,
+    homepageHtml: org.homepageHtml || '',
+    mentionDomains,
+    contentReply: org.contentReply || null,
+    pageText,
+  });
+  const rawHost = String(org.aggregatorHost || '');
+  const aggregatorHost = hostOf(rawHost.includes('://') ? rawHost : `https://${rawHost}`);
+  checks[2] = mentionScore(mentionDomains, {
+    orgHost: hostOf(orgWebsite || ''),
+    listingHost: hostOf(listingUrl),
+    allow: aggregatorHost ? [aggregatorHost] : [],
+  });
+  const decision = decideTrust(checks);
+  const result = {
+    score: decision.score,
+    outcome: decision.outcome,
+    checks: checks.map(({ id, passed, points, detail }) => ({ id, passed, points, detail })),
+    deferred: false,
+  };
+  if (cacheDir) cacheWrite(cacheDir, key, result, now);
+  Object.assign(usage, usageBox.current);
+  return result;
 }
 
 function checkedToday(source, now) {

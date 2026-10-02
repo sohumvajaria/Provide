@@ -93,7 +93,7 @@
     "adapter": "html-llm",
     "trusted": false,
     "defaultType": "food-drive",
-    "defaultAddress": "",
+    "defaultAddress": "414 E. Northwest Blvd., Winston-Salem, NC 27105",
     "defaultContactEmail": "volunteer@samaritanforsyth.org",
     "discovered": {
       "at": "2026-10-02T02:09:45.028Z",
@@ -102,5 +102,38 @@
       "city": "Winston-Salem",
       "evidenceQuote": "Monday – Friday from 9:00 a.m. to 11:00 a.m."
     }
+  },
+  {
+    "id": "handson-nwnc",
+    "orgName": "HandsOn Northwest North Carolina",
+    "url": "https://volunteer.handsonnwnc.org/need/",
+    "adapter": "galaxy",
+    "trusted": true,
+    "aggregator": true,
+    "defaultType": "other",
+    "defaultAddress": "",
+    "defaultContactEmail": ""
+  },
+  {
+    "id": "nccu-get-connected",
+    "orgName": "NCCU Get Connected",
+    "url": "https://nccu.galaxydigital.com/need/",
+    "adapter": "galaxy",
+    "trusted": true,
+    "aggregator": true,
+    "defaultType": "other",
+    "defaultAddress": "",
+    "defaultContactEmail": ""
+  },
+  {
+    "id": "idealist-nc",
+    "orgName": "Idealist",
+    "url": "https://www.idealist.org/en/volunteer-in-charlotte-nc",
+    "adapter": "idealist",
+    "trusted": true,
+    "aggregator": true,
+    "defaultType": "other",
+    "defaultAddress": "",
+    "defaultContactEmail": ""
   }
 ]

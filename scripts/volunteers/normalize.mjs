@@ -99,13 +99,14 @@ export function toItem(raw, source, geo, now) {
   const start = raw.start ? parseDateTime(raw.start) : null;
   const end = raw.end ? parseDateTime(raw.end) : null;
   const title = cleanText(raw.title);
+  const named = raw.orgName ? { ...source, orgName: raw.orgName } : source;
   const address = cleanAddress(raw.address) || cleanText(source.defaultAddress || '');
   const city = geo?.city || '';
   const website = /^https?:\/\//i.test(raw.signupUrl || '') ? raw.signupUrl : source.url;
 
   return orderKeys({
-    id: makeId(cleanText(source.orgName), title, city, start),
-    name: displayName(source, title),
+    id: makeId(cleanText(named.orgName), title, city, start),
+    name: displayName(named, title),
     description: cleanText(raw.description),
     type: inferType(raw, source),
     address,
@@ -122,6 +123,7 @@ export function toItem(raw, source, geo, now) {
     contactPhone: cleanText(raw.contactPhone),
     website,
     notes: cleanText(raw.notes),
+    ...(raw.orgName ? { orgName: raw.orgName } : {}),
     source: 'auto',
     sourceUrl: raw.sourceUrl || source.url,
     verifiedAt: now.toISOString(),

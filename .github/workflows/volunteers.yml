@@ -71,6 +71,7 @@ jobs:
         run: node scripts/volunteers/verify-org.mjs --reverify
 
       - name: Discover, validate, and merge
+        # Includes Idealist city pages and Galaxy Digital portal indexes.
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: node scripts/volunteers/run.mjs

@@ -6,6 +6,7 @@
  */
 import * as cheerio from 'cheerio';
 import { cleanText, createHttp, nyLocalToDate, toNyIso, truncate } from '../lib.mjs';
+import { missionBlock } from '../validate.mjs';
 
 const MONTHS = { Jan: 1, Feb: 2, Mar: 3, Apr: 4, May: 5, Jun: 6, Jul: 7, Aug: 8, Sep: 9, Oct: 10, Nov: 11, Dec: 12 };
 const DATE = '(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun) ([A-Z][a-z]{2}) (\\d{1,2}), (\\d{4})';
@@ -135,8 +136,56 @@ export function parseGalaxyDetail(html, pageUrl) {
   return out;
 }
 
+export const MAX_PORTAL_DETAILS = 8;
+
+/** Need-detail links on a Galaxy portal index page. */
+export function parseGalaxyIndex(html, pageUrl) {
+  const $ = cheerio.load(html);
+  const links = [];
+  const seen = new Set();
+  $('a[href*="need_id="]').each((_, a) => {
+    try {
+      const href = new URL($(a).attr('href'), pageUrl);
+      href.hash = '';
+      const url = href.href;
+      if (seen.has(url)) return;
+      seen.add(url);
+      links.push(url);
+    } catch {
+      /* skip a broken href */
+    }
+  });
+  return links;
+}
+
 export async function extract(source, ctx = {}) {
-  const http = ctx.http || createHttp();
-  const html = await http.crawl(source.url);
-  return parseGalaxyDetail(html, source.url);
+  const http = ctx.http || createHttp({ log: ctx.log });
+  const log = ctx.log || (() => {});
+  if (/need_id=/i.test(source.url)) {
+    const html = await http.crawl(source.url);
+    return parseGalaxyDetail(html, source.url);
+  }
+  const indexHtml = await http.crawl(source.url);
+  const links = parseGalaxyIndex(indexHtml, source.url).slice(0, source.maxDetails || MAX_PORTAL_DETAILS);
+  log(`  ${links.length} Galaxy need link(s) on ${source.url}`);
+  const out = [];
+  for (const link of links) {
+    let html;
+    try {
+      html = await http.crawl(link);
+    } catch (err) {
+      ctx.onDropped?.({ title: link, reason: `GET failed: ${err.message}` });
+      continue;
+    }
+    for (const row of parseGalaxyDetail(html, link)) {
+      const block = missionBlock(`${row.title} ${row.description}`);
+      if (block) {
+        ctx.onDropped?.({ title: row.title, reason: block });
+        continue;
+      }
+      row.orgName = row.locationName || row.title;
+      out.push(row);
+    }
+  }
+  return out;
 }

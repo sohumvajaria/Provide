@@ -100,6 +100,8 @@ describe('discover request', () => {
     assert.match(prompt, new RegExp(queries.cities.join(', ').replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
     assert.match(prompt, /Never invent or guess a URL/);
     assert.match(prompt, /cervistech\.com, foodshuttle\.galaxydigital\.com/);
+    assert.match(prompt, /volunteer opportunities/);
+    assert.match(prompt, /meals on wheels volunteer/);
   });
 
   it('keeps worst-case search spend inside the per-run budget', () => {
@@ -147,8 +149,8 @@ describe('discover verification', () => {
     assert.deepEqual(
       dropped.map((d) => [d.orgName, d.reason]),
       [
-        ['Second Harvest Food Bank of Metrolina', 'url already in sources.json'],
         ['Inter-Faith Food Shuttle', 'domain foodshuttle.galaxydigital.com already in sources.json'],
+        ['Second Harvest Food Bank of Metrolina', 'url already in sources.json'],
         ['Fixture Pantry Again', 'domain pantry.example.net already returned earlier in this run'],
         ['Fixture Gone Clinic', 'GET failed: HTTP 404 for https://gone.example.com/shifts'],
         ['Fixture Invented Kitchen', 'evidenceQuote not found on page'],
