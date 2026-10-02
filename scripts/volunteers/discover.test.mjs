@@ -93,16 +93,20 @@ describe('discover request', () => {
     assert.equal(url, 'https://api.anthropic.com/v1/messages');
     assert.equal(init.headers['x-api-key'], 'test-key');
     assert.equal(body.model, 'claude-haiku-4-5');
-    assert.deepEqual(body.tools.map((t) => [t.type, t.name, t.max_uses]), [['web_search_20250305', 'web_search', discover.MAX_SEARCHES]]);
+    assert.deepEqual(body.tools.map((t) => [t.type, t.name, t.max_uses]), [['web_search_20250305', 'web_search', discover.SEARCHES_PER_CALL]]);
     const prompt = body.messages[0].content;
+    const queries = discover.querySetFor(NOW);
     assert.match(prompt, /DATED, sign-up-able volunteer shifts/);
-    assert.match(prompt, /Charlotte, Raleigh, Durham, Greensboro, Winston-Salem, Asheville, Wilmington/);
+    assert.match(prompt, new RegExp(queries.cities.join(', ').replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
     assert.match(prompt, /Never invent or guess a URL/);
     assert.match(prompt, /cervistech\.com, foodshuttle\.galaxydigital\.com/);
   });
 
-  it('keeps worst-case spend under the per-run budget for searches', () => {
-    assert.ok(discover.MAX_SEARCHES * 0.01 <= discover.BUDGET_USD / 2);
+  it('keeps worst-case search spend inside the per-run budget', () => {
+    assert.equal(discover.MAX_SEARCHES, 25);
+    assert.equal(discover.SEARCHES_PER_CALL, 5);
+    assert.equal(discover.BUDGET_USD, 0.3);
+    assert.ok(discover.MAX_SEARCHES * 0.01 <= discover.BUDGET_USD);
     assert.deepEqual(
       discover.estimateCost({ input_tokens: 21450, output_tokens: 612, server_tool_use: { web_search_requests: 3 } }),
       { inputTokens: 21450, outputTokens: 612, webSearches: 3, estimatedCostUsd: 0.0545 },
@@ -221,6 +225,8 @@ describe('discover dated-shift check', () => {
     assert.equal(discover.hasDatedShifts('Volunteer shifts: Oct 7, Oct 14', now), true);
     assert.equal(discover.hasDatedShifts('Volunteer shift: Oct 7', now), false, 'one date');
     assert.equal(discover.hasDatedShifts('Pantry open Oct 7 and Oct 14', now), false, 'no volunteer or shift');
+    assert.equal(discover.hasListableShifts('Volunteer every Wednesday from 10:00 AM to noon', now), true);
+    assert.equal(discover.hasListableShifts('Volunteer Mondays: 9:00AM', now), false);
   });
 
   const candidate = (url, evidenceQuote, orgName = 'Fixture Org') => ({ orgName, url, platform: 'other', city: 'Durham', evidenceQuote });
@@ -267,7 +273,23 @@ describe('discover dated-shift check', () => {
 });
 
 describe('discover main', () => {
-  const deps = (paths) => ({ paths, fetchImpl: apiFetch(), http: fakeHttp(), render: staticRender(), apiKey: 'k', log: () => {} });
+  const stoppingFetch = () => {
+    const first = apiFetch();
+    let calls = 0;
+    return async (url, init) => {
+      calls += 1;
+      if (calls > 1) {
+        const body = {
+          content: [{ type: 'text', text: '[]' }],
+          stop_reason: 'end_turn',
+          usage: { input_tokens: 1, output_tokens: 1, server_tool_use: { web_search_requests: 0 } },
+        };
+        return { ok: true, status: 200, json: async () => body, text: async () => JSON.stringify(body) };
+      }
+      return first(url, init);
+    };
+  };
+  const deps = (paths) => ({ paths, fetchImpl: stoppingFetch(), http: fakeHttp(), render: staticRender(), apiKey: 'k', log: () => {} });
 
   it('appends untrusted sources that run.mjs can load, and writes the report', async () => {
     const paths = tempPaths();

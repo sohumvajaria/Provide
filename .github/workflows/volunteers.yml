@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       discover:
-        description: 'Run source discovery (normally Mondays only)'
+        description: 'Run source discovery (normally every 3rd UTC day)'
         type: boolean
         default: false
 
@@ -46,17 +46,27 @@ jobs:
         run: node --test
 
       # Best effort: a failed discovery should not block the daily scrape.
-      - name: Discover new sources (Mondays, or when requested)
+      # Day-of-year, not day-of-month: a */3 cron resets on the 1st of each month.
+      - name: Discover new sources (every 3 days, or when requested)
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           DISCOVER_INPUT: ${{ inputs.discover }}
         run: |
-          if [ "$(date -u +%u)" = "1" ] || [ "$DISCOVER_INPUT" = "true" ]; then
+          day=$(date -u +%j)
+          day=$((10#$day))
+          if [ $((day % 3)) -eq 0 ] || [ "$DISCOVER_INPUT" = "true" ]; then
             node scripts/volunteers/discover.mjs
+            node scripts/volunteers/verify-org.mjs --new
           else
-            echo "Not Monday and discover input not set; skipping source discovery."
+            echo "UTC day-of-year $day is not divisible by 3 and discover input is not set; skipping source discovery."
           fi
+
+      - name: Re-verify untrusted and auto-verified sources
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: node scripts/volunteers/verify-org.mjs --reverify
 
       - name: Discover, validate, and merge
         env:
@@ -71,6 +81,7 @@ jobs:
           path: |
             scripts/volunteers/reports/last-run.json
             scripts/volunteers/reports/discovered.json
+            scripts/volunteers/reports/verify.json
           if-no-files-found: warn
 
       - name: Commit data changes

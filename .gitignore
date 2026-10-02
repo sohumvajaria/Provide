@@ -4,3 +4,4 @@ data/.cache/
 .env
 scripts/volunteers/reports/*
 !scripts/volunteers/reports/last-run.json
+scripts/volunteers/cache/

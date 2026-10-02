@@ -158,6 +158,12 @@
       const foundOn = foundOnHost
         ? `<p class="vol-result-meta"><strong>Found on:</strong> <a class="vol-result-link" href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(foundOnHost)}</a></p>`
         : '';
+      const verifiedVia =
+        item.source === 'manual'
+          ? '<p class="vol-result-meta">Verified by Provide team</p>'
+          : item.verifiedVia
+            ? `<p class="vol-result-meta"><strong>Verified via:</strong> ${escapeHtml(item.verifiedVia)}</p>`
+            : '';
 
       li.innerHTML = `
         <div class="vol-result-top">
@@ -175,6 +181,7 @@
         <p class="vol-result-meta"><strong>When:</strong> ${escapeHtml(item.scheduleSummary)}</p>
         <p class="vol-result-meta"><strong>Where:</strong> ${escapeHtml(item.address)}</p>
         ${foundOn}
+        ${verifiedVia}
         ${item.notes ? `<p class="vol-result-notes">${escapeHtml(item.notes)}</p>` : ''}
         <div class="vol-result-actions">
           <a class="vol-result-link" href="${mapsUrl}" target="_blank" rel="noopener noreferrer">Directions</a>
@@ -249,7 +256,7 @@
     });
   });
 
-  fetch('data/volunteer-opportunities.json')
+  fetch(`data/volunteer-opportunities.json?t=${Date.now()}`, { cache: 'no-store' })
     .then((res) => {
       if (!res.ok) throw new Error('Failed to load opportunities');
       return res.json();

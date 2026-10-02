@@ -20,6 +20,7 @@ import * as htmlLlm from './adapters/html-llm.mjs';
 import * as icalAdapter from './adapters/ical.mjs';
 import * as jsonld from './adapters/jsonld.mjs';
 import { TYPES, createGeocoder, createHttp, nyDateString } from './lib.mjs';
+import { AUTO_TRUST_RAMP, MAX_PER_SOURCE, applyPublishLimits, verifiedViaLine } from './limits.mjs';
 import { diff, mergeRun, sortItems, withProvenance } from './merge.mjs';
 import { toItem } from './normalize.mjs';
 import { createRenderer } from './render.mjs';
@@ -43,7 +44,6 @@ export const PATHS = {
   pending: join(ROOT, 'data', 'volunteer-pending.json'),
   report: join(HERE, 'reports', 'last-run.json'),
 };
-const MAX_PER_SOURCE = 10;
 /** Abort the live-file write when trusted raw listings fall below this fraction of the last successful run. */
 export const RAW_KEEP_FRACTION = 0.3;
 
@@ -79,7 +79,7 @@ export function loadSources(path = PATHS.sources) {
   return list.map((entry, i) => {
     const parsed = SourceEntry.safeParse(entry);
     if (!parsed.success) throw new Error(`sources.json entry ${i}: ${parsed.error.issues[0].message}`);
-    return parsed.data;
+    return { ...entry, ...parsed.data };
   });
 }
 
@@ -155,6 +155,14 @@ export async function processSource(source, ctx) {
 }
 
 function summaryMarkdown({ now, results, liveDiff, pendingDiff, live, pending, rejected, dryRun, abortNote }) {
+  const byUrl = new Map(results.map((r) => [r.source.url, r.source]));
+  const orgNames = new Set();
+  const cityNames = new Set();
+  for (const item of live) {
+    const src = byUrl.get(item.sourceUrl);
+    orgNames.add(src?.orgName || (item.source === 'manual' ? 'Provide team' : item.sourceUrl || item.id));
+    if (item.city) cityNames.add(item.city);
+  }
   const lines = [
     abortNote || '',
     `### Volunteer opportunities ${dryRun ? '(dry run) ' : ''}${nyDateString(now)}`,
@@ -169,11 +177,16 @@ function summaryMarkdown({ now, results, liveDiff, pendingDiff, live, pending, r
     `Live: +${liveDiff.added.length} added, ${liveDiff.updated.length} updated, -${liveDiff.removed.length} removed. ` +
       `Pending: +${pendingDiff.added.length} added, ${pendingDiff.updated.length} updated, -${pendingDiff.removed.length} removed.`,
     '',
-    '| Source | Trusted | Status | Raw | Valid |',
-    '|---|---|---|---|---|',
-    ...results.map(
-      (r) => `| ${r.source.id} | ${r.source.trusted ? 'yes' : 'no'} | ${sourceStatus(r)} | ${r.rawCount || 0} | ${r.valid.length} |`
-    ),
+    `| Distinct orgs | ${orgNames.size} |`,
+    `| Distinct cities | ${cityNames.size} |`,
+    '',
+    '| Source | Trusted | Trust source | Score | Status | Raw | Valid | Published |',
+    '|---|---|---|---|---|---|---|---|',
+    ...results.map((r) => {
+      const score = r.source.verification?.score;
+      const trustSource = r.source.trustSource || (r.source.trusted ? 'manual' : '');
+      return `| ${r.source.id} | ${r.source.trusted ? 'yes' : 'no'} | ${trustSource} | ${score ?? ''} | ${sourceStatus(r)} | ${r.rawCount || 0} | ${r.validated ?? r.valid.length} | ${r.published ?? r.valid.length} |`;
+    }),
   ];
   return `${lines.filter((line, i) => line !== '' || i > 0).join('\n')}\n`;
 }
@@ -259,7 +272,18 @@ export async function main(argv = process.argv.slice(2), deps = {}) {
   for (const r of results) {
     r.stale = liveSourceUrls.has(r.source.url) && !(r.ok && r.rawCount > 0);
     if (r.stale) log(`  ${r.source.id} marked stale; previous live items kept (expired ones still drop)`);
+    r.validated = r.valid.length;
   }
+
+  const limited = applyPublishLimits(results, nyDateString(now));
+  for (const r of results) {
+    const via = verifiedViaLine(r.source.verification?.checks);
+    const next = (limited.validBySource.get(r.source.id) || []).map((item) => (via ? { ...item, verifiedVia: via } : item));
+    r.valid = next;
+    r.published = next.length;
+  }
+  rejected.push(...limited.dropped);
+  if (limited.publishedFromNewTrust) log(`Published ${limited.publishedFromNewTrust} item(s) from sources auto-trusted today (cap ${AUTO_TRUST_RAMP})`);
 
   const failedAll = results.every((r) => !r.ok);
   const merged = mergeRun({ live: liveBefore, pending: pendingBefore, results, sources: allSources, now });

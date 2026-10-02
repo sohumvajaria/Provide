@@ -1,16 +1,17 @@
 #!/usr/bin/env node
 /**
- * Weekly source discovery: ask Claude Haiku (with server-side web search) for
- * public pages that list dated, sign-up-able volunteer shifts at NC food,
- * water, and health organizations, verify each page ourselves, and append the
- * survivors to sources.json as untrusted sources.
+ * every 3 days (UTC day-of-year divisible by 3) or when asked. Ask Claude Haiku
+ * (with server-side web search) for public pages that list dated, sign-up-able
+ * volunteer shifts at NC food, water, and health organizations, verify each
+ * page ourselves, and append the survivors to sources.json as untrusted sources.
  *
  *   node scripts/volunteers/discover.mjs             append to sources.json, write reports/discovered.json
  *   node scripts/volunteers/discover.mjs --dry-run   print what would be added, write nothing
  *
  * A candidate is only added when its page (static, platform shortcut, or
  * Playwright render, same as the html-llm adapter) shows at least 2 dates in
- * the next 60 days and the word "volunteer" or "shift".
+ * the next 60 days, or a repeating weekday-and-time schedule, and the word
+ * "volunteer" or "shift".
  *
  * New sources are always trusted:false, so their shifts only reach
  * data/volunteer-pending.json. This script never changes an existing entry.
@@ -38,53 +39,99 @@ const API_URL = 'https://api.anthropic.com/v1/messages';
 // web_search_20260209 and later add dynamic filtering, which needs Claude 4.6+;
 // on Haiku 4.5 they only work with allowed_callers ["direct"], which is this tool.
 export const WEB_SEARCH_TOOL = 'web_search_20250305';
-// $10 per 1,000 searches, so 5 searches is $0.05 before tokens.
-export const MAX_SEARCHES = 5;
+export const MAX_SEARCHES = 25;
+export const SEARCHES_PER_CALL = 5;
 const MAX_OUTPUT_TOKENS = 2000;
-export const MAX_NEW_SOURCES = 5;
+export const MAX_NEW_SOURCES = 15;
 const MIN_QUOTE_CHARS = 20;
 export const MIN_FUTURE_DATES = 2;
 export const DATE_WINDOW_DAYS = 60;
-export const BUDGET_USD = 0.1;
+export const BUDGET_USD = 0.3;
 const PRICE = { inputPerMTok: 1, outputPerMTok: 5, cacheWritePerMTok: 1.25, cacheReadPerMTok: 0.1, perSearch: 0.01 };
 
-export const PLATFORMS = ['cervis', 'galaxydigital', 'signupgenius', 'volunteerhub', 'other'];
-export const PRIORITY_CITIES = ['Charlotte', 'Raleigh', 'Durham', 'Greensboro', 'Winston-Salem', 'Asheville', 'Wilmington'];
+export const PLATFORMS = ['cervis', 'galaxydigital', 'signupgenius', 'volunteerhub', 'volunteermatters', 'justserve', 'idealist', 'volunteermatch', 'handson', 'other'];
+export const CITIES = [
+  'Charlotte', 'Raleigh', 'Durham', 'Greensboro', 'Winston-Salem', 'Fayetteville', 'Wilmington', 'Asheville', 'Cary',
+  'High Point', 'Concord', 'Gastonia', 'Chapel Hill', 'Rocky Mount', 'Greenville', 'Hickory', 'Boone', 'Jacksonville',
+];
+export const CATEGORIES = [
+  'food bank shifts',
+  'food pantry volunteer',
+  'soup kitchen meal service volunteer',
+  'community garden volunteer',
+  'meal delivery Meals on Wheels volunteer',
+  'free charitable clinic volunteer',
+  'health fair screening volunteer',
+  'water distribution disaster relief volunteer',
+  'community fridge volunteer',
+];
+export const PLATFORM_QUERIES = [
+  'site:galaxydigital.com North Carolina volunteer shifts',
+  'site:cervistech.com/acts/webreg North Carolina food bank volunteer',
+  'site:volunteerhub.com North Carolina food pantry volunteer',
+  'site:signupgenius.com North Carolina soup kitchen volunteer',
+  'site:volunteermatters.org North Carolina food volunteer',
+  'site:justserve.org North Carolina food pantry',
+  'site:idealist.org North Carolina volunteer food bank',
+  'site:volunteermatch.org North Carolina food volunteer',
+  'HandsOn North Carolina food pantry volunteer shifts',
+];
+
+/** Rotate cities, categories, and platform queries by New York weekday. */
+export function querySetFor(now) {
+  const day = nyParts(now).weekday;
+  return {
+    day,
+    cities: CITIES.filter((_, i) => i % 7 === day),
+    categories: CATEGORIES.filter((_, i) => i % 7 === day || i % 7 === (day + 3) % 7),
+    platforms: PLATFORM_QUERIES.filter((_, i) => i % 7 === day),
+  };
+}
 const CERVIS_PATH = /\/acts\/webreg\/eventdetail\.php/i;
 
 export const Candidate = z.object({
   orgName: z.string().min(2).max(200),
-  url: z.string().url().max(1000).regex(/^https?:\/\//i, 'url must be http(s)'),
+  url: z.string().url().max(1000).regex(/^https?:\/\//i, 'url must be http(s)').optional(),
+  listingUrl: z.string().url().max(1000).regex(/^https?:\/\//i, 'url must be http(s)').optional(),
+  orgWebsite: z.string().max(1000).nullable().optional(),
   platform: z.enum(PLATFORMS),
   city: z.string().max(80).nullable().default(null),
+  address: z.string().max(300).nullable().optional(),
+  contactEmail: z.string().max(200).nullable().optional(),
   evidenceQuote: z.string().min(1).max(500),
-});
+}).refine((row) => row.url || row.listingUrl, { message: 'listing url is required', path: ['url'] });
 
 export function buildPrompt(sources, now) {
   const knownHosts = [...new Set(sources.map((s) => hostOf(s.url)).filter(Boolean))].sort();
+  const queries = querySetFor(now);
   return [
     'You find volunteer signup pages for Provide, a North Carolina food, water, and health access site.',
     `Today is ${nyDateString(now)} (America/New_York).`,
     '',
-    'Task: use web search to find public web pages that list DATED, sign-up-able volunteer shifts (specific dates and times a volunteer can register for) at food, water, or health organizations in North Carolina: food banks, food pantries, soup kitchens, free clinics, and water distribution.',
-    `Prioritize these cities: ${PRIORITY_CITIES.join(', ')}.`,
-    'Good pages are shift or event signup pages on platforms such as CERVIS (URLs containing acts/webreg/eventdetail.php), Galaxy Digital, SignUpGenius, or VolunteerHub, or an organization page with a dated shift calendar.',
-    'Skip general "volunteer with us" pages with no dated shifts, fundraisers, galas, races, donation drives for money, job postings, and organizations outside North Carolina.',
+    'Task: use web search for public pages that list DATED, sign-up-able volunteer shifts, or a repeating weekday schedule with times, at food, water, or health organizations in North Carolina.',
+    `Search these cities today: ${queries.cities.join(', ') || CITIES.slice(0, 3).join(', ')}.`,
+    `Search these categories today: ${queries.categories.join('; ')}.`,
+    `Also run these platform queries: ${queries.platforms.join(' | ') || PLATFORM_QUERIES[0]}.`,
+    'Prefer pages that list dated shifts on Galaxy Digital, CERVIS (acts/webreg), VolunteerHub, SignUpGenius, VolunteerMatters, HandsOn, JustServe, Idealist, or VolunteerMatch.',
+    'Skip general "volunteer with us" pages with no dates and no repeating schedule, fundraisers, galas, races, donation drives for money, job postings, and organizations outside North Carolina.',
     `Skip anything on these domains, which are already known: ${knownHosts.join(', ') || '(none)'}.`,
     '',
     'Rules:',
-    '- Only return pages you actually saw in search results. Never invent or guess a URL or organization.',
-    '- evidenceQuote must be a short passage (one sentence, or a date and time line) copied verbatim from that page that shows dated shifts. Do not paraphrase.',
+    '- Only return pages you actually saw in search results. Never invent or guess a URL, organization, address, or email.',
+    '- orgWebsite is the organization\'s own site when a result shows it, otherwise null.',
+    '- listingUrl is the shift or signup page.',
+    '- address and contactEmail only when that exact text is on the page, otherwise null.',
+    '- evidenceQuote must be a short passage copied verbatim from that page that shows dated shifts or the repeating schedule. Do not paraphrase.',
     '- city is the North Carolina city of the shifts, or null if the page does not say.',
     '- platform is one of: ' + PLATFORMS.join(', ') + '.',
     `- Return at most ${MAX_NEW_SOURCES * 2} results. If you find nothing that fits, return [].`,
     '',
     'Respond with JSON only, no prose, exactly this shape:',
-    '[{"orgName":"","url":"","platform":"cervis|galaxydigital|signupgenius|volunteerhub|other","city":""|null,"evidenceQuote":""}]',
+    '[{"orgName":"","orgWebsite":""|null,"listingUrl":"","platform":"cervis|galaxydigital|signupgenius|volunteerhub|volunteermatters|justserve|idealist|volunteermatch|handson|other","city":""|null,"address":""|null,"contactEmail":""|null,"evidenceQuote":""}]',
   ].join('\n');
 }
 
-export function requestBody(prompt) {
+export function requestBody(prompt, maxUses = SEARCHES_PER_CALL) {
   return {
     model: MODEL,
     max_tokens: MAX_OUTPUT_TOKENS,
@@ -94,7 +141,7 @@ export function requestBody(prompt) {
       {
         type: WEB_SEARCH_TOOL,
         name: 'web_search',
-        max_uses: MAX_SEARCHES,
+        max_uses: maxUses,
         user_location: { type: 'approximate', region: 'North Carolina', country: 'US', timezone: 'America/New_York' },
       },
     ],
@@ -119,7 +166,7 @@ export function estimateCost(usage = {}) {
 }
 
 /** One Messages API call with web search. Returns the reply text, usage, and stop reason. */
-export async function callModel(prompt, { apiKey = process.env.ANTHROPIC_API_KEY, fetchImpl = globalThis.fetch } = {}) {
+export async function callModel(prompt, { apiKey = process.env.ANTHROPIC_API_KEY, fetchImpl = globalThis.fetch, maxUses = SEARCHES_PER_CALL } = {}) {
   if (!apiKey) throw new Error('ANTHROPIC_API_KEY is not set');
   const res = await fetchImpl(API_URL, {
     method: 'POST',
@@ -128,7 +175,7 @@ export async function callModel(prompt, { apiKey = process.env.ANTHROPIC_API_KEY
       'x-api-key': apiKey,
       'anthropic-version': '2023-06-01',
     },
-    body: JSON.stringify(requestBody(prompt)),
+    body: JSON.stringify(requestBody(prompt, maxUses)),
     signal: AbortSignal.timeout(180000),
   });
   if (!res.ok) throw new Error(`Anthropic API HTTP ${res.status}: ${(await res.text()).slice(0, 200)}`);
@@ -168,11 +215,16 @@ export function parseReply(text) {
       continue;
     }
     const c = parsed.data;
+    const url = (c.listingUrl || c.url || '').trim();
+    const website = c.orgWebsite && /^https?:\/\//i.test(c.orgWebsite) ? c.orgWebsite.trim() : '';
     candidates.push({
       orgName: cleanText(c.orgName),
-      url: c.url.trim(),
+      url,
+      orgWebsite: website,
       platform: c.platform,
       city: c.city ? cleanText(c.city) : null,
+      address: c.address ? cleanText(c.address) : '',
+      contactEmail: c.contactEmail ? cleanText(c.contactEmail) : '',
       evidenceQuote: cleanText(c.evidenceQuote),
     });
   }
@@ -242,6 +294,19 @@ export function hasDatedShifts(text, now) {
   return /\b(volunteer|shift)/i.test(text) && futureDates(text, now).length >= MIN_FUTURE_DATES;
 }
 
+/** "every Monday, 9 AM" style pages, which recurrence expansion can turn into dates. */
+export function hasRecurringSchedule(text) {
+  return (
+    /\b(every|each|weekly)\b/i.test(text) &&
+    /\b(mondays?|tuesdays?|wednesdays?|thursdays?|fridays?|saturdays?|sundays?)\b/i.test(text) &&
+    /\b(\d{1,2}(?::\d{2})?\s*(?:a\.?m\.?|p\.?m\.?)|noon)\b/i.test(text)
+  );
+}
+
+export function hasListableShifts(text, now) {
+  return /\b(volunteer|shift)/i.test(text) && (futureDates(text, now).length >= MIN_FUTURE_DATES || hasRecurringSchedule(text));
+}
+
 const ADDRESS_RE =
   /\b\d{1,6}[A-Za-z]?(?:-[A-Za-z0-9]+)?\s+[A-Za-z0-9.'# -]{2,60}?,\s*(?:[A-Za-z0-9.'# -]{1,40},\s*)?[A-Za-z .'-]{2,40},?\s+(?:NC|North Carolina)\b,?\s*\d{5}(?:-\d{4})?/;
 
@@ -283,15 +348,23 @@ function uniqueId(base, taken) {
 export function toSourceEntry(candidate, html, takenIds, now) {
   const pageText = pageToText(html, candidate.url);
   const isCervis = CERVIS_PATH.test(new URL(candidate.url).pathname);
+  const pageAddress = addressFromPage(pageText);
+  const quotedAddress = candidate.address && quoteInText(pageText, candidate.address) ? candidate.address : '';
+  const pageEmail = emailFromPage(html);
+  const quotedEmail = candidate.contactEmail && quoteInText(pageText, candidate.contactEmail) ? candidate.contactEmail : '';
+  const orgWebsite = candidate.orgWebsite && (hostOf(candidate.orgWebsite) === hostOf(candidate.url) || quoteInText(pageText, candidate.orgWebsite) || pageText.includes(hostOf(candidate.orgWebsite)))
+    ? candidate.orgWebsite
+    : '';
   return {
     id: uniqueId(`${candidate.orgName} ${candidate.city || hostOf(candidate.url)}`, takenIds),
     orgName: candidate.orgName,
     url: candidate.url,
+    ...(orgWebsite ? { orgWebsite } : {}),
     adapter: isCervis ? 'cervis' : 'html-llm',
     trusted: false,
     defaultType: typeFromPage(html, pageText),
-    defaultAddress: addressFromPage(pageText),
-    defaultContactEmail: emailFromPage(html),
+    defaultAddress: pageAddress || quotedAddress,
+    defaultContactEmail: pageEmail || quotedEmail,
     discovered: {
       at: now.toISOString(),
       by: 'discover.mjs',
@@ -348,7 +421,7 @@ export async function verifyCandidates(candidates, { sources, http, render, now,
       drop(c, 'evidenceQuote not found on page');
       continue;
     }
-    if (!hasDatedShifts(page.text, now)) {
+    if (!hasListableShifts(page.text, now)) {
       drop(c, 'no dated shifts');
       continue;
     }
@@ -382,13 +455,51 @@ export async function main(argv = process.argv.slice(2), deps = {}) {
   const sources = readJson(paths.sources, null);
   if (!Array.isArray(sources)) throw new Error(`${paths.sources} must be a JSON array`);
 
-  log(`Asking ${MODEL} with ${WEB_SEARCH_TOOL} (max ${MAX_SEARCHES} searches)...`);
-  const reply = await callModel(buildPrompt(sources, now), { apiKey: deps.apiKey ?? process.env.ANTHROPIC_API_KEY, fetchImpl: deps.fetchImpl });
-  const usage = estimateCost(reply.usage);
-  log(`  stop_reason=${reply.stopReason} searches=${usage.webSearches} tokens in/out=${usage.inputTokens}/${usage.outputTokens} est. $${usage.estimatedCostUsd.toFixed(4)}`);
-  if (usage.estimatedCostUsd > BUDGET_USD) log(`  WARNING: estimated cost is over the $${BUDGET_USD} per-run budget`);
+  log(`Asking ${MODEL} with ${WEB_SEARCH_TOOL} (max ${MAX_SEARCHES} searches, $${BUDGET_USD} cap)...`);
+  const queries = querySetFor(now);
+  log(`  weekday ${queries.day}: ${queries.cities.join(', ')}`);
+  let usage = { inputTokens: 0, outputTokens: 0, webSearches: 0, estimatedCostUsd: 0 };
+  let stopReason = null;
+  const texts = [];
+  while (usage.webSearches < MAX_SEARCHES) {
+    const room = MAX_SEARCHES - usage.webSearches;
+    const maxUses = Math.min(SEARCHES_PER_CALL, room);
+    if (usage.estimatedCostUsd + maxUses * PRICE.perSearch > BUDGET_USD) {
+      log(`  stopping before the next search: est. $${usage.estimatedCostUsd.toFixed(4)} plus ${maxUses} searches would pass $${BUDGET_USD}`);
+      break;
+    }
+    const reply = await callModel(buildPrompt(sources, now), {
+      apiKey: deps.apiKey ?? process.env.ANTHROPIC_API_KEY,
+      fetchImpl: deps.fetchImpl,
+      maxUses,
+    });
+    const part = estimateCost(reply.usage);
+    usage = {
+      inputTokens: usage.inputTokens + part.inputTokens,
+      outputTokens: usage.outputTokens + part.outputTokens,
+      webSearches: usage.webSearches + part.webSearches,
+      estimatedCostUsd: Math.round((usage.estimatedCostUsd + part.estimatedCostUsd) * 10000) / 10000,
+    };
+    stopReason = reply.stopReason;
+    texts.push(reply.text);
+    log(`  stop_reason=${reply.stopReason} searches=${part.webSearches} est. $${usage.estimatedCostUsd.toFixed(4)}`);
+    if (part.webSearches < 1 || usage.estimatedCostUsd >= BUDGET_USD) break;
+  }
 
-  const { candidates, dropped: malformed, parsed } = parseReply(reply.text);
+  const parsedReplies = texts.map((text) => parseReply(text));
+  const seen = new Set();
+  const candidates = [];
+  const malformed = [];
+  let parsed = false;
+  for (const part of parsedReplies) {
+    if (part.parsed) parsed = true;
+    malformed.push(...part.dropped);
+    for (const candidate of part.candidates) {
+      if (seen.has(candidate.url)) continue;
+      seen.add(candidate.url);
+      candidates.push(candidate);
+    }
+  }
   if (!parsed) log('  model reply had no JSON array; treating as no results');
   log(`  ${candidates.length} candidate(s), ${malformed.length} malformed`);
 
@@ -408,7 +519,7 @@ export async function main(argv = process.argv.slice(2), deps = {}) {
     dryRun: args.dryRun,
     model: MODEL,
     tool: WEB_SEARCH_TOOL,
-    stopReason: reply.stopReason,
+    stopReason,
     usage,
     candidates: candidates.length,
     added: added.map((s) => ({

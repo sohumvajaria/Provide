@@ -208,6 +208,7 @@ export const PublishedItem = z.object({
   source: z.enum(['manual', 'auto']),
   sourceUrl: z.string(),
   verifiedAt: z.string(),
+  verifiedVia: z.string().optional(),
 });
 
 export const PublishedFile = z.object({

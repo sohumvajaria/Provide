@@ -1,5 +1,11 @@
 Options -Indexes
 
+<IfModule mod_headers.c>
+  <FilesMatch "^volunteer-opportunities\.json$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
+
 # /.well-known/ must stay reachable for SSL certificate validation (AutoSSL / Let's Encrypt).
 RedirectMatch 403 ^/(\.github|\.cursor|\.git|scripts)(/|$)
 RedirectMatch 403 /\.(?!well-known(/|$))
