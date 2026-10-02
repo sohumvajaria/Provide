@@ -352,8 +352,10 @@ export function createHttp({ fetchImpl = globalThis.fetch, minIntervalMs = 1000,
     }
     const delayMs = Math.max(minIntervalMs, Math.min(30, group.crawlDelay || 0) * 1000);
     const res = await raw(url, { ...opts, delayMs });
+    const text = await res.text();
+    log(`  HTTP ${res.status} ${Buffer.byteLength(text)} bytes ${url}`);
     if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
-    return res.text();
+    return text;
   }
 
   /** True when the URL answers 2xx/3xx to HEAD, or to GET if HEAD is refused. */

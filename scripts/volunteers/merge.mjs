@@ -4,9 +4,11 @@
  * - Manual items are kept as-is (they only gain source/sourceUrl/verifiedAt
  *   provenance keys) and are removed only once expired.
  * - Any item whose scheduleEnd is more than 1 day past is dropped.
- * - For each source that ran successfully, its auto items are replaced by
- *   what the source lists today (refresh + removal). Sources that failed
- *   keep their previous items; sources removed from sources.json lose them.
+ * - An auto item is removed only when its source was fetched successfully and
+ *   returned at least one raw listing, and the item is no longer in that
+ *   result. A failed fetch, or a successful fetch with 0 raw listings, keeps
+ *   the previous items (expired ones are still pruned). Sources removed from
+ *   sources.json lose their items.
  * - Trusted sources publish live. Untrusted sources go to pending, except
  *   items a human already approved into the live file, which stay live and
  *   are refreshed there.
@@ -59,8 +61,14 @@ export function diff(before, after) {
   return { added, removed, updated, changed: added.length + removed.length + updated.length > 0 };
 }
 
+/** True when this result may replace the source's previous auto items. */
+export function isAuthoritative(result) {
+  const raw = result?.rawCount ?? result?.valid?.length ?? 0;
+  return !!result?.ok && raw > 0;
+}
+
 /**
- * @param {{ live: object[], pending: object[], results: { source: object, ok: boolean, valid: object[] }[], sources: object[], now: Date }} input
+ * @param {{ live: object[], pending: object[], results: { source: object, ok: boolean, rawCount?: number, valid: object[] }[], sources: object[], now: Date }} input
  * @returns {{ live: object[], pending: object[] }}
  */
 export function mergeRun({ live, pending, results, sources, now }) {
@@ -70,14 +78,14 @@ export function mergeRun({ live, pending, results, sources, now }) {
   const liveAuto = liveItems.filter((i) => i.source === 'auto');
 
   const known = new Set(sources.map((s) => s.url));
-  const succeeded = new Map(results.filter((r) => r.ok).map((r) => [r.source.url, r]));
-  const keepPrevious = (item) => known.has(item.sourceUrl) && !succeeded.has(item.sourceUrl);
+  const authoritative = new Map(results.filter(isAuthoritative).map((r) => [r.source.url, r]));
+  const keepPrevious = (item) => known.has(item.sourceUrl) && !authoritative.has(item.sourceUrl);
 
   const approvedIds = new Set(liveAuto.map((i) => i.id));
   const nextLive = [...manual, ...liveAuto.filter(keepPrevious)];
   const nextPending = pendingItems.filter(keepPrevious);
 
-  for (const { source, valid } of succeeded.values()) {
+  for (const { source, valid } of authoritative.values()) {
     for (const item of valid) {
       if (source.trusted || approvedIds.has(item.id)) nextLive.push(item);
       else nextPending.push(item);

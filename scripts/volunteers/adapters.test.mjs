@@ -7,7 +7,8 @@
  * never launched: rendering is a mock passed as ctx.render.
  */
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { existsSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { describe, it } from 'node:test';
 import { fileURLToPath } from 'node:url';
@@ -16,6 +17,7 @@ import * as cervis from './adapters/cervis.mjs';
 import * as htmlLlm from './adapters/html-llm.mjs';
 import * as icalAdapter from './adapters/ical.mjs';
 import * as jsonld from './adapters/jsonld.mjs';
+import { main, processSource, rawTrustedCollapsed } from './run.mjs';
 
 const FIX = join(dirname(fileURLToPath(import.meta.url)), 'fixtures');
 const read = (name) => readFileSync(join(FIX, name), 'utf8');
@@ -466,3 +468,123 @@ describe('html-llm page loading', () => {
     assert.deepEqual(render.calls, [url]);
   });
 });
+
+describe('cervis regression (page saved 2026-10-01)', () => {
+  const source = {
+    id: 'fbcenc-warehouse-raleigh',
+    orgName: 'Food Bank of Central & Eastern NC',
+    url: 'https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console',
+    adapter: 'cervis',
+    trusted: true,
+    defaultType: 'packing',
+    defaultAddress: '1924 Capital Boulevard, Raleigh, NC 27604',
+    defaultContactEmail: 'volunteerservices@foodbankcenc.org',
+  };
+
+  it('keeps the plain HTML adapter and yields at least 10 valid listings', async () => {
+    let rendered = false;
+    const out = await processSource(source, {
+      http: {
+        async crawl() {
+          return read('cervis-fbcenc-21-20261001.html');
+        },
+      },
+      geocode: async () => ({ lat: 35.7996, lng: -78.6269, state: 'NC', city: 'Raleigh' }),
+      linkWorks: async () => true,
+      now: new Date('2026-10-01T12:00:00-04:00'),
+      sources: [source],
+      existingElsewhere: [],
+      log: () => {},
+      render: async () => {
+        rendered = true;
+        throw new Error('CERVIS must not be rendered');
+      },
+    });
+    assert.equal(rendered, false);
+    assert.ok(out.rawCount >= 100, `raw ${out.rawCount}`);
+    assert.ok(out.valid.length >= 10, `valid ${out.valid.length}: ${out.rejected.slice(0, 3).map((r) => r.reason).join('; ')}`);
+  });
+});
+
+describe('trusted raw-count guard', () => {
+  it('trips only when the drop is more than 70%', () => {
+    assert.equal(rawTrustedCollapsed(100, 29), true);
+    assert.equal(rawTrustedCollapsed(100, 30), false);
+    assert.equal(rawTrustedCollapsed(undefined, 0), false);
+  });
+
+  it('writes the report but not the live file when trusted raw listings collapse', async () => {
+    const dir = mkdtempSync(join(tmpdir(), 'vol-guard-'));
+    const source = {
+      id: 'fbcenc-warehouse-raleigh',
+      orgName: 'Food Bank of Central & Eastern NC',
+      url: 'https://volunteer.example.org/event',
+      adapter: 'cervis',
+      trusted: true,
+      defaultType: 'packing',
+      defaultAddress: '1924 Capital Boulevard, Raleigh, NC 27604',
+      defaultContactEmail: 'volunteerservices@example.org',
+    };
+    const paths = {
+      sources: join(dir, 'sources.json'),
+      live: join(dir, 'live.json'),
+      pending: join(dir, 'pending.json'),
+      report: join(dir, 'last-run.json'),
+    };
+    const live = {
+      updated: '2026-10-01',
+      note: '',
+      opportunities: [
+        {
+          id: 'keep-me',
+          name: 'Keep',
+          description: 'Pack food.',
+          type: 'packing',
+          address: '1924 Capital Boulevard, Raleigh, NC 27604',
+          lat: 35.8,
+          lng: -78.6,
+          city: 'Raleigh',
+          scheduleSummary: 'Friday, October 2 · 9:00 AM – 11:30 AM',
+          scheduleStart: '2026-10-02T09:00:00-04:00',
+          scheduleEnd: '2026-10-02T11:30:00-04:00',
+          timeOfDay: 'morning',
+          dayType: 'weekday',
+          contactName: '',
+          contactEmail: 'volunteerservices@example.org',
+          contactPhone: '',
+          website: source.url,
+          notes: '',
+          source: 'auto',
+          sourceUrl: source.url,
+          verifiedAt: '2026-10-01T00:00:00.000Z',
+        },
+      ],
+    };
+    writeFileSync(paths.sources, JSON.stringify([source]));
+    writeFileSync(paths.live, JSON.stringify(live));
+    writeFileSync(paths.report, JSON.stringify({ lastSuccessfulRawTrusted: 400, rawTrusted: 400 }));
+    const before = readFileSync(paths.live, 'utf8');
+    const code = await main(['--now', '2026-10-01T12:00:00-04:00'], {
+      paths,
+      log: () => {},
+      http: {
+        async crawl() {
+          return '<html><body>temporarily unavailable</body></html>';
+        },
+        async linkWorks() {
+          return true;
+        },
+      },
+      geocode: async () => null,
+    });
+    assert.equal(code, 1);
+    assert.equal(readFileSync(paths.live, 'utf8'), before);
+    assert.equal(existsSync(paths.pending), false);
+    const report = JSON.parse(readFileSync(paths.report, 'utf8'));
+    assert.equal(report.rawTrusted, 0);
+    assert.equal(report.lastSuccessfulRawTrusted, 400);
+    assert.match(report.aborted, /was not updated/);
+    assert.equal(report.sources[0].stale, true);
+  });
+});
+

@@ -112,6 +112,19 @@ describe('mergeRun', () => {
     const out = mergeRun({ live: [orphan], pending: [orphan], results: [], sources: SOURCES, now: NOW });
     assert.equal(out.live.length + out.pending.length, 0);
   });
+
+  it('keeps previous live items when a successful fetch returns 0 raw listings, and still drops expired ones', () => {
+    const kept = it0('a-keep', '2026-10-06T09:00:00-04:00', { source: 'auto', sourceUrl: TRUSTED.url });
+    const expired = it0('a-old', '2026-07-21T09:00:00-04:00', { source: 'auto', sourceUrl: TRUSTED.url });
+    const out = mergeRun({
+      live: [kept, expired],
+      pending: [],
+      results: [{ source: TRUSTED, ok: true, rawCount: 0, valid: [] }],
+      sources: SOURCES,
+      now: NOW,
+    });
+    assert.deepEqual(out.live.map((i) => i.id), ['a-keep']);
+  });
 });
 
 describe('approve', () => {
