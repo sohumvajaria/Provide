@@ -1,7 +1,7 @@
 {
-  "ranAt": "2026-10-03T14:44:53.177Z",
-  "rawTrusted": 502,
-  "lastSuccessfulRawTrusted": 502,
+  "ranAt": "2026-10-04T15:21:38.964Z",
+  "rawTrusted": 498,
+  "lastSuccessfulRawTrusted": 498,
   "aborted": null,
   "sources": [
     {
@@ -22,10 +22,10 @@
       "stale": false,
       "error": null,
       "raw": 15,
-      "valid": 1,
-      "published": 1,
+      "valid": 0,
+      "published": 0,
       "rejections": {
-        "full / no open spots": 14
+        "full / no open spots": 15
       }
     },
     {
@@ -33,11 +33,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 22,
+      "raw": 20,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "full / no open spots": 22
+        "full / no open spots": 20
       }
     },
     {
@@ -45,12 +45,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 126,
-      "valid": 11,
-      "published": 11,
+      "raw": 125,
+      "valid": 8,
+      "published": 8,
       "rejections": {
-        "full / no open spots": 114,
-        ">60 days": 1
+        "full / no open spots": 117
       }
     },
     {
@@ -70,12 +69,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 118,
-      "valid": 24,
-      "published": 24,
+      "raw": 117,
+      "valid": 25,
+      "published": 25,
       "rejections": {
         "full / no open spots": 89,
-        ">60 days": 5
+        ">60 days": 3
       }
     },
     {
@@ -127,13 +126,14 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 83,
-      "valid": 10,
+      "raw": 185,
+      "valid": 11,
       "published": 0,
       "rejections": {
-        ">60 days": 56,
-        "full / no open spots": 17,
-        "org score below 40": 10
+        "out of scope": 105,
+        ">60 days": 55,
+        "full / no open spots": 14,
+        "org score below 40": 11
       }
     },
     {
@@ -141,12 +141,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 77,
+      "raw": 84,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "out of scope": 38,
-        "remote": 31,
+        "out of scope": 44,
+        "remote": 32,
         "no address": 7,
         "not NC": 1
       }
@@ -156,9 +156,9 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 21,
-      "valid": 21,
-      "published": 21,
+      "raw": 22,
+      "valid": 22,
+      "published": 22,
       "rejections": {}
     }
   ],
@@ -614,8 +614,8 @@
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
-      "sourceId": "shfbm-saturday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Saturday - Inspect & Sort / Age 13 and up",
+      "sourceId": "shfbm-senior-box-packing",
+      "title": "Second Harvest Food Bank of Metrolina: Weekday Senior Box Packing project (min. age 17)",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
@@ -719,8 +719,13 @@
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
-      "sourceId": "shfbm-saturday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Saturday - Inspect & Sort / Age 13 and up",
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
@@ -1086,7 +1091,7 @@
     {
       "sourceId": "fbcenc-warehouse-raleigh",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "starts more than 60 days out"
+      "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "fbcenc-warehouse-raleigh",
@@ -2197,16 +2202,6 @@
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
       "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
@@ -2445,8 +2440,528 @@
     },
     {
       "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "no open spots (full, waitlist, or closed)"
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "reason": "not food, water, or health"
     },
     {
       "sourceId": "nccu-get-connected",
@@ -2516,297 +3031,312 @@
     {
       "sourceId": "nccu-get-connected",
       "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "25th Annual Phoenix Fest",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "nccu-get-connected",
-      "title": "25th Annual Phoenix Fest",
-      "reason": "no open spots (full, waitlist, or closed)"
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
     },
     {
       "sourceId": "nccu-get-connected",
-      "title": "25th Annual Phoenix Fest",
-      "reason": "no open spots (full, waitlist, or closed)"
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Adult Literacy Teacher , , , We are Looking for You! -- Skilled and Compassionate",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Concord Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Charlotte Court Order Community Service ANYDAY Nobel, Prize Winner Library. FLNC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC: Union County - Drive cancer patients to and from treatment",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC: Mecklenburg area - Drive cancer patients to and from treatment",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "SC: York County - Drive cancer patients to and from treatment",
+      "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
@@ -2825,38 +3355,28 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "NC Concord Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NC Charlotte Court Order Community Service ANYDAY Nobel, Prize Winner Library. FLNC",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
       "title": "National Chapter President",
       "reason": "remote or virtual role"
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Community Counselor needed in Charlotte, NC",
+      "title": "NC Cary Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
       "reason": "remote or virtual role"
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Receptionist / Greeter Difference Maker",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Clothing Closet Difference Maker",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Host an International High School Exchange Student (Tega Cay, SC)",
+      "title": "NC Durham Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
       "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Raleigh Court Order Community Service ANYDAY. Nobel, Prize Winners Library FLNC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC: Durham County - drive cancer patients to and from treatment",
+      "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
@@ -2866,6 +3386,26 @@
     {
       "sourceId": "idealist-nc",
       "title": "Helping Elders is Awesome!",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC High Point Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Greensboro Court Order Community Service ANYDAY Nobel, Prize Winner Library. FLNC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Winston-Salem Court Order Community Service ANYDAY. Nobel & Prize Winners Library. FLNC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC: Guilford/Greensboro Area - Drive cancer patients to and from treatment",
       "reason": "not food, water, or health"
     },
     {
@@ -2882,21 +3422,6 @@
       "sourceId": "idealist-nc",
       "title": "NC Greensboro: Help solve America's pollution problem.",
       "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NC High Point Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NC Winston-Salem Court Order Community Service ANYDAY. Nobel & Prize Winners Library. FLNC",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NC Greensboro Court Order Community Service ANYDAY Nobel, Prize Winner Library. FLNC",
-      "reason": "remote or virtual role"
     },
     {
       "sourceId": "idealist-nc",
@@ -2950,13 +3475,18 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "NC Wilmington: Help solve America's pollution problem.",
+      "title": "NC Wilmington Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC: New Hanover County - Drive cancer patients to and from treatment",
       "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
-      "title": "NC Wilmington Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
-      "reason": "remote or virtual role"
+      "title": "NC Wilmington: Help solve America's pollution problem.",
+      "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
@@ -3040,7 +3570,7 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Hospice Volunteer – Veterans Honoring Veterans",
+      "title": "NC: Henderson County - drive cancer patients to treatment",
       "reason": "not food, water, or health"
     },
     {
@@ -3065,7 +3595,7 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Coffee, Conversations, and Care for Veterans",
+      "title": "NC: Catawba - Drive cancer patients to and from treatment",
       "reason": "not food, water, or health"
     },
     {
@@ -3132,6 +3662,11 @@
       "sourceId": "idealist-nc",
       "title": "Remote Administrative Volunteer - Community Research & Outreach",
       "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC: Iredell County - Drive cancer patients to and from treatment",
+      "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
@@ -3244,9 +3779,9 @@
       "reason": "org verification score 20 below 40"
     },
     {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries Monday – Sunday from 5pm to 7pm",
-      "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261003-1700 (same place and time at another listing)"
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "org verification score 20 below 40"
     },
     {
       "sourceId": "samaritan-ministries-winston-salem",
@@ -3337,6 +3872,11 @@
       "sourceId": "samaritan-ministries-winston-salem",
       "title": "Samaritan Ministries Monday – Saturday from 9:00 a.m. to 1:30 p.m.",
       "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-friday-from-9-00-a-m-to-11-00-a-m-winston-salem-20261014-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries Monday – Sunday from 5pm to 7pm",
+      "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261014-1700 (same place and time at another listing)"
     }
   ]
 }

@@ -1,30 +1,7 @@
 {
-  "updated": "2026-10-03",
+  "updated": "2026-10-04",
   "note": "Auto-discovered listings awaiting human review. This file is never deployed. Approve with: node scripts/volunteers/approve.mjs <id|--all>",
   "opportunities": [
-    {
-      "id": "samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261003-1700",
-      "name": "Samaritan Ministries Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
-      "description": "Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
-      "type": "food-drive",
-      "address": "414 E. Northwest Blvd., Winston-Salem, NC 27105",
-      "lat": 36.1106,
-      "lng": -80.2403,
-      "city": "Winston Salem",
-      "scheduleSummary": "Saturday, October 3 · 5:00 PM – 7:30 PM",
-      "scheduleStart": "2026-10-03T17:00:00-04:00",
-      "scheduleEnd": "2026-10-03T19:30:00-04:00",
-      "timeOfDay": "evening",
-      "dayType": "weekend",
-      "contactName": "",
-      "contactEmail": "volunteer@samaritanforsyth.org",
-      "contactPhone": "",
-      "website": "https://www.samaritanforsyth.org/volunteer/",
-      "notes": "Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
-      "source": "auto",
-      "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-03T14:44:53.177Z"
-    },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261004-1700",
       "name": "Samaritan Ministries Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
@@ -46,7 +23,7 @@
       "notes": "Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-03T14:44:53.177Z"
+      "verifiedAt": "2026-10-04T15:21:38.964Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-friday-from-9-00-a-m-to-11-00-a-m-winston-salem-20261005-0900",
@@ -69,12 +46,12 @@
       "notes": "Monday – Friday from 9:00 a.m. to 11:00 a.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-03T14:44:53.177Z"
+      "verifiedAt": "2026-10-04T15:21:38.964Z"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261005-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -92,7 +69,7 @@
       "notes": "Repeating schedule expanded from \"every week on Monday, Tuesday, Wednesday, Thursday, 10:00-12:00\".",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-03T14:44:53.177Z",
+      "verifiedAt": "2026-10-04T15:21:38.964Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -116,7 +93,7 @@
       "notes": "Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-03T14:44:53.177Z"
+      "verifiedAt": "2026-10-04T15:21:38.964Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-friday-from-9-00-a-m-to-11-00-a-m-winston-salem-20261006-0900",
@@ -139,12 +116,12 @@
       "notes": "Monday – Friday from 9:00 a.m. to 11:00 a.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-03T14:44:53.177Z"
+      "verifiedAt": "2026-10-04T15:21:38.964Z"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261006-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -162,7 +139,7 @@
       "notes": "Repeating schedule expanded from \"every week on Monday, Tuesday, Wednesday, Thursday, 10:00-12:00\".",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-03T14:44:53.177Z",
+      "verifiedAt": "2026-10-04T15:21:38.964Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -186,7 +163,7 @@
       "notes": "Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-03T14:44:53.177Z"
+      "verifiedAt": "2026-10-04T15:21:38.964Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-friday-from-9-00-a-m-to-11-00-a-m-winston-salem-20261007-0900",
@@ -209,12 +186,12 @@
       "notes": "Monday – Friday from 9:00 a.m. to 11:00 a.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-03T14:44:53.177Z"
+      "verifiedAt": "2026-10-04T15:21:38.964Z"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261007-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -232,7 +209,7 @@
       "notes": "Repeating schedule expanded from \"every week on Monday, Tuesday, Wednesday, Thursday, 10:00-12:00\".",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-03T14:44:53.177Z",
+      "verifiedAt": "2026-10-04T15:21:38.964Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -256,7 +233,7 @@
       "notes": "Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-03T14:44:53.177Z"
+      "verifiedAt": "2026-10-04T15:21:38.964Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-friday-from-9-00-a-m-to-11-00-a-m-winston-salem-20261008-0900",
@@ -279,12 +256,12 @@
       "notes": "Monday – Friday from 9:00 a.m. to 11:00 a.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-03T14:44:53.177Z"
+      "verifiedAt": "2026-10-04T15:21:38.964Z"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261008-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -302,7 +279,7 @@
       "notes": "Repeating schedule expanded from \"every week on Monday, Tuesday, Wednesday, Thursday, 10:00-12:00\".",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-03T14:44:53.177Z",
+      "verifiedAt": "2026-10-04T15:21:38.964Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -326,7 +303,7 @@
       "notes": "Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-03T14:44:53.177Z"
+      "verifiedAt": "2026-10-04T15:21:38.964Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-friday-from-9-00-a-m-to-11-00-a-m-winston-salem-20261009-0900",
@@ -349,12 +326,12 @@
       "notes": "Monday – Friday from 9:00 a.m. to 11:00 a.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-03T14:44:53.177Z"
+      "verifiedAt": "2026-10-04T15:21:38.964Z"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261009-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -372,7 +349,7 @@
       "notes": "Repeating schedule expanded from \"every week on Friday, 10:00-12:00\".",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-03T14:44:53.177Z",
+      "verifiedAt": "2026-10-04T15:21:38.964Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -396,7 +373,7 @@
       "notes": "Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-03T14:44:53.177Z"
+      "verifiedAt": "2026-10-04T15:21:38.964Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-saturday-from-9-00-a-m-to-1-30-p-m-winston-salem-20261010-0900",
@@ -419,7 +396,7 @@
       "notes": "Monday – Saturday from 9:00 a.m. to 1:30 p.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-03T14:44:53.177Z"
+      "verifiedAt": "2026-10-04T15:21:38.964Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261010-1700",
@@ -442,7 +419,7 @@
       "notes": "Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-03T14:44:53.177Z"
+      "verifiedAt": "2026-10-04T15:21:38.964Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261011-1700",
@@ -465,7 +442,7 @@
       "notes": "Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-03T14:44:53.177Z"
+      "verifiedAt": "2026-10-04T15:21:38.964Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-friday-from-9-00-a-m-to-11-00-a-m-winston-salem-20261012-0900",
@@ -488,12 +465,12 @@
       "notes": "Monday – Friday from 9:00 a.m. to 11:00 a.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-03T14:44:53.177Z"
+      "verifiedAt": "2026-10-04T15:21:38.964Z"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261012-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -511,7 +488,7 @@
       "notes": "Repeating schedule expanded from \"every week on Monday, Tuesday, Wednesday, Thursday, 10:00-12:00\".",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-03T14:44:53.177Z",
+      "verifiedAt": "2026-10-04T15:21:38.964Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -535,7 +512,7 @@
       "notes": "Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-03T14:44:53.177Z"
+      "verifiedAt": "2026-10-04T15:21:38.964Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-friday-from-9-00-a-m-to-11-00-a-m-winston-salem-20261013-0900",
@@ -558,12 +535,12 @@
       "notes": "Monday – Friday from 9:00 a.m. to 11:00 a.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-03T14:44:53.177Z"
+      "verifiedAt": "2026-10-04T15:21:38.964Z"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261013-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -581,7 +558,7 @@
       "notes": "Repeating schedule expanded from \"every week on Monday, Tuesday, Wednesday, Thursday, 10:00-12:00\".",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-03T14:44:53.177Z",
+      "verifiedAt": "2026-10-04T15:21:38.964Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -605,7 +582,7 @@
       "notes": "Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-03T14:44:53.177Z"
+      "verifiedAt": "2026-10-04T15:21:38.964Z"
     },
     {
       "id": "samaritan-ministries-samaritan-ministries-monday-friday-from-9-00-a-m-to-11-00-a-m-winston-salem-20261014-0900",
@@ -628,12 +605,12 @@
       "notes": "Monday – Friday from 9:00 a.m. to 11:00 a.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-03T14:44:53.177Z"
+      "verifiedAt": "2026-10-04T15:21:38.964Z"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261014-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -651,7 +628,7 @@
       "notes": "Repeating schedule expanded from \"every week on Monday, Tuesday, Wednesday, Thursday, 10:00-12:00\".",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-03T14:44:53.177Z",
+      "verifiedAt": "2026-10-04T15:21:38.964Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -675,12 +652,35 @@
       "notes": "Monday – Sunday from 5:00 p.m. to 7:30 p.m.",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-03T14:44:53.177Z"
+      "verifiedAt": "2026-10-04T15:21:38.964Z"
+    },
+    {
+      "id": "samaritan-ministries-samaritan-ministries-monday-saturday-from-9-00-a-m-to-1-30-p-m-winston-salem-20261015-0900",
+      "name": "Samaritan Ministries Monday – Saturday from 9:00 a.m. to 1:30 p.m.",
+      "description": "Monday – Saturday from 9:00 a.m. to 1:30 p.m.",
+      "type": "food-drive",
+      "address": "414 E. Northwest Blvd., Winston-Salem, NC 27105",
+      "lat": 36.1106,
+      "lng": -80.2403,
+      "city": "Winston Salem",
+      "scheduleSummary": "Thursday, October 15 · 9:00 AM – 1:30 PM",
+      "scheduleStart": "2026-10-15T09:00:00-04:00",
+      "scheduleEnd": "2026-10-15T13:30:00-04:00",
+      "timeOfDay": "morning",
+      "dayType": "weekday",
+      "contactName": "",
+      "contactEmail": "volunteer@samaritanforsyth.org",
+      "contactPhone": "",
+      "website": "https://www.samaritanforsyth.org/volunteer/",
+      "notes": "Monday – Saturday from 9:00 a.m. to 1:30 p.m.",
+      "source": "auto",
+      "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
+      "verifiedAt": "2026-10-04T15:21:38.964Z"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261015-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -698,13 +698,13 @@
       "notes": "Repeating schedule expanded from \"every week on Monday, Tuesday, Wednesday, Thursday, 10:00-12:00\".",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-03T14:44:53.177Z",
+      "verifiedAt": "2026-10-04T15:21:38.964Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261016-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -722,13 +722,13 @@
       "notes": "Repeating schedule expanded from \"every week on Friday, 10:00-12:00\".",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-03T14:44:53.177Z",
+      "verifiedAt": "2026-10-04T15:21:38.964Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261019-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -746,13 +746,13 @@
       "notes": "Repeating schedule expanded from \"every week on Monday, Tuesday, Wednesday, Thursday, 10:00-12:00\".",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-03T14:44:53.177Z",
+      "verifiedAt": "2026-10-04T15:21:38.964Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261020-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -770,13 +770,13 @@
       "notes": "Repeating schedule expanded from \"every week on Monday, Tuesday, Wednesday, Thursday, 10:00-12:00\".",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-03T14:44:53.177Z",
+      "verifiedAt": "2026-10-04T15:21:38.964Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261021-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -794,13 +794,13 @@
       "notes": "Repeating schedule expanded from \"every week on Monday, Tuesday, Wednesday, Thursday, 10:00-12:00\".",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-03T14:44:53.177Z",
+      "verifiedAt": "2026-10-04T15:21:38.964Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261022-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -818,13 +818,13 @@
       "notes": "Repeating schedule expanded from \"every week on Monday, Tuesday, Wednesday, Thursday, 10:00-12:00\".",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-03T14:44:53.177Z",
+      "verifiedAt": "2026-10-04T15:21:38.964Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261023-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -842,13 +842,13 @@
       "notes": "Repeating schedule expanded from \"every week on Friday, 10:00-12:00\".",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-03T14:44:53.177Z",
+      "verifiedAt": "2026-10-04T15:21:38.964Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261026-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -866,13 +866,13 @@
       "notes": "Repeating schedule expanded from \"every week on Monday, Tuesday, Wednesday, Thursday, 10:00-12:00\".",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-03T14:44:53.177Z",
+      "verifiedAt": "2026-10-04T15:21:38.964Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261027-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -890,13 +890,13 @@
       "notes": "Repeating schedule expanded from \"every week on Monday, Tuesday, Wednesday, Thursday, 10:00-12:00\".",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-03T14:44:53.177Z",
+      "verifiedAt": "2026-10-04T15:21:38.964Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261028-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -914,13 +914,13 @@
       "notes": "Repeating schedule expanded from \"every week on Monday, Tuesday, Wednesday, Thursday, 10:00-12:00\".",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-03T14:44:53.177Z",
+      "verifiedAt": "2026-10-04T15:21:38.964Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261029-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -938,13 +938,13 @@
       "notes": "Repeating schedule expanded from \"every week on Monday, Tuesday, Wednesday, Thursday, 10:00-12:00\".",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-03T14:44:53.177Z",
+      "verifiedAt": "2026-10-04T15:21:38.964Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261030-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -962,13 +962,13 @@
       "notes": "Repeating schedule expanded from \"every week on Friday, 10:00-12:00\".",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-03T14:44:53.177Z",
+      "verifiedAt": "2026-10-04T15:21:38.964Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261102-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -986,7 +986,31 @@
       "notes": "Repeating schedule expanded from \"every week on Monday, Tuesday, Wednesday, Thursday, 10:00-12:00\".",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-03T14:44:53.177Z",
+      "verifiedAt": "2026-10-04T15:21:38.964Z",
+      "verifiedVia": "Nonprofit registry · 2 independent sources"
+    },
+    {
+      "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261103-1000",
+      "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
+      "type": "delivery",
+      "address": "153 N. Church Street, Rocky Mount, NC",
+      "lat": 35.9437,
+      "lng": -77.7965,
+      "city": "Rocky Mount",
+      "scheduleSummary": "Tuesday, November 3 · 10:00 AM – 12:00 PM",
+      "scheduleStart": "2026-11-03T10:00:00-05:00",
+      "scheduleEnd": "2026-11-03T12:00:00-05:00",
+      "timeOfDay": "morning",
+      "dayType": "weekday",
+      "contactName": "Jan Warren",
+      "contactEmail": "jan@mowrmt.org",
+      "contactPhone": "(252) 446-4336",
+      "website": "https://www.trinityrm.org/mow",
+      "notes": "Repeating schedule expanded from \"every week on Monday, Tuesday, Wednesday, Thursday, 10:00-12:00\".",
+      "source": "auto",
+      "sourceUrl": "https://www.trinityrm.org/mow",
+      "verifiedAt": "2026-10-04T15:21:38.964Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     }
   ]
