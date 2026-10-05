@@ -91,7 +91,7 @@
     "orgName": "Samaritan Ministries",
     "url": "https://www.samaritanforsyth.org/volunteer/",
     "adapter": "html-llm",
-    "trusted": false,
+    "trusted": true,
     "defaultType": "food-drive",
     "defaultAddress": "414 E. Northwest Blvd., Winston-Salem, NC 27105",
     "defaultContactEmail": "volunteer@samaritanforsyth.org",
@@ -101,6 +101,57 @@
       "platform": "other",
       "city": "Winston-Salem",
       "evidenceQuote": "Monday – Friday from 9:00 a.m. to 11:00 a.m."
+    },
+    "trustSource": "auto-verified",
+    "autoTrustedOn": "2026-10-05",
+    "verification": {
+      "score": 80,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": true,
+          "points": 30,
+          "detail": "EIN 561490019"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": false,
+          "points": 0,
+          "detail": "org site does not link to the listing"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": true,
+          "points": 20,
+          "detail": "causeiq.com, volunteer.loveoutloudws.com, kingdompursuits.com, thegotowinstonsalem.com"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": true,
+          "points": 15,
+          "detail": "SAMARITAN MINISTRIES"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": true,
+          "points": 10,
+          "detail": "Winston Salem"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": true,
+          "points": 5,
+          "detail": "Providing hope and healing by sharing food, shelter and guidance with the hungry, homeless and people in need through Christian love and service."
+        }
+      ],
+      "checkedAt": "2026-10-05T19:18:16.980Z",
+      "ein": "561490019"
     }
   },
   {
@@ -175,7 +226,7 @@
           "label": "Independent mention",
           "passed": true,
           "points": 20,
-          "detail": "rockymounttelegram.com, facebook.com, greatnonprofits.org, montgomerycountync.gov"
+          "detail": "rockymounttelegram.com, facebook.com, greatnonprofits.org, unitedwaytrr.org"
         },
         {
           "id": "directory",
@@ -199,7 +250,7 @@
           "detail": "If you have one day month between 10:00 a.m. and 12:00 noon please consider volunteering."
         }
       ],
-      "checkedAt": "2026-10-03T14:44:42.280Z",
+      "checkedAt": "2026-10-05T19:18:16.980Z",
       "ein": "561214229"
     }
   }

@@ -1,7 +1,7 @@
 {
-  "ranAt": "2026-10-04T15:21:38.964Z",
-  "rawTrusted": 498,
-  "lastSuccessfulRawTrusted": 498,
+  "ranAt": "2026-10-05T19:18:34.357Z",
+  "rawTrusted": 538,
+  "lastSuccessfulRawTrusted": 538,
   "aborted": null,
   "sources": [
     {
@@ -10,10 +10,10 @@
       "stale": false,
       "error": null,
       "raw": 86,
-      "valid": 10,
-      "published": 10,
+      "valid": 8,
+      "published": 8,
       "rejections": {
-        "full / no open spots": 76
+        "full / no open spots": 78
       }
     },
     {
@@ -22,10 +22,10 @@
       "stale": false,
       "error": null,
       "raw": 15,
-      "valid": 0,
-      "published": 0,
+      "valid": 1,
+      "published": 1,
       "rejections": {
-        "full / no open spots": 15
+        "full / no open spots": 14
       }
     },
     {
@@ -46,10 +46,10 @@
       "stale": false,
       "error": null,
       "raw": 125,
-      "valid": 8,
-      "published": 8,
+      "valid": 6,
+      "published": 6,
       "rejections": {
-        "full / no open spots": 117
+        "full / no open spots": 119
       }
     },
     {
@@ -70,11 +70,10 @@
       "stale": false,
       "error": null,
       "raw": 117,
-      "valid": 25,
-      "published": 25,
+      "valid": 28,
+      "published": 28,
       "rejections": {
-        "full / no open spots": 89,
-        ">60 days": 3
+        "full / no open spots": 89
       }
     },
     {
@@ -116,24 +115,25 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 0,
+      "raw": 3,
       "valid": 0,
       "published": 0,
-      "rejections": {}
+      "rejections": {
+        "out of scope": 3
+      }
     },
     {
       "sourceId": "nccu-get-connected",
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 185,
-      "valid": 11,
+      "raw": 80,
+      "valid": 12,
       "published": 0,
       "rejections": {
-        "out of scope": 105,
-        ">60 days": 55,
+        ">60 days": 54,
         "full / no open spots": 14,
-        "org score below 40": 11
+        "org score below 40": 12
       }
     },
     {
@@ -141,12 +141,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 84,
+      "raw": 97,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "out of scope": 44,
-        "remote": 32,
+        "out of scope": 56,
+        "remote": 33,
         "no address": 7,
         "not NC": 1
       }
@@ -544,8 +544,13 @@
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
-      "sourceId": "shfbm-senior-box-packing",
-      "title": "Second Harvest Food Bank of Metrolina: Weekday Senior Box Packing project (min. age 17)",
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Weekday Tues-Friday Inspect/Sort Products (min.age 17)",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Weekday Tues-Friday Inspect/Sort Products (min.age 17)",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
@@ -1304,6 +1309,16 @@
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
       "sourceId": "fbcenc-food-drive-client-services-raleigh",
       "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
       "reason": "no open spots (full, waitlist, or closed)"
@@ -2202,21 +2217,6 @@
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
       "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
@@ -2430,7 +2430,7 @@
     },
     {
       "sourceId": "ymca-of-greater-charlotte-food-shares-charlotte",
-      "title": "YMCA of Greater Charlotte - Food Shares: Food Share Volunteer - Steele Creek YMCA @ Christ the King Church (in partnership with Nourish Up) WellsFargo",
+      "title": "YMCA of Greater Charlotte - Food Shares: Food Share Volunteer - Steele Creek YMCA @ Christ the King Church (in partnership with Nourish Up) - Reserved for Wells Fargo",
       "reason": "no address"
     },
     {
@@ -2439,528 +2439,18 @@
       "reason": "no address"
     },
     {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "sourceId": "handson-nwnc",
+      "title": "Ardmore Artwalk Event",
       "reason": "not food, water, or health"
     },
     {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "sourceId": "handson-nwnc",
+      "title": "Ardmore Artwalk Event",
       "reason": "not food, water, or health"
     },
     {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "K–3 Classroom Support Volunteer Opportunity",
+      "sourceId": "handson-nwnc",
+      "title": "Ardmore Artwalk Event",
       "reason": "not food, water, or health"
     },
     {
@@ -3032,11 +2522,6 @@
       "sourceId": "nccu-get-connected",
       "title": "Let's get active in community work! --> Food Pantry<--",
       "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "starts more than 60 days out"
     },
     {
       "sourceId": "nccu-get-connected",
@@ -3310,7 +2795,17 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Adult Literacy Teacher , , , We are Looking for You! -- Skilled and Compassionate",
+      "title": "Helping Elders is Awesome!",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Change a child's story in York County!",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Volunteer Photographer - Charlotte Jingle Bell Run",
       "reason": "not food, water, or health"
     },
     {
@@ -3322,6 +2817,21 @@
       "sourceId": "idealist-nc",
       "title": "NC Charlotte Court Order Community Service ANYDAY Nobel, Prize Winner Library. FLNC",
       "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Serve your community from your home with The Birthday Giving Program - Charlotte, NC",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Volunteers needed for the 2026 National Feed The Homeless Event in Charlotte",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Adult Literacy Teacher , , , We are Looking for You! -- Skilled and Compassionate",
+      "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
@@ -3360,17 +2870,37 @@
     },
     {
       "sourceId": "idealist-nc",
+      "title": "Helping Elders is Awesome!",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Helping Elders is Awesome!",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Helping Elders is Awesome!",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Bleeding Disorders Foundation of North Carolina Raleigh Family Festival & Walk",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Raleigh Court Order Community Service ANYDAY. Nobel, Prize Winners Library FLNC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
       "title": "NC Cary Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
       "reason": "remote or virtual role"
     },
     {
       "sourceId": "idealist-nc",
       "title": "NC Durham Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NC Raleigh Court Order Community Service ANYDAY. Nobel, Prize Winners Library FLNC",
       "reason": "remote or virtual role"
     },
     {
@@ -3402,6 +2932,11 @@
       "sourceId": "idealist-nc",
       "title": "NC Winston-Salem Court Order Community Service ANYDAY. Nobel & Prize Winners Library. FLNC",
       "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "High Point NC: Host an exchange student - Volunteer families/Individuals",
+      "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
@@ -3595,6 +3130,21 @@
     },
     {
       "sourceId": "idealist-nc",
+      "title": "Marketing Chair - Charlotte Jingle Bell Run",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Change a child's story in Cherokee County.",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Change a child's story in Union County!",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
       "title": "NC: Catawba - Drive cancer patients to and from treatment",
       "reason": "not food, water, or health"
     },
@@ -3784,14 +3334,9 @@
       "reason": "org verification score 20 below 40"
     },
     {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries Monday – Sunday from 5pm to 7pm",
-      "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261004-1700 (same place and time at another listing)"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries Monday – Saturday from 9:00 a.m. to 1:30 p.m.",
-      "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-friday-from-9-00-a-m-to-11-00-a-m-winston-salem-20261005-0900 (same place and time at another listing)"
+      "sourceId": "nccu-get-connected",
+      "title": "Let's get active in community work! --> Food Pantry<--",
+      "reason": "org verification score 20 below 40"
     },
     {
       "sourceId": "samaritan-ministries-winston-salem",
@@ -3877,6 +3422,16 @@
       "sourceId": "samaritan-ministries-winston-salem",
       "title": "Samaritan Ministries Monday – Sunday from 5pm to 7pm",
       "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261014-1700 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries Monday – Saturday from 9:00 a.m. to 1:30 p.m.",
+      "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-friday-from-9-00-a-m-to-11-00-a-m-winston-salem-20261015-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries Monday – Sunday from 5pm to 7pm",
+      "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261015-1700 (same place and time at another listing)"
     }
   ]
 }
