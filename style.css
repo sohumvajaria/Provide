@@ -3122,6 +3122,15 @@ body.page-explorer #results-count {
   outline-offset: 3px;
 }
 
+.search-privacy {
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+.search-privacy a {
+  color: var(--text-muted);
+}
+
 .snap-estimate {
   margin-top: 16px;
   padding: 12px;
