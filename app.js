@@ -2371,11 +2371,13 @@ function buildHealthVenueBodyHtml(resource) {
       )}</a></div>`
     : '';
 
-  const hoursLine = resource.hours
-    ? `<div style="font-size: 12px; color: #666; margin-top:6px;">Hours: ${escapeHtml(
-        resource.hours
-      )}</div>`
-    : '';
+  const hoursLine = `${hoursStatusHtml(resource)}${
+    resource.hours
+      ? `<div style="font-size: 12px; color: #666; margin-top:6px;">Hours: ${escapeHtml(
+          resource.hours
+        )}</div>`
+      : ''
+  }`;
 
   const noteLine = resource.serviceNote
     ? `<div class="popup-inference-note">${escapeHtml(resource.serviceNote)}</div>`
@@ -2669,6 +2671,22 @@ function isSnapGroceryOnlyFilterActive() {
   return Boolean(el && el.checked);
 }
 
+function isOpenNowFilterActive() {
+  const el = document.getElementById('open-now-filter');
+  return Boolean(el && el.checked);
+}
+
+function hoursStatusFor(resource) {
+  if (!window.ProvideHours) return null;
+  return window.ProvideHours.describeHours(resource?.hours, new Date());
+}
+
+function hoursStatusHtml(resource) {
+  const status = hoursStatusFor(resource);
+  if (!status) return '';
+  return `<div class="hours-status hours-status--${status.state}">${escapeHtml(status.label)}</div>`;
+}
+
 function resourcePassesMapFilters(resource, activeFilterIds) {
   // Guard: never plot null-coord / needsGeocode rows (toFixed would throw).
   if (!Number.isFinite(resource?.lat) || !Number.isFinite(resource?.lng)) {
@@ -2702,6 +2720,10 @@ function resourcePassesMapFilters(resource, activeFilterIds) {
   ) {
     return false;
   }
+  if (isOpenNowFilterActive()) {
+    const status = hoursStatusFor(resource);
+    if (!status || !status.open) return false;
+  }
   return true;
 }
 
@@ -2718,11 +2740,13 @@ function buildPopupHtml(resource) {
 
   const name = escapeHtml(resource.name);
   const address = escapeHtml(resource.address);
-  const hoursLine = resource.hours
-    ? `<div style="font-size: 12px; color: #666; margin-top:6px;">Hours: ${escapeHtml(
-        resource.hours
-      )}</div>`
-    : '';
+  const hoursLine = `${hoursStatusHtml(resource)}${
+    resource.hours
+      ? `<div style="font-size: 12px; color: #666; margin-top:6px;">Hours: ${escapeHtml(
+          resource.hours
+        )}</div>`
+      : ''
+  }`;
   const sourceChip = resource.source
     ? `<div style="margin-top:10px;"><span class="popup-source-chip">Source: ${escapeHtml(resource.source)}</span></div>`
     : '';
@@ -3101,6 +3125,7 @@ function showDetailPanelForResource(resource, marker) {
 
   const metaParts = [];
   if (phoneHtml) metaParts.push(metaRow('Phone', phoneHtml));
+  metaParts.push(metaRow('Status', hoursStatusHtml(resource) || escapeValueForHtml('Hours vary - call ahead')));
   if (hours) metaParts.push(metaRow('Hours', escapeValueForHtml(hours).replace(/\n/g, '<br/>')));
   if (snapTypeHtml) metaParts.push(metaRow('SNAP type', snapTypeHtml));
 
@@ -3657,6 +3682,7 @@ function renderResultsPanel(visibleEntries) {
     card.innerHTML = `
       <div class="result-name">${escapeHtml(resource.name)}</div>
       <div class="result-address">${escapeHtml(resource.address)}</div>
+      ${hoursStatusHtml(resource)}
       <div class="result-meta">
         <span class="result-badge" style="background: ${badgeColor}22; color: ${badgeColor};">
           ${escapeHtml(displayLabel)}
@@ -3925,6 +3951,13 @@ document.querySelectorAll('.filter-cb').forEach((cb) => {
     if (searchCenter || allResources.length) renderAll();
   });
 });
+
+const openNowFilter = document.getElementById('open-now-filter');
+if (openNowFilter) {
+  openNowFilter.addEventListener('change', () => {
+    if (searchCenter || allResources.length) renderAll();
+  });
+}
 
 const snapGroceryOnlyCb = document.getElementById('snap-grocery-only');
 if (snapGroceryOnlyCb) {

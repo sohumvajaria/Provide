@@ -3042,6 +3042,21 @@ body.page-explorer #results-count {
   line-height: 1.6;
 }
 
+.hours-status {
+  margin-top: 4px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--text-muted);
+}
+
+.hours-status--open {
+  color: var(--leaf);
+}
+
+.open-now-dot {
+  background: var(--leaf);
+}
+
 .result-card {
   background: var(--bg);
   border: 1px solid var(--border);

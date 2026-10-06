@@ -133,6 +133,11 @@
 
       <div id="filter-section">
         <label class="field-label">SHOW (Click circles to enable/disable)</label>
+        <label class="filter-item" id="open-now-filter-row">
+          <input type="checkbox" id="open-now-filter" />
+          <span class="filter-dot open-now-dot"></span>
+          Open now
+        </label>
         <div id="filters">
           <div class="filter-group" data-domain="food">
           <label class="filter-item">
@@ -690,6 +695,7 @@
 
   <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" aria-hidden="true">↑ Top</button>
 
+  <script defer src="hours-status.js"></script>
   <script defer src="preferences.js?v=86f7b97ab3"></script>
   <script defer src="vendor/leaflet/leaflet.js"></script>
   <script defer src="data-sources.js?v=044236bc4f"></script>
