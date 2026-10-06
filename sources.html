@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" class="page-how-to">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Where our numbers come from - Provide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=f88729a3bd" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.23/dist/lenis.css" />
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-703D801SZX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-703D801SZX');
+  </script>
+</head>
+<body class="page-how-to">
+
+  <header class="howto-top" aria-label="Where our numbers come from">
+    <nav id="hero-nav" data-reveal>
+      <a href="index.html" class="nav-logo" aria-label="Provide home">
+        <img class="nav-sprout" src="assets/provide-logo.png" alt="" width="32" height="32" decoding="async" />
+        <div class="nav-logo-text-wrap">
+          <span class="logo-title">Provide</span>
+          <span class="logo-sub">Resource Access</span>
+        </div>
+      </a>
+      <div class="nav-actions">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="how-to.html" class="nav-link">User Guide</a>
+        <a href="volunteers.html" class="nav-link">Community Volunteering</a>
+        <div class="nav-dropdown" data-nav-dropdown>
+          <button type="button" class="nav-link nav-dropdown-toggle" data-nav-dropdown-toggle aria-expanded="false" aria-haspopup="true" aria-controls="nav-more-menu">
+            More
+            <svg class="nav-dropdown-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="nav-dropdown-menu" id="nav-more-menu" data-nav-dropdown-menu hidden>
+            <a href="join-us.html" class="nav-dropdown-item">Join Us</a>
+            <a href="contact-us.html" class="nav-dropdown-item">Contact Us</a>
+            <a href="about-us.html" class="nav-dropdown-item">About Us</a>
+          </div>
+        </div>
+        <a href="explorer.html" class="nav-btn">Explorer</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" class="howto-main legal-main">
+    <h1 class="howto-page-title" data-reveal>Where our numbers come from</h1>
+    <div class="vol-rule howto-title-rule" aria-hidden="true"></div>
+    <p class="site-page-copy">Each date is the day that file was last saved in this project. A snapshot does not refresh itself. A live query runs when you search. Hours change. Call before you go. The SNAP card is an estimate. Only DSS decides.</p>
+
+    <section class="legal-section">
+      <h2 class="legal-heading">Food</h2>
+      <ul class="legal-list">
+        <li>SNAP retailers. USDA SNAP retailer locator. The map asks the live USDA layer when you search. A local geohash cache is also kept. Cache date: <span data-manifest="data/snap/">…</span>. <a href="https://www.fns.usda.gov/snap/retailer-locator">USDA retailer locator</a></li>
+        <li>NC 211 pantries. Snapshot of NC 211 food pantry listings. File date: <span data-manifest="data/nc211-food-pantries.json">…</span>. <a href="https://www.nc211.org/">NC 211</a></li>
+        <li>NC 211 free meals. Snapshot of soup kitchens. File date: <span data-manifest="data/nc211-soup-kitchens.json">…</span>.</li>
+        <li>Food Bank of Central and Eastern North Carolina. Snapshot from their Food Finder. File date: <span data-manifest="data/foodbankcenc-locations.json">…</span>. <a href="https://foodfinder.foodbankcenc.org/">Food Finder</a></li>
+        <li>WIC clinics. Snapshot from the NC DHHS WIC directory. File date: <span data-manifest="data/wic-nc.json">…</span>. <a href="https://www.ncdhhs.gov/divisions/child-and-family-well-being/wic">NC WIC</a></li>
+        <li>CEP schools. Snapshot of Community Eligibility Provision schools. File date: <span data-manifest="data/cep-schools-nc.json">…</span>.</li>
+        <li>Summer meals. Snapshot, with a live NC DPI or USDA layer when that snapshot is empty in season. File date: <span data-manifest="data/summer-meals-nc.json">…</span>.</li>
+        <li>Food access atlas. USDA Food Access Research Atlas, 2019 tracts, shown as an overlay. File date: <span data-manifest="data/nc-food-desert.geojson">…</span>. <a href="https://www.ers.usda.gov/data-products/food-access-research-atlas/">USDA FARA</a></li>
+        <li>Farmers markets that take EBT. Built from the USDA SNAP retailer file, store type farmers market. Match programs are added only when the program operator names the market. File date: <span data-manifest="data/farmers-markets-ebt-nc.json">…</span>.</li>
+        <li>SNAP income limits. NC DHHS FNS 360.02 table, 200% of poverty, effective October 1, 2026. File date: <span data-manifest="data/snap-income-limits-nc.json">…</span>.</li>
+      </ul>
+    </section>
+
+    <section class="legal-section">
+      <h2 class="legal-heading">Water</h2>
+      <ul class="legal-list">
+        <li>Water utility offices. EPA SDWIS community water systems, matched to an office point. File date: <span data-manifest="data/water-utility-offices-nc.json">…</span>. <a href="https://www.epa.gov/ground-water-and-drinking-water/safe-drinking-water-information-system-sdwis-federal-reporting">EPA SDWIS</a></li>
+        <li>Refill stations and public drinking water. OpenStreetMap fixtures plus libraries, parks, and similar public places. Some pins are inferred and marked unverified. File date: <span data-manifest="data/water-access-nc.json">…</span>.</li>
+        <li>Well testing. County health departments and labs that test private well water. File date: <span data-manifest="data/well-testing-nc.json">…</span>.</li>
+      </ul>
+    </section>
+
+    <section class="legal-section">
+      <h2 class="legal-heading">Health</h2>
+      <ul class="legal-list">
+        <li>Community health centers. HRSA health center sites. File date: <span data-manifest="data/health-centers-nc.json">…</span>. <a href="https://data.hrsa.gov/">HRSA data</a></li>
+        <li>Pharmacies. CMS NPPES pharmacy records. File date: <span data-manifest="data/pharmacies-nc.json">…</span>. <a href="https://npiregistry.cms.hhs.gov/">NPPES</a></li>
+        <li>Hospitals. CMS hospital records. File date: <span data-manifest="data/hospitals-nc.json">…</span>. <a href="https://data.cms.gov/">CMS data</a></li>
+        <li>Health departments. NC DHHS local health department directory. File date: <span data-manifest="data/health-departments-nc.json">…</span>.</li>
+        <li>Free and charitable clinics. North Carolina Association of Free and Charitable Clinics listings. File date: <span data-manifest="data/free-clinics-nc.json">…</span>. <a href="https://ncafcc.org/">NCAFCC</a></li>
+      </ul>
+    </section>
+
+    <section class="legal-section">
+      <h2 class="legal-heading">Transit</h2>
+      <ul class="legal-list">
+        <li>Bus routes and stops. GTFS feeds for North Carolina transit agencies, saved as one map file. File date: <span data-manifest="data/gtfs-nc-routes.geojson">…</span>.</li>
+      </ul>
+    </section>
+
+    <section class="legal-section">
+      <h2 class="legal-heading">Volunteers</h2>
+      <ul class="legal-list">
+        <li>Volunteer listings are collected by a daily script, then checked before they are published. A listing can be wrong or full. Call the group before you go. File date: <span data-manifest="data/volunteer-opportunities.json">…</span>.</li>
+      </ul>
+    </section>
+  </main>
+
+  <div data-site-footer></div>
+
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" aria-hidden="true">↑ Top</button>
+
+  <script defer src="site-footer.js?v=8098267cb3"></script>
+  <script defer src="i18n.js"></script>
+  <script defer src="preferences.js?v=86f7b97ab3"></script>
+  <script defer src="nav-menu.js?v=c303c3dc63"></script>
+  <script defer src="scroll-reveal.js?v=a6081220b7"></script>
+  <script defer src="back-to-top.js?v=e925b2e174"></script>
+  <script defer src="sources-dates.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.23/dist/lenis.min.js"></script>
+  <script defer src="lenis-scroll.js?v=9db3db6f92"></script>
+</body>
+</html>

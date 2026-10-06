@@ -41,6 +41,7 @@
         <h2 class="site-footer-heading">Legal</h2>
         <ul class="site-footer-links">
           <li><a href="privacy.html">Your privacy</a></li>
+          <li><a href="sources.html">Where our numbers come from</a></li>
           <li><a href="privacy-policy.html">Privacy Policy</a></li>
           <li><a href="terms-of-service.html">Terms of Service</a></li>
           <li><a href="contact-us.html">Contact</a></li>

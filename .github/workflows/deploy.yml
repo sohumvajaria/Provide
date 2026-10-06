@@ -24,6 +24,9 @@ jobs:
         with:
           ref: ${{ inputs.ref }}
 
+      - name: Build data manifest
+        run: node scripts/build-data-manifest.js
+
       - name: Install lftp
         run: sudo apt-get install -y lftp
 
