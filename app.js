@@ -2952,6 +2952,7 @@ function syncSearchMapCenter(lat, lng) {
   if (homeMarker) {
     homeMarker.setLatLng([lat, lng]);
   }
+  window.ProvideSnap?.setCenter?.(lat, lng);
 }
 
 function scheduleResourceLoad(lat, lng) {

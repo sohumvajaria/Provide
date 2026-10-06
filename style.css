@@ -3120,6 +3120,54 @@ body.page-explorer #results-count {
   outline-offset: 3px;
 }
 
+.snap-estimate {
+  margin-top: 16px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  display: grid;
+  gap: 8px;
+}
+
+.snap-estimate-title {
+  font-size: 1rem;
+  color: var(--text);
+}
+
+.snap-estimate-field {
+  display: grid;
+  gap: 4px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.snap-estimate-field select,
+.snap-estimate-field input {
+  font: inherit;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 8px;
+}
+
+.snap-estimate-result,
+.snap-estimate-note,
+.snap-estimate-cite,
+.snap-estimate-dss {
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.snap-estimate-cite a,
+.snap-estimate-dss a {
+  color: var(--leaf-dim);
+}
+
+.snap-estimate-links .nav-btn {
+  white-space: normal;
+}
+
 button.lang-toggle {
   background: none;
   border: 0;
