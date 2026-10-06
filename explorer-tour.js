@@ -1,14 +1,14 @@
 (function initProvideTour() {
   const SEEN_KEY = 'provide-tour-seen';
   const steps = [
-    { sel: '#address-input', title: 'tour.search.title', body: 'tour.search.body' },
-    { sel: '#radius-row', title: 'tour.radius.title', body: 'tour.radius.body' },
-    { sel: '#domain-switcher', title: 'tour.domains.title', body: 'tour.domains.body' },
-    { sel: '#filter-section', title: 'tour.filters.title', body: 'tour.filters.body' },
-    { sel: '#results-section', title: 'tour.results.title', body: 'tour.results.body' },
-    { sel: '#map', title: 'tour.map.title', body: 'tour.map.body' },
-    { sel: '.sidebar-nav-links .help-211', title: 'tour.help.title', body: 'tour.help.body' },
-    { sel: '[data-lang-toggle]', title: 'tour.lang.title', body: 'tour.lang.body' },
+    { sel: '#address-input', title: 'tour.search.title', fallback: 'Find a place', body: 'tour.search.body', bodyFallback: 'Type a street or ZIP code in North Carolina. Then press Find.' },
+    { sel: '#radius-row', title: 'tour.radius.title', fallback: 'Choose how far', body: 'tour.radius.body', bodyFallback: 'Pick 2, 5, or 10 miles from that place.' },
+    { sel: '#domain-switcher', title: 'tour.domains.title', fallback: 'Pick food, water, or health', body: 'tour.domains.body', bodyFallback: 'Each button shows a different kind of help near you.' },
+    { sel: '#filter-section', title: 'tour.filters.title', fallback: 'Turn layers on or off', body: 'tour.filters.body', bodyFallback: 'Use the check boxes to show only what you need. Open now hides places that are closed.' },
+    { sel: '#results-section', title: 'tour.results.title', fallback: 'Read the list', body: 'tour.results.body', bodyFallback: 'Each card shows the name, hours, and how far it is. Press the heart to save a place.' },
+    { sel: '#map', title: 'tour.map.title', fallback: 'See the pins', body: 'tour.map.body', bodyFallback: 'Pins match the list. Press a pin to read more.' },
+    { sel: '.sidebar-nav-links .help-211', title: 'tour.help.title', fallback: 'Call 2-1-1', body: 'tour.help.body', bodyFallback: 'This call is free, day and night. A person can help you find food, water, or care.' },
+    { sel: '[data-lang-toggle]', title: 'tour.lang.title', fallback: 'Read it in Spanish', body: 'tour.lang.body', bodyFallback: 'Press Espanol to use this site in Spanish. Press English to switch back.' },
   ];
 
   let index = 0;
@@ -105,8 +105,11 @@
     box.querySelector('#tour-count').textContent = t('tour.progress', 'Step {n} of {total}')
       .replace('{n}', String(index + 1))
       .replace('{total}', String(steps.length));
-    box.querySelector('#tour-title').textContent = t(step.title, '');
-    box.querySelector('#tour-body').textContent = t(step.body, '');
+    const title = t(step.title, step.fallback);
+    const body = t(step.body, step.bodyFallback);
+    box.querySelector('#tour-title').textContent = title;
+    box.querySelector('#tour-body').textContent = body;
+    box.querySelector('.tour-card').setAttribute('aria-label', title);
     box.querySelector('[data-tour-skip]').textContent = t('tour.skip', 'Skip');
     const back = box.querySelector('[data-tour-back]');
     back.textContent = t('tour.back', 'Back');
