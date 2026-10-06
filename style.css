@@ -3058,6 +3058,68 @@ body.page-explorer #results-count {
   margin: 8px 0;
 }
 
+.tour {
+  position: fixed;
+  inset: 0;
+  z-index: 4000;
+}
+
+.tour-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(20, 20, 18, 0.55);
+}
+
+.tour-card {
+  position: relative;
+  max-width: 28rem;
+  margin: 14vh auto 0;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.28);
+}
+
+.tour-count {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.tour-card h2 {
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+}
+
+.tour-body {
+  line-height: 1.45;
+  margin-bottom: 16px;
+}
+
+.tour-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.tour-actions button[data-tour-skip],
+.tour-actions button[data-tour-back] {
+  border: 0;
+  background: transparent;
+  color: var(--text-muted);
+  font: inherit;
+  cursor: pointer;
+  padding: 6px 8px;
+}
+
+.tour-target {
+  outline: 2px solid var(--leaf);
+  outline-offset: 3px;
+}
+
 button.lang-toggle {
   background: none;
   border: 0;
@@ -4335,6 +4397,10 @@ html[data-theme="dark"] .back-to-top {
   right: 12px;
   bottom: 12px;
   z-index: 1000;
+}
+
+button.explorer-help-btn {
+  cursor: pointer;
 }
 
 .explorer-help-btn {
