@@ -181,6 +181,7 @@ let selectedMiles = 2;
 let resourceLoadTimer = 0;
 let allResources = [];
 let searchCenter = null;
+let showSavedOnly = false;
 let searchGeneration = 0;
 let foodDesertLayer = null;
 let foodDesertFillLayer = null;
@@ -3329,6 +3330,19 @@ function showDetailPanelForResource(resource, marker) {
   secondaryRow.appendChild(copyBtn);
   detailActions.appendChild(secondaryRow);
 
+  detailPanel.dataset.resourceKey = domKey;
+  const detailSave = document.getElementById('detail-save');
+  if (detailSave && window.ProvideSaved) {
+    const on = window.ProvideSaved.has(getResourceDomain(resource), domKey);
+    detailSave.setAttribute('aria-pressed', on ? 'true' : 'false');
+    detailSave.onclick = (event) => {
+      event.stopPropagation();
+      const saved = window.ProvideSaved.toggle(getResourceDomain(resource), domKey, resource);
+      detailSave.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      matchingCard?.querySelector('.save-heart')?.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      if (showSavedOnly) renderAll();
+    };
+  }
   detailPanel.classList.remove('hidden');
   detailPanel.classList.add('detail-sheet-open');
 
@@ -3640,8 +3654,32 @@ function renderResultsPanel(visibleEntries) {
     return;
   }
 
+  let entries = visibleEntries;
+  if (showSavedOnly && window.ProvideSaved) {
+    const activeFilterIds = getActiveFilterIds();
+    const today = window.ProvideDataSources?.getMapToday?.();
+    entries = window.ProvideSaved.list(activeDomain)
+      .filter((resource) => {
+        if (!Number.isFinite(resource?.lat) || !Number.isFinite(resource?.lng)) return false;
+        const filterId = getResourceFilterId(resource);
+        if (filterId && activeFilterIds.length && !activeFilterIds.includes(filterId)) return false;
+        if (isOpenNowFilterActive() && !hoursStatusFor(resource)?.open) return false;
+        return true;
+      })
+      .map((resource) => ({
+        resource,
+        marker: null,
+        bestMode: 'Walk',
+        availability: classifyResourceAvailability(resource, today),
+        miles: searchCenter
+          ? haversineDistance(searchCenter.lat, searchCenter.lng, resource.lat, resource.lng)
+          : Number.POSITIVE_INFINITY,
+      }))
+      .sort((a, b) => a.miles - b.miles);
+  }
+
   const placeholder = document.getElementById('results-placeholder');
-  const visibleResources = visibleEntries.map((entry) => entry.resource);
+  const visibleResources = entries.map((entry) => entry.resource);
 
   document.getElementById('results-count').textContent = uiText('results.count', 'Showing {n} locations').replace(
     '{n}',
@@ -3684,7 +3722,7 @@ function renderResultsPanel(visibleEntries) {
 
   const fragment = document.createDocumentFragment();
 
-  visibleEntries.forEach(({ resource, marker, bestMode, availability }) => {
+  entries.forEach(({ resource, marker, bestMode, availability }) => {
     const cardClass =
       CARD_CLASS_MAP[getResourceFilterId(resource)] ||
       CARD_CLASS_MAP[resource.category] ||
@@ -3720,11 +3758,29 @@ function renderResultsPanel(visibleEntries) {
         </span>
         ${seasonBadge}
         <span class="result-dist">${bestLabel}</span>
+        <button type="button" class="save-heart" aria-pressed="false" aria-label="Save this place">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.6-7 10-7 10z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        </button>
       </div>
     `;
     card.addEventListener('click', () => {
       showDetailPanelForResource(resource, marker);
     });
+    const heart = card.querySelector('.save-heart');
+    if (heart && window.ProvideSaved) {
+      const savedNow = window.ProvideSaved.has(getResourceDomain(resource), card.dataset.resourceKey);
+      heart.setAttribute('aria-pressed', savedNow ? 'true' : 'false');
+      heart.addEventListener('click', (event) => {
+        event.stopPropagation();
+        const on = window.ProvideSaved.toggle(getResourceDomain(resource), card.dataset.resourceKey, resource);
+        heart.setAttribute('aria-pressed', on ? 'true' : 'false');
+        const detailSave = document.getElementById('detail-save');
+        if (detailSave && document.getElementById('detail-panel')?.dataset.resourceKey === card.dataset.resourceKey) {
+          detailSave.setAttribute('aria-pressed', on ? 'true' : 'false');
+        }
+        if (showSavedOnly) renderAll();
+      });
+    }
     card.addEventListener('keydown', (e) => {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
@@ -3991,8 +4047,20 @@ if (openNowFilter) {
 }
 
 document.addEventListener('provide-lang', () => {
-  if (searchCenter || allResources.length) renderAll();
+  if (searchCenter || allResources.length || showSavedOnly) renderAll();
 });
+
+function setResultsView(saved) {
+  showSavedOnly = saved;
+  const allBtn = document.getElementById('results-view-all');
+  const savedBtn = document.getElementById('results-view-saved');
+  if (allBtn) allBtn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+  if (savedBtn) savedBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+  if (searchCenter || allResources.length || saved) renderAll();
+}
+
+document.getElementById('results-view-all')?.addEventListener('click', () => setResultsView(false));
+document.getElementById('results-view-saved')?.addEventListener('click', () => setResultsView(true));
 
 const snapGroceryOnlyCb = document.getElementById('snap-grocery-only');
 if (snapGroceryOnlyCb) {

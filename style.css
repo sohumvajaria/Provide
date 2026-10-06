@@ -3050,6 +3050,45 @@ button.lang-toggle {
   font: inherit;
 }
 
+button.save-heart {
+  border: 0;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  line-height: 0;
+  padding: 4px;
+}
+
+button.save-heart[aria-pressed='true'] {
+  color: var(--leaf);
+}
+
+button.save-heart[aria-pressed='true'] svg path {
+  fill: currentColor;
+}
+
+.results-view-toggle {
+  display: inline-flex;
+  gap: 4px;
+}
+
+.results-view-toggle button {
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-muted);
+  border-radius: 999px;
+  font: inherit;
+  font-size: 12px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+
+.results-view-toggle button[aria-pressed='true'] {
+  color: var(--leaf-dark);
+  border-color: var(--leaf);
+  background: var(--leaf-lt);
+}
+
 .hours-status {
   margin-top: 4px;
   font-size: 12px;
