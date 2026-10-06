@@ -1,6 +1,5 @@
 (function initExplorerMobile() {
   const MOBILE_MQ = window.matchMedia('(max-width: 640px)');
-  const ONBOARDING_KEY = 'provide-explorer-onboarding-v1';
   const SWIPE_THRESHOLD = 50;
 
   function isMobile() {
@@ -507,122 +506,6 @@
     observer.observe(panel, { attributes: true, attributeFilter: ['class'] });
   }
 
-  function createOnboardingOverlay() {
-    if (!isMobile()) return;
-    try {
-      if (localStorage.getItem(ONBOARDING_KEY) === 'dismissed') return;
-    } catch {
-      return;
-    }
-
-    const steps = [
-      {
-        target: '#search-section',
-        text: 'Enter an address or ZIP code, then tap Find.',
-      },
-      {
-        target: '.mobile-filters-trigger',
-        text: 'Tap Filters & map layers to choose resource types, food scarcity, and bus routes.',
-      },
-      {
-        target: '#map-container',
-        text: 'Drag with one finger to move the map. Double-tap to search that spot.',
-      },
-    ];
-
-    let stepIndex = 0;
-    const overlay = document.createElement('div');
-    overlay.id = 'mobile-onboarding';
-    overlay.className = 'mobile-onboarding';
-    overlay.setAttribute('role', 'dialog');
-    overlay.setAttribute('aria-label', 'Explorer tips');
-
-    const bubble = document.createElement('div');
-    bubble.className = 'mobile-onboarding-bubble';
-    overlay.appendChild(bubble);
-
-    const dismiss = document.createElement('p');
-    dismiss.className = 'mobile-onboarding-dismiss';
-    dismiss.textContent = 'Tap tip or anywhere to continue';
-    overlay.appendChild(dismiss);
-
-    function positionBubble() {
-      const step = steps[stepIndex];
-      const target = document.querySelector(step.target);
-      const hint = document.getElementById('map-gesture-hint');
-
-      if (step.revealHint && hint) {
-        hint.classList.remove('hidden');
-        hint.setAttribute('aria-hidden', 'false');
-      } else if (hint) {
-        hint.classList.add('hidden');
-        hint.setAttribute('aria-hidden', 'true');
-      }
-
-      if (!target) {
-        bubble.textContent = step.text;
-        bubble.style.top = '40%';
-        bubble.style.left = '50%';
-        bubble.style.transform = 'translate(-50%, -50%)';
-        return;
-      }
-
-      const rect = target.getBoundingClientRect();
-      bubble.textContent = step.text;
-      const top = Math.min(rect.bottom + 12, window.innerHeight - 120);
-      const left = Math.max(16, Math.min(rect.left, window.innerWidth - 280));
-      bubble.style.top = `${top}px`;
-      bubble.style.left = `${left}px`;
-      bubble.style.transform = 'none';
-
-      target.classList.add('onboarding-highlight');
-      document.querySelectorAll('.onboarding-highlight').forEach((el) => {
-        if (el !== target) el.classList.remove('onboarding-highlight');
-      });
-    }
-
-    function finish() {
-      document.removeEventListener('click', onHighlightTap, true);
-      document.querySelectorAll('.onboarding-highlight').forEach((el) => {
-        el.classList.remove('onboarding-highlight');
-      });
-      overlay.remove();
-      try {
-        localStorage.setItem(ONBOARDING_KEY, 'dismissed');
-      } catch {
-        /* noop */
-      }
-    }
-
-    function nextStep() {
-      stepIndex += 1;
-      if (stepIndex >= steps.length) {
-        finish();
-        return;
-      }
-      positionBubble();
-    }
-
-    function onHighlightTap(event) {
-      if (!overlay.isConnected) {
-        document.removeEventListener('click', onHighlightTap, true);
-        return;
-      }
-      if (!event.target.closest?.('.onboarding-highlight')) return;
-      event.preventDefault();
-      event.stopPropagation();
-      nextStep();
-    }
-
-    overlay.addEventListener('click', nextStep);
-    document.addEventListener('click', onHighlightTap, true);
-    document.body.appendChild(overlay);
-
-    window.setTimeout(() => {
-      positionBubble();
-    }, 400);
-  }
-
   function init() {
     if (!document.body.classList.contains('page-explorer')) return;
 
@@ -651,7 +534,6 @@
       }
     });
 
-    window.setTimeout(createOnboardingOverlay, 800);
   }
 
   if (document.readyState === 'loading') {

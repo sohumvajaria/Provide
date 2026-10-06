@@ -9,10 +9,7 @@
   let offices = null;
   let center = null;
 
-  function t(key, fallback) {
-    if (window.ProvideI18n && typeof window.ProvideI18n.t === 'function') {
-      return window.ProvideI18n.t(key, fallback);
-    }
+  function t(_key, fallback) {
     return fallback;
   }
 
@@ -161,12 +158,6 @@
     if (!modal || modal.hidden) return;
     if (event.key === 'Escape') closeSnap();
   });
-  document.addEventListener('provide-lang', () => {
-    paintCite();
-    paintDss();
-    if (checked) paintResult();
-  });
-
   window.ProvideSnap = {
     setCenter(lat, lng) {
       if (!Number.isFinite(lat) || !Number.isFinite(lng)) return;

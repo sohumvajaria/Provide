@@ -11,8 +11,7 @@
     }
     document.querySelectorAll('[data-theme-toggle]').forEach((toggle) => {
       toggle.setAttribute('aria-pressed', theme === 'dark' ? 'true' : 'false');
-      const label = (key, fallback) => (window.ProvideI18n ? window.ProvideI18n.t(key, fallback) : fallback);
-      toggle.textContent = theme === 'dark' ? label('theme.light', 'Light mode') : label('theme.dark', 'Dark mode');
+      toggle.textContent = theme === 'dark' ? 'Light mode' : 'Dark mode';
     });
   }
 
@@ -93,7 +92,6 @@
   applyTheme(readStoredTheme());
   applyFontScale(readStoredFontScale());
   bindPreferenceControls();
-  document.addEventListener('provide-lang', () => applyTheme(readStoredTheme()));
 
   window.ProvidePreferences = {
     setTheme,

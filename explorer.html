@@ -8,8 +8,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=e7a41c9b2d" />
-  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="style.css?v=c8d4f12a6e" />
+  <link rel="icon" href="favicon.svg?v=c8d4f12a6e" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png?v=c8d4f12a6e" type="image/png" sizes="32x32">
+  <link rel="icon" href="favicon-180.png?v=c8d4f12a6e" type="image/png" sizes="180x180">
+  <link rel="apple-touch-icon" href="favicon-180.png?v=c8d4f12a6e">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-703D801SZX"></script>
   <script>
@@ -42,7 +45,6 @@
               <span>2-1-1</span>
             </a>
             <button type="button" id="explorer-tour-btn" class="sidebar-tool-btn" aria-label="Replay the tour">?</button>
-            <span data-lang-slot></span>
           </div>
         </div>
       </div>
@@ -133,26 +135,12 @@
         <div class="mobile-drawer-header mobile-only">
           <span class="mobile-drawer-title">Filters &amp; layers</span>
           <div class="mobile-drawer-actions">
-            <a class="sidebar-tool-btn help-211" href="tel:211" aria-label="Get help: call 2-1-1 (free, 24/7)">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path d="M8 3h3l1 5-2 1a12 12 0 0 0 5 5l1-2 5 1v3a2 2 0 0 1-2 2A16 16 0 0 1 6 5a2 2 0 0 1 2-2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
-              </svg>
-              <span>2-1-1</span>
-            </a>
             <button type="button" class="mobile-drawer-close" data-close-drawer aria-label="Close filters">Done</button>
           </div>
         </div>
 
       <div id="filter-section">
         <label class="field-label">Show or hide</label>
-        <label class="filter-item filter-item--toggle" id="open-now-filter-row">
-          <input type="checkbox" id="open-now-filter" />
-          Open now
-          <span class="info-tooltip" tabindex="0" aria-label="Show only places that are open right now. Hours change, so call ahead.">
-            <span class="info-icon">?</span>
-            <span class="info-bubble">Show only places that are open right now. Hours change, so call ahead.</span>
-          </span>
-        </label>
         <div id="filters">
           <div class="filter-group" data-domain="food">
           <label class="filter-item">
@@ -512,12 +500,6 @@
           <div class="mobile-drawer-header-row">
           <span class="mobile-drawer-title">Results</span>
           <div class="mobile-drawer-actions">
-            <a class="sidebar-tool-btn help-211" href="tel:211" aria-label="Get help: call 2-1-1 (free, 24/7)">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path d="M8 3h3l1 5-2 1a12 12 0 0 0 5 5l1-2 5 1v3a2 2 0 0 1-2 2A16 16 0 0 1 6 5a2 2 0 0 1 2-2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
-              </svg>
-              <span>2-1-1</span>
-            </a>
             <button
               type="button"
               id="mobile-results-expand-btn"
@@ -544,8 +526,8 @@
           <div class="results-header-top">
             <span class="field-label">Results</span>
             <div class="results-view-toggle" role="group" aria-label="Which results to show" hidden>
-              <button type="button" id="results-view-all" data-i18n="results.all" aria-pressed="true">All</button>
-              <button type="button" id="results-view-saved" data-i18n="results.saved" aria-pressed="false">Saved</button>
+              <button type="button" id="results-view-all" aria-pressed="true">All</button>
+              <button type="button" id="results-view-saved" aria-pressed="false">Saved</button>
             </div>
             <div class="results-header-actions">
               <span id="results-count">-</span>
@@ -589,7 +571,7 @@
             <p>Type a street or ZIP to find food near you.</p>
           </div>
         </div>
-        <button type="button" class="snap-open-link" id="snap-open" data-i18n="snap.prompt" hidden>Can I get SNAP? Check in 30 seconds →</button>
+        <button type="button" class="snap-open-link" id="snap-open" hidden>Can I get SNAP? Check in 30 seconds →</button>
       </div>
       </div>
       </div>
@@ -604,7 +586,7 @@
           </div>
         </div>
         <p class="sidebar-footer-links">
-          <a href="privacy.html" data-i18n="privacy.short">We don't need your name. Your privacy →</a>
+          <a href="privacy.html">We don't need your name. Your privacy →</a>
           <a href="how-to.html" id="explorer-user-guide-link">User Guide</a>
         </p>
       </footer>
@@ -742,9 +724,9 @@
   <div id="snap-modal" class="tour" hidden>
     <div class="tour-backdrop" data-snap-close></div>
     <div class="tour-card snap-estimate" id="snap-estimate" role="dialog" aria-modal="true" aria-labelledby="snap-estimate-title">
-      <p class="field-label" id="snap-estimate-title" data-i18n="snap.title">Can I get SNAP?</p>
+      <p class="field-label" id="snap-estimate-title">Can I get SNAP?</p>
       <label class="snap-estimate-field" for="snap-size">
-        <span class="field-label" data-i18n="snap.size">People in your home</span>
+        <span class="field-label">People in your home</span>
         <select id="snap-size">
           <option value="1">1</option>
           <option value="2">2</option>
@@ -759,18 +741,18 @@
         </select>
       </label>
       <label class="snap-estimate-field" for="snap-income">
-        <span class="field-label" data-i18n="snap.income">Gross monthly income</span>
+        <span class="field-label">Gross monthly income</span>
         <input id="snap-income" type="text" inputmode="decimal" autocomplete="off" />
       </label>
-      <button type="button" class="btn-primary" id="snap-check" data-i18n="snap.check">Check</button>
+      <button type="button" class="btn-primary" id="snap-check">Check</button>
       <p id="snap-result" class="snap-estimate-result" role="status"></p>
-      <p class="snap-estimate-note" data-i18n="snap.disclaimer">An estimate, not a decision. Only DSS decides.</p>
+      <p class="snap-estimate-note">An estimate, not a decision. Only DSS decides.</p>
       <details class="snap-sources">
-        <summary data-i18n="snap.where">Where this comes from</summary>
+        <summary>Where this comes from</summary>
         <ul id="snap-cite"></ul>
       </details>
       <p class="snap-estimate-links">
-        <a class="nav-btn" href="https://epass.nc.gov" data-i18n="snap.epass">Apply at ePASS</a>
+        <a class="nav-btn" href="https://epass.nc.gov">Apply at ePASS</a>
       </p>
       <p id="snap-dss" class="snap-estimate-dss"></p>
       <button type="button" class="sidebar-tool-btn" data-snap-close>Close</button>
@@ -779,14 +761,14 @@
 
   <script defer src="saved-places.js"></script>
   <script defer src="hours-status.js"></script>
-  <script defer src="i18n.js?v=e7a41c9b2d"></script>
-  <script defer src="explorer-tour.js?v=e7a41c9b2d"></script>
-  <script defer src="snap-estimate.js?v=e7a41c9b2d"></script>
-  <script defer src="preferences.js?v=86f7b97ab3"></script>
+  <script defer src="explorer-tour.js?v=c8d4f12a6e"></script>
+  <script defer src="snap-estimate.js?v=c8d4f12a6e"></script>
+  <script defer src="tooltips.js?v=c8d4f12a6e"></script>
+  <script defer src="preferences.js?v=c8d4f12a6e"></script>
   <script defer src="vendor/leaflet/leaflet.js"></script>
   <script defer src="data-sources.js?v=044236bc4f"></script>
-  <script defer src="app.js?v=e7a41c9b2d"></script>
-  <script defer src="explorer-mobile.js?v=e7a41c9b2d"></script>
+  <script defer src="app.js?v=c8d4f12a6e"></script>
+  <script defer src="explorer-mobile.js?v=c8d4f12a6e"></script>
   <script defer src="back-to-top.js?v=e925b2e174"></script>
 </body>
 </html>

@@ -2676,18 +2676,13 @@ function isSnapGroceryOnlyFilterActive() {
   return Boolean(el && el.checked);
 }
 
-function isOpenNowFilterActive() {
-  const el = document.getElementById('open-now-filter');
-  return Boolean(el && el.checked);
-}
-
 function hoursStatusFor(resource) {
   if (!window.ProvideHours) return null;
   return window.ProvideHours.describeHours(resource?.hours, new Date());
 }
 
-function uiText(key, fallback) {
-  return window.ProvideI18n ? window.ProvideI18n.t(key, fallback) : fallback;
+function uiText(_key, fallback) {
+  return fallback;
 }
 
 function hoursStatusLabel(status) {
@@ -2752,10 +2747,6 @@ function resourcePassesMapFilters(resource, activeFilterIds) {
       'grocery'
   ) {
     return false;
-  }
-  if (isOpenNowFilterActive()) {
-    const status = hoursStatusFor(resource);
-    if (!status || !status.open) return false;
   }
   return true;
 }
@@ -3554,18 +3545,10 @@ function notifyMobileResultsAvailability(hasSearch) {
 }
 
 const LIMITED_FOOD_RESULTS_HTML = `
-  <div style="
-    background: #1a1a1a;
-    border: 1px solid #333;
-    border-radius: 6px;
-    padding: 12px;
-    font-size: 12px;
-    color: #999;
-    margin-top: 8px;
-  ">
-    <strong style="color: #fff;">Limited results in this area</strong><br/>
-    Call <strong style="color: #22c55e;">2-1-1</strong> or visit
-    <a href="https://nc211.org" target="_blank" rel="noopener noreferrer" style="color: #22c55e;">nc211.org</a>
+  <div class="results-notice">
+    <strong>Limited results in this area</strong><br>
+    Call <a href="tel:211">2-1-1</a> or visit
+    <a href="https://nc211.org" target="_blank" rel="noopener noreferrer">nc211.org</a>
     for additional local food resources.
   </div>
 `;
@@ -3592,8 +3575,9 @@ function appendLimitedFoodResultsNotice() {
   const list = document.getElementById('results-list');
   if (!list) return;
 
+  if (activeDomain !== 'food' || !searchCenter) return;
   const foodPantryResults = allResources.filter((r) => r.category === 'food_bank');
-  if (foodPantryResults.length > 0 || !searchCenter) return;
+  if (foodPantryResults.length > 0) return;
 
   if (list.querySelector('[data-limited-food-notice]')) return;
 
@@ -3607,6 +3591,7 @@ function appendLimitedWaterBillHelpNotice() {
   const list = document.getElementById('results-list');
   if (!list) return;
 
+  if (activeDomain !== 'water' || !searchCenter) return;
   const billHelpResults = allResources.filter((r) => {
     if (r.category !== 'water') return false;
     return (r.waterResourceType || '') === 'bill_help';
@@ -3668,8 +3653,10 @@ function showResultsMessage(html, options = {}) {
     ? uiText('results.searching', 'Searching…')
     : '-';
   if (hideStats && statsBar) statsBar.classList.add('hidden');
-  appendLimitedFoodResultsNotice();
-  appendLimitedWaterBillHelpNotice();
+  if (!isLoading) {
+    appendLimitedFoodResultsNotice();
+    appendLimitedWaterBillHelpNotice();
+  }
 }
 
 function syncSavedToggle() {
@@ -3717,7 +3704,6 @@ function renderResultsPanel(visibleEntries) {
         if (!Number.isFinite(resource?.lat) || !Number.isFinite(resource?.lng)) return false;
         const filterId = getResourceFilterId(resource);
         if (filterId && activeFilterIds.length && !activeFilterIds.includes(filterId)) return false;
-        if (isOpenNowFilterActive() && !hoursStatusFor(resource)?.open) return false;
         return true;
       })
       .map((resource) => ({
@@ -4098,20 +4084,8 @@ document.querySelectorAll('.filter-cb').forEach((cb) => {
   });
 });
 
-const openNowFilter = document.getElementById('open-now-filter');
-if (openNowFilter) {
-  openNowFilter.addEventListener('change', () => {
-    updateFiltersBadge();
-    if (searchCenter || allResources.length) renderAll();
-  });
-}
-
 document.getElementById('filters-drawer-panel')?.addEventListener('change', updateFiltersBadge);
 updateFiltersBadge();
-
-document.addEventListener('provide-lang', () => {
-  if (searchCenter || allResources.length || showSavedOnly) renderAll();
-});
 
 function setResultsView(saved) {
   showSavedOnly = saved;
