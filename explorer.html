@@ -89,7 +89,7 @@
 
       <div id="search-section">
         <div class="address-label-row">
-          <label class="field-label" for="address-input">ADDRESS OR ZIP CODE</label>
+          <label class="field-label" for="address-input">Street or ZIP</label>
           <button id="locate-btn" type="button" class="locate-btn" title="Use my current location">
             <span class="locate-btn-icon" aria-hidden="true">
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -97,14 +97,14 @@
                 <circle cx="12" cy="11" r="2.25" fill="currentColor"/>
               </svg>
             </span>
-            <span class="locate-btn-text">Current Location</span>
+            <span class="locate-btn-text">Use my location</span>
           </button>
         </div>
         <div id="zip-row">
           <input
             type="text"
             id="address-input"
-            placeholder="e.g. 123 Main St, Charlotte or 28202"
+            placeholder="Street or ZIP, like 28202"
             autocomplete="street-address"
             spellcheck="false"
           />
@@ -114,7 +114,7 @@
         <p class="search-privacy"><a href="privacy.html" data-i18n="privacy.short">We don't need your name. Your privacy →</a></p>
         <p id="search-status" class="search-status" role="status" aria-live="polite" hidden></p>
         <div id="radius-row">
-          <label class="field-label">RADIUS</label>
+          <label class="field-label">How far</label>
           <div id="radius-options">
             <button class="radius-btn active" type="button" data-miles="2">2 mi</button>
             <button class="radius-btn" type="button" data-miles="5">5 mi</button>
@@ -134,7 +134,7 @@
         </div>
 
       <div id="filter-section">
-        <label class="field-label">SHOW (Click circles to enable/disable)</label>
+        <label class="field-label">Show or hide</label>
         <label class="filter-item" id="open-now-filter-row">
           <input type="checkbox" id="open-now-filter" />
           <span class="filter-dot open-now-dot"></span>

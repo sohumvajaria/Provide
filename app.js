@@ -2826,7 +2826,7 @@ async function doSearch() {
 
   if (!addressInput) {
     setCopyLinkVisible(false);
-    showAddressError('Please enter an address or ZIP code.');
+    showAddressError('Type a street or ZIP code.');
     return;
   }
 
@@ -3984,7 +3984,7 @@ function setLocateBtnLoading(isLoading) {
   if (!btn) return;
   const textEl = btn.querySelector('.locate-btn-text');
   btn.disabled = isLoading;
-  if (textEl) textEl.textContent = isLoading ? 'Locating...' : 'Current Location';
+  if (textEl) textEl.textContent = isLoading ? 'Finding you...' : 'Use my location';
 }
 
 const locateBtn = document.getElementById('locate-btn');
