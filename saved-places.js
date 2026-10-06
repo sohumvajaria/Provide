@@ -41,6 +41,7 @@
       waterResourceType: resource.waterResourceType || '',
       healthResourceType: resource.healthResourceType || '',
       cepStatus: resource.cepStatus === true,
+      incentive: resource.incentive || null,
     };
   }
 

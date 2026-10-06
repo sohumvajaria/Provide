@@ -30,6 +30,7 @@
   const FOOD_FINDER_JSON = 'data/foodbankcenc-locations.json';
 
   const WIC_NC_JSON = 'data/wic-nc.json';
+  const FARMERS_MARKETS_JSON = 'data/farmers-markets-ebt-nc.json';
   const GTFS_NC_ROUTES_JSON = 'data/gtfs-nc-routes.geojson';
   const NC_WATER_SYSTEMS_JSON = 'data/nc-water-systems.geojson';
   const WATER_ACCESS_NC_JSON = 'data/water-access-nc.json';
@@ -67,6 +68,7 @@
   let snapShardCache = new Map();
   let snapNorthCarolinaCache = null;
   let wicNorthCarolinaCache = null;
+  let farmersMarketsCache = null;
   let nc211FoodCache = null;
   let nc211SoupKitchenCache = null;
   let foodFinderCache = null;
@@ -301,7 +303,7 @@
         attrs.State,
         attrs.Zip_Code,
       ].filter(Boolean).join(', '),
-      category: 'snap',
+      category: /farmer/i.test(storeType) ? 'farmers_market' : 'snap',
       storeType,
       source: 'USDA SNAP',
     };
@@ -410,7 +412,7 @@
       city: row.city || null,
       zip: row.zip || null,
       countyFips: row.countyFips || null,
-      category: 'snap',
+      category: /farmer/i.test(row.storeType || '') ? 'farmers_market' : 'snap',
       storeType: row.storeType ? String(row.storeType).trim() : '',
       source: 'USDA SNAP',
     };
@@ -1383,6 +1385,27 @@
 
   async function fetchWicNear(centerLat, centerLng, radiusMiles) {
     const locations = await loadWicNorthCarolina();
+    return filterByRadius(locations, centerLat, centerLng, radiusMiles);
+  }
+
+  async function loadFarmersMarkets() {
+    if (farmersMarketsCache) return farmersMarketsCache;
+    const res = await fetch(FARMERS_MARKETS_JSON);
+    if (!res.ok) throw new Error(`Farmers market data failed: ${res.status}`);
+    const rows = await res.json();
+    if (!Array.isArray(rows)) throw new Error('Invalid farmers market data');
+    farmersMarketsCache = rows.filter(
+      (row) =>
+        row &&
+        typeof row.name === 'string' &&
+        Number.isFinite(row.lat) &&
+        Number.isFinite(row.lng)
+    );
+    return farmersMarketsCache;
+  }
+
+  async function fetchFarmersMarketsNear(centerLat, centerLng, radiusMiles) {
+    const locations = await loadFarmersMarkets();
     return filterByRadius(locations, centerLat, centerLng, radiusMiles);
   }
 
@@ -2612,6 +2635,7 @@ out center tags;
       summerMeals,
       cepSchools,
       wic,
+      farmersMarkets,
       waterAccess,
       health,
     ] = await Promise.all([
@@ -2623,6 +2647,7 @@ out center tags;
       safe(() => fetchSummerMealsNear(centerLat, centerLng, radiusMiles)),
       safe(() => fetchCepSchoolsNear(centerLat, centerLng, radiusMiles)),
       safe(() => fetchWicNear(centerLat, centerLng, radiusMiles)),
+      safe(() => fetchFarmersMarketsNear(centerLat, centerLng, radiusMiles)),
       safe(() => fetchWaterAccessNear(centerLat, centerLng, radiusMiles)),
       safe(() => fetchHealthNear(centerLat, centerLng, radiusMiles)),
     ]);
@@ -2639,6 +2664,7 @@ out center tags;
 
     return {
       resources: dedupeByName([
+        ...farmersMarkets,
         ...snap,
         ...foodBanks,
         ...mealsAllAges,

@@ -2742,6 +2742,8 @@ body.page-explorer .radius-btn.active {
 .meal-under18-dot  { background: var(--meal-under18); }
 .cep-dot           { background: var(--cep); }
 .wic-dot           { background: var(--wic); }
+.farmers-dot       { background: #65a30d; }
+.farmers-incentive { border: 1px solid #65a30d; }
 .water-dot         { background: var(--water); }
 .water-unverified-dot {
   background: transparent;

@@ -8,6 +8,7 @@ const colors = {
   free_meals_under_18: '#EC4899',
   cep: '#0D9488',
   wic: '#A855F7',
+  farmers_market: '#65A30D',
   water: '#0EA5E9',
   water_utility: '#0369A1',
   health: '#DC2626',
@@ -30,6 +31,7 @@ const CATEGORY_LABELS = {
   free_meals_under_18: 'Free Meals (under 18)',
   cep: 'CEP Schools',
   wic: 'WIC Location',
+  farmers_market: 'Farmers market (EBT)',
   water: 'Drinking Water',
   health: 'Healthcare',
 };
@@ -78,6 +80,7 @@ const FILTER_TYPE_MAP = {
   'meal-under18': 'free_meals_under_18',
   cep: 'cep',
   wic: 'wic',
+  farmers: 'farmers_market',
   water: 'water',
   'water-well': 'water_well_testing',
   'water-bill': 'water_bill_help',
@@ -97,6 +100,7 @@ const CARD_CLASS_MAP = {
   free_meals_under_18: 'meal-under18',
   cep: 'cep',
   wic: 'wic',
+  farmers_market: 'farmers',
   water: 'water',
   water_well_testing: 'water-well',
   water_bill_help: 'water-bill',
@@ -2372,7 +2376,7 @@ function buildHealthVenueBodyHtml(resource) {
       )}</a></div>`
     : '';
 
-  const hoursLine = `${hoursStatusHtml(resource)}${
+  const hoursLine = `${hoursStatusHtml(resource)}${incentiveBadgeHtml(resource)}${
     resource.hours
       ? `<div style="font-size: 12px; color: #666; margin-top:6px;">Hours: ${escapeHtml(
           resource.hours
@@ -2703,6 +2707,13 @@ function hoursStatusLabel(status) {
     .replace('{time}', status.opensAt || '');
 }
 
+function incentiveBadgeHtml(resource) {
+  const incentive = resource?.incentive;
+  if (!incentive || !incentive.name) return '';
+  const cap = incentive.cap ? ` (${incentive.cap})` : '';
+  return `<span class="result-badge farmers-incentive">${escapeHtml(incentive.name + cap)}</span>`;
+}
+
 function hoursStatusHtml(resource) {
   const status = hoursStatusFor(resource);
   if (!status) return '';
@@ -2762,7 +2773,7 @@ function buildPopupHtml(resource) {
 
   const name = escapeHtml(resource.name);
   const address = escapeHtml(resource.address);
-  const hoursLine = `${hoursStatusHtml(resource)}${
+  const hoursLine = `${hoursStatusHtml(resource)}${incentiveBadgeHtml(resource)}${
     resource.hours
       ? `<div style="font-size: 12px; color: #666; margin-top:6px;">Hours: ${escapeHtml(
           resource.hours
@@ -3150,6 +3161,18 @@ function showDetailPanelForResource(resource, marker) {
   if (phoneHtml) metaParts.push(metaRow('Phone', phoneHtml));
   metaParts.push(metaRow('Status', hoursStatusHtml(resource) || escapeValueForHtml('Hours vary - call ahead')));
   if (hours) metaParts.push(metaRow('Hours', escapeValueForHtml(hours).replace(/\n/g, '<br/>')));
+  if (resource.incentive?.name) {
+    const extra = resource.incentive.cap ? ` (${resource.incentive.cap})` : '';
+    const link = resource.incentive.sourceUrl
+      ? ` <a href="${escapeValueForHtml(resource.incentive.sourceUrl)}">Source</a>`
+      : '';
+    metaParts.push(
+      metaRow(
+        'SNAP match',
+        `${escapeValueForHtml(resource.incentive.name + extra)}. ${escapeValueForHtml(resource.incentive.howToRedeem || '')}${link}`
+      )
+    );
+  }
   if (snapTypeHtml) metaParts.push(metaRow('SNAP type', snapTypeHtml));
 
   if (resource.category === 'water') {
@@ -3758,6 +3781,7 @@ function renderResultsPanel(visibleEntries) {
           ${escapeHtml(displayLabel)}
         </span>
         ${seasonBadge}
+        ${incentiveBadgeHtml(resource)}
         <span class="result-dist">${bestLabel}</span>
         <button type="button" class="save-heart" aria-pressed="false" aria-label="Save this place">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.6-7 10-7 10z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
