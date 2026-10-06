@@ -116,15 +116,17 @@
     }
     document.querySelectorAll('[data-lang-toggle]').forEach(paintToggle);
     if (document.querySelector('[data-lang-toggle]')) return;
-    const nav = document.querySelector('.nav-actions');
+    const slot = document.querySelector('[data-lang-slot]');
+    if (slot) {
+      slot.appendChild(makeToggle());
+      return;
+    }
     if (nav) {
       const explorer = nav.querySelector('.nav-btn');
       const btn = makeToggle();
       if (explorer) nav.insertBefore(btn, explorer);
       else nav.appendChild(btn);
     }
-    const side = document.querySelector('.sidebar-nav-links');
-    if (side) side.appendChild(makeToggle());
   }
 
   function apply() {

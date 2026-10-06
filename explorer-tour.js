@@ -7,7 +7,7 @@
     { sel: '#filter-section', title: 'tour.filters.title', fallback: 'Turn layers on or off', body: 'tour.filters.body', bodyFallback: 'Use the check boxes to show only what you need. Open now hides places that are closed.' },
     { sel: '#results-section', title: 'tour.results.title', fallback: 'Read the list', body: 'tour.results.body', bodyFallback: 'Each card shows the name, hours, and how far it is. Press the heart to save a place.' },
     { sel: '#map', title: 'tour.map.title', fallback: 'See the pins', body: 'tour.map.body', bodyFallback: 'Pins match the list. Press a pin to read more.' },
-    { sel: '.sidebar-nav-links .help-211', title: 'tour.help.title', fallback: 'Call 2-1-1', body: 'tour.help.body', bodyFallback: 'This call is free, day and night. A person can help you find food, water, or care.' },
+    { sel: 'a.help-211', title: 'tour.help.title', fallback: 'Call 2-1-1', body: 'tour.help.body', bodyFallback: 'This call is free, day and night. A person can help you find food, water, or care.' },
     { sel: '[data-lang-toggle]', title: 'tour.lang.title', fallback: 'Read it in Spanish', body: 'tour.lang.body', bodyFallback: 'Press Espanol to use this site in Spanish. Press English to switch back.' },
   ];
 

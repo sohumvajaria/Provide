@@ -8,7 +8,7 @@ const colors = {
   free_meals_under_18: '#EC4899',
   cep: '#0D9488',
   wic: '#A855F7',
-  farmers_market: '#65A30D',
+  farmers_market: '#40916c',
   water: '#0EA5E9',
   water_utility: '#0369A1',
   health: '#DC2626',
@@ -3365,6 +3365,7 @@ function showDetailPanelForResource(resource, marker) {
       detailSave.setAttribute('aria-pressed', saved ? 'true' : 'false');
       matchingCard?.querySelector('.save-heart')?.setAttribute('aria-pressed', saved ? 'true' : 'false');
       if (showSavedOnly) renderAll();
+      else syncSavedToggle();
     };
   }
   detailPanel.classList.remove('hidden');
@@ -3671,6 +3672,34 @@ function showResultsMessage(html, options = {}) {
   appendLimitedWaterBillHelpNotice();
 }
 
+function syncSavedToggle() {
+  const wrap = document.querySelector('.results-view-toggle');
+  if (!wrap) return;
+  const count = window.ProvideSaved ? window.ProvideSaved.list(activeDomain).length : 0;
+  wrap.hidden = count === 0;
+  if (count === 0 && showSavedOnly) {
+    showSavedOnly = false;
+    document.getElementById('results-view-all')?.setAttribute('aria-pressed', 'true');
+    document.getElementById('results-view-saved')?.setAttribute('aria-pressed', 'false');
+  }
+}
+
+function syncSnapLink(show) {
+  const link = document.getElementById('snap-open');
+  if (link) link.hidden = !show;
+}
+
+function updateFiltersBadge() {
+  const badge = document.getElementById('filters-change-count');
+  if (!badge) return;
+  let changes = 0;
+  document.querySelectorAll('#filters-drawer-panel input[type="checkbox"]').forEach((el) => {
+    if (el.checked !== el.defaultChecked) changes += 1;
+  });
+  badge.hidden = changes === 0;
+  badge.textContent = String(changes);
+}
+
 function renderResultsPanel(visibleEntries) {
   const list = document.getElementById('results-list');
   if (!list) {
@@ -3679,6 +3708,7 @@ function renderResultsPanel(visibleEntries) {
   }
 
   let entries = visibleEntries;
+  syncSavedToggle();
   if (showSavedOnly && window.ProvideSaved) {
     const activeFilterIds = getActiveFilterIds();
     const today = window.ProvideDataSources?.getMapToday?.();
@@ -3734,6 +3764,7 @@ function renderResultsPanel(visibleEntries) {
     showResultsMessage(buildResultsEmptyHtml(emptyMsg, emptyHint), {
       hideStats: allResources.length === 0,
     });
+    syncSnapLink(false);
     notifyMobileResultsAvailability(true);
     return;
   }
@@ -3804,6 +3835,7 @@ function renderResultsPanel(visibleEntries) {
           detailSave.setAttribute('aria-pressed', on ? 'true' : 'false');
         }
         if (showSavedOnly) renderAll();
+        else syncSavedToggle();
       });
     }
     card.addEventListener('keydown', (e) => {
@@ -3816,6 +3848,7 @@ function renderResultsPanel(visibleEntries) {
   });
 
   list.appendChild(fragment);
+  syncSnapLink(activeDomain === 'food');
   appendLimitedFoodResultsNotice();
   appendLimitedWaterBillHelpNotice();
   notifyMobileResultsAvailability(true);
@@ -4060,6 +4093,7 @@ document.querySelectorAll('.radius-btn').forEach((btn) => {
 
 document.querySelectorAll('.filter-cb').forEach((cb) => {
   cb.addEventListener('change', () => {
+    updateFiltersBadge();
     if (searchCenter || allResources.length) renderAll();
   });
 });
@@ -4067,9 +4101,13 @@ document.querySelectorAll('.filter-cb').forEach((cb) => {
 const openNowFilter = document.getElementById('open-now-filter');
 if (openNowFilter) {
   openNowFilter.addEventListener('change', () => {
+    updateFiltersBadge();
     if (searchCenter || allResources.length) renderAll();
   });
 }
+
+document.getElementById('filters-drawer-panel')?.addEventListener('change', updateFiltersBadge);
+updateFiltersBadge();
 
 document.addEventListener('provide-lang', () => {
   if (searchCenter || allResources.length || showSavedOnly) renderAll();

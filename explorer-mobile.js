@@ -24,7 +24,8 @@
   }
 
   function updateFiltersButtons() {
-    const isOpen = document.body.classList.contains('mobile-filters-open');
+    const panel = document.getElementById('filters-drawer-panel');
+    const isOpen = panel?.classList.contains('is-open') || document.body.classList.contains('mobile-filters-open');
     document.querySelectorAll('[data-mobile-filters-open]').forEach((btn) => {
       btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
     });
@@ -79,13 +80,15 @@
   }
 
   function openFiltersDrawer() {
-    if (!isMobile()) return;
-    collapseResults();
-    setBodyClass('mobile-results-collapsed', true);
-    document.getElementById('results-drawer-panel')?.classList.remove('is-open');
-    setBodyClass('mobile-filters-open', true);
-    document.getElementById('filters-drawer-panel')?.classList.add('is-open');
-    updateBackdrop();
+    const panel = document.getElementById('filters-drawer-panel');
+    panel?.classList.add('is-open');
+    if (isMobile()) {
+      collapseResults();
+      setBodyClass('mobile-results-collapsed', true);
+      document.getElementById('results-drawer-panel')?.classList.remove('is-open');
+      setBodyClass('mobile-filters-open', true);
+      updateBackdrop();
+    }
     updateFiltersButtons();
   }
 
@@ -455,7 +458,8 @@
     document.querySelectorAll('[data-mobile-filters-open]').forEach((btn) => {
       btn.addEventListener('click', (event) => {
         event.stopPropagation();
-        if (document.body.classList.contains('mobile-filters-open')) {
+        const filtersPanel = document.getElementById('filters-drawer-panel');
+        if (filtersPanel?.classList.contains('is-open') || document.body.classList.contains('mobile-filters-open')) {
           closeFiltersDrawer();
         } else {
           openFiltersDrawer();

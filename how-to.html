@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=f88729a3bd" />
+  <link rel="stylesheet" href="style.css?v=e7a41c9b2d" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.23/dist/lenis.css" />
   <link rel="icon" href="favicon.ico" type="image/x-icon">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-703D801SZX"></script>
@@ -343,7 +343,7 @@
     <section class="howto-section snap-estimate" id="snap-estimate" aria-labelledby="snap-estimate-title">
       <h2 id="snap-estimate-title" class="howto-section-title" data-i18n="snap.title">Can I get SNAP?</h2>
       <label class="snap-estimate-field" for="snap-size">
-        <span data-i18n="snap.size">People in your home</span>
+        <span class="field-label" data-i18n="snap.size">People in your home</span>
         <select id="snap-size">
           <option value="1">1</option>
           <option value="2">2</option>
@@ -358,12 +358,16 @@
         </select>
       </label>
       <label class="snap-estimate-field" for="snap-income">
-        <span data-i18n="snap.income">Gross monthly income</span>
+        <span class="field-label" data-i18n="snap.income">Gross monthly income</span>
         <input id="snap-income" type="text" inputmode="decimal" autocomplete="off" />
       </label>
+      <button type="button" class="btn-primary" id="snap-check" data-i18n="snap.check">Check</button>
       <p id="snap-result" class="snap-estimate-result" role="status"></p>
       <p class="snap-estimate-note" data-i18n="snap.disclaimer">An estimate, not a decision. Only DSS decides.</p>
-      <p id="snap-cite" class="snap-estimate-cite"></p>
+      <details class="snap-sources">
+        <summary data-i18n="snap.where">Where this comes from</summary>
+        <ul id="snap-cite"></ul>
+      </details>
       <p class="snap-estimate-links">
         <a class="nav-btn" href="https://epass.nc.gov" data-i18n="snap.epass">Apply at ePASS</a>
       </p>
@@ -376,8 +380,8 @@
   <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" aria-hidden="true">↑ Top</button>
 
   <script defer src="site-footer.js?v=8098267cb3"></script>
-  <script defer src="i18n.js"></script>
-  <script defer src="snap-estimate.js"></script>
+  <script defer src="i18n.js?v=e7a41c9b2d"></script>
+  <script defer src="snap-estimate.js?v=e7a41c9b2d"></script>
   <script defer src="preferences.js?v=86f7b97ab3"></script>
   <script defer src="nav-menu.js?v=c303c3dc63"></script>
   <script defer src="scroll-reveal.js?v=a6081220b7"></script>

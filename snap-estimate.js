@@ -49,24 +49,23 @@
     return best;
   }
 
+  let checked = false;
+
   function paintCite() {
     const cite = document.getElementById('snap-cite');
     if (!cite || !limits) return;
-    const links = (limits.sources || [])
-      .map(
-        (source) =>
-          `<a href="${source.url}">${source.name}</a>`
+    const intro = t(
+      'snap.cite',
+      "Uses North Carolina's {pct}% of poverty gross income limit, effective {date}."
+    )
+      .replace('{pct}', String(limits.percentOfPoverty))
+      .replace('{date}', limits.effective);
+    const items = [`<li>${intro}</li>`].concat(
+      (limits.sources || []).map(
+        (source) => `<li><a href="${source.url}">${source.name}</a></li>`
       )
-      .join(' ');
-    cite.innerHTML =
-      t(
-        'snap.cite',
-        'Uses North Carolina’s {pct}% of poverty gross income limit, effective {date}.'
-      )
-        .replace('{pct}', String(limits.percentOfPoverty))
-        .replace('{date}', limits.effective) +
-      ' ' +
-      links;
+    );
+    cite.innerHTML = items.join('');
   }
 
   function paintDss() {
@@ -104,6 +103,7 @@
       return;
     }
     const cap = limitFor(size);
+    checked = true;
     if (income <= cap) {
       out.textContent = t(
         'snap.qualify',
@@ -137,12 +137,34 @@
     paintDss();
   }
 
-  document.getElementById('snap-size')?.addEventListener('change', paintResult);
-  document.getElementById('snap-income')?.addEventListener('input', paintResult);
+  function openSnap() {
+    const modal = document.getElementById('snap-modal');
+    if (!modal) return;
+    modal.hidden = false;
+    document.getElementById('snap-size')?.focus();
+  }
+
+  function closeSnap() {
+    const modal = document.getElementById('snap-modal');
+    if (!modal) return;
+    modal.hidden = true;
+    document.getElementById('snap-open')?.focus();
+  }
+
+  document.getElementById('snap-check')?.addEventListener('click', paintResult);
+  document.getElementById('snap-open')?.addEventListener('click', openSnap);
+  document.querySelectorAll('[data-snap-close]').forEach((el) => {
+    el.addEventListener('click', closeSnap);
+  });
+  document.addEventListener('keydown', (event) => {
+    const modal = document.getElementById('snap-modal');
+    if (!modal || modal.hidden) return;
+    if (event.key === 'Escape') closeSnap();
+  });
   document.addEventListener('provide-lang', () => {
     paintCite();
-    paintResult();
     paintDss();
+    if (checked) paintResult();
   });
 
   window.ProvideSnap = {
