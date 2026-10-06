@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=c8d4f12a6e" />
+  <link rel="stylesheet" href="style.css?v=f4a91c2e7b" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.23/dist/lenis.css" />
   <link rel="icon" href="favicon.svg?v=c8d4f12a6e" type="image/svg+xml">
   <link rel="icon" href="favicon-32.png?v=c8d4f12a6e" type="image/png" sizes="32x32">
@@ -82,7 +82,6 @@
         <li>Theme (light or dark)</li>
         <li>Text size (A, A+, A++)</li>
         <li>Saved places, one list each for food, water, and health</li>
-        <li>Whether you have seen the Explorer tour</li>
       </ul>
       <p class="site-page-copy">Your last search is not stored in localStorage. It is put in the page link so you can share it or return to it.</p>
       <p class="site-page-copy">
@@ -125,7 +124,7 @@
   <script defer src="lenis-scroll.js?v=9db3db6f92"></script>
   <script>
     document.getElementById('clear-device')?.addEventListener('click', () => {
-      const keys = ['provide-theme','provide-font-scale','provide-lang','provide-saved-food','provide-saved-water','provide-saved-health','provide-tour-seen','provide-explorer-onboarding-v1','provideDebug'];
+      const keys = ['provide-theme','provide-font-scale','provide-lang','provide-saved-food','provide-saved-water','provide-saved-health','provide-explorer-onboarding-v1','provideDebug'];
       try { keys.forEach((key) => localStorage.removeItem(key)); } catch (err) {}
       const status = document.getElementById('clear-device-status');
       if (status) status.textContent = 'Saved settings on this device were cleared.';

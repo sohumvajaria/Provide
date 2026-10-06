@@ -4148,48 +4148,14 @@ body.page-explorer .leaflet-bottom.leaflet-right {
   transform: translateY(-0.5px);
 }
 
-.info-bubble {
-  display: none;
-  position: absolute;
-  bottom: calc(100% + 6px);
-  left: 50%;
-  transform: translateX(-50%);
-  background: #ffffff;
-  color: var(--ink);
-  font-size: 11px;
-  font-weight: 400;
-  font-style: normal;
-  line-height: 1.5;
-  padding: 7px 10px;
-  border-radius: 6px;
-  width: 220px;
-  white-space: normal;
-  z-index: 9999;
-  pointer-events: none;
-  border: 1px solid color-mix(in srgb, var(--leaf) 28%, #ffffff);
-  box-shadow: 0 10px 24px rgba(45, 106, 79, 0.16);
-}
-
-/* Arrow pointing down from bubble */
+.info-bubble,
 .info-bubble::after {
-  content: '';
-  position: absolute;
-  top: 100%;
-  left: 50%;
-  transform: translateX(-50%);
-  border: 5px solid transparent;
-  border-top-color: #ffffff;
-}
-
-.info-tooltip:hover .info-bubble,
-.info-tooltip:focus .info-bubble,
-.info-bubble {
   display: none !important;
 }
 
 #tip-portal {
   position: fixed;
-  z-index: 8000;
+  z-index: 10000;
   max-width: 260px;
   padding: 7px 10px;
   background: var(--surface);
@@ -4264,124 +4230,6 @@ body.page-explorer .leaflet-bottom.leaflet-right {
 .results-notice a {
   color: var(--leaf);
   font-weight: 600;
-}
-
-#provide-tour .coach-shade {
-  position: fixed;
-  inset: 0;
-  z-index: 4500;
-}
-
-#provide-tour .coach-spot {
-  position: fixed;
-  z-index: 4501;
-  border-radius: 10px;
-  outline: 2px solid var(--leaf);
-  outline-offset: 2px;
-  box-shadow: 0 0 0 9999px rgba(20, 20, 18, 0.55);
-  pointer-events: none;
-}
-
-#provide-tour .coach-pop {
-  position: fixed;
-  z-index: 4502;
-  width: min(280px, calc(100vw - 16px));
-  background: var(--surface);
-  color: var(--text);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 16px;
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.28);
-}
-
-#provide-tour .coach-pop::before {
-  content: "";
-  position: absolute;
-  width: 10px;
-  height: 10px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  transform: rotate(45deg);
-}
-
-#provide-tour .coach-pop[data-place="right"]::before {
-  left: -6px;
-  top: var(--arrow-y, 22px);
-  border-right: 0;
-  border-top: 0;
-}
-
-#provide-tour .coach-pop[data-place="left"]::before {
-  right: -6px;
-  top: var(--arrow-y, 22px);
-  border-left: 0;
-  border-bottom: 0;
-}
-
-#provide-tour .coach-pop[data-place="bottom"]::before {
-  top: -6px;
-  left: var(--arrow-x, 24px);
-  border-bottom: 0;
-  border-right: 0;
-}
-
-#provide-tour .coach-pop[data-place="top"]::before {
-  bottom: -6px;
-  left: var(--arrow-x, 24px);
-  border-top: 0;
-  border-left: 0;
-}
-
-#provide-tour .tour-count {
-  margin: 0 0 6px;
-}
-
-#provide-tour .tour-body {
-  margin-bottom: 12px;
-}
-
-#provide-tour .tour-actions {
-  display: flex;
-  gap: 8px;
-  align-items: center;
-  justify-content: flex-end;
-}
-
-#provide-tour .tour-actions button[data-tour-skip],
-#provide-tour .tour-actions button[data-tour-back] {
-  border: 0;
-  background: transparent;
-  color: var(--text-muted);
-  font: inherit;
-  cursor: pointer;
-  padding: 6px 8px;
-}
-
-#provide-tour .tour-actions button:disabled {
-  opacity: 0.4;
-  cursor: default;
-}
-
-/* If the tooltip is near the left edge, align bubble to the left */
-.info-tooltip.align-left .info-bubble {
-  left: 0;
-  transform: none;
-}
-.info-tooltip.align-left .info-bubble::after {
-  left: 14px;
-  transform: none;
-}
-
-/* If the tooltip is near the right edge, align bubble to the right */
-.info-tooltip.align-right .info-bubble {
-  left: auto;
-  right: 0;
-  transform: none;
-}
-.info-tooltip.align-right .info-bubble::after {
-  left: auto;
-  right: 14px;
-  transform: none;
 }
 
 /* ─── Transit overlay ───────────────────────────────────────── */

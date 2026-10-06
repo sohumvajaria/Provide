@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=c8d4f12a6e" />
+  <link rel="stylesheet" href="style.css?v=f4a91c2e7b" />
   <link rel="icon" href="favicon.svg?v=c8d4f12a6e" type="image/svg+xml">
   <link rel="icon" href="favicon-32.png?v=c8d4f12a6e" type="image/png" sizes="32x32">
   <link rel="icon" href="favicon-180.png?v=c8d4f12a6e" type="image/png" sizes="180x180">
@@ -44,7 +44,7 @@
               </svg>
               <span>2-1-1</span>
             </a>
-            <button type="button" id="explorer-tour-btn" class="sidebar-tool-btn" aria-label="Replay the tour">?</button>
+            <a class="sidebar-tool-btn" href="how-to.html" aria-label="User Guide" title="User Guide">?</a>
           </div>
         </div>
       </div>
@@ -124,14 +124,14 @@
             <button class="radius-btn" type="button" data-miles="10">10 mi</button>
           </div>
         </div>
-        <button type="button" class="mobile-filters-trigger" data-mobile-filters-open aria-expanded="false">
+        <button type="button" class="mobile-filters-trigger" data-mobile-filters-open aria-expanded="true">
           Filters &amp; layers
           <span id="filters-change-count" class="filters-change-count" hidden>0</span>
         </button>
       </div>
 
       <div id="sidebar-body">
-      <div id="filters-drawer-panel" class="mobile-drawer-panel">
+      <div id="filters-drawer-panel" class="mobile-drawer-panel is-open">
         <div class="mobile-drawer-header mobile-only">
           <span class="mobile-drawer-title">Filters &amp; layers</span>
           <div class="mobile-drawer-actions">
@@ -713,7 +713,7 @@
   </div>
 
   <div id="mobile-fab-bar" class="mobile-only">
-    <button type="button" id="mobile-filters-btn" class="mobile-fab-pill" data-mobile-filters-open aria-expanded="false">Filters</button>
+    <button type="button" id="mobile-filters-btn" class="mobile-fab-pill" data-mobile-filters-open aria-expanded="true">Filters</button>
     <button type="button" id="mobile-show-results-btn" class="mobile-fab-pill hidden">Show results</button>
   </div>
 
@@ -761,14 +761,13 @@
 
   <script defer src="saved-places.js"></script>
   <script defer src="hours-status.js"></script>
-  <script defer src="explorer-tour.js?v=c8d4f12a6e"></script>
   <script defer src="snap-estimate.js?v=c8d4f12a6e"></script>
-  <script defer src="tooltips.js?v=c8d4f12a6e"></script>
+  <script defer src="tooltips.js?v=f4a91c2e7b"></script>
   <script defer src="preferences.js?v=c8d4f12a6e"></script>
   <script defer src="vendor/leaflet/leaflet.js"></script>
   <script defer src="data-sources.js?v=044236bc4f"></script>
   <script defer src="app.js?v=c8d4f12a6e"></script>
-  <script defer src="explorer-mobile.js?v=c8d4f12a6e"></script>
+  <script defer src="explorer-mobile.js?v=f4a91c2e7b"></script>
   <script defer src="back-to-top.js?v=e925b2e174"></script>
 </body>
 </html>

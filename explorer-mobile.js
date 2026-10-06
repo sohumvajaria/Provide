@@ -515,23 +515,25 @@
     bindFiltersPanel();
     bindDetailPanelSheet();
     updateExpandButton();
-    updateFiltersButtons();
+    openFiltersDrawer();
     updateBackdrop();
+    try { localStorage.removeItem('provide-tour-seen'); } catch (err) {}
 
     MOBILE_MQ.addEventListener('change', () => {
       if (!isMobile()) {
         setBodyClass('mobile-filters-open', false);
         setBodyClass('mobile-results-collapsed', false);
-        document.getElementById('filters-drawer-panel')?.classList.remove('is-open');
         document.getElementById('results-drawer-panel')?.classList.remove('is-open');
         updateBackdrop();
+        updateFiltersButtons();
         return;
       }
+      const filtersOpen = document.getElementById('filters-drawer-panel')?.classList.contains('is-open');
+      setBodyClass('mobile-filters-open', Boolean(filtersOpen));
       if (document.body.classList.contains('results-expanded')) {
         document.getElementById('results-drawer-panel')?.classList.add('is-open', 'is-expanded');
-      } else {
-        closeDrawers();
       }
+      updateFiltersButtons();
     });
 
   }

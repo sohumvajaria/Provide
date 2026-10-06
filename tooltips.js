@@ -14,6 +14,8 @@
     arrow = document.createElement('span');
     arrow.className = 'tip-portal-arrow';
     portal.appendChild(arrow);
+    portal.style.position = 'fixed';
+    portal.style.zIndex = '10000';
     document.body.appendChild(portal);
   }
 
@@ -25,34 +27,28 @@
   function place(tip) {
     const rect = tip.getBoundingClientRect();
     portal.hidden = false;
-    portal.style.maxWidth = MAX_W + 'px';
+    portal.style.display = 'block';
+    portal.style.maxWidth = 'min(' + MAX_W + 'px, calc(100vw - ' + (GAP * 2) + 'px))';
     const pw = portal.offsetWidth;
     const ph = portal.offsetHeight;
     const vw = window.innerWidth;
     const vh = window.innerHeight;
-    const candidates = [
-      { name: 'top', top: rect.top - GAP - ph, left: rect.left + rect.width / 2 - pw / 2 },
-      { name: 'bottom', top: rect.bottom + GAP, left: rect.left + rect.width / 2 - pw / 2 },
-      { name: 'right', top: rect.top + rect.height / 2 - ph / 2, left: rect.right + GAP },
-      { name: 'left', top: rect.top + rect.height / 2 - ph / 2, left: rect.left - GAP - pw },
-    ];
-    const fits = candidates.find(
-      (c) =>
-        c.top >= GAP &&
-        c.left >= GAP &&
-        c.top + ph <= vh - GAP &&
-        c.left + pw <= vw - GAP
-    );
-    const chosen = fits || candidates[0];
-    const left = Math.max(GAP, Math.min(chosen.left, vw - GAP - pw));
-    const top = Math.max(GAP, Math.min(chosen.top, vh - GAP - ph));
+    let top = rect.top - GAP - ph;
+    let placeName = 'top';
+    if (top < GAP) {
+      top = rect.bottom + GAP;
+      placeName = 'bottom';
+    }
+    if (top + ph > vh - GAP) {
+      top = Math.max(GAP, vh - GAP - ph);
+    }
+    let left = rect.left + rect.width / 2 - pw / 2;
+    left = Math.max(GAP, Math.min(left, vw - GAP - pw));
     portal.style.left = left + 'px';
     portal.style.top = top + 'px';
-    portal.dataset.place = chosen.name;
+    portal.dataset.place = placeName;
     const anchorX = rect.left + rect.width / 2 - left;
-    const anchorY = rect.top + rect.height / 2 - top;
     portal.style.setProperty('--tip-x', Math.max(12, Math.min(pw - 12, anchorX)) + 'px');
-    portal.style.setProperty('--tip-y', Math.max(12, Math.min(ph - 12, anchorY)) + 'px');
   }
 
   function show(tip) {
