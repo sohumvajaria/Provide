@@ -104,6 +104,16 @@
   }
 
   function mountToggles() {
+    const nav = document.querySelector('.nav-actions');
+    if (nav && !nav.querySelector('[data-help-211]')) {
+      const help = document.createElement('a');
+      help.className = 'nav-btn help-211';
+      help.href = 'tel:211';
+      help.setAttribute('data-help-211', '');
+      help.setAttribute('data-i18n', 'help.211');
+      help.textContent = t('help.211', 'Get help: call 2-1-1 (free, 24/7)');
+      nav.appendChild(help);
+    }
     document.querySelectorAll('[data-lang-toggle]').forEach(paintToggle);
     if (document.querySelector('[data-lang-toggle]')) return;
     const nav = document.querySelector('.nav-actions');

@@ -3042,6 +3042,22 @@ body.page-explorer #results-count {
   line-height: 1.6;
 }
 
+.help-211 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  white-space: normal;
+  line-height: 1.3;
+  max-width: 16rem;
+}
+
+.sidebar-nav-links .help-211,
+.help-211--sheet {
+  width: 100%;
+  margin: 8px 0;
+}
+
 button.lang-toggle {
   background: none;
   border: 0;
