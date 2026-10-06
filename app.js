@@ -2681,10 +2681,31 @@ function hoursStatusFor(resource) {
   return window.ProvideHours.describeHours(resource?.hours, new Date());
 }
 
+function uiText(key, fallback) {
+  return window.ProvideI18n ? window.ProvideI18n.t(key, fallback) : fallback;
+}
+
+function hoursStatusLabel(status) {
+  if (!status || status.state === 'unknown') return uiText('hours.unknown', 'Hours vary - call ahead');
+  if (status.allDay) return uiText('hours.open24', 'Open now · open 24 hours');
+  if (status.state === 'open') {
+    return uiText('hours.open', 'Open now · closes {time}').replace('{time}', status.closes || '');
+  }
+  if (status.state === 'out-of-season') {
+    if (!status.backIn) return uiText('hours.seasonPlain', 'Closed for the season');
+    const month = uiText(`month.${String(status.backIn).toLowerCase()}`, status.backIn);
+    return uiText('hours.season', 'Closed for the season · back in {month}').replace('{month}', month);
+  }
+  const day = uiText(`day.${String(status.opensDay || '').toLowerCase()}`, status.opensDay || '');
+  return uiText('hours.closed', 'Closed · opens {day} {time}')
+    .replace('{day}', day)
+    .replace('{time}', status.opensAt || '');
+}
+
 function hoursStatusHtml(resource) {
   const status = hoursStatusFor(resource);
   if (!status) return '';
-  return `<div class="hours-status hours-status--${status.state}">${escapeHtml(status.label)}</div>`;
+  return `<div class="hours-status hours-status--${status.state}">${escapeHtml(hoursStatusLabel(status))}</div>`;
 }
 
 function resourcePassesMapFilters(resource, activeFilterIds) {
@@ -3604,7 +3625,9 @@ function showResultsMessage(html, options = {}) {
   placeholder.classList.toggle('is-loading', isLoading);
   list.innerHTML = '';
   list.appendChild(placeholder);
-  document.getElementById('results-count').textContent = isLoading ? 'Searching…' : '-';
+  document.getElementById('results-count').textContent = isLoading
+    ? uiText('results.searching', 'Searching…')
+    : '-';
   if (hideStats && statsBar) statsBar.classList.add('hidden');
   appendLimitedFoodResultsNotice();
   appendLimitedWaterBillHelpNotice();
@@ -3620,8 +3643,10 @@ function renderResultsPanel(visibleEntries) {
   const placeholder = document.getElementById('results-placeholder');
   const visibleResources = visibleEntries.map((entry) => entry.resource);
 
-  document.getElementById('results-count').textContent =
-    `Showing ${visibleResources.length} locations`;
+  document.getElementById('results-count').textContent = uiText('results.count', 'Showing {n} locations').replace(
+    '{n}',
+    String(visibleResources.length)
+  );
 
   if (!visibleResources.length) {
     // Distinguish "nothing loaded here" from "this dashboard has nothing here",
@@ -3633,11 +3658,17 @@ function renderResultsPanel(visibleEntries) {
     const emptyMsg = allResources.length
       ? hasOtherDomainResults
         ? getDomainConfig().emptyMessage
-        : 'No resources match the selected filters'
-      : 'No results found in this area';
+        : uiText('results.emptyFilters', 'No resources match the selected filters')
+      : uiText('results.emptyArea', 'No results found in this area');
     const emptyHint = allResources.length
-      ? 'Try expanding your radius, or switch dashboards from the menu at the top of the sidebar.'
-      : 'Try expanding your radius or searching a nearby ZIP code.';
+      ? uiText(
+          'results.emptyHintFilters',
+          'Try expanding your radius, or switch dashboards from the menu at the top of the sidebar.'
+        )
+      : uiText(
+          'results.emptyHintArea',
+          'Try expanding your radius or searching a nearby ZIP code.'
+        );
     showResultsMessage(buildResultsEmptyHtml(emptyMsg, emptyHint), {
       hideStats: allResources.length === 0,
     });
@@ -3673,7 +3704,7 @@ function renderResultsPanel(visibleEntries) {
       } Activate for details.`
     );
     const badgeColor = getResourceMarkerColor(resource, availability);
-    const bestLabel = bestMode === 'Bus' ? 'Best: Bus' : 'Best: Walk';
+    const bestLabel = bestMode === 'Bus' ? uiText('results.bestBus', 'Best: Bus') : uiText('results.bestWalk', 'Best: Walk');
     const seasonBadge = availability?.seasonLabel
       ? `<span class="result-badge seasonal-badge">${escapeHtml(
           availability.seasonLabel
@@ -3799,8 +3830,8 @@ async function loadResourcesAt(lat, lng) {
     applyStatsCounts(countResourcesByCategory([]));
     showResultsMessage(
       buildResultsEmptyHtml(
-        "Couldn't load map data",
-        'Please refresh the page and try again.'
+        uiText('results.loadError', "Couldn't load map data"),
+        uiText('results.loadHint', 'Please refresh the page and try again.')
       )
     );
     notifyMobileResultsAvailability(true);
@@ -3958,6 +3989,10 @@ if (openNowFilter) {
     if (searchCenter || allResources.length) renderAll();
   });
 }
+
+document.addEventListener('provide-lang', () => {
+  if (searchCenter || allResources.length) renderAll();
+});
 
 const snapGroceryOnlyCb = document.getElementById('snap-grocery-only');
 if (snapGroceryOnlyCb) {

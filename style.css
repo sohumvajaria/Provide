@@ -3042,6 +3042,14 @@ body.page-explorer #results-count {
   line-height: 1.6;
 }
 
+button.lang-toggle {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  font: inherit;
+}
+
 .hours-status {
   margin-top: 4px;
   font-size: 12px;

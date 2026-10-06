@@ -225,24 +225,33 @@
   function describeHours(raw, now = new Date()) {
     const parsed = parseHours(raw);
     if (parsed.kind === 'unknown') return { state: 'unknown', open: false, label: UNKNOWN };
-    if (parsed.kind === 'always') return { state: 'open', open: true, label: 'Open now · open 24 hours' };
+    if (parsed.kind === 'always') {
+      return { state: 'open', open: true, allDay: true, label: 'Open now · open 24 hours' };
+    }
     const parts = nyParts(now);
     if (!anyInSeason(parsed.windows, parts.month)) {
       const back = nextSeasonName(parsed.windows, parts.month);
       return {
         state: 'out-of-season',
         open: false,
+        backIn: back,
         label: back ? `Closed for the season · back in ${back}` : 'Closed for the season',
       };
     }
     const current = parsed.windows.find((w) => coversNow(w, parts));
     if (current) {
-      return { state: 'open', open: true, label: `Open now · closes ${formatClock(current.end)}` };
+      return { state: 'open', open: true, closes: formatClock(current.end), label: `Open now · closes ${formatClock(current.end)}` };
     }
     const next = nextOpening(parsed.windows, parts);
     if (!next) return { state: 'unknown', open: false, label: UNKNOWN };
     const when = next.add === 0 ? 'today' : WEEKDAY[next.weekday];
-    return { state: 'closed', open: false, label: `Closed · opens ${when} ${formatClock(next.start)}` };
+    return {
+      state: 'closed',
+      open: false,
+      opensDay: when,
+      opensAt: formatClock(next.start),
+      label: `Closed · opens ${when} ${formatClock(next.start)}`,
+    };
   }
 
   return { parseHours, describeHours, nyParts, UNKNOWN_LABEL: UNKNOWN };
