@@ -250,6 +250,11 @@ function initMobileMapSearchGestures() {
     (event) => {
       if (!mapClickToSearchEnabled) return;
       if (event.touches.length > 0) return;
+      if (takeDragSuppressedClick()) {
+        lastTapTime = 0;
+        lastTapPoint = null;
+        return;
+      }
 
       const target = event.target;
       if (target?.closest?.('.leaflet-marker-pane, .leaflet-popup-pane, .leaflet-overlay-pane .leaflet-interactive, .home-marker-wrap')) return;
@@ -268,9 +273,10 @@ function initMobileMapSearchGestures() {
       ) {
         event.preventDefault();
         const latlng = map.containerPointToLatLng(point);
-        handleMapClickToSearch({ latlng, originalEvent: event });
         lastTapTime = 0;
         lastTapPoint = null;
+        if (openNearbyResource(latlng)) return;
+        handleMapClickToSearch({ latlng, originalEvent: event });
         return;
       }
 
@@ -384,12 +390,13 @@ function initMap() {
   });
 
   // Canvas path renderer: hundreds of circleMarkers as SVG DOM nodes are too slow.
-  resourceMarkerRenderer = L.canvas({ padding: 0.5 });
+  resourceMarkerRenderer = L.canvas({ padding: 0.5, tolerance: 10 });
   markersLayerGroup = L.layerGroup().addTo(map);
 
   addResilientTileLayer(map);
 
   map.on('zoomend', updateTransitStopVisibility);
+  armMapClickGuards();
 
   if (isPreview) {
     lockMapForPreview();
@@ -397,6 +404,8 @@ function initMap() {
     mapClickToSearchEnabled = true;
     map.on('click', (event) => {
       if (!mapClickToSearchEnabled || isTouchMobileDevice()) return;
+      if (takeDragSuppressedClick()) return;
+      if (openNearbyResource(event.latlng)) return;
       handleMapClickToSearch(event);
     });
     initMobileMapSearchGestures();
@@ -1132,6 +1141,95 @@ async function reverseGeocodeZip(lat, lng) {
   } catch {
     return { zip: null, inNC: false };
   }
+}
+
+let mapDragOrigin = null;
+let dragDistancePx = 0;
+
+function isDetailOpen() {
+  const panel = document.getElementById('detail-panel');
+  return Boolean(panel && !panel.classList.contains('hidden'));
+}
+
+function closeDetailPanel() {
+  const panel = document.getElementById('detail-panel');
+  if (!panel) return;
+  panel.classList.add('hidden');
+  panel.classList.remove('detail-sheet-open');
+  panel.dataset.open = 'false';
+  document.querySelectorAll('.result-card.active').forEach((el) => el.classList.remove('active'));
+}
+
+function mapOverlayOpen() {
+  return isDetailOpen() || Boolean(map && typeof map.isPopupOpen === 'function' && map.isPopupOpen());
+}
+
+function closeMapOverlays() {
+  closeDetailPanel();
+  if (map && typeof map.isPopupOpen === 'function' && map.isPopupOpen()) {
+    map.closePopup();
+  }
+}
+
+function armMapClickGuards() {
+  if (!map || map._provideClickGuards) return;
+  map._provideClickGuards = true;
+
+  map.on('dragstart', () => {
+    dragDistancePx = 0;
+    mapDragOrigin = map.latLngToContainerPoint(map.getCenter());
+  });
+  map.on('drag', () => {
+    if (!mapDragOrigin) return;
+    const dist = mapDragOrigin.distanceTo(map.latLngToContainerPoint(map.getCenter()));
+    if (dist > dragDistancePx) dragDistancePx = dist;
+  });
+
+  const swallowOverlayClick = (event) => {
+    if (event.target?.closest?.('.leaflet-control, .leaflet-popup')) return;
+    if (!mapOverlayOpen()) return;
+    event.stopPropagation();
+    if (typeof event.preventDefault === 'function') event.preventDefault();
+    closeMapOverlays();
+  };
+  const container = map.getContainer();
+  container.addEventListener('click', (event) => {
+    if (isTouchMobileDevice()) return;
+    swallowOverlayClick(event);
+  }, true);
+  container.addEventListener('touchend', swallowOverlayClick, true);
+}
+
+function takeDragSuppressedClick() {
+  const dragging = map && map.dragging && map.dragging._draggable;
+  if (!dragging || !dragging._moved) return false;
+  return dragDistancePx > 5;
+}
+
+function nearestResourceMarker(latlng, maxPx) {
+  if (!map || !latlng || !markersLayer.length) return null;
+  const clickPt = map.latLngToContainerPoint(latlng);
+  const size = map.getSize();
+  let best = null;
+  let bestDist = maxPx;
+  markersLayer.forEach((marker) => {
+    if (!marker.getLatLng) return;
+    const pt = map.latLngToContainerPoint(marker.getLatLng());
+    if (pt.x < -maxPx || pt.y < -maxPx || pt.x > size.x + maxPx || pt.y > size.y + maxPx) return;
+    const dist = clickPt.distanceTo(pt);
+    if (dist <= bestDist) {
+      bestDist = dist;
+      best = marker;
+    }
+  });
+  return best;
+}
+
+function openNearbyResource(latlng) {
+  const marker = nearestResourceMarker(latlng, 24);
+  if (!marker || !marker.provideResource) return false;
+  showDetailPanelForResource(marker.provideResource, marker);
+  return true;
 }
 
 function handleMapClickToSearch(e) {
@@ -2709,6 +2807,59 @@ function incentiveBadgeHtml(resource) {
   return `<span class="result-badge farmers-incentive">${escapeHtml(incentive.name + cap)}</span>`;
 }
 
+function hoursStatusCardHtml(resource) {
+  const status = hoursStatusFor(resource);
+  if (!status || status.state === 'unknown') return '';
+  return `<div class="hours-status hours-status--${status.state}">${escapeHtml(hoursStatusLabel(status))}</div>`;
+}
+
+function formatResultMiles(miles) {
+  if (!Number.isFinite(miles)) return '';
+  const shown = miles < 0.05 ? 0.1 : miles;
+  return `${shown.toFixed(1)} mi`;
+}
+
+function resultIconSvg(inner) {
+  return `<svg class="result-svg" viewBox="0 0 24 24" fill="none" aria-hidden="true">${inner}</svg>`;
+}
+
+function categoryIconSvg(filterId) {
+  const stroke = 'stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"';
+  const icons = {
+    snap: resultIconSvg(`<circle cx="9" cy="20" r="1.15" fill="currentColor"/><circle cx="18" cy="20" r="1.15" fill="currentColor"/><path ${stroke} d="M3 4h2.2l1.6 9.2a1.5 1.5 0 0 0 1.5 1.3H17l2.2-7.5H7"/>`),
+    food_bank: resultIconSvg(`<path ${stroke} d="M4 8.5 12 4l8 4.5V20H4V8.5z"/><path ${stroke} d="M12 12v8M4 8.5l8 4 8-4"/>`),
+    free_meals_all_ages: resultIconSvg(`<path ${stroke} d="M6 3v8M4 3h4M6 11v10M14 3c2.5 2 3 4 3 6v12M14 8h3"/>`),
+    free_meals_under_18: resultIconSvg(`<path ${stroke} d="M12 20c-3.5-2-6-5.2-6-8.2C6 8.5 8.2 7 10.2 8.2 11 6 13.2 5.2 15 6.8 17.2 5.6 19 8 18.2 10.5 17.2 14.5 14.5 18 12 20z"/><path ${stroke} d="M12 20c1.2-3.2 1.4-5.5.2-7.2"/>`),
+    cep: resultIconSvg(`<path ${stroke} d="M3 10 12 4l9 6"/><path ${stroke} d="M5 9.5V20h14V9.5"/><path ${stroke} d="M10 20v-6h4v6"/>`),
+    wic: resultIconSvg(`<path ${stroke} d="M10 3h4v2.2L15.2 8v8.2a3.2 3.2 0 0 1-6.4 0V8L10 5.2V3z"/><path ${stroke} d="M9.2 12h5.6"/>`),
+    farmers_market: resultIconSvg(`<path ${stroke} d="M12 21c0-6 4-10 9-11-1 7-5 11-9 11z"/><path ${stroke} d="M12 21C12 14 8 9 3 8c1 8 5 13 9 13z"/><path ${stroke} d="M12 21V10"/>`),
+    water: resultIconSvg(`<path ${stroke} d="M12 3s6 6.2 6 10.2A6 6 0 0 1 6 13.2C6 9.2 12 3 12 3z"/>`),
+    water_utility: resultIconSvg(`<path ${stroke} d="M6 8h12v3a6 6 0 0 1-12 0V8z"/><path ${stroke} d="M9 8V5.5M12 8V4M15 8V5.5M8 18.5h8"/>`),
+    water_well_testing: resultIconSvg(`<path ${stroke} d="M9 3h6M10 3v5L6.5 16a4 4 0 0 0 3.5 6h4a4 4 0 0 0 3.5-6L14 8V3"/><path ${stroke} d="M8.5 14h7"/>`),
+    water_bill_help: resultIconSvg(`<path ${stroke} d="M7 3h8l4 4v14H7V3z"/><path ${stroke} d="M15 3v4h4M9 12h6M9 16h4"/>`),
+    health_center: resultIconSvg(`<path ${stroke} d="M12 5v14M5 12h14"/>`),
+    free_clinic: resultIconSvg(`<path ${stroke} d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.6-7 10-7 10z"/>`),
+    health_dept: resultIconSvg(`<path ${stroke} d="M4 20V9l8-5 8 5v11"/><path ${stroke} d="M9 20v-6h6v6M4 20h16"/>`),
+    pharmacy: resultIconSvg(`<rect ${stroke} x="4" y="8" width="16" height="8" rx="4" transform="rotate(-30 12 12)"/>`),
+    urgent_care: resultIconSvg(`<circle ${stroke} cx="12" cy="12" r="8"/><path ${stroke} d="M12 8v8M8 12h8"/>`),
+    hospital: resultIconSvg(`<path ${stroke} d="M4 20V8l8-4 8 4v12"/><path ${stroke} d="M10 12h4M12 10v4M9 20v-4h6v4"/>`),
+  };
+  return icons[filterId] || icons.food_bank;
+}
+
+function travelModeMarkup(bestMode, minutes) {
+  const stroke = 'stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"';
+  if (bestMode === 'Bus') {
+    return `<span class="result-mode">${resultIconSvg(`<path ${stroke} d="M6 4h12v12H6zM6 10h12M8 16v2M16 16v2M8 4V2M16 4V2"/>`)}Bus</span>`;
+  }
+  if (bestMode === 'Drive') {
+    return `<span class="result-mode">${resultIconSvg(`<path ${stroke} d="M4 14h16l-1.5-5H5.5L4 14zM7 14v2M17 14v2M6 11h12"/>`)}Drive</span>`;
+  }
+  const mins = Number.isFinite(minutes) ? Math.max(1, Math.round(minutes)) : null;
+  const label = mins ? `${mins} min walk` : 'Walk';
+  return `<span class="result-mode">${resultIconSvg(`<circle cx="12" cy="5" r="1.4" fill="currentColor"/><path ${stroke} d="M12 8v5l-2 5M12 13l3 2M9 12l-2 1"/>`)}${label}</span>`;
+}
+
 function hoursStatusHtml(resource) {
   const status = hoursStatusFor(resource);
   if (!status) return '';
@@ -3451,6 +3602,7 @@ function renderMarkers(activeFilterIds) {
     }
 
     const marker = createResourceCircleMarker(resource, availability);
+    marker.provideResource = resource;
 
     marker.on('click', (e) => {
       L.DomEvent.stopPropagation(e);
@@ -3478,6 +3630,9 @@ function renderMarkers(activeFilterIds) {
       marker,
       bestMode,
       bestTimeMin,
+      miles: searchCenter
+        ? haversineDistance(searchCenter.lat, searchCenter.lng, resource.lat, resource.lng)
+        : Number.NaN,
       availability,
     });
   });
@@ -3710,6 +3865,9 @@ function renderResultsPanel(visibleEntries) {
         resource,
         marker: null,
         bestMode: 'Walk',
+        bestTimeMin: searchCenter
+          ? estimateWalkingMinutes(searchCenter.lat, searchCenter.lng, resource)
+          : Number.POSITIVE_INFINITY,
         availability: classifyResourceAvailability(resource, today),
         miles: searchCenter
           ? haversineDistance(searchCenter.lat, searchCenter.lng, resource.lat, resource.lng)
@@ -3763,9 +3921,10 @@ function renderResultsPanel(visibleEntries) {
 
   const fragment = document.createDocumentFragment();
 
-  entries.forEach(({ resource, marker, bestMode, availability }) => {
+  entries.forEach(({ resource, marker, bestMode, bestTimeMin, miles, availability }) => {
+    const filterId = getResourceFilterId(resource);
     const cardClass =
-      CARD_CLASS_MAP[getResourceFilterId(resource)] ||
+      CARD_CLASS_MAP[filterId] ||
       CARD_CLASS_MAP[resource.category] ||
       'foodbank';
     const card = document.createElement('div');
@@ -3774,39 +3933,65 @@ function renderResultsPanel(visibleEntries) {
     }`;
     card.dataset.resourceKey = getResourceDomKey(resource);
     card.tabIndex = 0;
-    card.setAttribute('role', 'button');
     const displayLabel = getResourceDisplayLabel(resource);
+    const milesLabel = formatResultMiles(miles);
+    const modeSentence =
+      bestMode === 'Bus' ? 'Best by bus.' : bestMode === 'Drive' ? 'Best by driving.' : 'Best by walking.';
     card.setAttribute(
       'aria-label',
-      `${resource.name}. ${displayLabel}. ${bestMode === 'Bus' ? 'Best by bus.' : 'Best by walking.'}${
+      `${resource.name}. ${displayLabel}. ${milesLabel ? `${milesLabel}. ` : ''}${modeSentence}${
         availability?.seasonLabel ? ` ${availability.seasonLabel}.` : ''
       } Activate for details.`
     );
     const badgeColor = getResourceMarkerColor(resource, availability);
-    const bestLabel = bestMode === 'Bus' ? uiText('results.bestBus', 'Best: Bus') : uiText('results.bestWalk', 'Best: Walk');
     const seasonBadge = availability?.seasonLabel
       ? `<span class="result-badge seasonal-badge">${escapeHtml(
           availability.seasonLabel
         )}</span>`
       : '';
+    const origin = searchCenter ? `${searchCenter.lat},${searchCenter.lng}` : '';
+    const directionsHref = `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(
+      origin
+    )}&destination=${resource.lat},${resource.lng}`;
+    const phone = resource.phone ? String(resource.phone).trim() : '';
+    const telDigits = phone.replace(/[^\d+]/g, '');
+    const telHref = telDigits ? `tel:${telDigits}` : '';
+    const callBtn = telHref
+      ? `<a class="copy-link-btn result-action" href="${escapeHtml(telHref)}" aria-label="Call ${escapeHtml(resource.name)}">${resultIconSvg('<path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M7 3h4l1.2 3.2-2 1.2a12 12 0 0 0 6.4 6.4l1.2-2L21 13v4a2 2 0 0 1-2.2 2A16 16 0 0 1 5 7.2 2 2 0 0 1 7 3z"/>')}Call</a>`
+      : '';
     card.innerHTML = `
-      <div class="result-name">${escapeHtml(resource.name)}</div>
-      <div class="result-address">${escapeHtml(resource.address)}</div>
-      ${hoursStatusHtml(resource)}
-      <div class="result-meta">
-        <span class="result-badge" style="background: ${badgeColor}22; color: ${badgeColor};">
-          ${escapeHtml(displayLabel)}
-        </span>
-        ${seasonBadge}
-        ${incentiveBadgeHtml(resource)}
-        <span class="result-dist">${bestLabel}</span>
-        <button type="button" class="save-heart" aria-pressed="false" aria-label="Save this place">
+      <div class="result-icon" style="--result-tint: ${badgeColor}">${categoryIconSvg(filterId)}</div>
+      <div class="result-body">
+        <div class="result-name">${escapeHtml(resource.name)}</div>
+        <div class="result-address">${escapeHtml(resource.address || '')}</div>
+        <div class="result-tags">
+          <span class="result-badge" style="background: ${badgeColor}22; color: ${badgeColor};">
+            ${escapeHtml(displayLabel)}
+          </span>
+          ${seasonBadge}
+          ${incentiveBadgeHtml(resource)}
+          ${hoursStatusCardHtml(resource)}
+        </div>
+        <div class="result-actions">
+          <a class="copy-link-btn result-action" href="${escapeHtml(directionsHref)}" target="_blank" rel="noopener noreferrer" aria-label="Directions to ${escapeHtml(resource.name)}">${resultIconSvg('<path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10z"/><circle cx="12" cy="11" r="2" stroke="currentColor" stroke-width="1.8"/>')}Directions</a>
+          ${callBtn}
+        </div>
+      </div>
+      <div class="result-aside">
+        <button type="button" class="save-heart" aria-pressed="false" aria-label="Save ${escapeHtml(resource.name)}">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.6-7 10-7 10z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
         </button>
+        ${milesLabel ? `<div class="result-miles">${escapeHtml(milesLabel)}</div>` : ''}
+        ${travelModeMarkup(bestMode, bestTimeMin)}
       </div>
     `;
     card.addEventListener('click', () => {
       showDetailPanelForResource(resource, marker);
+    });
+    card.querySelectorAll('.result-action').forEach((action) => {
+      action.addEventListener('click', (event) => {
+        event.stopPropagation();
+      });
     });
     const heart = card.querySelector('.save-heart');
     if (heart && window.ProvideSaved) {
@@ -3825,6 +4010,7 @@ function renderResultsPanel(visibleEntries) {
       });
     }
     card.addEventListener('keydown', (e) => {
+      if (e.target !== card) return;
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
         showDetailPanelForResource(resource, marker);
@@ -4121,13 +4307,7 @@ if (healthShowUnverifiedCb) {
 }
 
 document.getElementById('detail-close').addEventListener('click', () => {
-  const panel = document.getElementById('detail-panel');
-  if (panel) {
-    panel.classList.add('hidden');
-    panel.classList.remove('detail-sheet-open');
-    panel.dataset.open = 'false';
-  }
-  document.querySelectorAll('.result-card.active').forEach((el) => el.classList.remove('active'));
+  closeDetailPanel();
 });
 
 function trapDetailPanelFocus(e) {
