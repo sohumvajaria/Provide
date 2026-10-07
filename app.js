@@ -2424,6 +2424,7 @@ async function loadTransitOverlayWork(options = {}) {
 
   transitRouteFeatures = geojson.features.filter((f) => f.properties.layer === 'route');
   transitStopFeatures = geojson.features.filter((f) => f.properties.layer === 'stop');
+  transitAgencyByRouteId = null;
 
   refreshTransitLayers();
 }
@@ -3285,8 +3286,6 @@ function escapeValueForHtml(text) {
   return escapeHtml(text == null ? '' : String(text));
 }
 
-const SOURCE_PILL_MAX = 24;
-
 function httpUrl(value) {
   const text = value == null ? '' : String(value).trim();
   return /^https?:\/\//i.test(text) ? text : '';
@@ -3304,21 +3303,49 @@ function sourceLinkUrl(resource) {
   return httpUrl(resource?.source);
 }
 
-function sourceValueHtml(resource) {
+function sourceFootnoteHtml(resource) {
   const text = resource?.source ? String(resource.source).trim() : '';
   if (!text) return '';
   const href = sourceLinkUrl(resource);
   const safe = escapeValueForHtml(text);
-  if (text.length <= SOURCE_PILL_MAX) {
-    const inner = href
-      ? `<a href="${escapeValueForHtml(href)}" target="_blank" rel="noopener noreferrer">${safe}</a>`
-      : safe;
-    return `<span class="source-chip">${inner}</span>`;
+  const body = href
+    ? `<a href="${escapeValueForHtml(href)}" target="_blank" rel="noopener noreferrer">${safe}</a>`
+    : safe;
+  return `Source: ${body}`;
+}
+
+let transitAgencyByRouteId = null;
+
+function agencyNameForRoutes(routeIds) {
+  if (!Array.isArray(routeIds) || !routeIds.length || !transitRouteFeatures.length) return '';
+  if (!transitAgencyByRouteId) {
+    transitAgencyByRouteId = new Map();
+    transitRouteFeatures.forEach((feature) => {
+      const props = feature?.properties || {};
+      if (props.route_id && props.agency_name && !transitAgencyByRouteId.has(String(props.route_id))) {
+        transitAgencyByRouteId.set(String(props.route_id), String(props.agency_name));
+      }
+    });
   }
-  if (href) {
-    return `<a class="detail-source-text" href="${escapeValueForHtml(href)}" target="_blank" rel="noopener noreferrer">${safe}</a>`;
+  for (const id of routeIds) {
+    const name = transitAgencyByRouteId.get(String(id));
+    if (name) return name;
   }
-  return `<span class="detail-source-text">${safe}</span>`;
+  return '';
+}
+
+function walkTimePhrase(minutes) {
+  const mins = Number(minutes);
+  if (!Number.isFinite(mins) || mins < 1) return 'less than 1 min walk';
+  return `about ${Math.round(mins)} min walk`;
+}
+
+function stopValueHtml(stop) {
+  const agency = agencyNameForRoutes(stop?.route_ids);
+  const title = agency
+    ? `${escapeValueForHtml(stop.stop_name)} · ${escapeValueForHtml(agency)}`
+    : escapeValueForHtml(stop.stop_name);
+  return `<span class="detail-stop-name">${title}</span><span class="detail-stop-walk">${escapeValueForHtml(walkTimePhrase(stop.walk_min))}</span>`;
 }
 
 function detailButtonLabel(longText, shortText) {
@@ -3350,7 +3377,7 @@ function fitDetailButtons(panel) {
 }
 
 function fitDetailPills(panel) {
-  panel.querySelectorAll('#detail-type-badge, .source-chip').forEach((el) => {
+  panel.querySelectorAll('#detail-type-badge').forEach((el) => {
     if (!el.textContent.trim()) return;
     el.classList.remove('is-wrapped');
     const line = parseFloat(getComputedStyle(el).lineHeight) || 16;
@@ -3363,28 +3390,25 @@ function fitDetailDescriptions(panel) {
     if (paragraph.dataset.expanded === 'true') return;
     paragraph.classList.remove('is-clamped');
     const line = parseFloat(getComputedStyle(paragraph).lineHeight) || 18;
-    const over = paragraph.scrollHeight > line * 6 + 1;
-    let button = paragraph.nextElementSibling;
-    const isButton = button && button.classList.contains('detail-more');
-    if (!over) {
-      if (isButton) button.remove();
-      return;
-    }
+    paragraph.querySelectorAll('.detail-more').forEach((button) => button.remove());
+    const linePx = Number.isFinite(line) ? line : 20;
+    const over = paragraph.scrollHeight > linePx * 4 + 1;
+    if (!over) return;
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'detail-more';
+    button.textContent = 'Show more';
+    button.addEventListener('click', () => {
+      const open = paragraph.dataset.expanded === 'true';
+      paragraph.dataset.expanded = open ? 'false' : 'true';
+      const expanded = paragraph.dataset.expanded === 'true';
+      paragraph.classList.toggle('is-clamped', !expanded);
+      button.textContent = expanded ? 'Show less' : 'Show more';
+      if (expanded) paragraph.append(button);
+      else paragraph.prepend(button);
+    });
+    paragraph.prepend(button);
     paragraph.classList.add('is-clamped');
-    if (!isButton) {
-      button = document.createElement('button');
-      button.type = 'button';
-      button.className = 'detail-more';
-      button.textContent = 'Show more';
-      button.addEventListener('click', () => {
-        const open = paragraph.dataset.expanded === 'true';
-        paragraph.dataset.expanded = open ? 'false' : 'true';
-        paragraph.classList.toggle('is-clamped', open);
-        paragraph.classList.toggle('is-expanded', !open);
-        button.textContent = open ? 'Show more' : 'Show less';
-      });
-      paragraph.after(button);
-    }
   });
 }
 
@@ -3402,9 +3426,11 @@ function showDetailPanelForResource(resource, marker) {
   const detailTypeBadge = document.getElementById('detail-type-badge');
   const detailName = document.getElementById('detail-name');
   const detailAddress = document.getElementById('detail-address');
-  const detailMeta = document.getElementById('detail-meta');
+  const detailFacts = document.getElementById('detail-facts');
+  const detailAbout = document.getElementById('detail-about');
+  const detailSource = document.getElementById('detail-source');
   const detailActions = document.getElementById('detail-actions');
-  if (!detailPanel || !detailTypeBadge || !detailName || !detailAddress || !detailMeta || !detailActions) {
+  if (!detailPanel || !detailTypeBadge || !detailName || !detailAddress || !detailFacts || !detailAbout || !detailSource || !detailActions) {
     return;
   }
 
@@ -3476,21 +3502,21 @@ function showDetailPanelForResource(resource, marker) {
     resourceTravelCache.set(travelKey, travel);
   }
 
-  const metaRow = (key, valHtml) => `
-    <div class="detail-meta-row">
-      <span class="detail-meta-key">${escapeValueForHtml(key)}</span>
-      <span class="detail-meta-val">${valHtml}</span>
+  const factRow = (label, valHtml) => `
+    <div class="detail-fact">
+      <div class="detail-fact-label">${escapeValueForHtml(label)}</div>
+      <div class="detail-fact-value">${valHtml}</div>
     </div>
   `;
+  const aboutCopy = (html, extraClass) =>
+    `<p class="detail-about-copy${extraClass ? ` ${extraClass}` : ''}">${html}</p>`;
 
   const phone = resource.phone ? String(resource.phone).trim() : '';
   const hours = resource.hours ? String(resource.hours).trim() : '';
   const snapStoreType = resource.storeType ? String(resource.storeType).trim() : '';
 
   const phoneHtml = phone
-    ? `<a href="tel:${String(phone).replace(/[^\d+]/g, '')}" style="color: var(--leaf); text-decoration: none;">${escapeValueForHtml(
-        phone
-      )}</a>`
+    ? `<a href="tel:${String(phone).replace(/[^\d+]/g, '')}">${escapeValueForHtml(phone)}</a>`
     : '';
 
   const snapTypeHtml = snapStoreType
@@ -3508,68 +3534,54 @@ function showDetailPanelForResource(resource, marker) {
       })()
     : '';
 
-  let transitHtml = '';
-  if (travel?.stopToResource) {
-    if (travel.centerNearestStop) {
-      transitHtml = `${metaRow(
-        'Nearest stop (you)',
-        `${escapeValueForHtml(travel.centerNearestStop.stop_name)} · ~${travel.centerNearestStop.walk_min} min walk`
-      )}${metaRow(
-        'Nearest stop (site)',
-        `${escapeValueForHtml(travel.stopToResource.stop_name)} · ~${travel.stopToResource.walk_min} min walk`
-      )}`;
-    } else {
-      transitHtml = metaRow(
-        'Nearest bus stop',
-        `${escapeValueForHtml(travel.stopToResource.stop_name)} · ${travel.stopToResource.distance_mi} mi · ~${travel.stopToResource.walk_min} min walk`
-      );
-    }
-  } else {
-    transitHtml = metaRow(
-      'Nearest bus stop',
-      transitDataLoaded ? 'Unavailable nearby' : 'Transit data not loaded'
+  const hoursStatus = hoursStatusFor(resource);
+  const hoursParts = [];
+  if (hoursStatus && hoursStatus.state !== 'unknown') {
+    hoursParts.push(
+      `<span class="hours-status hours-status--${hoursStatus.state}">${escapeHtml(hoursStatusLabel(hoursStatus))}</span>`
     );
   }
+  if (hours) hoursParts.push(escapeValueForHtml(hours).replace(/\n/g, '<br/>'));
 
-  const sourceHtml = sourceValueHtml(resource);
-
-  const metaParts = [];
-  if (phoneHtml) metaParts.push(metaRow('Phone', phoneHtml));
-  metaParts.push(metaRow('Status', hoursStatusHtml(resource) || escapeValueForHtml('Hours vary - call ahead')));
-  if (hours) metaParts.push(metaRow('Hours', escapeValueForHtml(hours).replace(/\n/g, '<br/>')));
+  const factParts = [];
+  const aboutParts = [];
+  if (phoneHtml) factParts.push(factRow('Phone', phoneHtml));
+  if (hoursParts.length) factParts.push(factRow('Hours', hoursParts.join('<br/>')));
+  if (travel?.centerNearestStop) {
+    factParts.push(factRow('Nearest bus stop to you', stopValueHtml(travel.centerNearestStop)));
+  }
+  if (travel?.stopToResource) {
+    factParts.push(factRow('Nearest bus stop to this place', stopValueHtml(travel.stopToResource)));
+  }
   if (resource.incentive?.name) {
     const extra = resource.incentive.cap ? ` (${resource.incentive.cap})` : '';
     const link = resource.incentive.sourceUrl
       ? ` <a href="${escapeValueForHtml(resource.incentive.sourceUrl)}">Source</a>`
       : '';
-    metaParts.push(
-      metaRow(
+    factParts.push(
+      factRow(
         'SNAP match',
         `${escapeValueForHtml(resource.incentive.name + extra)}. ${escapeValueForHtml(resource.incentive.howToRedeem || '')}${link}`
       )
     );
   }
-  if (snapTypeHtml) metaParts.push(metaRow('SNAP type', snapTypeHtml));
+  if (snapTypeHtml) factParts.push(factRow('SNAP type', snapTypeHtml));
 
   if (resource.category === 'water') {
     const venue = resource.venueType || 'mapped_fixture';
     const subtype = resource.waterResourceType || 'fixture';
     if (subtype === 'testing' || subtype === 'well_testing' || venue === 'health_dept') {
-      metaParts.push(
-        `<p class="detail-water-note">${escapeValueForHtml(WATER_PRIVATE_WELL_LINE)}</p>`
-      );
+      aboutParts.push(aboutCopy(escapeValueForHtml(WATER_PRIVATE_WELL_LINE)));
     }
     if (
       (venue === 'extension_office' || venue === 'lab') &&
       resource.services &&
       String(resource.services).trim()
     ) {
-      metaParts.push(
-        metaRow('Services', escapeValueForHtml(String(resource.services).trim()))
-      );
+      factParts.push(factRow('Services', escapeValueForHtml(String(resource.services).trim())));
     }
     if (resource.accessType) {
-      metaParts.push(metaRow('Access', escapeValueForHtml(String(resource.accessType))));
+      factParts.push(factRow('Access', escapeValueForHtml(String(resource.accessType))));
     }
     if (
       venue === 'library' ||
@@ -3578,86 +3590,71 @@ function showDetailPanelForResource(resource, marker) {
       venue === 'campus' ||
       venue === 'rest_area'
     ) {
-      metaParts.push(
-        `<p class="detail-water-note detail-water-note--muted">${escapeValueForHtml(
-          WATER_HOURS_CAVEAT
-        )}</p>`
-      );
+      aboutParts.push(aboutCopy(escapeValueForHtml(WATER_HOURS_CAVEAT)));
     }
     if (
       venue === 'park' &&
       resource.seasonalNote &&
       String(resource.seasonalNote).trim()
     ) {
-      metaParts.push(
-        metaRow('Season', escapeValueForHtml(String(resource.seasonalNote).trim()))
-      );
+      factParts.push(factRow('Season', escapeValueForHtml(String(resource.seasonalNote).trim())));
     }
     if (resource.administers) {
-      metaParts.push(
-        metaRow('Program', escapeValueForHtml(String(resource.administers)))
-      );
+      factParts.push(factRow('Program', escapeValueForHtml(String(resource.administers))));
     }
     const inferenceNote = getWaterInferenceNote(resource);
     if (inferenceNote) {
-      metaParts.push(
-        `<p class="detail-water-note detail-water-inference">${escapeValueForHtml(
-          inferenceNote
-        )}</p>`
-      );
+      aboutParts.push(aboutCopy(escapeValueForHtml(inferenceNote)));
     } else if (venue === 'mapped_fixture' && isWaterVerified(resource)) {
-      metaParts.push(
-        `<p class="detail-water-note">Community-mapped on OpenStreetMap. Availability and working condition aren't guaranteed.</p>`
+      aboutParts.push(
+        aboutCopy(
+          'Community-mapped on OpenStreetMap. Availability and working condition aren\'t guaranteed.'
+        )
       );
     }
 
     if (subtype === 'utility' && resource.serviceNote) {
       if (Number.isFinite(Number(resource.populationServed))) {
-        metaParts.push(
-          metaRow(
+        factParts.push(
+          factRow(
             'Serves',
-            `${escapeValueForHtml(
-              Number(resource.populationServed).toLocaleString()
-            )} people`
+            `${escapeValueForHtml(Number(resource.populationServed).toLocaleString())} people`
           )
         );
       }
-      metaParts.push(
-        `<p class="detail-water-note detail-water-note--muted detail-description">${escapeValueForHtml(
-          String(resource.serviceNote)
-        )}</p>`
+      aboutParts.push(
+        aboutCopy(escapeValueForHtml(String(resource.serviceNote)), 'detail-description')
       );
     }
   }
 
   if (resource.category === 'health') {
-    // Cost first. For someone uninsured it decides whether the rest matters.
     if (resource.slidingScale) {
-      metaParts.push(
-        `<p class="detail-water-note detail-water-inference">Sliding scale &middot; uninsured accepted</p>`
-      );
+      aboutParts.push(aboutCopy('Sliding scale &middot; uninsured accepted'));
     } else if (resource.emergencyServices) {
-      metaParts.push(
-        `<p class="detail-water-note detail-water-inference">Emergency department &middot; must treat regardless of ability to pay</p>`
+      aboutParts.push(
+        aboutCopy('Emergency department &middot; must treat regardless of ability to pay')
       );
     }
     if (resource.serviceNote) {
-      metaParts.push(
-        `<p class="detail-water-note detail-water-note--muted detail-description">${escapeValueForHtml(
-          resource.serviceNote
-        )}</p>`
-      );
+      aboutParts.push(aboutCopy(escapeValueForHtml(resource.serviceNote), 'detail-description'));
     }
     if (!isHealthVerified(resource)) {
-      metaParts.push(
-        `<p class="detail-water-note">Community-mapped on OpenStreetMap. Services and hours aren't confirmed against a program registry - call before going.</p>`
+      aboutParts.push(
+        aboutCopy(
+          'Community-mapped on OpenStreetMap. Services and hours aren\'t confirmed against a program registry - call before going.'
+        )
       );
     }
   }
 
-  metaParts.push(transitHtml);
-  if (sourceHtml) metaParts.push(metaRow('Source', sourceHtml));
-  detailMeta.innerHTML = metaParts.join('');
+  detailFacts.innerHTML = factParts.join('');
+  detailFacts.hidden = factParts.length === 0;
+  detailAbout.innerHTML = aboutParts.join('');
+  detailAbout.hidden = aboutParts.length === 0;
+  const sourceHtml = sourceFootnoteHtml(resource);
+  detailSource.innerHTML = sourceHtml;
+  detailSource.hidden = !sourceHtml;
 
   // Actions
   detailActions.innerHTML = '';
@@ -3692,11 +3689,10 @@ function showDetailPanelForResource(resource, marker) {
     callBtn.addEventListener('click', () => {
       window.location.href = `tel:${String(phone).replace(/[^\d+]/g, '')}`;
     });
+    secondaryRow.appendChild(callBtn);
   } else {
-    callBtn.disabled = true;
-    callBtn.title = 'Phone number unavailable';
+    secondaryRow.classList.add('is-single');
   }
-  secondaryRow.appendChild(callBtn);
 
   const copyBtn = document.createElement('button');
   copyBtn.className = 'detail-btn detail-btn--ghost';
@@ -3755,6 +3751,11 @@ function showDetailPanelForResource(resource, marker) {
     detailPanel.dataset.fitBound = 'true';
     const fitObserver = new ResizeObserver(() => fitDetailPanel(detailPanel));
     fitObserver.observe(detailPanel);
+    const fontObserver = new MutationObserver(() => fitDetailPanel(detailPanel));
+    fontObserver.observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ['data-font-scale'],
+    });
   }
   fitDetailPanel(detailPanel);
 
