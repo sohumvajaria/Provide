@@ -3322,16 +3322,20 @@ function agencyNameForRoutes(routeIds) {
     transitAgencyByRouteId = new Map();
     transitRouteFeatures.forEach((feature) => {
       const props = feature?.properties || {};
-      if (props.route_id && props.agency_name && !transitAgencyByRouteId.has(String(props.route_id))) {
-        transitAgencyByRouteId.set(String(props.route_id), String(props.agency_name));
-      }
+      if (!props.route_id || !props.agency_name) return;
+      const key = String(props.route_id);
+      const names = transitAgencyByRouteId.get(key) || new Set();
+      names.add(String(props.agency_name));
+      transitAgencyByRouteId.set(key, names);
     });
   }
-  for (const id of routeIds) {
-    const name = transitAgencyByRouteId.get(String(id));
-    if (name) return name;
-  }
-  return '';
+  const names = new Set();
+  routeIds.forEach((id) => {
+    const found = transitAgencyByRouteId.get(String(id));
+    if (found) found.forEach((name) => names.add(name));
+  });
+  if (names.size !== 1) return '';
+  return [...names][0];
 }
 
 function walkTimePhrase(minutes) {
