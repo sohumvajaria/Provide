@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=e7c3b91a4f" />
+  <link rel="stylesheet" href="style.css?v=d8f1c64a2b" />
   <link rel="icon" href="favicon.svg?v=c8d4f12a6e" type="image/svg+xml">
   <link rel="icon" href="favicon-32.png?v=c8d4f12a6e" type="image/png" sizes="32x32">
   <link rel="icon" href="favicon-180.png?v=c8d4f12a6e" type="image/png" sizes="180x180">
@@ -245,15 +245,17 @@
               <span class="info-bubble">Local utility or county programs that may help with water bills. Call first to confirm current program availability before relying on this assistance. Coverage is sparse; call 2-1-1 for more options.</span>
             </span>
           </label>
-          <label class="filter-item filter-item--nested">
-            <input type="checkbox" id="water-show-unverified" checked />
-            Show unverified locations
+          <label class="filter-item filter-item--switch">
+            <input type="checkbox" id="water-show-unverified" role="switch" checked />
+            <span class="switch-track" aria-hidden="true"><span class="switch-knob"></span></span>
+            <span class="switch-label">Show unverified locations</span>
+            <span class="switch-state"><span class="switch-state-off">Off</span><span class="switch-state-on">On</span></span>
             <span class="info-tooltip" tabindex="0" aria-label="Unverified sites are inferred from venue type, such as libraries or rest areas. They aren't individually confirmed drinking water fixtures.">
               <span class="info-icon">?</span>
               <span class="info-bubble">Unverified sites are inferred from venue type (libraries, parks, campuses, rest areas, and similar). They appear as hollow markers. Turn off to show only verified water listings.</span>
             </span>
           </label>
-          <div class="water-verification-legend" aria-hidden="true">
+          <div class="water-verification-legend">
             <span class="legend-item">
               <span class="filter-dot water-dot"></span>
               Verified
@@ -320,15 +322,17 @@
               <span class="info-bubble">Hospitals and emergency departments. Emergency rooms must screen and stabilize everyone regardless of ability to pay or insurance status (EMTALA). Ask about financial assistance or charity care before you leave.</span>
             </span>
           </label>
-          <label class="filter-item filter-item--nested">
-            <input type="checkbox" id="health-show-unverified" checked />
-            Show community-mapped locations
+          <label class="filter-item filter-item--switch">
+            <input type="checkbox" id="health-show-unverified" role="switch" checked />
+            <span class="switch-track" aria-hidden="true"><span class="switch-knob"></span></span>
+            <span class="switch-label">Show community-mapped locations</span>
+            <span class="switch-state"><span class="switch-state-off">Off</span><span class="switch-state-on">On</span></span>
             <span class="info-tooltip" tabindex="0" aria-label="Community-mapped facilities come from OpenStreetMap and aren't confirmed against a program registry.">
               <span class="info-icon">?</span>
               <span class="info-bubble">Health centers come from HRSA's federal registry and are verified. Pharmacies, hospitals, urgent care, free clinics, and health departments come from OpenStreetMap and appear as hollow markers. Turn this off to show only registry-verified locations.</span>
             </span>
           </label>
-          <div class="water-verification-legend" aria-hidden="true">
+          <div class="water-verification-legend">
             <span class="legend-item">
               <span class="filter-dot health-center-dot"></span>
               Registry-verified
