@@ -3285,6 +3285,116 @@ function escapeValueForHtml(text) {
   return escapeHtml(text == null ? '' : String(text));
 }
 
+const SOURCE_PILL_MAX = 24;
+
+function httpUrl(value) {
+  const text = value == null ? '' : String(value).trim();
+  return /^https?:\/\//i.test(text) ? text : '';
+}
+
+function sourceLinkUrl(resource) {
+  const direct = httpUrl(resource?.sourceUrl);
+  if (direct) return direct;
+  if (Array.isArray(resource?.sources)) {
+    for (const entry of resource.sources) {
+      const url = httpUrl(entry && (entry.url || entry.href));
+      if (url) return url;
+    }
+  }
+  return httpUrl(resource?.source);
+}
+
+function sourceValueHtml(resource) {
+  const text = resource?.source ? String(resource.source).trim() : '';
+  if (!text) return '';
+  const href = sourceLinkUrl(resource);
+  const safe = escapeValueForHtml(text);
+  if (text.length <= SOURCE_PILL_MAX) {
+    const inner = href
+      ? `<a href="${escapeValueForHtml(href)}" target="_blank" rel="noopener noreferrer">${safe}</a>`
+      : safe;
+    return `<span class="source-chip">${inner}</span>`;
+  }
+  if (href) {
+    return `<a class="detail-source-text" href="${escapeValueForHtml(href)}" target="_blank" rel="noopener noreferrer">${safe}</a>`;
+  }
+  return `<span class="detail-source-text">${safe}</span>`;
+}
+
+function detailButtonLabel(longText, shortText) {
+  const label = document.createElement('span');
+  label.className = 'detail-btn-label';
+  const longEl = document.createElement('span');
+  longEl.className = 'detail-btn-label-long';
+  longEl.textContent = longText;
+  const shortEl = document.createElement('span');
+  shortEl.className = 'detail-btn-label-short';
+  shortEl.hidden = true;
+  shortEl.textContent = shortText;
+  label.append(longEl, shortEl);
+  return label;
+}
+
+function fitDetailButtons(panel) {
+  panel.querySelectorAll('.detail-btn').forEach((btn) => {
+    const longEl = btn.querySelector('.detail-btn-label-long');
+    const shortEl = btn.querySelector('.detail-btn-label-short');
+    if (!longEl || !shortEl) return;
+    longEl.hidden = false;
+    shortEl.hidden = true;
+    if (btn.scrollWidth > btn.clientWidth + 1) {
+      longEl.hidden = true;
+      shortEl.hidden = false;
+    }
+  });
+}
+
+function fitDetailPills(panel) {
+  panel.querySelectorAll('#detail-type-badge, .source-chip').forEach((el) => {
+    if (!el.textContent.trim()) return;
+    el.classList.remove('is-wrapped');
+    const line = parseFloat(getComputedStyle(el).lineHeight) || 16;
+    el.classList.toggle('is-wrapped', el.scrollHeight > line * 1.6);
+  });
+}
+
+function fitDetailDescriptions(panel) {
+  panel.querySelectorAll('.detail-description').forEach((paragraph) => {
+    if (paragraph.dataset.expanded === 'true') return;
+    paragraph.classList.remove('is-clamped');
+    const line = parseFloat(getComputedStyle(paragraph).lineHeight) || 18;
+    const over = paragraph.scrollHeight > line * 6 + 1;
+    let button = paragraph.nextElementSibling;
+    const isButton = button && button.classList.contains('detail-more');
+    if (!over) {
+      if (isButton) button.remove();
+      return;
+    }
+    paragraph.classList.add('is-clamped');
+    if (!isButton) {
+      button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'detail-more';
+      button.textContent = 'Show more';
+      button.addEventListener('click', () => {
+        const open = paragraph.dataset.expanded === 'true';
+        paragraph.dataset.expanded = open ? 'false' : 'true';
+        paragraph.classList.toggle('is-clamped', open);
+        paragraph.classList.toggle('is-expanded', !open);
+        button.textContent = open ? 'Show more' : 'Show less';
+      });
+      paragraph.after(button);
+    }
+  });
+}
+
+function fitDetailPanel(panel) {
+  if (!panel || panel.classList.contains('hidden')) return;
+  fitDetailPills(panel);
+  fitDetailDescriptions(panel);
+  fitDetailButtons(panel);
+}
+
 function showDetailPanelForResource(resource, marker) {
   if (!resource) return;
 
@@ -3321,7 +3431,7 @@ function showDetailPanelForResource(resource, marker) {
   detailTypeBadge.textContent = availability.seasonLabel || getResourceDisplayLabel(resource);
   detailTypeBadge.style.display = 'inline-block';
   detailTypeBadge.style.padding = '4px 10px';
-  detailTypeBadge.style.borderRadius = '999px';
+  detailTypeBadge.style.borderRadius = '';
   if (badgeColor) {
     detailTypeBadge.style.background = `${badgeColor}22`;
     detailTypeBadge.style.color = badgeColor;
@@ -3421,9 +3531,7 @@ function showDetailPanelForResource(resource, marker) {
     );
   }
 
-  const sourceHtml = resource.source
-    ? `<span class="source-chip">${escapeValueForHtml(resource.source)}</span>`
-    : '';
+  const sourceHtml = sourceValueHtml(resource);
 
   const metaParts = [];
   if (phoneHtml) metaParts.push(metaRow('Phone', phoneHtml));
@@ -3515,7 +3623,7 @@ function showDetailPanelForResource(resource, marker) {
         );
       }
       metaParts.push(
-        `<p class="detail-water-note detail-water-note--muted">${escapeValueForHtml(
+        `<p class="detail-water-note detail-water-note--muted detail-description">${escapeValueForHtml(
           String(resource.serviceNote)
         )}</p>`
       );
@@ -3535,7 +3643,7 @@ function showDetailPanelForResource(resource, marker) {
     }
     if (resource.serviceNote) {
       metaParts.push(
-        `<p class="detail-water-note detail-water-note--muted">${escapeValueForHtml(
+        `<p class="detail-water-note detail-water-note--muted detail-description">${escapeValueForHtml(
           resource.serviceNote
         )}</p>`
       );
@@ -3564,8 +3672,10 @@ function showDetailPanelForResource(resource, marker) {
   directionsLink.href = directionsHref;
   directionsLink.target = '_blank';
   directionsLink.rel = 'noopener noreferrer';
+  directionsLink.setAttribute('aria-label', 'Get directions');
   directionsLink.innerHTML =
-    '<svg class="detail-btn-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Get directions</span>';
+    '<svg class="detail-btn-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  directionsLink.appendChild(detailButtonLabel('Get directions', 'Directions'));
   detailActions.appendChild(directionsLink);
 
   const secondaryRow = document.createElement('div');
@@ -3574,8 +3684,10 @@ function showDetailPanelForResource(resource, marker) {
   const callBtn = document.createElement('button');
   callBtn.className = 'detail-btn detail-btn--ghost';
   callBtn.type = 'button';
+  callBtn.setAttribute('aria-label', 'Call');
   callBtn.innerHTML =
-    '<svg class="detail-btn-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.92v2.1a2 2 0 01-2.18 2 19.8 19.8 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.8 19.8 0 013 5.18 2 2 0 015 3h2.09a2 2 0 012 1.72c.12.9.33 1.78.62 2.63a2 2 0 01-.45 2.11L8.09 10.9a16 16 0 006 6l1.44-1.17a2 2 0 012.11-.45c.85.29 1.73.5 2.63.62a2 2 0 011.73 2.02z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Call</span>';
+    '<svg class="detail-btn-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.92v2.1a2 2 0 01-2.18 2 19.8 19.8 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.8 19.8 0 013 5.18 2 2 0 015 3h2.09a2 2 0 012 1.72c.12.9.33 1.78.62 2.63a2 2 0 01-.45 2.11L8.09 10.9a16 16 0 006 6l1.44-1.17a2 2 0 012.11-.45c.85.29 1.73.5 2.63.62a2 2 0 011.73 2.02z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  callBtn.appendChild(detailButtonLabel('Call', 'Call'));
   if (phone) {
     callBtn.addEventListener('click', () => {
       window.location.href = `tel:${String(phone).replace(/[^\d+]/g, '')}`;
@@ -3589,18 +3701,21 @@ function showDetailPanelForResource(resource, marker) {
   const copyBtn = document.createElement('button');
   copyBtn.className = 'detail-btn detail-btn--ghost';
   copyBtn.type = 'button';
-  const copyLabel = document.createElement('span');
-  copyLabel.textContent = 'Copy address';
+  copyBtn.setAttribute('aria-label', 'Copy address');
   copyBtn.innerHTML =
     '<svg class="detail-btn-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.75"/><path d="M5 15V5a2 2 0 012-2h10" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  const copyLabel = detailButtonLabel('Copy address', 'Copy');
   copyBtn.appendChild(copyLabel);
+  const setCopyLabel = (longText, shortText) => {
+    copyLabel.querySelector('.detail-btn-label-long').textContent = longText;
+    copyLabel.querySelector('.detail-btn-label-short').textContent = shortText;
+    fitDetailButtons(detailPanel);
+  };
   copyBtn.addEventListener('click', async () => {
     try {
       await navigator.clipboard.writeText(resource.address || '');
-      copyLabel.textContent = 'Copied';
-      setTimeout(() => {
-        copyLabel.textContent = 'Copy address';
-      }, 2000);
+      setCopyLabel('Copied', 'Copied');
+      setTimeout(() => setCopyLabel('Copy address', 'Copy'), 2000);
     } catch {
       const ta = document.createElement('textarea');
       ta.value = resource.address || '';
@@ -3608,14 +3723,12 @@ function showDetailPanelForResource(resource, marker) {
       ta.select();
       try {
         document.execCommand('copy');
-        copyLabel.textContent = 'Copied';
+        setCopyLabel('Copied', 'Copied');
       } catch {
-        copyLabel.textContent = 'Copy failed';
+        setCopyLabel('Copy failed', 'Failed');
       } finally {
         ta.remove();
-        setTimeout(() => {
-          copyLabel.textContent = 'Copy address';
-        }, 2000);
+        setTimeout(() => setCopyLabel('Copy address', 'Copy'), 2000);
       }
     }
   });
@@ -3638,6 +3751,12 @@ function showDetailPanelForResource(resource, marker) {
   }
   detailPanel.classList.remove('hidden');
   detailPanel.classList.add('detail-sheet-open');
+  if (!detailPanel.dataset.fitBound) {
+    detailPanel.dataset.fitBound = 'true';
+    const fitObserver = new ResizeObserver(() => fitDetailPanel(detailPanel));
+    fitObserver.observe(detailPanel);
+  }
+  fitDetailPanel(detailPanel);
 
   // Move focus to the heading so a mouse click does not ring the close button.
   try {

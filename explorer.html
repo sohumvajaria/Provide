@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=c7d1a93e4b" />
+  <link rel="stylesheet" href="style.css?v=e2b7c48d1a" />
   <link rel="icon" href="favicon.svg?v=c8d4f12a6e" type="image/svg+xml">
   <link rel="icon" href="favicon-32.png?v=c8d4f12a6e" type="image/png" sizes="32x32">
   <link rel="icon" href="favicon-180.png?v=c8d4f12a6e" type="image/png" sizes="180x180">
@@ -608,11 +608,15 @@
       <div id="map-gesture-hint" class="map-gesture-hint hidden" aria-hidden="true">Double-tap the map to search that location</div>
 
       <div id="detail-panel" class="hidden" role="dialog" aria-modal="true" aria-labelledby="detail-name">
-        <button id="detail-save" type="button" class="save-heart" aria-pressed="false" aria-label="Save this place">
-          <svg class="result-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg>
-        </button>
-        <button id="detail-close" type="button" aria-label="Close details">&times;</button>
-        <div id="detail-type-badge"></div>
+        <div class="detail-head">
+          <div id="detail-type-badge"></div>
+          <div class="detail-head-actions">
+            <button id="detail-save" type="button" class="save-heart" aria-pressed="false" aria-label="Save this place">
+              <svg class="result-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg>
+            </button>
+            <button id="detail-close" type="button" aria-label="Close details">&times;</button>
+          </div>
+        </div>
         <h2 id="detail-name" tabindex="-1"></h2>
         <p id="detail-address"></p>
         <div id="detail-meta"></div>
@@ -777,7 +781,7 @@
   <script defer src="preferences.js?v=c8d4f12a6e"></script>
   <script defer src="vendor/leaflet/leaflet.js"></script>
   <script defer src="data-sources.js?v=044236bc4f"></script>
-  <script defer src="app.js?v=c4e8a19b2d"></script>
+  <script defer src="app.js?v=e2b7c48d1a"></script>
   <script defer src="explorer-mobile.js?v=f4a91c2e7b"></script>
   <script defer src="back-to-top.js?v=e925b2e174"></script>
 </body>

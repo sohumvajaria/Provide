@@ -2904,9 +2904,12 @@ html[data-theme="dark"] .filter-item--switch input:checked ~ .switch-track {
 
 .detail-water-note {
   margin: 0 0 8px;
-  font-size: 12px;
+  font-size: calc(12px * var(--text-scale, 1));
   line-height: 1.4;
   color: #92400e;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: normal;
 }
 
 .detail-water-note--muted {
@@ -3298,9 +3301,10 @@ html[data-theme="dark"] .sidebar-privacy-link {
 }
 
 #detail-save.save-heart {
-  position: absolute;
-  top: 6px;
-  right: 44px;
+  position: static;
+  top: auto;
+  right: auto;
+  flex: 0 0 auto;
 }
 
 .tour {
@@ -3925,9 +3929,12 @@ body.page-explorer .stat-num {
 /* ─── Detail Panel ──────────────────────────────────────────── */
 #detail-panel {
   position: absolute;
-  top: 20px;
+  top: 12px;
   right: 20px;
   width: 280px;
+  max-height: calc(100% - 24px);
+  overflow-x: hidden;
+  overflow-y: auto;
   background: var(--surface);
   border: 1px solid var(--border-lt);
   border-radius: var(--radius-md);
@@ -3938,8 +3945,9 @@ body.page-explorer .stat-num {
 }
 
 body.page-explorer #detail-panel {
-  top: 36px;
+  top: 12px;
   right: 36px;
+  max-height: calc(100% - 24px);
   border-color: color-mix(in srgb, var(--leaf) 35%, var(--cream-dk));
   box-shadow: 0 8px 28px rgba(45, 106, 79, 0.16);
 }
@@ -3951,10 +3959,23 @@ body.page-explorer #detail-panel {
 
 #detail-panel.hidden { display: none; }
 
+.detail-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  margin-bottom: 8px;
+}
+
+.detail-head-actions {
+  display: flex;
+  align-items: center;
+  flex: 0 0 auto;
+  margin-left: auto;
+}
+
 #detail-close {
-  position: absolute;
-  top: 10px;
-  right: 10px;
+  position: static;
   width: 32px;
   height: 32px;
   display: grid;
@@ -3966,6 +3987,7 @@ body.page-explorer #detail-panel {
   cursor: pointer;
   line-height: 1;
   padding: 0;
+  flex: 0 0 auto;
 }
 
 #detail-close:hover { color: var(--text); }
@@ -4000,43 +4022,69 @@ html.using-pointer body.page-explorer #sidebar :is(button, a, .result-card):focu
 }
 
 #detail-type-badge {
-  font-size: 10px;
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 100%;
+  width: fit-content;
+  font-size: calc(10px * var(--text-scale, 1));
   font-weight: 700;
   letter-spacing: 1px;
   text-transform: uppercase;
-  margin-bottom: 8px;
+  margin-bottom: 0;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  border-radius: 999px;
+  box-sizing: border-box;
+}
+
+#detail-type-badge.is-wrapped,
+#detail-panel .source-chip.is-wrapped {
+  border-radius: 8px;
 }
 
 #detail-name {
   font-family: var(--font-sans);
-  font-size: 18px;
+  font-size: calc(18px * var(--text-scale, 1));
   font-weight: 700;
   color: var(--text);
   margin-bottom: 6px;
   line-height: 1.2;
-  padding-right: 76px;
+  padding-right: 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: normal;
 }
 
 #detail-address {
-  font-size: 12px;
+  font-size: calc(12px * var(--text-scale, 1));
   color: var(--text-muted);
   margin-bottom: 12px;
   line-height: 1.5;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: normal;
 }
 
 #detail-meta {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 8px;
   margin-bottom: 14px;
+  min-width: 0;
 }
 
 .detail-meta-row {
   display: grid;
   grid-template-columns: minmax(96px, auto) minmax(0, 1fr);
-  gap: 12px;
+  column-gap: 12px;
+  row-gap: 8px;
   align-items: start;
-  font-size: 12px;
+  font-size: calc(13px * var(--text-scale, 1));
+  min-width: 0;
+}
+
+.detail-meta-row > * {
+  min-width: 0;
 }
 
 .detail-meta-key {
@@ -4044,6 +4092,7 @@ html.using-pointer body.page-explorer #sidebar :is(button, a, .result-card):focu
   min-width: 0;
   white-space: normal;
   overflow-wrap: anywhere;
+  word-break: normal;
 }
 
 .detail-meta-val {
@@ -4051,6 +4100,66 @@ html.using-pointer body.page-explorer #sidebar :is(button, a, .result-card):focu
   font-weight: 500;
   min-width: 0;
   overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+.detail-source-text {
+  font-size: calc(13px * var(--text-scale, 1));
+  font-weight: 500;
+  color: var(--text-muted);
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+a.detail-source-text {
+  color: var(--leaf);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+#detail-panel .source-chip {
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  border-radius: 999px;
+}
+
+#detail-panel .source-chip a {
+  color: inherit;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+.detail-description {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+.detail-description.is-clamped {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 6;
+  overflow: hidden;
+}
+
+.detail-more {
+  display: inline;
+  margin: 4px 0 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--leaf);
+  font: inherit;
+  font-size: calc(13px * var(--text-scale, 1));
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+}
+
+.detail-more:hover {
+  text-decoration: underline;
 }
 
 #detail-actions {
@@ -4072,17 +4181,19 @@ html.using-pointer body.page-explorer #sidebar :is(button, a, .result-card):focu
   justify-content: center;
   gap: 7px;
   width: 100%;
+  min-width: 0;
   margin: 0;
   padding: 10px 12px;
   border-radius: var(--radius-md);
   font-family: var(--font-sans);
-  font-size: 12px;
+  font-size: calc(12px * var(--text-scale, 1));
   font-weight: 600;
   letter-spacing: 0.01em;
   line-height: 1;
   cursor: pointer;
   text-align: center;
   text-decoration: none;
+  white-space: nowrap;
   transition:
     background var(--transition),
     color var(--transition),
@@ -4093,6 +4204,10 @@ html.using-pointer body.page-explorer #sidebar :is(button, a, .result-card):focu
 .detail-btn-icon {
   flex-shrink: 0;
   display: block;
+}
+
+.detail-btn-label-short[hidden] {
+  display: none;
 }
 
 .detail-btn--primary {
@@ -7108,8 +7223,9 @@ html[data-theme="dark"] .howto-resource-item:hover {
     bottom: 12px;
     top: auto;
     width: auto;
-    max-height: 72vh;
-    overflow: auto;
+    max-height: calc(100dvh - 24px);
+    overflow-x: hidden;
+    overflow-y: auto;
     border-radius: 16px;
     animation: detailSheetUp 0.24s ease;
     box-shadow: 0 18px 48px rgba(0, 0, 0, 0.28);
