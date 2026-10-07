@@ -168,7 +168,11 @@ export async function extract(source, ctx = {}) {
       }
     }
     if (schedule) {
-      const expanded = dayRangeShifts(schedule, { orgName: card.orgName, url: card.url, defaultType: source.defaultType || '' }, now);
+      const expanded = dayRangeShifts(
+        [card.title, card.summary, schedule].filter(Boolean).join('\n'),
+        { orgName: card.orgName, url: card.url, defaultType: source.defaultType || '' },
+        now
+      );
       if (expanded.length) {
         for (const row of expanded) {
           row.adapter = 'idealist';

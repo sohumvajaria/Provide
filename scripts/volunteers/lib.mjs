@@ -46,7 +46,7 @@ export const SCHEMA_KEYS = [
   'website',
   'notes',
 ];
-export const EXTRA_KEYS = ['source', 'sourceUrl', 'verifiedAt', 'verifiedVia'];
+export const EXTRA_KEYS = ['seriesId', 'recurrenceSummary', 'source', 'sourceUrl', 'verifiedAt', 'verifiedVia'];
 
 const WEEKDAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 const MONTHS = [

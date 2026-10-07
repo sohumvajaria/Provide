@@ -42,21 +42,79 @@ const TYPE_RULES = [
   ['water-distribution', /\bwater (distribution|giveaway|pick-?up)|\bbottled water/],
   ['health-screening', /\bscreening|\bblood pressure|\bhealth fair/],
   ['clinic-support', /\bclinic|\bmedical|\bdental|\bpharmacy/],
-  ['meal-service', /\bkitchen|\bmeals?\b|\bculinary|\bcook|\bsoup/],
-  ['delivery', /\bdeliver|\bdriver|\bmeals on wheels/],
+  ['meal-service', /\bkitchen|\bmeals?\b|\bculinary|\bcook|\bsoup|\blunch|\bdinner|\bbreakfast/],
+  ['delivery', /\bdeliver|\bdriver|\bmeals on wheels|\bgrocery(?: store)? pick-?up|\bpick up donations/],
   ['pantry', /\bpantry|\bmarket\b|\bclient (choice|services)|\bdistribution/],
   ['packing', /\bpack|\bsort|\bwarehouse|\binspect|\bbox(es)?\b|\bbackpack/],
   ['outreach', /\boutreach|\badvocacy|\bcanvass|\btabling/],
 ];
 
+const DAY_WORD =
+  /\b(?:mondays?|tuesdays?|tues|wednesdays?|weds|thursdays?|thurs|fridays?|saturdays?|sundays?|weekdays?|weekends?|daily)\b/gi;
+const SCHEDULE_RANGE =
+  /\b(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday)\s*[–—-]\s*(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday)\s+from\s+\d{1,2}(?::\d{2})?\s*(?:a\.?m\.?|p\.?m\.?)\s+to\s+\d{1,2}(?::\d{2})?\s*(?:a\.?m\.?|p\.?m\.?)/gi;
+const SCHEDULE_SINGLE =
+  /\b(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday)\s+from\s+\d{1,2}(?::\d{2})?\s*(?:a\.?m\.?|p\.?m\.?)\s+to\s+\d{1,2}(?::\d{2})?\s*(?:a\.?m\.?|p\.?m\.?)/gi;
+
+export function sameLoose(a, b) {
+  const norm = (value) =>
+    cleanText(value)
+      .toLowerCase()
+      .replace(/[–—-]/g, ' ')
+      .replace(/[.,]/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+  const left = norm(a);
+  const right = norm(b);
+  return Boolean(left) && left === right;
+}
+
+/** True when the text is only days and clock times. */
+export function isScheduleText(value) {
+  const stripped = cleanText(value)
+    .replace(SCHEDULE_RANGE, ' ')
+    .replace(SCHEDULE_SINGLE, ' ')
+    .replace(DAY_WORD, ' ')
+    .replace(/\b\d{1,2}(?::\d{2})?\s*(?:a\.?m\.?|p\.?m\.?)\b/gi, ' ')
+    .replace(/\b(?:from|to|am|pm|a\.m\.|p\.m\.|noon|midnight)\b/gi, ' ')
+    .replace(/[^a-z0-9]+/gi, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  return Boolean(cleanText(value)) && stripped.length === 0;
+}
+
+/**
+ * Role label with the org name, dates, and clock times removed.
+ * Age limits found in the title come back as ageNote.
+ */
+export function cleanRole(title, orgName) {
+  let t = cleanText(title);
+  const org = cleanText(orgName || '');
+  if (org && t.toLowerCase().startsWith(org.toLowerCase())) {
+    t = t.slice(org.length).replace(/^[:\s-]+/, '');
+  }
+  t = t.replace(SCHEDULE_RANGE, ' ').replace(SCHEDULE_SINGLE, ' ');
+  let ageNote = '';
+  const age = t.match(/\b(?:min\.?\s*age|minimum age)\s*(\d+)\b|\bmust be\s+(\d+)\b/i);
+  if (age) {
+    ageNote = `Minimum age ${age[1] || age[2]}.`;
+    t = t.replace(age[0], ' ');
+  }
+  t = t.replace(DAY_WORD, ' ');
+  t = t.replace(/\b\d{1,2}(?::\d{2})?\s*(?:a\.?m\.?|p\.?m\.?)\b/gi, ' ');
+  t = t.replace(/[()]/g, ' ').replace(/\s+/g, ' ').replace(/^[\s,:.-]+|[\s,:.-]+$/g, '').trim();
+  return { role: t, ageNote };
+}
+
 export function inferType(raw, source) {
   const hint = String(raw.typeHint || '').toLowerCase();
   if (TYPES.includes(hint) && hint !== 'other') return hint;
-  const title = `${raw.title} ${hint}`.toLowerCase();
-  for (const [type, re] of TYPE_RULES) if (re.test(title)) return type;
-  if (source.defaultType && TYPES.includes(source.defaultType)) return source.defaultType;
+  const titleBlob = `${raw.role || ''} ${raw.title || ''}`.toLowerCase();
+  for (const [type, re] of TYPE_RULES) if (re.test(titleBlob)) return type;
   const desc = String(raw.description || '').toLowerCase();
   for (const [type, re] of TYPE_RULES) if (re.test(desc)) return type;
+  if (hint === 'other') return 'other';
+  if (source.defaultType && TYPES.includes(source.defaultType)) return source.defaultType;
   return 'other';
 }
 
@@ -103,17 +161,34 @@ export function toItem(raw, source, geo, now) {
   const address = cleanAddress(raw.address) || cleanText(source.defaultAddress || '');
   const city = geo?.city || '';
   const website = /^https?:\/\//i.test(raw.signupUrl || '') ? raw.signupUrl : source.url;
+  const cleaned = cleanRole(raw.role || title, named.orgName);
+  const role = cleaned.role || 'Volunteer';
+  const scheduleSummary = start ? formatScheduleSummary(start, end) : 'Ongoing · flexible schedule';
+  let description = cleanText(raw.description);
+  if (isScheduleText(description) || sameLoose(description, role) || sameLoose(description, scheduleSummary)) {
+    description = '';
+  }
+  let notes = cleanText(raw.notes);
+  if (
+    isScheduleText(notes) ||
+    sameLoose(notes, description) ||
+    sameLoose(notes, scheduleSummary) ||
+    sameLoose(notes, raw.recurrenceSummary)
+  ) {
+    notes = '';
+  }
+  if (cleaned.ageNote && !notes.toLowerCase().includes('age')) notes = cleanText(`${notes} ${cleaned.ageNote}`);
 
   return orderKeys({
-    id: makeId(cleanText(named.orgName), title, city, start),
-    name: displayName(named, title),
-    description: cleanText(raw.description),
-    type: inferType(raw, source),
+    id: makeId(cleanText(named.orgName), role, city, start),
+    name: displayName(named, role),
+    description,
+    type: inferType({ ...raw, role, title: role }, source),
     address,
     lat: geo ? geo.lat : null,
     lng: geo ? geo.lng : null,
     city,
-    scheduleSummary: start ? formatScheduleSummary(start, end) : 'Ongoing · flexible schedule',
+    scheduleSummary,
     scheduleStart: start ? toNyIso(start) : null,
     scheduleEnd: end ? toNyIso(end) : null,
     timeOfDay: deriveTimeOfDay(start),
@@ -122,7 +197,9 @@ export function toItem(raw, source, geo, now) {
     contactEmail: cleanText(raw.contactEmail) || cleanText(source.defaultContactEmail || ''),
     contactPhone: cleanText(raw.contactPhone),
     website,
-    notes: cleanText(raw.notes),
+    notes,
+    ...(raw.seriesId ? { seriesId: cleanText(raw.seriesId) } : {}),
+    ...(raw.recurrenceSummary ? { recurrenceSummary: cleanText(raw.recurrenceSummary) } : {}),
     ...(raw.orgName ? { orgName: raw.orgName } : {}),
     source: 'auto',
     sourceUrl: raw.sourceUrl || source.url,

@@ -5850,6 +5850,87 @@ body.page-how-to {
   text-decoration: underline;
 }
 
+.vol-sort {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 12px;
+}
+
+.vol-sort-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.vol-sort-btn {
+  border: 1px solid var(--border);
+  background: transparent;
+  border-radius: 999px;
+  padding: 4px 12px;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-muted);
+  cursor: pointer;
+}
+
+.vol-sort-btn[aria-pressed="true"] {
+  background: var(--leaf);
+  border-color: var(--leaf);
+  color: #fff;
+}
+
+.vol-sort-btn:focus-visible,
+.vol-more-btn:focus-visible {
+  outline: 2px solid var(--leaf);
+  outline-offset: 2px;
+}
+
+.vol-day-heading {
+  margin: 4px 0 0;
+  padding: 0;
+}
+
+.vol-day-heading h3 {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+}
+
+.vol-more-btn {
+  display: inline-block;
+  margin: 0 0 8px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--leaf);
+  cursor: pointer;
+}
+
+.vol-more-list {
+  margin: 0 0 8px;
+  padding-left: 1.1rem;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--ink-muted);
+}
+
+html[data-theme="dark"] .vol-sort-btn {
+  border-color: var(--border);
+}
+
+html[data-theme="dark"] .vol-sort-btn[aria-pressed="true"] {
+  background: var(--leaf-dim);
+  border-color: var(--leaf-dim);
+  color: #fff;
+}
+
 .vol-results-list {
   list-style: none;
   margin: 0;

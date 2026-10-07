@@ -275,7 +275,7 @@ function initMobileMapSearchGestures() {
         const latlng = map.containerPointToLatLng(point);
         lastTapTime = 0;
         lastTapPoint = null;
-        if (openNearbyResource(latlng)) return;
+        if (openNearbyMapTarget(latlng)) return;
         handleMapClickToSearch({ latlng, originalEvent: event });
         return;
       }
@@ -406,7 +406,7 @@ function initMap() {
     map.on('click', (event) => {
       if (!mapClickToSearchEnabled || isTouchMobileDevice()) return;
       if (takeDragSuppressedClick()) return;
-      if (openNearbyResource(event.latlng)) return;
+      if (openNearbyMapTarget(event.latlng)) return;
       handleMapClickToSearch(event);
     });
     initMobileMapSearchGestures();
@@ -1235,14 +1235,84 @@ function nearestResourceMarker(latlng, maxPx) {
       best = marker;
     }
   });
-  return best;
+  return best ? { layer: best, dist: bestDist, kind: 'resource' } : null;
 }
 
-function openNearbyResource(latlng) {
-  const marker = nearestResourceMarker(latlng, 24);
-  if (!marker || !marker.provideResource) return false;
-  showDetailPanelForResource(marker.provideResource, marker);
-  return true;
+function nearestVisibleStop(latlng, maxPx) {
+  if (!map || !latlng || !transitStopLayer || !map.hasLayer(transitStopLayer)) return null;
+  const clickPt = map.latLngToContainerPoint(latlng);
+  const size = map.getSize();
+  let best = null;
+  let bestDist = maxPx;
+  transitStopLayer.eachLayer((marker) => {
+    if (!marker.getLatLng) return;
+    const pt = map.latLngToContainerPoint(marker.getLatLng());
+    if (pt.x < -maxPx || pt.y < -maxPx || pt.x > size.x + maxPx || pt.y > size.y + maxPx) return;
+    const dist = clickPt.distanceTo(pt);
+    if (dist <= bestDist) {
+      bestDist = dist;
+      best = marker;
+    }
+  });
+  return best ? { layer: best, dist: bestDist, kind: 'stop' } : null;
+}
+
+function segmentDistancePx(point, a, b) {
+  const abx = b.x - a.x;
+  const aby = b.y - a.y;
+  const len2 = abx * abx + aby * aby;
+  if (len2 === 0) return Math.hypot(point.x - a.x, point.y - a.y);
+  const t = Math.max(0, Math.min(1, ((point.x - a.x) * abx + (point.y - a.y) * aby) / len2));
+  return Math.hypot(point.x - (a.x + t * abx), point.y - (a.y + t * aby));
+}
+
+function visitPolylineSegments(latlngs, fn) {
+  if (!Array.isArray(latlngs) || !latlngs.length) return;
+  if (latlngs[0] && typeof latlngs[0].lat === 'number') {
+    for (let i = 1; i < latlngs.length; i += 1) fn(latlngs[i - 1], latlngs[i]);
+    return;
+  }
+  latlngs.forEach((part) => visitPolylineSegments(part, fn));
+}
+
+function nearestVisibleRoute(latlng, maxPx) {
+  if (!map || !latlng || !transitLayer || !map.hasLayer(transitLayer)) return null;
+  const clickPt = map.latLngToContainerPoint(latlng);
+  let best = null;
+  let bestDist = maxPx;
+  transitLayer.eachLayer((line) => {
+    if (!line.getLatLngs || typeof line.getPopup !== 'function' || !line.getPopup()) return;
+    visitPolylineSegments(line.getLatLngs(), (from, to) => {
+      const dist = segmentDistancePx(
+        clickPt,
+        map.latLngToContainerPoint(from),
+        map.latLngToContainerPoint(to)
+      );
+      if (dist <= bestDist) {
+        bestDist = dist;
+        best = line;
+      }
+    });
+  });
+  return best ? { layer: best, dist: bestDist, kind: 'route' } : null;
+}
+
+function openNearbyMapTarget(latlng) {
+  const resource = nearestResourceMarker(latlng, 24);
+  const stop = nearestVisibleStop(latlng, 24);
+  const route = nearestVisibleRoute(latlng, 10);
+  const hits = [resource, stop, route].filter(Boolean).sort((a, b) => a.dist - b.dist);
+  const best = hits[0];
+  if (!best) return false;
+  if (best.kind === 'resource' && best.layer.provideResource) {
+    showDetailPanelForResource(best.layer.provideResource, best.layer);
+    return true;
+  }
+  if (typeof best.layer.openPopup === 'function') {
+    best.layer.openPopup();
+    return true;
+  }
+  return false;
 }
 
 function handleMapClickToSearch(e) {
@@ -2269,7 +2339,14 @@ function buildTransitLayers(centerLat, centerLng, radiusMi) {
   routesInRadius.forEach((feature) => {
     const color = feature.properties.color || '#6B7280';
     const latlngs = feature.geometry.coordinates.map(([lng, lat]) => [lat, lng]);
-    const line = L.polyline(latlngs, { color, weight: 2.5, opacity: 0.75 });
+    const lineOptions = {
+      color,
+      weight: 2.5,
+      opacity: 0.75,
+      interactive: true,
+    };
+    if (resourceMarkerRenderer) lineOptions.renderer = resourceMarkerRenderer;
+    const line = L.polyline(latlngs, lineOptions);
     const routeName = escapeHtml(
       `${feature.properties.route_short_name || ''} ${feature.properties.route_long_name || ''}`.trim()
     );
@@ -2284,13 +2361,16 @@ function buildTransitLayers(centerLat, centerLng, radiusMi) {
   transitStopLayer = L.layerGroup();
   stopsInRadius.forEach((feature) => {
     const [lng, lat] = feature.geometry.coordinates;
-    const marker = L.circleMarker([lat, lng], {
+    const stopOptions = {
       radius: 4,
       fillColor: '#ffffff',
       fillOpacity: 1,
       color: '#555555',
       weight: 1.5,
-    });
+      interactive: true,
+    };
+    if (resourceMarkerRenderer) stopOptions.renderer = resourceMarkerRenderer;
+    const marker = L.circleMarker([lat, lng], stopOptions);
     marker.bindPopup(
       `<strong>${escapeHtml(feature.properties.stop_name)}</strong><br>` +
       '<span style="color:#666;font-size:12px">Bus stop</span>'

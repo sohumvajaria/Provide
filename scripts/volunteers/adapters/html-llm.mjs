@@ -14,7 +14,8 @@
  */
 import * as cheerio from 'cheerio';
 import { z } from 'zod';
-import { TYPES, cleanText, createHttp, nyDateString, nyLocalToDate, nyParts, parseDateTime, toNyIso, truncate } from '../lib.mjs';
+import { TYPES, cleanText, createHttp, nyDateString, nyLocalToDate, nyParts, parseDateTime, slugify, toNyIso, truncate } from '../lib.mjs';
+import { isScheduleText } from '../normalize.mjs';
 import { createRenderer } from '../render.mjs';
 import { parseGalaxyDetail } from './galaxy.mjs';
 
@@ -309,39 +310,167 @@ function daysInRange(startName, endName) {
   return days;
 }
 
-/** "Monday - Friday from 9:00 a.m. to 11:00 a.m." lines, expanded soonest first. */
+const SINGLE_RE =
+  /\b(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\s+from\s+(\d{1,2}(?::\d{2})?\s*(?:a\.?m\.?|p\.?m\.?))\s+to\s+(\d{1,2}(?::\d{2})?\s*(?:a\.?m\.?|p\.?m\.?))/gi;
+
+const NOTE_LINE =
+  /\b(must be \d|and older|under \d|minimum age|min\.?\s*age|dress code|what to bring|please bring|waiver)\b/i;
+
+function compactClock(hour, minute) {
+  const h12 = hour % 12 === 0 ? 12 : hour % 12;
+  const suffix = hour < 12 ? 'AM' : 'PM';
+  return minute ? `${h12}:${String(minute).padStart(2, '0')} ${suffix}` : `${h12} ${suffix}`;
+}
+
+function clockRangeLabel(startTime, endTime) {
+  const start = parseClock(startTime);
+  const end = parseClock(endTime);
+  if (!start || !end) return cleanText(`${startTime}-${endTime}`);
+  const sameHalf = start[0] < 12 === end[0] < 12;
+  if (sameHalf && start[1] === 0 && end[1] === 0) {
+    const h12 = (hour) => (hour % 12 === 0 ? 12 : hour % 12);
+    return `${h12(start[0])}-${h12(end[0])} ${start[0] < 12 ? 'AM' : 'PM'}`;
+  }
+  return `${compactClock(start[0], start[1])}-${compactClock(end[0], end[1])}`;
+}
+
+function dayPatternLabel(dayNumbers, interval) {
+  const days = [...new Set(dayNumbers)].sort((a, b) => a - b);
+  const names = days.map((d) => DAY_NAMES[d]);
+  const set = new Set(days);
+  let label = names.join(', ');
+  if (set.size === 7) label = 'Every day';
+  else if (set.size === 5 && [1, 2, 3, 4, 5].every((d) => set.has(d))) label = 'Every weekday';
+  else if (set.size === 2 && set.has(0) && set.has(6)) label = 'Every weekend';
+  else if (set.size === 1) label = `Every ${names[0]}`;
+  else if (days.every((d, i) => i === 0 || d === days[i - 1] + 1)) label = `${names[0]}-${names[names.length - 1]}`;
+  if (interval === 2) return label.replace(/^Every /, 'Every other ');
+  if (interval > 2) return `Every ${interval} weeks on ${names.join(', ')}`;
+  return label;
+}
+
+/** "Every weekday · 9-11 AM" from a recurrence object. */
+export function formatRecurrenceSummary(recurrence) {
+  const days = parseWeekdays(recurrence?.days);
+  if (!days.length) return '';
+  const when = dayPatternLabel(days, recurrence.interval || 1);
+  const clocks = clockRangeLabel(recurrence.startTime, recurrence.endTime);
+  return clocks ? `${when} · ${clocks}` : when;
+}
+
+function isHeadingLine(line) {
+  if (!line || line.length > 60 || /[.!?]/.test(line)) return false;
+  return schedulesOnLine(line).length === 0;
+}
+
+function schedulesOnLine(line) {
+  RANGE_RE.lastIndex = 0;
+  SINGLE_RE.lastIndex = 0;
+  const found = [];
+  for (const match of line.matchAll(RANGE_RE)) {
+    found.push({
+      days: daysInRange(match[1], match[2]),
+      startTime: match[3],
+      endTime: match[4],
+      quote: cleanText(match[0]),
+    });
+  }
+  for (const match of line.matchAll(SINGLE_RE)) {
+    const quote = cleanText(match[0]);
+    if (found.some((row) => row.quote.toLowerCase().includes(quote.toLowerCase()))) continue;
+    found.push({
+      days: [match[1]],
+      startTime: match[2],
+      endTime: match[3],
+      quote,
+    });
+  }
+  return found;
+}
+
+function splitSectionBody(lines) {
+  const work = [];
+  const notes = [];
+  for (const line of lines) {
+    if (NOTE_LINE.test(line)) notes.push(line);
+    else work.push(line);
+  }
+  return {
+    description: truncate(work.slice(0, 2).join(' '), 320),
+    notes: cleanText(notes.join(' ')),
+  };
+}
+
+/** Weekday time ranges on a page, one raw shift per occurrence, grouped by seriesId. */
 export function dayRangeShifts(pageText, source, now) {
   const found = [];
   const seen = new Set();
-  for (const match of pageText.matchAll(RANGE_RE)) {
-    const quote = cleanText(match[0]);
-    if (seen.has(quote.toLowerCase())) continue;
-    seen.add(quote.toLowerCase());
-    const days = daysInRange(match[1], match[2]);
-    const occ = expandRecurrence({ days, interval: 1, startTime: match[3], endTime: match[4] }, now, { windowDays: 60 });
-    for (const o of occ) {
-      found.push({
-        adapter: 'html-llm',
-        title: `${source.orgName} ${quote}`,
-        description: quote,
-        start: toNyIso(o.start),
-        end: toNyIso(o.end),
-        allDay: false,
-        ongoing: false,
-        address: '',
-        locationName: '',
-        contactName: '',
-        contactEmail: '',
-        contactPhone: '',
-        signupUrl: source.url,
-        sourceUrl: source.url,
-        availability: 'unknown',
-        typeHint: source.defaultType || '',
-        relevance: 1,
-        evidence: quote,
-        price: null,
-        notes: quote,
-      });
+  const sections = [];
+  let current = { heading: '', lines: [] };
+  for (const rawLine of String(pageText || '').split(/\n/)) {
+    const line = cleanText(rawLine);
+    if (!line) continue;
+    if (isHeadingLine(line)) {
+      if (current.heading || current.lines.length) sections.push(current);
+      current = { heading: line, lines: [] };
+      continue;
+    }
+    current.lines.push(line);
+  }
+  if (current.heading || current.lines.length) sections.push(current);
+
+  for (const section of sections) {
+    const schedules = [];
+    const prose = [];
+    for (const line of section.lines) {
+      const rows = schedulesOnLine(line);
+      if (rows.length) {
+        schedules.push(...rows);
+        let rest = line;
+        rows.forEach((row) => {
+          rest = rest.replace(row.quote, ' ');
+        });
+        rest = cleanText(rest.replace(/^[/\s|.-]+|[/\s|.-]+$/g, ''));
+        if (rest && !isScheduleText(rest)) prose.push(rest);
+      } else prose.push(line);
+    }
+    const copy = splitSectionBody(prose);
+    const role = section.heading || 'Volunteer';
+    for (const schedule of schedules) {
+      const key = `${role.toLowerCase()}|${schedule.quote.toLowerCase()}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      const recurrence = { days: schedule.days, interval: 1, startTime: schedule.startTime, endTime: schedule.endTime };
+      const seriesId = slugify([source.orgName, role, schedule.days.join('-'), schedule.startTime, schedule.endTime].join(' '));
+      const recurrenceSummary = formatRecurrenceSummary(recurrence);
+      const occ = expandRecurrence(recurrence, now, { windowDays: 60 });
+      for (const o of occ) {
+        found.push({
+          adapter: 'html-llm',
+          title: role,
+          role,
+          description: copy.description,
+          start: toNyIso(o.start),
+          end: toNyIso(o.end),
+          allDay: false,
+          ongoing: false,
+          address: '',
+          locationName: '',
+          contactName: '',
+          contactEmail: '',
+          contactPhone: '',
+          signupUrl: source.url,
+          sourceUrl: source.url,
+          availability: 'unknown',
+          typeHint: 'other',
+          relevance: 1,
+          evidence: schedule.quote,
+          price: null,
+          notes: copy.notes,
+          seriesId,
+          recurrenceSummary,
+        });
+      }
     }
   }
   found.sort((a, b) => String(a.start).localeCompare(String(b.start)));
@@ -459,7 +588,7 @@ function firstJsonObject(text) {
   }
 }
 
-function rawFromLlm(it, source, { start, end, notes = '' }) {
+function rawFromLlm(it, source, { start, end, notes = '', seriesId = '', recurrenceSummary = '' }) {
   return {
     adapter: 'html-llm',
     title: cleanText(it.title),
@@ -480,15 +609,9 @@ function rawFromLlm(it, source, { start, end, notes = '' }) {
     relevance: it.relevance,
     price: null,
     notes,
+    ...(seriesId ? { seriesId } : {}),
+    ...(recurrenceSummary ? { recurrenceSummary } : {}),
   };
-}
-
-function recurrenceNote(recurrence) {
-  const days = parseWeekdays(recurrence.days)
-    .map((d) => WEEKDAY_NAMES[d])
-    .join(', ');
-  const every = recurrence.interval > 1 ? `every ${recurrence.interval} weeks` : 'every week';
-  return `Repeating schedule expanded from "${every} on ${days}, ${recurrence.startTime}-${recurrence.endTime}".`;
 }
 
 /** Validate the model reply; returns { items, dropped }. Recurrence items are expanded into dated occurrences. */
@@ -517,8 +640,13 @@ export function parseModelReply(replyText, source, pageText, now = new Date()) {
         dropped.push({ title: it.title, reason: 'recurrence produced no dates in the next 30 days' });
         continue;
       }
-      const note = recurrenceNote(it.recurrence);
-      for (const o of occ) expanded.push(rawFromLlm(it, source, { start: o.start, end: o.end, notes: note }));
+      const recurrenceSummary = formatRecurrenceSummary(it.recurrence);
+      const seriesId = slugify(
+        [source.orgName, it.title, (it.recurrence.days || []).join('-'), it.recurrence.interval, it.recurrence.startTime, it.recurrence.endTime].join(' ')
+      );
+      for (const o of occ) {
+        expanded.push(rawFromLlm(it, source, { start: o.start, end: o.end, seriesId, recurrenceSummary }));
+      }
       continue;
     }
     const start = it.start ? parseDateTime(it.start) : null;

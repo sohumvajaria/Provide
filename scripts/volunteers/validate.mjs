@@ -224,6 +224,8 @@ export const PublishedItem = z.object({
   contactPhone: z.string(),
   website: z.string(),
   notes: z.string(),
+  seriesId: z.string().min(1).optional(),
+  recurrenceSummary: z.string().min(1).optional(),
   source: z.enum(['manual', 'auto']),
   sourceUrl: z.string(),
   verifiedAt: z.string(),

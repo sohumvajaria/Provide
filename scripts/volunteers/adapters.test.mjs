@@ -300,7 +300,9 @@ describe('html-llm recurrence', () => {
       ],
     );
     assert.equal(dropped.length, 0);
-    assert.match(items[0].notes, /every 2 weeks on Monday/);
+    assert.equal(items[0].notes, '');
+    assert.equal(items[0].recurrenceSummary, 'Every other Monday · 10 AM-12 PM');
+    assert.ok(items[0].seriesId);
     assert.equal(items[0].address, '100 Test Street, Charlotte, NC 28206');
   });
 
@@ -326,11 +328,21 @@ describe('html-llm recurrence', () => {
   });
 
   it('expands a Monday-Friday range and reads a footer address split by a br', () => {
-    const text = 'Monday – Friday from 9:00 a.m. to 11:00 a.m.';
+    const text = [
+      'Lunch Shift',
+      '14 volunteers are needed to help serve lunch every day.',
+      'Monday – Friday from 9:00 a.m. to 11:00 a.m.',
+      'Volunteers must be 18 and older to sign up.',
+    ].join('\n');
     const shifts = htmlLlm.dayRangeShifts(text, source, NOW_REC);
     assert.ok(shifts.length > 6);
     assert.equal(shifts[0].start, '2026-10-02T09:00:00-04:00');
     assert.equal(shifts[0].end, '2026-10-02T11:00:00-04:00');
+    assert.equal(shifts[0].title, 'Lunch Shift');
+    assert.equal(shifts[0].description, '14 volunteers are needed to help serve lunch every day.');
+    assert.equal(shifts[0].notes, 'Volunteers must be 18 and older to sign up.');
+    assert.equal(shifts[0].recurrenceSummary, 'Every weekday · 9-11 AM');
+    assert.ok(!/monday|9:00/i.test(shifts[0].title));
     const html = '<footer>414 E. Northwest Blvd.<br> Winston-Salem, NC 27105</footer>';
     assert.equal(htmlLlm.addressFromHtml(html), '414 E. Northwest Blvd., Winston-Salem, NC 27105');
   });

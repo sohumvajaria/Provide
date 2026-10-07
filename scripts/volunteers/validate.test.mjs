@@ -13,7 +13,7 @@ import {
   robotsAllows,
   toNyIso,
 } from './lib.mjs';
-import { cleanAddress, inferType, toItem } from './normalize.mjs';
+import { cleanAddress, cleanRole, inferType, isScheduleText, toItem } from './normalize.mjs';
 import {
   PublishedItem,
   checkAddress,
@@ -267,6 +267,35 @@ describe('normalization', () => {
     assert.equal(inferType(raw({ title: 'Kitchen Support - Wilmington' }), SOURCE), 'meal-service');
     assert.equal(inferType(raw({ title: 'Senior Box Distribution' }), SOURCE), 'pantry');
     assert.equal(inferType(raw({ title: "Kids' Day" }), SOURCE), 'packing');
+    assert.equal(isScheduleText('Monday – Friday from 9:00 a.m. to 11:00 a.m.'), true);
+    assert.equal(cleanRole('Samaritan Ministries Monday – Friday from 9:00 a.m. to 11:00 a.m.', 'Samaritan Ministries').role, '');
+    const meal = toItem(
+      raw({
+        title: 'Samaritan Ministries Monday – Friday from 9:00 a.m. to 11:00 a.m.',
+        role: 'Dinner Shift',
+        description: 'Monday – Friday from 9:00 a.m. to 11:00 a.m.',
+        notes: 'Monday – Friday from 9:00 a.m. to 11:00 a.m.',
+        typeHint: 'other',
+        seriesId: 'samaritan-dinner',
+        recurrenceSummary: 'Every weekday · 9-11 AM',
+      }),
+      { ...SOURCE, orgName: 'Samaritan Ministries', defaultType: 'food-drive' },
+      GEO_NC,
+      NOW
+    );
+    assert.equal(meal.name, 'Samaritan Ministries: Dinner Shift');
+    assert.equal(meal.description, '');
+    assert.equal(meal.notes, '');
+    assert.equal(meal.type, 'meal-service');
+    assert.equal(meal.seriesId, 'samaritan-dinner');
+    assert.equal(meal.recurrenceSummary, 'Every weekday · 9-11 AM');
+    assert.equal(
+      inferType(
+        raw({ title: 'Grocery Store Pickup', description: 'Pick up donations from grocery stores.', typeHint: 'other' }),
+        { ...SOURCE, defaultType: 'food-drive' }
+      ),
+      'delivery'
+    );
   });
 
   it('passes the full validator for a good listing', () => {
