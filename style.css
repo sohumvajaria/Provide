@@ -3108,10 +3108,16 @@ body.page-explorer #logo-text {
 .sidebar-privacy {
   display: flex;
   justify-content: center;
-  align-items: baseline;
-  flex-wrap: wrap;
-  gap: 0.35em;
   margin: 10px 0 0;
+}
+
+.sidebar-privacy-line {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  max-width: 100%;
   text-align: center;
   font-size: calc(12px * var(--text-scale, 1));
   line-height: 1.45;
@@ -3132,9 +3138,10 @@ body.page-explorer #logo-text {
 }
 
 .sidebar-privacy-link svg {
-  width: 12px;
-  height: 12px;
+  width: 14px;
+  height: 14px;
   flex: 0 0 auto;
+  display: block;
 }
 
 .sidebar-privacy-link:hover,
@@ -3163,11 +3170,14 @@ html[data-theme="dark"] .sidebar-privacy-link {
 }
 
 .snap-open-link {
-  display: block;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 100%;
+  min-height: 44px;
   margin-top: 8px;
   padding: 8px 10px;
-  text-align: left;
+  text-align: center;
   background: transparent;
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
@@ -3184,8 +3194,8 @@ html[data-theme="dark"] .sidebar-privacy-link {
 
 #detail-save.save-heart {
   position: absolute;
-  top: 8px;
-  right: 36px;
+  top: 6px;
+  right: 44px;
 }
 
 .tour {
@@ -3367,19 +3377,39 @@ button.lang-toggle {
 }
 
 button.save-heart {
+  width: 40px;
+  height: 40px;
   border: 0;
+  border-radius: 50%;
   background: transparent;
   color: var(--text-muted);
   cursor: pointer;
   line-height: 0;
-  padding: 4px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+}
+
+button.save-heart svg {
+  width: 22px;
+  height: 22px;
+  display: block;
+  fill: none;
+}
+
+button.save-heart:hover {
+  background: color-mix(in srgb, var(--leaf) 12%, var(--bg));
 }
 
 button.save-heart[aria-pressed='true'] {
   color: var(--leaf);
 }
 
-button.save-heart[aria-pressed='true'] svg path {
+html[data-theme="dark"] button.save-heart[aria-pressed='true'] {
+  color: var(--leaf-dim);
+}
+
+button.save-heart[aria-pressed='true'] svg {
   fill: currentColor;
 }
 
@@ -3426,7 +3456,7 @@ button.save-heart[aria-pressed='true'] svg path {
 
 .result-card {
   display: grid;
-  grid-template-columns: 36px minmax(0, 1fr) auto;
+  grid-template-columns: 40px minmax(0, 1fr) auto;
   gap: 10px;
   align-items: start;
   background: var(--bg);
@@ -3535,9 +3565,9 @@ body.page-explorer .result-card:hover {
 }
 
 .result-icon {
-  width: 36px;
-  height: 36px;
-  border-radius: 8px;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
   display: grid;
   place-items: center;
   background: color-mix(in srgb, var(--result-tint, var(--leaf)) 15%, transparent);
@@ -3545,8 +3575,8 @@ body.page-explorer .result-card:hover {
 }
 
 .result-icon .result-svg {
-  width: 20px;
-  height: 20px;
+  width: 22px;
+  height: 22px;
   display: block;
 }
 
@@ -3577,8 +3607,8 @@ body.page-explorer .result-card:hover {
 }
 
 .result-mode .result-svg {
-  width: 14px;
-  height: 14px;
+  width: 16px;
+  height: 16px;
   display: block;
   flex: 0 0 auto;
 }
@@ -3634,9 +3664,9 @@ body.page-explorer .result-card:hover {
 }
 
 .result-card .save-heart {
-  width: 32px;
-  height: 32px;
-  margin: -6px -6px 0 0;
+  width: 40px;
+  height: 40px;
+  margin: -8px -8px 0 0;
   padding: 0;
   display: grid;
   place-items: center;
@@ -3818,8 +3848,12 @@ body.page-explorer #detail-panel {
 
 #detail-close {
   position: absolute;
-  top: 12px;
-  right: 14px;
+  top: 10px;
+  right: 10px;
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
   background: none;
   border: none;
   color: var(--text-muted);
@@ -3830,6 +3864,35 @@ body.page-explorer #detail-panel {
 }
 
 #detail-close:hover { color: var(--text); }
+
+#detail-name:focus,
+#detail-name:focus-visible {
+  outline: none;
+}
+
+#detail-close:focus-visible,
+#detail-save:focus-visible,
+.snap-open-link:focus-visible,
+body.page-explorer #sidebar button:focus-visible {
+  outline: 2px solid var(--leaf);
+  outline-offset: 2px;
+}
+
+.leaflet-container:focus:not(:focus-visible),
+#detail-panel:focus:not(:focus-visible),
+#detail-close:focus:not(:focus-visible),
+#detail-save:focus:not(:focus-visible),
+body.page-explorer #sidebar :is(button, a, .result-card):focus:not(:focus-visible) {
+  outline: none;
+}
+
+html.using-pointer .leaflet-container:focus,
+html.using-pointer #detail-panel:focus,
+html.using-pointer #detail-close:focus,
+html.using-pointer #detail-save:focus,
+html.using-pointer body.page-explorer #sidebar :is(button, a, .result-card):focus {
+  outline: none;
+}
 
 #detail-type-badge {
   font-size: 10px;
@@ -3846,7 +3909,7 @@ body.page-explorer #detail-panel {
   color: var(--text);
   margin-bottom: 6px;
   line-height: 1.2;
-  padding-right: 20px;
+  padding-right: 76px;
 }
 
 #detail-address {
@@ -3864,19 +3927,25 @@ body.page-explorer #detail-panel {
 }
 
 .detail-meta-row {
-  display: flex;
-  gap: 8px;
+  display: grid;
+  grid-template-columns: minmax(96px, auto) minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
   font-size: 12px;
 }
 
 .detail-meta-key {
   color: var(--text-muted);
-  min-width: 70px;
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 
 .detail-meta-val {
   color: var(--text);
   font-weight: 500;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 #detail-actions {
@@ -4406,6 +4475,15 @@ body.page-explorer .leaflet-bottom.leaflet-right {
   color: #b45309;
   margin-left: 6px;
   font-style: italic;
+}
+
+.leaflet-container:focus:not(:focus-visible) {
+  outline: none;
+}
+
+html:not(.using-pointer) .leaflet-container:focus-visible {
+  outline: 2px solid var(--leaf);
+  outline-offset: 2px;
 }
 
 /* Chrome draws a focused SVG path's outline as its bounding box. The overlay

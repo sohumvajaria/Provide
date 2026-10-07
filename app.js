@@ -397,6 +397,7 @@ function initMap() {
 
   map.on('zoomend', updateTransitStopVisibility);
   armMapClickGuards();
+  armPointerFocus();
 
   if (isPreview) {
     lockMapForPreview();
@@ -1169,6 +1170,18 @@ function closeMapOverlays() {
   if (map && typeof map.isPopupOpen === 'function' && map.isPopupOpen()) {
     map.closePopup();
   }
+}
+
+function armPointerFocus() {
+  const root = document.documentElement;
+  if (root.dataset.provideFocusBound) return;
+  root.dataset.provideFocusBound = '1';
+  document.addEventListener('pointerdown', () => {
+    root.classList.add('using-pointer');
+  }, true);
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Tab') root.classList.remove('using-pointer');
+  }, true);
 }
 
 function armMapClickGuards() {
@@ -2819,45 +2832,78 @@ function formatResultMiles(miles) {
   return `${shown.toFixed(1)} mi`;
 }
 
-function resultIconSvg(inner) {
-  return `<svg class="result-svg" viewBox="0 0 24 24" fill="none" aria-hidden="true">${inner}</svg>`;
+// Icons: Lucide (https://lucide.dev), ISC license.
+function lucideSvg(inner) {
+  return `<svg class="result-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${inner}</svg>`;
 }
 
+const LUCIDE = {
+  'shopping-cart': '<circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/>',
+  package: '<path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/><path d="m7.5 4.27 9 5.15"/>',
+  utensils: '<path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/>',
+  apple: '<path d="M12 6.528V3a1 1 0 0 1 1-1h0"/><path d="M18.237 21A15 15 0 0 0 22 11a6 6 0 0 0-10-4.472A6 6 0 0 0 2 11a15.1 15.1 0 0 0 3.763 10 3 3 0 0 0 3.648.648 5.5 5.5 0 0 1 5.178 0A3 3 0 0 0 18.237 21"/>',
+  school: '<path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M18 5v16"/><path d="m4 6 7.106-3.79a2 2 0 0 1 1.788 0L20 6"/><path d="m6 11-3.52 2.147a1 1 0 0 0-.48.854V19a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a1 1 0 0 0-.48-.853L18 11"/><path d="M6 5v16"/><circle cx="12" cy="9" r="2"/>',
+  baby: '<path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5"/><path d="M15 12h.01"/><path d="M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1"/><path d="M9 12h.01"/>',
+  carrot: '<path d="M2.27 21.7s9.87-3.5 12.73-6.36a4.5 4.5 0 0 0-6.36-6.37C5.77 11.84 2.27 21.7 2.27 21.7zM8.64 14l-2.05-2.04M15.34 15l-2.46-2.46"/><path d="M22 9s-1.33-2-3.5-2C16.86 7 15 9 15 9s1.33 2 3.5 2S22 9 22 9z"/><path d="M15 2s-2 1.33-2 3.5S15 9 15 9s2-1.84 2-3.5C17 3.33 15 2 15 2z"/>',
+  droplet: '<path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/>',
+  'test-tube': '<path d="M14.5 2v17.5c0 1.4-1.1 2.5-2.5 2.5c-1.4 0-2.5-1.1-2.5-2.5V2"/><path d="M8.5 2h7"/><path d="M14.5 16h-5"/>',
+  'building-2': '<path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/>',
+  receipt: '<path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/>',
+  stethoscope: '<path d="M11 2v2"/><path d="M5 2v2"/><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"/><path d="M8 15a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/>',
+  'heart-pulse': '<path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/><path d="M3.22 13H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/>',
+  pill: '<path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/>',
+  ambulance: '<path d="M10 10H6"/><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.28a1 1 0 0 0-.684-.948l-1.923-.641a1 1 0 0 1-.578-.502l-1.539-3.076A1 1 0 0 0 16.382 8H14"/><path d="M8 8v4"/><path d="M9 18h6"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/>',
+  hospital: '<path d="M12 7v4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M14 9h-4"/><path d="M18 11h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2h2"/><path d="M18 21V5a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16"/>',
+  footprints: '<path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z"/><path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z"/><path d="M16 17h4"/><path d="M4 13h4"/>',
+  bus: '<path d="M8 6v6"/><path d="M15 6v6"/><path d="M2 12h19.6"/><path d="M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2 0-.4-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3"/><circle cx="7" cy="18" r="2"/><path d="M9 18h5"/><circle cx="16" cy="18" r="2"/>',
+  car: '<path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/>',
+  heart: '<path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/>',
+};
+
 function categoryIconSvg(filterId) {
-  const stroke = 'stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"';
-  const icons = {
-    snap: resultIconSvg(`<circle cx="9" cy="20" r="1.15" fill="currentColor"/><circle cx="18" cy="20" r="1.15" fill="currentColor"/><path ${stroke} d="M3 4h2.2l1.6 9.2a1.5 1.5 0 0 0 1.5 1.3H17l2.2-7.5H7"/>`),
-    food_bank: resultIconSvg(`<path ${stroke} d="M4 8.5 12 4l8 4.5V20H4V8.5z"/><path ${stroke} d="M12 12v8M4 8.5l8 4 8-4"/>`),
-    free_meals_all_ages: resultIconSvg(`<path ${stroke} d="M6 3v8M4 3h4M6 11v10M14 3c2.5 2 3 4 3 6v12M14 8h3"/>`),
-    free_meals_under_18: resultIconSvg(`<path ${stroke} d="M12 20c-3.5-2-6-5.2-6-8.2C6 8.5 8.2 7 10.2 8.2 11 6 13.2 5.2 15 6.8 17.2 5.6 19 8 18.2 10.5 17.2 14.5 14.5 18 12 20z"/><path ${stroke} d="M12 20c1.2-3.2 1.4-5.5.2-7.2"/>`),
-    cep: resultIconSvg(`<path ${stroke} d="M3 10 12 4l9 6"/><path ${stroke} d="M5 9.5V20h14V9.5"/><path ${stroke} d="M10 20v-6h4v6"/>`),
-    wic: resultIconSvg(`<path ${stroke} d="M10 3h4v2.2L15.2 8v8.2a3.2 3.2 0 0 1-6.4 0V8L10 5.2V3z"/><path ${stroke} d="M9.2 12h5.6"/>`),
-    farmers_market: resultIconSvg(`<path ${stroke} d="M12 21c0-6 4-10 9-11-1 7-5 11-9 11z"/><path ${stroke} d="M12 21C12 14 8 9 3 8c1 8 5 13 9 13z"/><path ${stroke} d="M12 21V10"/>`),
-    water: resultIconSvg(`<path ${stroke} d="M12 3s6 6.2 6 10.2A6 6 0 0 1 6 13.2C6 9.2 12 3 12 3z"/>`),
-    water_utility: resultIconSvg(`<path ${stroke} d="M6 8h12v3a6 6 0 0 1-12 0V8z"/><path ${stroke} d="M9 8V5.5M12 8V4M15 8V5.5M8 18.5h8"/>`),
-    water_well_testing: resultIconSvg(`<path ${stroke} d="M9 3h6M10 3v5L6.5 16a4 4 0 0 0 3.5 6h4a4 4 0 0 0 3.5-6L14 8V3"/><path ${stroke} d="M8.5 14h7"/>`),
-    water_bill_help: resultIconSvg(`<path ${stroke} d="M7 3h8l4 4v14H7V3z"/><path ${stroke} d="M15 3v4h4M9 12h6M9 16h4"/>`),
-    health_center: resultIconSvg(`<path ${stroke} d="M12 5v14M5 12h14"/>`),
-    free_clinic: resultIconSvg(`<path ${stroke} d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.6-7 10-7 10z"/>`),
-    health_dept: resultIconSvg(`<path ${stroke} d="M4 20V9l8-5 8 5v11"/><path ${stroke} d="M9 20v-6h6v6M4 20h16"/>`),
-    pharmacy: resultIconSvg(`<rect ${stroke} x="4" y="8" width="16" height="8" rx="4" transform="rotate(-30 12 12)"/>`),
-    urgent_care: resultIconSvg(`<circle ${stroke} cx="12" cy="12" r="8"/><path ${stroke} d="M12 8v8M8 12h8"/>`),
-    hospital: resultIconSvg(`<path ${stroke} d="M4 20V8l8-4 8 4v12"/><path ${stroke} d="M10 12h4M12 10v4M9 20v-4h6v4"/>`),
+  const names = {
+    snap: 'shopping-cart',
+    food_bank: 'package',
+    free_meals_all_ages: 'utensils',
+    free_meals_under_18: 'apple',
+    cep: 'school',
+    wic: 'baby',
+    farmers_market: 'carrot',
+    water: 'droplet',
+    water_well_testing: 'test-tube',
+    water_utility: 'building-2',
+    water_bill_help: 'receipt',
+    health_center: 'stethoscope',
+    free_clinic: 'heart-pulse',
+    health_dept: 'building-2',
+    pharmacy: 'pill',
+    urgent_care: 'ambulance',
+    hospital: 'hospital',
   };
-  return icons[filterId] || icons.food_bank;
+  return lucideSvg(LUCIDE[names[filterId] || 'package']);
+}
+
+function savePlaceLabel(name, saved) {
+  const place = name || 'this place';
+  return saved ? `Remove ${place} from saved` : `Save ${place}`;
+}
+
+function setSaveButtonState(button, name, saved) {
+  if (!button) return;
+  button.setAttribute('aria-pressed', saved ? 'true' : 'false');
+  button.setAttribute('aria-label', savePlaceLabel(name, saved));
 }
 
 function travelModeMarkup(bestMode, minutes) {
-  const stroke = 'stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"';
   if (bestMode === 'Bus') {
-    return `<span class="result-mode">${resultIconSvg(`<path ${stroke} d="M6 4h12v12H6zM6 10h12M8 16v2M16 16v2M8 4V2M16 4V2"/>`)}Bus</span>`;
+    return `<span class="result-mode">${lucideSvg(LUCIDE.bus)}Bus</span>`;
   }
   if (bestMode === 'Drive') {
-    return `<span class="result-mode">${resultIconSvg(`<path ${stroke} d="M4 14h16l-1.5-5H5.5L4 14zM7 14v2M17 14v2M6 11h12"/>`)}Drive</span>`;
+    return `<span class="result-mode">${lucideSvg(LUCIDE.car)}Drive</span>`;
   }
   const mins = Number.isFinite(minutes) ? Math.max(1, Math.round(minutes)) : null;
   const label = mins ? `${mins} min walk` : 'Walk';
-  return `<span class="result-mode">${resultIconSvg(`<circle cx="12" cy="5" r="1.4" fill="currentColor"/><path ${stroke} d="M12 8v5l-2 5M12 13l3 2M9 12l-2 1"/>`)}${label}</span>`;
+  return `<span class="result-mode">${lucideSvg(LUCIDE.footprints)}${label}</span>`;
 }
 
 function hoursStatusHtml(resource) {
@@ -3500,12 +3546,12 @@ function showDetailPanelForResource(resource, marker) {
   const detailSave = document.getElementById('detail-save');
   if (detailSave && window.ProvideSaved) {
     const on = window.ProvideSaved.has(getResourceDomain(resource), domKey);
-    detailSave.setAttribute('aria-pressed', on ? 'true' : 'false');
+    setSaveButtonState(detailSave, resource.name, on);
     detailSave.onclick = (event) => {
       event.stopPropagation();
       const saved = window.ProvideSaved.toggle(getResourceDomain(resource), domKey, resource);
-      detailSave.setAttribute('aria-pressed', saved ? 'true' : 'false');
-      matchingCard?.querySelector('.save-heart')?.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      setSaveButtonState(detailSave, resource.name, saved);
+      setSaveButtonState(matchingCard?.querySelector('.save-heart'), resource.name, saved);
       if (showSavedOnly) renderAll();
       else syncSavedToggle();
     };
@@ -3513,11 +3559,11 @@ function showDetailPanelForResource(resource, marker) {
   detailPanel.classList.remove('hidden');
   detailPanel.classList.add('detail-sheet-open');
 
-  // Focus trap / keyboard close
+  // Move focus to the heading so a mouse click does not ring the close button.
   try {
     detailPanel.dataset.open = 'true';
-    const closeBtn = document.getElementById('detail-close');
-    if (closeBtn) closeBtn.focus();
+    const heading = document.getElementById('detail-name');
+    if (heading) heading.focus({ preventScroll: true });
   } catch {
     /* noop */
   }
@@ -3957,7 +4003,7 @@ function renderResultsPanel(visibleEntries) {
     const telDigits = phone.replace(/[^\d+]/g, '');
     const telHref = telDigits ? `tel:${telDigits}` : '';
     const callBtn = telHref
-      ? `<a class="copy-link-btn result-action" href="${escapeHtml(telHref)}" aria-label="Call ${escapeHtml(resource.name)}">${resultIconSvg('<path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M7 3h4l1.2 3.2-2 1.2a12 12 0 0 0 6.4 6.4l1.2-2L21 13v4a2 2 0 0 1-2.2 2A16 16 0 0 1 5 7.2 2 2 0 0 1 7 3z"/>')}Call</a>`
+      ? `<a class="copy-link-btn result-action" href="${escapeHtml(telHref)}" aria-label="Call ${escapeHtml(resource.name)}">${lucideSvg('<path d="M7 3h4l1.2 3.2-2 1.2a12 12 0 0 0 6.4 6.4l1.2-2L21 13v4a2 2 0 0 1-2.2 2A16 16 0 0 1 5 7.2 2 2 0 0 1 7 3z"/>')}Call</a>`
       : '';
     card.innerHTML = `
       <div class="result-icon" style="--result-tint: ${badgeColor}">${categoryIconSvg(filterId)}</div>
@@ -3973,13 +4019,13 @@ function renderResultsPanel(visibleEntries) {
           ${hoursStatusCardHtml(resource)}
         </div>
         <div class="result-actions">
-          <a class="copy-link-btn result-action" href="${escapeHtml(directionsHref)}" target="_blank" rel="noopener noreferrer" aria-label="Directions to ${escapeHtml(resource.name)}">${resultIconSvg('<path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10z"/><circle cx="12" cy="11" r="2" stroke="currentColor" stroke-width="1.8"/>')}Directions</a>
+          <a class="copy-link-btn result-action" href="${escapeHtml(directionsHref)}" target="_blank" rel="noopener noreferrer" aria-label="Directions to ${escapeHtml(resource.name)}">${lucideSvg('<path d="M12 21s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10z"/><circle cx="12" cy="11" r="2"/>')}Directions</a>
           ${callBtn}
         </div>
       </div>
       <div class="result-aside">
         <button type="button" class="save-heart" aria-pressed="false" aria-label="Save ${escapeHtml(resource.name)}">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.6-7 10-7 10z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          ${lucideSvg(LUCIDE.heart)}
         </button>
         ${milesLabel ? `<div class="result-miles">${escapeHtml(milesLabel)}</div>` : ''}
         ${travelModeMarkup(bestMode, bestTimeMin)}
@@ -3996,14 +4042,14 @@ function renderResultsPanel(visibleEntries) {
     const heart = card.querySelector('.save-heart');
     if (heart && window.ProvideSaved) {
       const savedNow = window.ProvideSaved.has(getResourceDomain(resource), card.dataset.resourceKey);
-      heart.setAttribute('aria-pressed', savedNow ? 'true' : 'false');
+      setSaveButtonState(heart, resource.name, savedNow);
       heart.addEventListener('click', (event) => {
         event.stopPropagation();
         const on = window.ProvideSaved.toggle(getResourceDomain(resource), card.dataset.resourceKey, resource);
-        heart.setAttribute('aria-pressed', on ? 'true' : 'false');
+        setSaveButtonState(heart, resource.name, on);
         const detailSave = document.getElementById('detail-save');
         if (detailSave && document.getElementById('detail-panel')?.dataset.resourceKey === card.dataset.resourceKey) {
-          detailSave.setAttribute('aria-pressed', on ? 'true' : 'false');
+          setSaveButtonState(detailSave, resource.name, on);
         }
         if (showSavedOnly) renderAll();
         else syncSavedToggle();

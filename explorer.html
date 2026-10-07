@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=b8d2f47a1c" />
+  <link rel="stylesheet" href="style.css?v=e7c3b91a4f" />
   <link rel="icon" href="favicon.svg?v=c8d4f12a6e" type="image/svg+xml">
   <link rel="icon" href="favicon-32.png?v=c8d4f12a6e" type="image/png" sizes="32x32">
   <link rel="icon" href="favicon-180.png?v=c8d4f12a6e" type="image/png" sizes="180x180">
@@ -586,11 +586,13 @@
           </div>
         </div>
         <p class="sidebar-privacy">
-          <span class="sidebar-privacy-lead">We don't need your name.</span>
-          <a class="sidebar-privacy-link" href="privacy.html">
-            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="1.5" stroke="currentColor" stroke-width="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-            Your privacy →
-          </a>
+          <span class="sidebar-privacy-line">
+            <span class="sidebar-privacy-lead">We don't need your name.</span>
+            <a class="sidebar-privacy-link" href="privacy.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              Your privacy →
+            </a>
+          </span>
         </p>
       </footer>
     </aside>
@@ -601,11 +603,11 @@
 
       <div id="detail-panel" class="hidden" role="dialog" aria-modal="true" aria-labelledby="detail-name">
         <button id="detail-save" type="button" class="save-heart" aria-pressed="false" aria-label="Save this place">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.6-7 10-7 10z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <svg class="result-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg>
         </button>
         <button id="detail-close" type="button" aria-label="Close details">&times;</button>
         <div id="detail-type-badge"></div>
-        <h2 id="detail-name"></h2>
+        <h2 id="detail-name" tabindex="-1"></h2>
         <p id="detail-address"></p>
         <div id="detail-meta"></div>
         <div id="detail-actions"></div>
@@ -769,7 +771,7 @@
   <script defer src="preferences.js?v=c8d4f12a6e"></script>
   <script defer src="vendor/leaflet/leaflet.js"></script>
   <script defer src="data-sources.js?v=044236bc4f"></script>
-  <script defer src="app.js?v=b8d2f47a1c"></script>
+  <script defer src="app.js?v=e7c3b91a4f"></script>
   <script defer src="explorer-mobile.js?v=f4a91c2e7b"></script>
   <script defer src="back-to-top.js?v=e925b2e174"></script>
 </body>
