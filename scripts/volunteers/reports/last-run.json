@@ -1,7 +1,7 @@
 {
-  "ranAt": "2026-10-06T16:49:42.912Z",
-  "rawTrusted": 536,
-  "lastSuccessfulRawTrusted": 536,
+  "ranAt": "2026-10-07T17:25:39.524Z",
+  "rawTrusted": 529,
+  "lastSuccessfulRawTrusted": 529,
   "aborted": null,
   "sources": [
     {
@@ -9,11 +9,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 86,
-      "valid": 4,
-      "published": 4,
+      "raw": 84,
+      "valid": 10,
+      "published": 10,
       "rejections": {
-        "full / no open spots": 82
+        "full / no open spots": 70,
+        ">60 days": 4
       }
     },
     {
@@ -45,11 +46,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 125,
-      "valid": 9,
-      "published": 9,
+      "raw": 124,
+      "valid": 7,
+      "published": 7,
       "rejections": {
-        "full / no open spots": 115,
+        "full / no open spots": 116,
         ">60 days": 1
       }
     },
@@ -58,11 +59,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 126,
+      "raw": 124,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "full / no open spots": 126
+        "full / no open spots": 124
       }
     },
     {
@@ -70,11 +71,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 117,
-      "valid": 29,
-      "published": 29,
+      "raw": 115,
+      "valid": 24,
+      "published": 24,
       "rejections": {
-        "full / no open spots": 81,
+        "full / no open spots": 84,
         ">60 days": 7
       }
     },
@@ -129,13 +130,13 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 77,
+      "raw": 76,
       "valid": 12,
       "published": 0,
       "rejections": {
         ">60 days": 54,
         "org score below 40": 12,
-        "full / no open spots": 11
+        "full / no open spots": 10
       }
     },
     {
@@ -143,12 +144,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 109,
+      "raw": 107,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "out of scope": 69,
-        "remote": 33,
+        "out of scope": 68,
+        "remote": 32,
         "no address": 7
       }
     },
@@ -442,62 +443,22 @@
     {
       "sourceId": "shfbm-weekday-inspect-sort",
       "title": "Second Harvest Food Bank of Metrolina: Weekday Tues-Friday Inspect/Sort Products (min.age 17)",
-      "reason": "no open spots (full, waitlist, or closed)"
+      "reason": "starts more than 60 days out"
     },
     {
       "sourceId": "shfbm-weekday-inspect-sort",
       "title": "Second Harvest Food Bank of Metrolina: Weekday Tues-Friday Inspect/Sort Products (min.age 17)",
-      "reason": "no open spots (full, waitlist, or closed)"
+      "reason": "starts more than 60 days out"
     },
     {
       "sourceId": "shfbm-weekday-inspect-sort",
       "title": "Second Harvest Food Bank of Metrolina: Weekday Tues-Friday Inspect/Sort Products (min.age 17)",
-      "reason": "no open spots (full, waitlist, or closed)"
+      "reason": "starts more than 60 days out"
     },
     {
       "sourceId": "shfbm-weekday-inspect-sort",
       "title": "Second Harvest Food Bank of Metrolina: Weekday Tues-Friday Inspect/Sort Products (min.age 17)",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Weekday Tues-Friday Inspect/Sort Products (min.age 17)",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Weekday Tues-Friday Inspect/Sort Products (min.age 17)",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Weekday Tues-Friday Inspect/Sort Products (min.age 17)",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Weekday Tues-Friday Inspect/Sort Products (min.age 17)",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Weekday Tues-Friday Inspect/Sort Products (min.age 17)",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Weekday Tues-Friday Inspect/Sort Products (min.age 17)",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Weekday Tues-Friday Inspect/Sort Products (min.age 17)",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Weekday Tues-Friday Inspect/Sort Products (min.age 17)",
-      "reason": "no open spots (full, waitlist, or closed)"
+      "reason": "starts more than 60 days out"
     },
     {
       "sourceId": "shfbm-weekday-inspect-sort",
@@ -742,6 +703,16 @@
     {
       "sourceId": "shfbm-saturday-inspect-sort",
       "title": "Second Harvest Food Bank of Metrolina: Saturday - Inspect & Sort / Age 13 and up",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
@@ -1320,8 +1291,8 @@
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "sourceId": "fbcenc-food-drive-client-services-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
@@ -1940,18 +1911,18 @@
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
@@ -2497,11 +2468,6 @@
     {
       "sourceId": "nccu-get-connected",
       "title": "Let's get active in community work! --> Food Pantry<--",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "Let's get active in community work! --> Food Pantry<--",
       "reason": "starts more than 60 days out"
     },
     {
@@ -2768,6 +2734,31 @@
       "sourceId": "nccu-get-connected",
       "title": "Let's get active in community work! --> Food Pantry<--",
       "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Advocate for Hospice Patients by making Check-in Phone Calls",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Concord Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Charlotte Court Order Community Service ANYDAY Nobel, Prize Winner Library. FLNC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Energize your community through the Arts! Gallery Attendant",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Ushers at the Davis Theatre",
+      "reason": "out of scope (arts)"
     },
     {
       "sourceId": "idealist-nc",
@@ -2793,16 +2784,6 @@
       "sourceId": "idealist-nc",
       "title": "Volunteer Photographer - Charlotte Jingle Bell Run",
       "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NC Concord Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NC Charlotte Court Order Community Service ANYDAY Nobel, Prize Winner Library. FLNC",
-      "reason": "remote or virtual role"
     },
     {
       "sourceId": "idealist-nc",
@@ -2846,7 +2827,22 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Host an International High School Exchange Student (Rock Hill, SC)",
+      "title": "NC Durham Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Cary Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Raleigh Court Order Community Service ANYDAY. Nobel, Prize Winners Library FLNC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Write cards for Amy's Rays of Sunshine",
       "reason": "remote or virtual role"
     },
     {
@@ -2901,21 +2897,6 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "NC Raleigh Court Order Community Service ANYDAY. Nobel, Prize Winners Library FLNC",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NC Cary Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NC Durham Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
       "title": "NC: Durham County - drive cancer patients to and from treatment",
       "reason": "not food, water, or health"
     },
@@ -2926,7 +2907,22 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Helping Elders is Awesome!",
+      "title": "NC Greensboro Court Order Community Service ANYDAY Nobel, Prize Winner Library. FLNC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Winston-Salem Court Order Community Service ANYDAY. Nobel & Prize Winners Library. FLNC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC High Point Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Provides assistance to help consumers resolve complaints",
       "reason": "not food, water, or health"
     },
     {
@@ -2941,21 +2937,6 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "NC High Point Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NC Greensboro Court Order Community Service ANYDAY Nobel, Prize Winner Library. FLNC",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NC Winston-Salem Court Order Community Service ANYDAY. Nobel & Prize Winners Library. FLNC",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
       "title": "High Point NC: Host an exchange student - Volunteer families/Individuals",
       "reason": "not food, water, or health"
     },
@@ -2966,18 +2947,8 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Volunteer Mechanic or Driver",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NC Winston-Salem: Help solve America's pollution problem.",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NC Greensboro: Help solve America's pollution problem.",
-      "reason": "not food, water, or health"
+      "title": "NC Fayetteville Court Order Community Service ANYDAY Nobel, Prize Winner Library. FLNC",
+      "reason": "remote or virtual role"
     },
     {
       "sourceId": "idealist-nc",
@@ -2993,11 +2964,6 @@
       "sourceId": "idealist-nc",
       "title": "Visiting patients in Nursing Homes",
       "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NC Fayetteville Court Order Community Service ANYDAY Nobel, Prize Winner Library. FLNC",
-      "reason": "remote or virtual role"
     },
     {
       "sourceId": "idealist-nc",
@@ -3166,11 +3132,6 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Marketing Chair - Charlotte Jingle Bell Run",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
       "title": "Change a child's story in Cherokee County.",
       "reason": "not food, water, or health"
     },
@@ -3242,11 +3203,6 @@
     {
       "sourceId": "idealist-nc",
       "title": "Student Volunteers Needed - Amedisys Hospice",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Remote Administrative Volunteer - Community Research & Outreach",
       "reason": "remote or virtual role"
     },
     {
@@ -3377,16 +3333,6 @@
     {
       "sourceId": "samaritan-ministries-winston-salem",
       "title": "Samaritan Ministries Monday – Sunday from 5pm to 7pm",
-      "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261006-1700 (same place and time at another listing)"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries Monday – Saturday from 9:00 a.m. to 1:30 p.m.",
-      "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-friday-from-9-00-a-m-to-11-00-a-m-winston-salem-20261007-0900 (same place and time at another listing)"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries Monday – Sunday from 5pm to 7pm",
       "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261007-1700 (same place and time at another listing)"
     },
     {
@@ -3468,6 +3414,16 @@
       "sourceId": "samaritan-ministries-winston-salem",
       "title": "Samaritan Ministries Monday – Sunday from 5pm to 7pm",
       "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261016-1700 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries Monday – Sunday from 5pm to 7pm",
+      "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261017-1700 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries Monday – Sunday from 5pm to 7pm",
+      "reason": "duplicate of samaritan-ministries-samaritan-ministries-monday-sunday-from-5-00-p-m-to-7-30-p-m-winston-salem-20261018-1700 (same place and time at another listing)"
     }
   ]
 }
