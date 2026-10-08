@@ -1,151 +1,7 @@
 {
-  "updated": "2026-10-07",
+  "updated": "2026-10-08",
   "note": "Manually verified volunteer opportunities. Add approved organizer submissions here after review.",
   "opportunities": [
-    {
-      "id": "samaritan-ministries-dinner-shift-winston-salem-20261007-1700",
-      "name": "Samaritan Ministries: Dinner Shift",
-      "description": "6-8 volunteers are needed to help serve dinner every day. Invite coworkers, friends, & family to experience volunteering at Samaritan during a night of service.",
-      "type": "meal-service",
-      "address": "414 E. Northwest Blvd., Winston-Salem, NC 27105",
-      "lat": 36.1106,
-      "lng": -80.2403,
-      "city": "Winston Salem",
-      "scheduleSummary": "Wednesday, October 7 · 5:00 PM – 7:30 PM",
-      "scheduleStart": "2026-10-07T17:00:00-04:00",
-      "scheduleEnd": "2026-10-07T19:30:00-04:00",
-      "timeOfDay": "evening",
-      "dayType": "weekday",
-      "contactName": "",
-      "contactEmail": "volunteer@samaritanforsyth.org",
-      "contactPhone": "",
-      "website": "https://www.samaritanforsyth.org/volunteer/",
-      "notes": "",
-      "seriesId": "samaritan-ministries-dinner-shift-monday-tuesday-wednesday-thursday-friday-saturday-sunday-5-00-p-m-7-30-p-m",
-      "recurrenceSummary": "Every day · 5 PM-7:30 PM",
-      "source": "auto",
-      "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-07T18:47:43.954Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
-    },
-    {
-      "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20261007-1800",
-      "name": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "description": "The Warehouse Project takes place inside the warehouse at each of our branches. At times, depending on the weather, this opportunity may also be held outdoors. While supporting the Food Bank in this activity, volunteers may be asked to assist with the following tasks: Sorting produce and placing it into family-size bags; Sorting donations from retail stores; Cleaning and bagging Capri Sun pouches; Building CSFP boxes for senior citizens; Sorting and inspecting food drive...",
-      "type": "packing",
-      "address": "1924 Capital Boulevard, Raleigh, NC 27604",
-      "lat": 35.8039,
-      "lng": -78.6181,
-      "city": "Raleigh",
-      "scheduleSummary": "Wednesday, October 7 · 6:00 PM – 8:00 PM",
-      "scheduleStart": "2026-10-07T18:00:00-04:00",
-      "scheduleEnd": "2026-10-07T20:00:00-04:00",
-      "timeOfDay": "evening",
-      "dayType": "weekday",
-      "contactName": "Zach Perry",
-      "contactEmail": "zperry@foodbankcenc.org",
-      "contactPhone": "",
-      "website": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "notes": "",
-      "source": "auto",
-      "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
-    },
-    {
-      "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261008-0900",
-      "name": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "description": "The Warehouse Project will be held inside the warehouse at each of our branches. Please know that there might be times when we will hold this opportunity outside weather permitting. While assisting the food bank in this activity, please know that volunteers are expected to participate in the following tasks: Sorting out produce and place them in family – size bags. Cleaning and bagging Capri Sun. Building CSFP boxes for senior citizens. Packing meal kits for children.",
-      "type": "packing",
-      "address": "1607 Hamlin Road, Durham, NC",
-      "lat": 36.0552,
-      "lng": -78.858,
-      "city": "Durham",
-      "scheduleSummary": "Thursday, October 8 · 9:00 AM – 11:30 AM",
-      "scheduleStart": "2026-10-08T09:00:00-04:00",
-      "scheduleEnd": "2026-10-08T11:30:00-04:00",
-      "timeOfDay": "morning",
-      "dayType": "weekday",
-      "contactName": "Colton Tabbert",
-      "contactEmail": "ctabbert@foodbankcenc.org",
-      "contactPhone": "",
-      "website": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "notes": "",
-      "source": "auto",
-      "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
-    },
-    {
-      "id": "samaritan-ministries-grocery-store-pickup-winston-salem-20261008-0900",
-      "name": "Samaritan Ministries: Grocery Store Pickup",
-      "description": "Pick up donations from our partnered grocery stores in Winston-Salem, NC.",
-      "type": "delivery",
-      "address": "414 E. Northwest Blvd., Winston-Salem, NC 27105",
-      "lat": 36.1106,
-      "lng": -80.2403,
-      "city": "Winston Salem",
-      "scheduleSummary": "Thursday, October 8 · 9:00 AM – 11:00 AM",
-      "scheduleStart": "2026-10-08T09:00:00-04:00",
-      "scheduleEnd": "2026-10-08T11:00:00-04:00",
-      "timeOfDay": "morning",
-      "dayType": "weekday",
-      "contactName": "",
-      "contactEmail": "volunteer@samaritanforsyth.org",
-      "contactPhone": "",
-      "website": "https://www.samaritanforsyth.org/volunteer/",
-      "notes": "Volunteers must be 18 and older to sign up",
-      "seriesId": "samaritan-ministries-grocery-store-pickup-monday-tuesday-wednesday-thursday-friday-9-00-a-m-11-00-a-m",
-      "recurrenceSummary": "Every weekday · 9-11 AM",
-      "source": "auto",
-      "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-07T18:47:43.954Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
-    },
-    {
-      "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261008-1300",
-      "name": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "description": "The Warehouse Project will be held inside the warehouse at each of our branches. Please know that there might be times when we will hold this opportunity outside weather permitting. While assisting the food bank in this activity, please know that volunteers are expected to participate in the following tasks: Sorting out produce and place them in family – size bags. Cleaning and bagging Capri Sun. Building CSFP boxes for senior citizens. Packing meal kits for children.",
-      "type": "packing",
-      "address": "1607 Hamlin Road, Durham, NC",
-      "lat": 36.0552,
-      "lng": -78.858,
-      "city": "Durham",
-      "scheduleSummary": "Thursday, October 8 · 1:00 PM – 3:30 PM",
-      "scheduleStart": "2026-10-08T13:00:00-04:00",
-      "scheduleEnd": "2026-10-08T15:30:00-04:00",
-      "timeOfDay": "afternoon",
-      "dayType": "weekday",
-      "contactName": "Colton Tabbert",
-      "contactEmail": "ctabbert@foodbankcenc.org",
-      "contactPhone": "",
-      "website": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "notes": "",
-      "source": "auto",
-      "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
-    },
-    {
-      "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20261008-1300",
-      "name": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "description": "The Warehouse Project takes place inside the warehouse at each of our branches. At times, depending on the weather, this opportunity may also be held outdoors. While supporting the Food Bank in this activity, volunteers may be asked to assist with the following tasks: Sorting produce and placing it into family-size bags; Sorting donations from retail stores; Cleaning and bagging Capri Sun pouches; Building CSFP boxes for senior citizens; Sorting and inspecting food drive...",
-      "type": "packing",
-      "address": "1924 Capital Boulevard, Raleigh, NC 27604",
-      "lat": 35.8039,
-      "lng": -78.6181,
-      "city": "Raleigh",
-      "scheduleSummary": "Thursday, October 8 · 1:00 PM – 3:30 PM",
-      "scheduleStart": "2026-10-08T13:00:00-04:00",
-      "scheduleEnd": "2026-10-08T15:30:00-04:00",
-      "timeOfDay": "afternoon",
-      "dayType": "weekday",
-      "contactName": "Zach Perry",
-      "contactEmail": "zperry@foodbankcenc.org",
-      "contactPhone": "",
-      "website": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "notes": "Shift note from the organizer: *.",
-      "source": "auto",
-      "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
-    },
     {
       "id": "samaritan-ministries-dinner-shift-winston-salem-20261008-1700",
       "name": "Samaritan Ministries: Dinner Shift",
@@ -169,8 +25,31 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-07T18:47:43.954Z",
+      "verifiedAt": "2026-10-08T17:24:25.579Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
+    },
+    {
+      "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20261009-0900",
+      "name": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "description": "The Warehouse Project takes place inside the warehouse at each of our branches. At times, depending on the weather, this opportunity may also be held outdoors. While supporting the Food Bank in this activity, volunteers may be asked to assist with the following tasks: Sorting produce and placing it into family-size bags; Sorting donations from retail stores; Cleaning and bagging Capri Sun pouches; Building CSFP boxes for senior citizens; Sorting and inspecting food drive...",
+      "type": "packing",
+      "address": "1924 Capital Boulevard, Raleigh, NC 27604",
+      "lat": 35.8039,
+      "lng": -78.6181,
+      "city": "Raleigh",
+      "scheduleSummary": "Friday, October 9 · 9:00 AM – 11:30 AM",
+      "scheduleStart": "2026-10-09T09:00:00-04:00",
+      "scheduleEnd": "2026-10-09T11:30:00-04:00",
+      "timeOfDay": "morning",
+      "dayType": "weekday",
+      "contactName": "Zach Perry",
+      "contactEmail": "zperry@foodbankcenc.org",
+      "contactPhone": "",
+      "website": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
+      "notes": "",
+      "source": "auto",
+      "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
       "id": "samaritan-ministries-grocery-store-pickup-winston-salem-20261009-0900",
@@ -195,8 +74,31 @@
       "recurrenceSummary": "Every weekday · 9-11 AM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-07T18:47:43.954Z",
+      "verifiedAt": "2026-10-08T17:24:25.579Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
+    },
+    {
+      "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261009-1300",
+      "name": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "description": "The Warehouse Project will be held inside the warehouse at each of our branches. Please know that there might be times when we will hold this opportunity outside weather permitting. While assisting the food bank in this activity, please know that volunteers are expected to participate in the following tasks: Sorting out produce and place them in family – size bags. Cleaning and bagging Capri Sun. Building CSFP boxes for senior citizens. Packing meal kits for children.",
+      "type": "packing",
+      "address": "1607 Hamlin Road, Durham, NC",
+      "lat": 36.0552,
+      "lng": -78.858,
+      "city": "Durham",
+      "scheduleSummary": "Friday, October 9 · 1:00 PM – 3:30 PM",
+      "scheduleStart": "2026-10-09T13:00:00-04:00",
+      "scheduleEnd": "2026-10-09T15:30:00-04:00",
+      "timeOfDay": "afternoon",
+      "dayType": "weekday",
+      "contactName": "Colton Tabbert",
+      "contactEmail": "ctabbert@foodbankcenc.org",
+      "contactPhone": "",
+      "website": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
+      "notes": "",
+      "source": "auto",
+      "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
       "id": "samaritan-ministries-dinner-shift-winston-salem-20261009-1700",
@@ -221,7 +123,7 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-07T18:47:43.954Z",
+      "verifiedAt": "2026-10-08T17:24:25.579Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -247,7 +149,7 @@
       "recurrenceSummary": "Monday-Saturday · 9 AM-1:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-07T18:47:43.954Z",
+      "verifiedAt": "2026-10-08T17:24:25.579Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -273,7 +175,7 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-07T18:47:43.954Z",
+      "verifiedAt": "2026-10-08T17:24:25.579Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -299,7 +201,7 @@
       "recurrenceSummary": "Every Sunday · 10 AM-2:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-07T18:47:43.954Z",
+      "verifiedAt": "2026-10-08T17:24:25.579Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -325,7 +227,7 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-07T18:47:43.954Z",
+      "verifiedAt": "2026-10-08T17:24:25.579Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -351,7 +253,7 @@
       "recurrenceSummary": "Every weekday · 9-11 AM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-07T18:47:43.954Z",
+      "verifiedAt": "2026-10-08T17:24:25.579Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -377,7 +279,7 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-07T18:47:43.954Z",
+      "verifiedAt": "2026-10-08T17:24:25.579Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -403,7 +305,7 @@
       "recurrenceSummary": "Every weekday · 9-11 AM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-07T18:47:43.954Z",
+      "verifiedAt": "2026-10-08T17:24:25.579Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -429,7 +331,7 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-07T18:47:43.954Z",
+      "verifiedAt": "2026-10-08T17:24:25.579Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -455,11 +357,11 @@
       "recurrenceSummary": "Every weekday · 9-11 AM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-07T18:47:43.954Z",
+      "verifiedAt": "2026-10-08T17:24:25.579Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
-      "id": "second-harvest-food-bank-of-metrolina-weekday-tues-friday-inspect-sort-products-min-age-17-charlotte-20261014-1300",
+      "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20261014-1300",
       "name": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
       "description": "Volunteers age 17 and over, will inspect, sort & pack donated products to be distributed to our partner agencies including homeless shelters, emergency pantries and soup kitchens. Complete project instructions will be given at the beginning of each shift.",
       "type": "packing",
@@ -476,10 +378,10 @@
       "contactEmail": "bvandyne@secondharvestmetrolina.org",
       "contactPhone": "",
       "website": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "notes": "",
+      "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
       "id": "samaritan-ministries-dinner-shift-winston-salem-20261014-1700",
@@ -504,7 +406,7 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-07T18:47:43.954Z",
+      "verifiedAt": "2026-10-08T17:24:25.579Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -530,8 +432,31 @@
       "recurrenceSummary": "Every weekday · 9-11 AM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-07T18:47:43.954Z",
+      "verifiedAt": "2026-10-08T17:24:25.579Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
+    },
+    {
+      "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20261015-1300",
+      "name": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "description": "The Warehouse Project takes place inside the warehouse at each of our branches. At times, depending on the weather, this opportunity may also be held outdoors. While supporting the Food Bank in this activity, volunteers may be asked to assist with the following tasks: Sorting produce and placing it into family-size bags; Sorting donations from retail stores; Cleaning and bagging Capri Sun pouches; Building CSFP boxes for senior citizens; Sorting and inspecting food drive...",
+      "type": "packing",
+      "address": "1924 Capital Boulevard, Raleigh, NC 27604",
+      "lat": 35.8039,
+      "lng": -78.6181,
+      "city": "Raleigh",
+      "scheduleSummary": "Thursday, October 15 · 1:00 PM – 3:30 PM",
+      "scheduleStart": "2026-10-15T13:00:00-04:00",
+      "scheduleEnd": "2026-10-15T15:30:00-04:00",
+      "timeOfDay": "afternoon",
+      "dayType": "weekday",
+      "contactName": "Zach Perry",
+      "contactEmail": "zperry@foodbankcenc.org",
+      "contactPhone": "",
+      "website": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
+      "notes": "",
+      "source": "auto",
+      "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
       "id": "samaritan-ministries-dinner-shift-winston-salem-20261015-1700",
@@ -556,7 +481,7 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-07T18:47:43.954Z",
+      "verifiedAt": "2026-10-08T17:24:25.579Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -582,8 +507,54 @@
       "recurrenceSummary": "Every weekday · 9-11 AM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-07T18:47:43.954Z",
+      "verifiedAt": "2026-10-08T17:24:25.579Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
+    },
+    {
+      "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20261016-0900",
+      "name": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "description": "Volunteers age 17 and over, will inspect, sort & pack donated products to be distributed to our partner agencies including homeless shelters, emergency pantries and soup kitchens. Complete project instructions will be given at the beginning of each shift.",
+      "type": "packing",
+      "address": "500-B Spratt Street, Charlotte, NC 28206",
+      "lat": 35.2394,
+      "lng": -80.8379,
+      "city": "Charlotte",
+      "scheduleSummary": "Friday, October 16 · 9:00 AM – 12:00 PM",
+      "scheduleStart": "2026-10-16T09:00:00-04:00",
+      "scheduleEnd": "2026-10-16T12:00:00-04:00",
+      "timeOfDay": "morning",
+      "dayType": "weekday",
+      "contactName": "Betsy Van Dyne",
+      "contactEmail": "bvandyne@secondharvestmetrolina.org",
+      "contactPhone": "",
+      "website": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
+      "notes": "Minimum age 17.",
+      "source": "auto",
+      "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
+    },
+    {
+      "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261016-1300",
+      "name": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "description": "The Warehouse Project will be held inside the warehouse at each of our branches. Please know that there might be times when we will hold this opportunity outside weather permitting. While assisting the food bank in this activity, please know that volunteers are expected to participate in the following tasks: Sorting out produce and place them in family – size bags. Cleaning and bagging Capri Sun. Building CSFP boxes for senior citizens. Packing meal kits for children.",
+      "type": "packing",
+      "address": "1607 Hamlin Road, Durham, NC",
+      "lat": 36.0552,
+      "lng": -78.858,
+      "city": "Durham",
+      "scheduleSummary": "Friday, October 16 · 1:00 PM – 3:30 PM",
+      "scheduleStart": "2026-10-16T13:00:00-04:00",
+      "scheduleEnd": "2026-10-16T15:30:00-04:00",
+      "timeOfDay": "afternoon",
+      "dayType": "weekday",
+      "contactName": "Colton Tabbert",
+      "contactEmail": "ctabbert@foodbankcenc.org",
+      "contactPhone": "",
+      "website": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
+      "notes": "",
+      "source": "auto",
+      "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
       "id": "samaritan-ministries-dinner-shift-winston-salem-20261016-1700",
@@ -608,7 +579,7 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-07T18:47:43.954Z",
+      "verifiedAt": "2026-10-08T17:24:25.579Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -634,7 +605,7 @@
       "recurrenceSummary": "Monday-Saturday · 9 AM-1:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-07T18:47:43.954Z",
+      "verifiedAt": "2026-10-08T17:24:25.579Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -660,7 +631,7 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-07T18:47:43.954Z",
+      "verifiedAt": "2026-10-08T17:24:25.579Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -686,7 +657,59 @@
       "recurrenceSummary": "Every Sunday · 10 AM-2:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-10-07T18:47:43.954Z",
+      "verifiedAt": "2026-10-08T17:24:25.579Z",
+      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
+    },
+    {
+      "id": "samaritan-ministries-dinner-shift-winston-salem-20261018-1700",
+      "name": "Samaritan Ministries: Dinner Shift",
+      "description": "6-8 volunteers are needed to help serve dinner every day. Invite coworkers, friends, & family to experience volunteering at Samaritan during a night of service.",
+      "type": "meal-service",
+      "address": "414 E. Northwest Blvd., Winston-Salem, NC 27105",
+      "lat": 36.1106,
+      "lng": -80.2403,
+      "city": "Winston Salem",
+      "scheduleSummary": "Sunday, October 18 · 5:00 PM – 7:30 PM",
+      "scheduleStart": "2026-10-18T17:00:00-04:00",
+      "scheduleEnd": "2026-10-18T19:30:00-04:00",
+      "timeOfDay": "evening",
+      "dayType": "weekend",
+      "contactName": "",
+      "contactEmail": "volunteer@samaritanforsyth.org",
+      "contactPhone": "",
+      "website": "https://www.samaritanforsyth.org/volunteer/",
+      "notes": "",
+      "seriesId": "samaritan-ministries-dinner-shift-monday-tuesday-wednesday-thursday-friday-saturday-sunday-5-00-p-m-7-30-p-m",
+      "recurrenceSummary": "Every day · 5 PM-7:30 PM",
+      "source": "auto",
+      "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
+      "verifiedAt": "2026-10-08T17:24:25.579Z",
+      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
+    },
+    {
+      "id": "samaritan-ministries-grocery-store-pickup-winston-salem-20261019-0900",
+      "name": "Samaritan Ministries: Grocery Store Pickup",
+      "description": "Pick up donations from our partnered grocery stores in Winston-Salem, NC.",
+      "type": "delivery",
+      "address": "414 E. Northwest Blvd., Winston-Salem, NC 27105",
+      "lat": 36.1106,
+      "lng": -80.2403,
+      "city": "Winston Salem",
+      "scheduleSummary": "Monday, October 19 · 9:00 AM – 11:00 AM",
+      "scheduleStart": "2026-10-19T09:00:00-04:00",
+      "scheduleEnd": "2026-10-19T11:00:00-04:00",
+      "timeOfDay": "morning",
+      "dayType": "weekday",
+      "contactName": "",
+      "contactEmail": "volunteer@samaritanforsyth.org",
+      "contactPhone": "",
+      "website": "https://www.samaritanforsyth.org/volunteer/",
+      "notes": "Volunteers must be 18 and older to sign up",
+      "seriesId": "samaritan-ministries-grocery-store-pickup-monday-tuesday-wednesday-thursday-friday-9-00-a-m-11-00-a-m",
+      "recurrenceSummary": "Every weekday · 9-11 AM",
+      "source": "auto",
+      "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
+      "verifiedAt": "2026-10-08T17:24:25.579Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -710,30 +733,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
-    },
-    {
-      "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20261024-0900",
-      "name": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "description": "The Warehouse Project takes place inside the warehouse at each of our branches. At times, depending on the weather, this opportunity may also be held outdoors. While supporting the Food Bank in this activity, volunteers may be asked to assist with the following tasks: Sorting produce and placing it into family-size bags; Sorting donations from retail stores; Cleaning and bagging Capri Sun pouches; Building CSFP boxes for senior citizens; Sorting and inspecting food drive...",
-      "type": "packing",
-      "address": "1924 Capital Boulevard, Raleigh, NC 27604",
-      "lat": 35.8039,
-      "lng": -78.6181,
-      "city": "Raleigh",
-      "scheduleSummary": "Saturday, October 24 · 9:00 AM – 11:30 AM",
-      "scheduleStart": "2026-10-24T09:00:00-04:00",
-      "scheduleEnd": "2026-10-24T11:30:00-04:00",
-      "timeOfDay": "morning",
-      "dayType": "weekend",
-      "contactName": "Zach Perry",
-      "contactEmail": "zperry@foodbankcenc.org",
-      "contactPhone": "",
-      "website": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "notes": "",
-      "source": "auto",
-      "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261027-1330",
@@ -756,30 +756,7 @@
       "notes": "Shift note from the organizer: Special Event: Harvest Pack.",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
-    },
-    {
-      "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261028-0900",
-      "name": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "description": "The Warehouse Project will be held inside the warehouse at each of our branches. Please know that there might be times when we will hold this opportunity outside weather permitting. While assisting the food bank in this activity, please know that volunteers are expected to participate in the following tasks: Sorting out produce and place them in family – size bags. Cleaning and bagging Capri Sun. Building CSFP boxes for senior citizens. Packing meal kits for children.",
-      "type": "packing",
-      "address": "1607 Hamlin Road, Durham, NC",
-      "lat": 36.0552,
-      "lng": -78.858,
-      "city": "Durham",
-      "scheduleSummary": "Wednesday, October 28 · 9:00 AM – 11:30 AM",
-      "scheduleStart": "2026-10-28T09:00:00-04:00",
-      "scheduleEnd": "2026-10-28T11:30:00-04:00",
-      "timeOfDay": "morning",
-      "dayType": "weekday",
-      "contactName": "Colton Tabbert",
-      "contactEmail": "ctabbert@foodbankcenc.org",
-      "contactPhone": "",
-      "website": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "notes": "",
-      "source": "auto",
-      "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261029-1300",
@@ -802,7 +779,30 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
+    },
+    {
+      "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20261029-1300",
+      "name": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "description": "The Warehouse Project takes place inside the warehouse at each of our branches. At times, depending on the weather, this opportunity may also be held outdoors. While supporting the Food Bank in this activity, volunteers may be asked to assist with the following tasks: Sorting produce and placing it into family-size bags; Sorting donations from retail stores; Cleaning and bagging Capri Sun pouches; Building CSFP boxes for senior citizens; Sorting and inspecting food drive...",
+      "type": "packing",
+      "address": "1924 Capital Boulevard, Raleigh, NC 27604",
+      "lat": 35.8039,
+      "lng": -78.6181,
+      "city": "Raleigh",
+      "scheduleSummary": "Thursday, October 29 · 1:00 PM – 3:30 PM",
+      "scheduleStart": "2026-10-29T13:00:00-04:00",
+      "scheduleEnd": "2026-10-29T15:30:00-04:00",
+      "timeOfDay": "afternoon",
+      "dayType": "weekday",
+      "contactName": "Zach Perry",
+      "contactEmail": "zperry@foodbankcenc.org",
+      "contactPhone": "",
+      "website": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
+      "notes": "Shift note from the organizer: *.",
+      "source": "auto",
+      "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261105-1300",
@@ -825,7 +825,30 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
+    },
+    {
+      "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261106-0900",
+      "name": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "description": "The Warehouse Project will be held inside the warehouse at each of our branches. Please know that there might be times when we will hold this opportunity outside weather permitting. While assisting the food bank in this activity, please know that volunteers are expected to participate in the following tasks: Sorting out produce and place them in family – size bags. Cleaning and bagging Capri Sun. Building CSFP boxes for senior citizens. Packing meal kits for children.",
+      "type": "packing",
+      "address": "1607 Hamlin Road, Durham, NC",
+      "lat": 36.0552,
+      "lng": -78.858,
+      "city": "Durham",
+      "scheduleSummary": "Friday, November 6 · 9:00 AM – 11:30 AM",
+      "scheduleStart": "2026-11-06T09:00:00-05:00",
+      "scheduleEnd": "2026-11-06T11:30:00-05:00",
+      "timeOfDay": "morning",
+      "dayType": "weekday",
+      "contactName": "Colton Tabbert",
+      "contactEmail": "ctabbert@foodbankcenc.org",
+      "contactPhone": "",
+      "website": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
+      "notes": "",
+      "source": "auto",
+      "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261106-1300",
@@ -848,7 +871,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261112-1300",
@@ -871,30 +894,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
-    },
-    {
-      "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261113-0900",
-      "name": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "description": "The Warehouse Project will be held inside the warehouse at each of our branches. Please know that there might be times when we will hold this opportunity outside weather permitting. While assisting the food bank in this activity, please know that volunteers are expected to participate in the following tasks: Sorting out produce and place them in family – size bags. Cleaning and bagging Capri Sun. Building CSFP boxes for senior citizens. Packing meal kits for children.",
-      "type": "packing",
-      "address": "1607 Hamlin Road, Durham, NC",
-      "lat": 36.0552,
-      "lng": -78.858,
-      "city": "Durham",
-      "scheduleSummary": "Friday, November 13 · 9:00 AM – 11:30 AM",
-      "scheduleStart": "2026-11-13T09:00:00-05:00",
-      "scheduleEnd": "2026-11-13T11:30:00-05:00",
-      "timeOfDay": "morning",
-      "dayType": "weekday",
-      "contactName": "Colton Tabbert",
-      "contactEmail": "ctabbert@foodbankcenc.org",
-      "contactPhone": "",
-      "website": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "notes": "",
-      "source": "auto",
-      "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261113-1300",
@@ -917,7 +917,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261117-1300",
@@ -940,7 +940,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261119-0900",
@@ -963,35 +963,12 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
-      "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261119-1300",
-      "name": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "description": "The Warehouse Project will be held inside the warehouse at each of our branches. Please know that there might be times when we will hold this opportunity outside weather permitting. While assisting the food bank in this activity, please know that volunteers are expected to participate in the following tasks: Sorting out produce and place them in family – size bags. Cleaning and bagging Capri Sun. Building CSFP boxes for senior citizens. Packing meal kits for children.",
-      "type": "packing",
-      "address": "1607 Hamlin Road, Durham, NC",
-      "lat": 36.0552,
-      "lng": -78.858,
-      "city": "Durham",
-      "scheduleSummary": "Thursday, November 19 · 1:00 PM – 3:30 PM",
-      "scheduleStart": "2026-11-19T13:00:00-05:00",
-      "scheduleEnd": "2026-11-19T15:30:00-05:00",
-      "timeOfDay": "afternoon",
-      "dayType": "weekday",
-      "contactName": "Colton Tabbert",
-      "contactEmail": "ctabbert@foodbankcenc.org",
-      "contactPhone": "",
-      "website": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "notes": "",
-      "source": "auto",
-      "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
-    },
-    {
-      "id": "second-harvest-food-bank-of-metrolina-weekday-senior-box-packing-project-min-age-17-charlotte-20261124-0900",
-      "name": "Second Harvest Food Bank of Metrolina: Senior Box Packing project",
-      "description": "Senior Box Packing Event - Volunteers (ages 17 and over only) will perform an assembly line filling empty boxes with various food items, taping the boxes and then stacking them on a pallet. The boxes will be distributed to Senior Citizens in need. Please note: we need reliable volunteers for this project as it takes a certain number of volunteers to complete the boxing.",
+      "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20261124-0900",
+      "name": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "description": "Volunteers age 17 and over, will inspect, sort & pack donated products to be distributed to our partner agencies including homeless shelters, emergency pantries and soup kitchens. Complete project instructions will be given at the beginning of each shift.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -1005,11 +982,11 @@
       "contactName": "Betsy Van Dyne",
       "contactEmail": "bvandyne@secondharvestmetrolina.org",
       "contactPhone": "",
-      "website": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=57&org_id=0182&console_mode=console",
-      "notes": "",
+      "website": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
+      "notes": "Minimum age 17.",
       "source": "auto",
-      "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=57&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261124-1300",
@@ -1032,7 +1009,7 @@
       "notes": "Shift note from the organizer: CS - AG.",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261125-0900",
@@ -1055,10 +1032,33 @@
       "notes": "Shift note from the organizer: CS - AG.",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
-      "id": "second-harvest-food-bank-of-metrolina-weekday-tues-friday-inspect-sort-products-min-age-17-charlotte-20261125-0900",
+      "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20261125-0900",
+      "name": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "description": "The Warehouse Project takes place inside the warehouse at each of our branches. At times, depending on the weather, this opportunity may also be held outdoors. While supporting the Food Bank in this activity, volunteers may be asked to assist with the following tasks: Sorting produce and placing it into family-size bags; Sorting donations from retail stores; Cleaning and bagging Capri Sun pouches; Building CSFP boxes for senior citizens; Sorting and inspecting food drive...",
+      "type": "packing",
+      "address": "1924 Capital Boulevard, Raleigh, NC 27604",
+      "lat": 35.8039,
+      "lng": -78.6181,
+      "city": "Raleigh",
+      "scheduleSummary": "Wednesday, November 25 · 9:00 AM – 11:30 AM",
+      "scheduleStart": "2026-11-25T09:00:00-05:00",
+      "scheduleEnd": "2026-11-25T11:30:00-05:00",
+      "timeOfDay": "morning",
+      "dayType": "weekday",
+      "contactName": "Zach Perry",
+      "contactEmail": "zperry@foodbankcenc.org",
+      "contactPhone": "",
+      "website": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
+      "notes": "",
+      "source": "auto",
+      "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
+    },
+    {
+      "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20261125-0900",
       "name": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
       "description": "Volunteers age 17 and over, will inspect, sort & pack donated products to be distributed to our partner agencies including homeless shelters, emergency pantries and soup kitchens. Complete project instructions will be given at the beginning of each shift.",
       "type": "packing",
@@ -1075,10 +1075,10 @@
       "contactEmail": "bvandyne@secondharvestmetrolina.org",
       "contactPhone": "",
       "website": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "notes": "",
+      "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261125-1300",
@@ -1101,10 +1101,10 @@
       "notes": "Shift note from the organizer: CS - AG.",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
-      "id": "second-harvest-food-bank-of-metrolina-weekday-tues-friday-inspect-sort-products-min-age-17-charlotte-20261125-1300",
+      "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20261125-1300",
       "name": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
       "description": "Volunteers age 17 and over, will inspect, sort & pack donated products to be distributed to our partner agencies including homeless shelters, emergency pantries and soup kitchens. Complete project instructions will be given at the beginning of each shift.",
       "type": "packing",
@@ -1121,13 +1121,13 @@
       "contactEmail": "bvandyne@secondharvestmetrolina.org",
       "contactPhone": "",
       "website": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "notes": "",
+      "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
-      "id": "second-harvest-food-bank-of-metrolina-weekday-tues-friday-inspect-sort-products-min-age-17-charlotte-20261201-0900",
+      "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20261201-0900",
       "name": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
       "description": "Volunteers age 17 and over, will inspect, sort & pack donated products to be distributed to our partner agencies including homeless shelters, emergency pantries and soup kitchens. Complete project instructions will be given at the beginning of each shift.",
       "type": "packing",
@@ -1144,10 +1144,10 @@
       "contactEmail": "bvandyne@secondharvestmetrolina.org",
       "contactPhone": "",
       "website": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "notes": "",
+      "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261201-1300",
@@ -1170,10 +1170,10 @@
       "notes": "Shift note from the organizer: CS - AG.",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
-      "id": "second-harvest-food-bank-of-metrolina-weekday-tues-friday-inspect-sort-products-min-age-17-charlotte-20261201-1300",
+      "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20261201-1300",
       "name": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
       "description": "Volunteers age 17 and over, will inspect, sort & pack donated products to be distributed to our partner agencies including homeless shelters, emergency pantries and soup kitchens. Complete project instructions will be given at the beginning of each shift.",
       "type": "packing",
@@ -1190,10 +1190,10 @@
       "contactEmail": "bvandyne@secondharvestmetrolina.org",
       "contactPhone": "",
       "website": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "notes": "",
+      "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261202-0900",
@@ -1216,7 +1216,7 @@
       "notes": "Shift note from the organizer: CS - AG.",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20261202-0900",
@@ -1239,10 +1239,10 @@
       "notes": "Shift note from the organizer: SS.",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
-      "id": "second-harvest-food-bank-of-metrolina-weekday-tues-friday-inspect-sort-products-min-age-17-charlotte-20261202-0900",
+      "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20261202-0900",
       "name": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
       "description": "Volunteers age 17 and over, will inspect, sort & pack donated products to be distributed to our partner agencies including homeless shelters, emergency pantries and soup kitchens. Complete project instructions will be given at the beginning of each shift.",
       "type": "packing",
@@ -1259,10 +1259,10 @@
       "contactEmail": "bvandyne@secondharvestmetrolina.org",
       "contactPhone": "",
       "website": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "notes": "",
+      "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261202-1300",
@@ -1285,7 +1285,7 @@
       "notes": "Shift note from the organizer: CS - AG.",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20261202-1300",
@@ -1308,10 +1308,10 @@
       "notes": "Shift note from the organizer: SS.",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
-      "id": "second-harvest-food-bank-of-metrolina-weekday-tues-friday-inspect-sort-products-min-age-17-charlotte-20261202-1300",
+      "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20261202-1300",
       "name": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
       "description": "Volunteers age 17 and over, will inspect, sort & pack donated products to be distributed to our partner agencies including homeless shelters, emergency pantries and soup kitchens. Complete project instructions will be given at the beginning of each shift.",
       "type": "packing",
@@ -1328,10 +1328,10 @@
       "contactEmail": "bvandyne@secondharvestmetrolina.org",
       "contactPhone": "",
       "website": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "notes": "",
+      "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261203-0900",
@@ -1354,7 +1354,7 @@
       "notes": "Shift note from the organizer: CS - AG.",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20261203-0900",
@@ -1377,10 +1377,10 @@
       "notes": "Shift note from the organizer: SS.",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
-      "id": "second-harvest-food-bank-of-metrolina-weekday-tues-friday-inspect-sort-products-min-age-17-charlotte-20261203-0900",
+      "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20261203-0900",
       "name": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
       "description": "Volunteers age 17 and over, will inspect, sort & pack donated products to be distributed to our partner agencies including homeless shelters, emergency pantries and soup kitchens. Complete project instructions will be given at the beginning of each shift.",
       "type": "packing",
@@ -1397,10 +1397,10 @@
       "contactEmail": "bvandyne@secondharvestmetrolina.org",
       "contactPhone": "",
       "website": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "notes": "",
+      "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261203-1300",
@@ -1423,7 +1423,7 @@
       "notes": "Shift note from the organizer: CS - AG.",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20261203-1300",
@@ -1446,10 +1446,10 @@
       "notes": "Shift note from the organizer: SS.",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
-      "id": "second-harvest-food-bank-of-metrolina-weekday-tues-friday-inspect-sort-products-min-age-17-charlotte-20261203-1300",
+      "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20261203-1300",
       "name": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
       "description": "Volunteers age 17 and over, will inspect, sort & pack donated products to be distributed to our partner agencies including homeless shelters, emergency pantries and soup kitchens. Complete project instructions will be given at the beginning of each shift.",
       "type": "packing",
@@ -1466,10 +1466,10 @@
       "contactEmail": "bvandyne@secondharvestmetrolina.org",
       "contactPhone": "",
       "website": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "notes": "",
+      "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261204-0900",
@@ -1492,30 +1492,7 @@
       "notes": "Shift note from the organizer: CS - AG.",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
-    },
-    {
-      "id": "second-harvest-food-bank-of-metrolina-weekday-tues-friday-inspect-sort-products-min-age-17-charlotte-20261204-0900",
-      "name": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "description": "Volunteers age 17 and over, will inspect, sort & pack donated products to be distributed to our partner agencies including homeless shelters, emergency pantries and soup kitchens. Complete project instructions will be given at the beginning of each shift.",
-      "type": "packing",
-      "address": "500-B Spratt Street, Charlotte, NC 28206",
-      "lat": 35.2394,
-      "lng": -80.8379,
-      "city": "Charlotte",
-      "scheduleSummary": "Friday, December 4 · 9:00 AM – 12:00 PM",
-      "scheduleStart": "2026-12-04T09:00:00-05:00",
-      "scheduleEnd": "2026-12-04T12:00:00-05:00",
-      "timeOfDay": "morning",
-      "dayType": "weekday",
-      "contactName": "Betsy Van Dyne",
-      "contactEmail": "bvandyne@secondharvestmetrolina.org",
-      "contactPhone": "",
-      "website": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "notes": "",
-      "source": "auto",
-      "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261204-1300",
@@ -1538,7 +1515,7 @@
       "notes": "Shift note from the organizer: CS - AG.",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-10-07T17:25:39.524Z"
+      "verifiedAt": "2026-10-08T17:24:25.579Z"
     },
     {
       "id": "neighborup-ongoing-cary-apex",
