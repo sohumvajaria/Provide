@@ -253,5 +253,206 @@
       "checkedAt": "2026-10-05T19:18:16.980Z",
       "ein": "561214229"
     }
+  },
+  {
+    "id": "the-care-clinic-fayetteville",
+    "orgName": "The CARE Clinic",
+    "url": "https://serve.uncp.edu/agency/detail/?agency_id=158710",
+    "orgWebsite": "https://www.thecareclinic.org",
+    "adapter": "html-llm",
+    "trusted": false,
+    "defaultType": "clinic-support",
+    "defaultAddress": "239 Robeson Street Fayetteville, NC 28301",
+    "defaultContactEmail": "development@thecareclinic.org",
+    "discovered": {
+      "at": "2026-10-09T16:59:41.622Z",
+      "by": "discover.mjs",
+      "platform": "other",
+      "city": "Fayetteville",
+      "evidenceQuote": "Medical clinics are every Tuesday and Thursday and the 2nd and 4th Wednesday of each month. Dental clinics are every Tuesday and 2nd & 4th Wednesday."
+    },
+    "verification": {
+      "score": 50,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": false,
+          "points": 0,
+          "detail": "no ProPublica match in North Carolina"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": false,
+          "points": 0,
+          "detail": "org site does not link to the listing"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": true,
+          "points": 20,
+          "detail": "zoominfo.com, nextdoor.com, linkedin.com, upandcomingweekly.com"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": true,
+          "points": 15,
+          "detail": "The CARE Clinic Inc"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": true,
+          "points": 10,
+          "detail": "0 mi from directory match"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": true,
+          "points": 5,
+          "detail": "Medical clinics are every Tuesday and Thursday and the 2nd and 4th Wednesday of each month. Dental clinics are every Tuesday and 2nd & 4th Wednesday."
+        }
+      ],
+      "checkedAt": "2026-10-09T17:01:42.920Z",
+      "ein": null
+    }
+  },
+  {
+    "id": "table-chapel-hill",
+    "orgName": "TABLE",
+    "url": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
+    "orgWebsite": "https://tablenc.org",
+    "adapter": "html-llm",
+    "trusted": false,
+    "defaultType": "pantry",
+    "defaultAddress": "",
+    "defaultContactEmail": "volunteer@tableraleigh.org",
+    "discovered": {
+      "at": "2026-10-09T16:59:41.622Z",
+      "by": "discover.mjs",
+      "platform": "other",
+      "city": "Chapel Hill",
+      "evidenceQuote": "Shifts are available Monday through Thursday (both evenings and daytimes) and occasional weekends."
+    },
+    "verification": {
+      "score": 55,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": true,
+          "points": 30,
+          "detail": "EIN 845171780"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": false,
+          "points": 0,
+          "detail": "org site does not link to the listing"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": true,
+          "points": 20,
+          "detail": "psychology.unc.edu, foodforunc.web.unc.edu, townofchapelhill.org, chapelhillnc.gov"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": false,
+          "points": 0,
+          "detail": "not in a local directory within 1 mile"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "address is not in North Carolina"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": true,
+          "points": 5,
+          "detail": "Volunteering your time is a rewarding way to contribute to the crucial work of our local hunger relief organizations."
+        }
+      ],
+      "checkedAt": "2026-10-09T17:01:42.920Z",
+      "ein": "845171780"
+    }
+  },
+  {
+    "id": "catholic-charities-of-the-diocese-of-raleigh-fayetteville-fa",
+    "orgName": "Catholic Charities of the Diocese of Raleigh - Fayetteville",
+    "url": "https://www.catholiccharitiesraleigh.org/locations/fayetteville-newton-grove-regions/",
+    "orgWebsite": "https://www.catholiccharitiesraleigh.org/locations/fayetteville-newton-grove-regions/",
+    "adapter": "html-llm",
+    "trusted": false,
+    "defaultType": "clinic-support",
+    "defaultAddress": "",
+    "defaultContactEmail": "Ruth.DeVito@ccharitiesdor.org",
+    "discovered": {
+      "at": "2026-10-09T16:59:41.622Z",
+      "by": "discover.mjs",
+      "platform": "other",
+      "city": "Fayetteville",
+      "evidenceQuote": "Food Pantry & Clothing Closet Hours Monday, Tuesday, Wednesday, Thursday 9:00 a.m. – 12:00 p.m."
+    },
+    "verification": {
+      "score": 45,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": false,
+          "points": 0,
+          "detail": "no ProPublica match in North Carolina"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": true,
+          "points": 20,
+          "detail": "listing is on the org domain"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": true,
+          "points": 20,
+          "detail": "catholiccharitiesusa.org, findhelp.org, waystoconnect.org"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": false,
+          "points": 0,
+          "detail": "not in a local directory within 1 mile"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "address is not in North Carolina"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": true,
+          "points": 5,
+          "detail": "Food Pantry & Clothing Closet Hours Monday, Tuesday, Wednesday, Thursday 9:00 a.m. – 12:00 p.m."
+        }
+      ],
+      "checkedAt": "2026-10-09T17:01:42.920Z",
+      "ein": null
+    }
   }
 ]
