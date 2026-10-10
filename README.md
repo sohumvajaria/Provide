@@ -5,7 +5,7 @@ Provide is a free public web map of food, drinking water, and healthcare resourc
 - Live site: https://provide-nc.org/
 - Source: https://github.com/sohumvajaria/Provide
 
-The site is static HTML, CSS, and JavaScript with no build step and no server-side code. All data is bundled as JSON and GeoJSON files produced by the Node.js scripts in this repository. The project was built for the Congressional App Challenge by three North Carolina high school students (see Team).
+The site is static HTML, CSS, and JavaScript with no build step and no server-side code. All data is bundled as JSON and GeoJSON files produced by the Node.js scripts in this repository. The project was built for the Congressional App Challenge by four North Carolina high school students (see Team).
 
 ## Pages
 
@@ -238,6 +238,7 @@ Map data is from OpenStreetMap contributors under the Open Database License. Til
 ## Team
 
 - Alan Cai, North Carolina School of Science and Mathematics, class of 2027
+- Grace Cai, MCHS, class of 2030
 - Matthew Gervescu, Ballantyne Ridge High School, class of 2028
 - Sohum Vajaria, North Carolina School of Science and Mathematics, class of 2028
 
