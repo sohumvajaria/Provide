@@ -1,7 +1,7 @@
 {
-  "ranAt": "2026-10-09T17:02:09.929Z",
-  "rawTrusted": 511,
-  "lastSuccessfulRawTrusted": 511,
+  "ranAt": "2026-10-10T15:52:39.307Z",
+  "rawTrusted": 503,
+  "lastSuccessfulRawTrusted": 503,
   "aborted": null,
   "sources": [
     {
@@ -9,12 +9,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 80,
-      "valid": 15,
-      "published": 15,
+      "raw": 78,
+      "valid": 16,
+      "published": 16,
       "rejections": {
-        "full / no open spots": 63,
-        ">60 days": 2
+        "full / no open spots": 61,
+        ">60 days": 1
       }
     },
     {
@@ -47,12 +47,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 119,
-      "valid": 7,
-      "published": 7,
+      "raw": 117,
+      "valid": 11,
+      "published": 11,
       "rejections": {
-        "full / no open spots": 111,
-        ">60 days": 1
+        "full / no open spots": 106
       }
     },
     {
@@ -60,11 +59,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 120,
+      "raw": 118,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "full / no open spots": 120
+        "full / no open spots": 118
       }
     },
     {
@@ -72,12 +71,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 111,
+      "raw": 109,
       "valid": 21,
       "published": 21,
       "rejections": {
         "full / no open spots": 83,
-        ">60 days": 7
+        ">60 days": 5
       }
     },
     {
@@ -120,11 +119,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 78,
+      "raw": 5,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "court-ordered only": 78
+        "court-ordered only": 5
       }
     },
     {
@@ -142,12 +141,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 104,
+      "raw": 105,
       "valid": 1,
       "published": 0,
       "rejections": {
-        "out of scope": 65,
-        "remote": 28,
+        "out of scope": 71,
+        "remote": 23,
         "no address": 10,
         "org score below 40": 1
       }
@@ -157,9 +156,9 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 20,
-      "valid": 20,
-      "published": 20,
+      "raw": 21,
+      "valid": 21,
+      "published": 21,
       "rejections": {}
     },
     {
@@ -179,14 +178,13 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 68,
-      "valid": 0,
-      "published": 0,
+      "raw": 71,
+      "valid": 38,
+      "published": 38,
       "rejections": {
-        "geocode failed": 40,
-        "other": 21,
-        "no address": 6,
-        "evidence quote missing": 1
+        "other": 27,
+        "no address": 4,
+        "evidence quote missing": 2
       }
     },
     {
@@ -436,21 +434,6 @@
     {
       "sourceId": "shfbm-weekday-inspect-sort",
       "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
       "reason": "starts more than 60 days out"
     },
     {
@@ -1081,11 +1064,6 @@
     {
       "sourceId": "fbcenc-warehouse-raleigh",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
@@ -1234,41 +1212,6 @@
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
       "sourceId": "fbcenc-food-drive-client-services-raleigh",
       "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
       "reason": "no open spots (full, waitlist, or closed)"
@@ -2132,16 +2075,6 @@
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
       "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
@@ -2419,369 +2352,19 @@
       "reason": "court-ordered community service only"
     },
     {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
+      "sourceId": "idealist-nc",
+      "title": "Helping Elders is Awesome!",
+      "reason": "not food, water, or health"
     },
     {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
+      "sourceId": "idealist-nc",
+      "title": "Helping Elders is Awesome!",
+      "reason": "not food, water, or health"
     },
     {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
+      "sourceId": "idealist-nc",
+      "title": "NC Charlotte Court Order Community Service ANYDAY Nobel, Prize Winner Library. FLNC",
+      "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
@@ -2796,11 +2379,6 @@
     {
       "sourceId": "idealist-nc",
       "title": "Advocate for Hospice Patients by making Check-in Phone Calls",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NC Charlotte Court Order Community Service ANYDAY Nobel, Prize Winner Library. FLNC",
       "reason": "remote or virtual role"
     },
     {
@@ -2865,12 +2443,17 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "SC: York County - Drive cancer patients to and from treatment",
+      "title": "NC Durham Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
       "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
       "title": "Helping Elders is Awesome!",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Raleigh Court Order Community Service ANYDAY. Nobel, Prize Winners Library FLNC",
       "reason": "not food, water, or health"
     },
     {
@@ -2891,11 +2474,6 @@
     {
       "sourceId": "idealist-nc",
       "title": "Social Media Enthusiast",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NC Raleigh Court Order Community Service ANYDAY. Nobel, Prize Winners Library FLNC",
       "reason": "remote or virtual role"
     },
     {
@@ -2945,22 +2523,22 @@
     },
     {
       "sourceId": "idealist-nc",
+      "title": "NC Greensboro Court Order Community Service ANYDAY Nobel, Prize Winner Library. FLNC",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Winston-Salem Court Order Community Service ANYDAY. Nobel & Prize Winners Library. FLNC",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
       "title": "NC High Point Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
       "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
       "title": "Volunteer Interview Specialist (Virtual)",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NC Greensboro Court Order Community Service ANYDAY Nobel, Prize Winner Library. FLNC",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NC Winston-Salem Court Order Community Service ANYDAY. Nobel & Prize Winners Library. FLNC",
       "reason": "remote or virtual role"
     },
     {
@@ -2991,7 +2569,7 @@
     {
       "sourceId": "idealist-nc",
       "title": "NC Fayetteville Court Order Community Service ANYDAY Nobel, Prize Winner Library. FLNC",
-      "reason": "remote or virtual role"
+      "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
@@ -3135,22 +2713,12 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Remote Administrative Volunteer - Community Research & Outreach",
+      "title": "English for Speakers of Other Languages (ESOL) Tutor",
       "reason": "remote or virtual role"
     },
     {
       "sourceId": "idealist-nc",
-      "title": "NC: Henderson County - drive cancer patients to treatment",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
       "title": "Patient Volunteer Opportunities- Fuquay Varina, Holly Springs and Surrounding areas",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Helping Elders is Awesome!",
       "reason": "not food, water, or health"
     },
     {
@@ -3166,6 +2734,11 @@
     {
       "sourceId": "idealist-nc",
       "title": "NC: Catawba - Drive cancer patients to and from treatment",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "SC: York County - Drive cancer patients to and from treatment",
       "reason": "not food, water, or health"
     },
     {
@@ -3310,13 +2883,23 @@
     },
     {
       "sourceId": "table-chapel-hill",
+      "title": "Pantry Volunteers",
+      "reason": "model evidence quote not found on page"
+    },
+    {
+      "sourceId": "table-chapel-hill",
       "title": "Drivers",
       "reason": "model evidence quote not found on page"
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "Neighborfood Express Volunteer Drivers",
-      "reason": "malformed model output: Too small: expected string to have >=1 characters"
+      "title": "Substitutes for Food Pantry Shifts",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-10-28T13:00:00-04:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Substitutes for Food Pantry Shifts",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-10-29T09:00:00-04:00"
     },
     {
       "sourceId": "table-chapel-hill",
@@ -3342,6 +2925,11 @@
       "sourceId": "table-chapel-hill",
       "title": "Substitutes for Food Pantry Shifts",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-10-30T13:00:00-04:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Volunteer Drivers",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-10-31T09:00:00-04:00"
     },
     {
       "sourceId": "table-chapel-hill",
@@ -3420,8 +3008,23 @@
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "TABLE: Pantry Volunteers",
-      "reason": "no address"
+      "title": "Volunteer Drivers",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-07T09:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Substitutes for Food Pantry Shifts",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-09T09:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Meals on Wheels Drivers",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-09T10:30:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Substitutes for Food Pantry Shifts",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-09T13:00:00-05:00"
     },
     {
       "sourceId": "table-chapel-hill",
@@ -3430,223 +3033,18 @@
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "A Place at the Table Volunteer Opportunities",
+      "title": "TABLE: Volunteer Opportunities",
       "reason": "no address"
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "TABLE: Meals on Wheels Orange County, NC Volunteer Opportunities",
+      "title": "TABLE: Volunteer Drivers",
       "reason": "no address"
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "TABLE: PORCH Chapel Hill-Carrboro Volunteer Opportunities",
+      "title": "TABLE: Volunteer Drivers",
       "reason": "no address"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: PORCH Hillsborough Volunteer Opportunities",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Meals on Wheels Drivers",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Meals on Wheels Drivers",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Meals on Wheels Drivers",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Meals on Wheels Drivers",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Meals on Wheels Drivers",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Meals on Wheels Drivers",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Meals on Wheels Drivers",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Meals on Wheels Drivers",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Meals on Wheels Drivers",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Meals on Wheels Drivers",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Meals on Wheels Drivers",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Meals on Wheels Drivers",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Meals on Wheels Drivers",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "address did not geocode (US Census, no match): \"300 Millstone Drive\""
     },
     {
       "sourceId": "catholic-charities-of-the-diocese-of-raleigh-fayetteville-fa",
