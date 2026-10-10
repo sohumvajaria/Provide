@@ -10,7 +10,7 @@
     <div class="site-footer-grid">
       <div class="site-footer-brand">
         <a href="index.html" class="site-footer-logo" aria-label="Provide home">
-          <img class="nav-sprout site-footer-sprout" src="assets/provide-logo.png" alt="" width="32" height="32" decoding="async" />
+          <img class="nav-sprout site-footer-sprout" src="assets/provide-logo.png?v=44f1325ac1" alt="" width="32" height="32" decoding="async" />
           <div class="nav-logo-text-wrap">
             <span class="logo-title">Provide</span>
             <span class="logo-sub">Resource Access</span>
