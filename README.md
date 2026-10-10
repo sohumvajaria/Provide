@@ -1,280 +1,241 @@
 # Provide
 
-**Food, water, and healthcare access intelligence for North Carolina.** Local today. Nationwide tomorrow.
+Provide is a free public web map of food, drinking water, and healthcare resources in North Carolina. A user enters a street address or ZIP code, chooses a 2, 5, or 10 mile radius, and gets a list and a map of nearby resources with hours, phone numbers, directions, and the nearest bus stop. Three map overlays show conditions that limit access: low food access by census tract (USDA), drinking water violations by community water system (EPA), and social vulnerability by census tract (CDC) with a count of safety-net providers in each tract. A volunteering section lists shifts at food, water, and health organizations, collected daily and reviewed before publication.
 
-**Live Link:** https://provide-nc.org/ · **Repo:** (https://github.com/sohumvajaria/Provide)
+Live site: https://provide-nc.org/
+Source: https://github.com/sohumvajaria/Provide
 
-Provide is a free, public web map that helps North Carolina residents find essential resources near any address or ZIP code. It also overlays USDA food-access data, EPA drinking water quality risk by water system, and NC transit routes so communities can see both resources and structural barriers in one place.
-
-The Explorer is organized as **three independent dashboards** — Food Access, Clean Water, and Healthcare — selected from a dropdown at the top of the sidebar. Each has its own filters, its own map overlay, and its own remembered state, so someone who needs food tonight is not handed a map of pharmacies. **Public transit routes are shared across all three**, because a resource you cannot reach is the same problem whether it is a pantry, a water tap, or a clinic.
-
-This project was built for North Carolina—not as a generic national product. Search is validated to NC boundaries; datasets, transit layers, and refresh scripts are tuned to state agencies and regional partners (NC DHHS, NC 211, Food Bank of Central & Eastern North Carolina, Mecklenburg SNAP cache, statewide GTFS). The architecture is designed so additional states can be added over time without rewriting the core experience.
-
-**No login. No API keys for end users. No build step.**
-
----
-
-## What it does
-
-Enter a street address or ZIP code in North Carolina (or use **Current Location**). Choose a **2-, 5-, or 10-mile** radius. The Explorer plots matching resources on an interactive map, with category filters, directions, and optional policy layers.
-
-| Category | What you get |
-|----------|----------------|
-| **SNAP retailers** | USDA FNS data; Mecklenburg County bundled cache plus live NC queries; store-type badges (supermarket vs convenience) |
-| **Food pantries** | NC 211, Feeding America ArcGIS, Food Bank CENC FoodFinder (cached JSON for CORS) |
-| **Free meals (all ages)** | NC 211 soup-kitchen data |
-| **Free meals (under 18)** | USDA Meals for Kids API (ArcGIS fallback) |
-| **WIC locations** | NC DHHS WIC Agency Directory → `data/wic-nc.json` |
-| **Drinking water** | OpenStreetMap fixtures plus public venues — community centers, shelters, government buildings, post offices, museums, campuses, transit stations, markets, hospitals — where water is typically available |
-| **Water utility offices** | Community water system offices (EPA SDWIS): who to call about a bill, a shutoff, or a boil-water advisory |
-| **Water bill help** | Curated utility programs plus all county DSS offices |
-| **Community health centers** | HRSA FQHCs and look-alikes — sliding scale, uninsured accepted |
-| **Free & charitable clinics** | NC Association of Free & Charitable Clinics member directory |
-| **Health departments** | All NC local health departments (NC DHHS) |
-| **Pharmacies** | CMS NPPES NPI Registry |
-| **Urgent care** | CMS NPPES NPI Registry |
-| **Hospitals & ER** | CMS Hospital General Information, with emergency-department flag |
-
-When pantry results are thin, the app points users to **[NC 211](https://nc211.org)** and **2-1-1** by phone. Provide maps and links—it does not enroll clients or deliver food.
-
-### Dashboards (Explorer)
-
-Selected from the **Dashboard** dropdown at the top of the sidebar. Switching
-dashboards swaps the filter set, the map overlay, and the stats bar; each
-dashboard remembers what you had toggled. Search location and radius are shared,
-so switching does not re-run the search.
-
-| Dashboard | Filters | Overlay |
-|---|---|---|
-| **Food Access** | SNAP, pantries, free meals (all ages), summer meals, CEP schools, WIC | Food Scarcity Tracker |
-| **Clean Water** | Drinking water, well testing, utility offices, bill help | Water Quality Tracker |
-| **Healthcare** | Health centers, free clinics, health departments, pharmacies, urgent care, hospitals & ER | *(none yet — care-access layers planned)* |
-
-**NC bus routes** sit outside the dashboards and stay available in all three.
-
-### Map layers (Explorer)
-
-- **Food Scarcity Tracker** — USDA Food Access Research Atlas (2019) on **2,195** NC census tracts; **353** USDA-designated food deserts highlighted
-- **Water Quality Tracker** — EPA SDWIS health-based violations by NC county
-- **Health Vulnerability Tracker** — CDC/ATSDR Social Vulnerability Index on **2,660** NC census tracts; each tract also carries the number of sliding-scale or no-cost providers Provide maps inside it. **434** of the most-vulnerable-quartile tracts have none.
-- **NC bus routes** — GTFS-derived statewide transit (**820** routes, **9,226** stops); nearest stop and walk time on popups when the layer is on
-
-### Caseworker-friendly actions
-
-- **Print list** — handout-ready resource list (branded for Provide)
-- **Copy link** — shareable URL preserves search state in the hash
-- **Google Maps** — directions from any marker
-
----
+The site is static HTML, CSS, and JavaScript with no build step and no server-side code. All data is bundled as JSON and GeoJSON files produced by the Node.js scripts in this repository. The project was built for the Congressional App Challenge by three North Carolina high school students (see Team).
 
 ## Pages
 
-| Page | File | Role |
-|------|------|------|
-| Landing | `index.html` | Mission, national & NC statistics, how-it-works, live map preview |
-| Explorer | `explorer.html` | Full dashboard: search, filters, map, results |
+| File | Purpose |
+|---|---|
+| `index.html` | Landing page: statistics, how it works, section previews |
+| `explorer.html` | Map explorer with the Food Access, Clean Water, and Healthcare dashboards |
+| `how-to.html` | User guide |
+| `about-us.html` | Team, methodology, and tools |
+| `volunteers.html` | Volunteering hub |
+| `volunteer-find.html` | Search for volunteer shifts near an address |
+| `volunteer-host.html` | Form for organizers to submit a listing |
+| `join-us.html` | Form to join the team |
+| `contact-us.html` | Contact form |
+| `sources.html` | Data sources and the date each bundled file was last updated |
+| `privacy.html` | Short explanation of what the site stores |
+| `privacy-policy.html` | Privacy policy |
+| `terms-of-service.html` | Terms of service |
 
----
+## Explorer
 
-## Data at a glance
+### Search
 
-Bundled caches (refresh via `scripts/` and `npm run`):
+- Input is a street address or a ZIP code. Addresses are geocoded with Photon (OpenStreetMap data); five-digit ZIP codes are resolved with Zippopotam.us. Locations outside North Carolina are rejected with a message. The browser's geolocation can be used instead of typing an address.
+- Radius: 2, 5, or 10 miles. Results are sorted by distance and show the walking time.
+- The search location, radius, dashboard, and filters are encoded in the URL hash, so a search can be shared by copying the link.
 
-| Dataset | File | Count (approx.) |
-|---------|------|-----------------|
-| SNAP (Mecklenburg) | `data/snap-mecklenburg.json` | 693 |
-| Food pantries | `data/nc211-food-pantries.json` | 502 |
-| Free meal / soup kitchens | `data/nc211-soup-kitchens.json` | 188 |
-| WIC clinics | `data/wic-nc.json` | 158 |
-| Food Bank CENC | `data/foodbankcenc-locations.json` | 549 |
-| Drinking water (OSM fixtures) | `data/water-access-nc.json` | 674 |
-| Water testing (county health) | `data/well-testing-nc.json` | 100 |
-| Water bill help (curated) | `data/water-assistance-nc.json` | 3 |
-| Libraries (inferred water) | `data/libraries-nc.json` | 393 |
-| Rec centers (inferred water) | `data/rec-centers-nc.json` | 49 |
-| Health satellites (testing) | `data/health-satellites-nc.json` | 9 |
-| Public venues (inferred water) | `data/public-venues-water-nc.json` | 3,679 |
-| Hospitals & health depts (inferred water) | `data/healthcare-water-nc.json` | 201 |
-| Water utility offices | `data/water-utility-offices-nc.json` | 141 |
-| County DSS offices (bill help) | `data/dss-offices-nc.json` | 90 |
-| Community health centers | `data/health-centers-nc.json` | 774 |
-| Pharmacies | `data/pharmacies-nc.json` | 2,872 |
-| Urgent care | `data/urgent-care-nc.json` | 354 |
-| Hospitals | `data/hospitals-nc.json` | 110 |
-| Local health departments | `data/health-departments-nc.json` | 96 |
-| Free & charitable clinics | `data/free-clinics-nc.json` | 58 |
-| Campus water (inferred) | `data/campus-water-nc.json` | 58 |
-| Food access overlay | `data/nc-food-desert.geojson` | 2,195 tracts (353 deserts) |
-| Water quality overlay | `data/nc-water-systems.geojson` | 100 counties |
-| Health vulnerability overlay | `data/nc-health-vulnerability.geojson` | 2,660 tracts |
-| NC transit | `data/gtfs-nc-routes.geojson` | 820 routes, 9,226 stops |
+### Dashboards
 
-At search time, live public APIs supplement caches (USDA ArcGIS, NC 211, Feeding America, summer meals, Overpass/OSM). Geocoding uses **Nominatim** (OpenStreetMap).
+Three dashboards share the search location and radius. Each has its own filters, its own map overlay, and its own statistics bar. The bus routes layer is available in all three.
 
-### Authoritative sources
+| Dashboard | Filters | Overlay |
+|---|---|---|
+| Food Access | SNAP retailers, food pantries, free meals (all ages), summer meals (under 18), CEP schools, WIC clinics, farmers markets that accept EBT | Food Scarcity Tracker |
+| Clean Water | Drinking water, well testing, utility offices, bill help. A toggle shows or hides unverified (inferred) locations | Water Quality Tracker |
+| Healthcare | Community health centers, free and charitable clinics, health departments, pharmacies, urgent care, hospitals and emergency rooms. A toggle shows or hides community-mapped locations that are not in a registry | Health Vulnerability Tracker |
 
-| Category | Source |
-|----------|--------|
-| SNAP | [USDA SNAP Retailer Locator](https://www.fns.usda.gov/snap/retailer-locator) / FNS ArcGIS |
-| Food pantries | [NC 211](https://nc211.org) · [Feeding America](https://www.feedingamerica.org/find-your-local-foodbank) · [Food Bank CENC FoodFinder](https://foodfinder.foodbankcenc.org/) |
-| Free meals (under 18) | [USDA Meals for Kids](https://www.fns.usda.gov/meals4kids) |
-| WIC | [NC DHHS WIC Agency Directory](https://www.ncdhhs.gov/) → parsed to `data/wic-nc.json` |
-| Drinking water access | [OpenStreetMap](https://www.openstreetmap.org/) via Overpass API (community-mapped fixtures) plus inferred venues (libraries, rec centers, campuses) clearly marked unverified |
-| Water testing | NC county health departments (`data/well-testing-nc.json`) |
-| Water bill help | Curated utility programs (`data/water-assistance-nc.json`) plus [NC DHHS local DSS directory](https://www.ncdhhs.gov/divisions/social-services/local-dss-directory); call 2-1-1 for broader coverage |
-| Water utility offices | [EPA Envirofacts SDWIS](https://data.epa.gov/efservice/) community water system records |
-| Food access | USDA Food Access Research Atlas 2019 + NC census tracts |
-| Water quality | [EPA Envirofacts SDWIS](https://www.epa.gov/enviro/envirofacts-data-service-api) (community water systems) |
-| Health vulnerability | [CDC/ATSDR SVI 2022](https://www.atsdr.cdc.gov/place-health/php/svi/) + Census TIGERweb 2020 tracts |
-| Transit | NC GTFS feeds |
-| Community health centers | [HRSA Health Center Service Delivery and LookAlike Sites](https://data.hrsa.gov/) |
-| Free & charitable clinics | [NC Association of Free & Charitable Clinics](https://ncafcc.org/our-clinics/) member directory |
-| Local health departments | [NC DHHS Division of Public Health](https://www.dph.ncdhhs.gov/contact/LHD) |
-| Pharmacies · urgent care | [CMS NPPES NPI Registry](https://npiregistry.cms.hhs.gov/) |
-| Hospitals | [CMS Hospital General Information](https://data.cms.gov/provider-data/dataset/xubh-q36u) |
+### Overlays
 
-Provide **aggregates and presents** public data; it is not a proprietary warehouse. Always defer to **2-1-1**, county DSS, and WIC enrollment for referrals beyond what the map shows.
+- Food Scarcity Tracker: USDA Food Access Research Atlas (2019) values for 2,195 census tracts. The 353 tracts that USDA flags as low income and low access (1 mile urban, 10 miles rural) are outlined.
+- Water Quality Tracker: EPA Safe Drinking Water Information System (SDWIS) health-based violations from the last three years, drawn on EPA community water system service area boundaries. The file has 1,921 polygons: 1,840 service areas plus 81 county polygons used where boundary coverage is missing or incomplete. 341 systems have at least one violation in the window. Clicking a polygon shows the system name, population served, counties, violation count, contaminants, and last violation date.
+- Health Vulnerability Tracker: CDC/ATSDR Social Vulnerability Index 2022 for 2,660 census tracts (19 have no score because their populations are too small). Each tract also carries the number of mapped safety-net providers inside it. Of the 661 tracts in the most vulnerable quartile, 434 contain no safety-net provider.
+- NC bus routes: 820 routes and 9,226 stops from GTFS feeds. With the layer on, each result shows the nearest stop to the search point and to the destination, with walking time. Walking time is computed at 20 minutes per mile. The bus time is a heuristic based on straight-line distance at 12 mph and does not use timetables.
 
----
+### Result details
 
-## Run locally
+- Open-now status is computed from the published hours string in Eastern time. Text that cannot be parsed is shown as "Hours vary - call ahead" rather than guessed.
+- Summer meal sites are marked active from June through August and CEP schools during the school year (September through May). Out-of-season sites are shown greyed, not hidden.
+- Each location has a details panel with phone, directions (a Google Maps link), copy address, and a save button. Saved places are kept in the browser only.
+- Print list produces a printable version of the current results.
+- The SNAP estimate ("Can I get SNAP?") compares household size and gross monthly income with the NC DHHS FNS 360.02 limits (200 percent of the poverty level, effective October 1, 2026) and links to ePASS. It is an estimate; eligibility is decided by the county Department of Social Services.
+- Dark mode and three text sizes are available.
+- When few pantry results are found, the Explorer points to NC 211 online and by phone (2-1-1).
 
-Static site—serve over HTTP so JSON/GeoJSON loads:
+## Data
+
+Counts are from the files in `data/` as of 2026-10-10. `sources.html` shows the date each file was last updated, read from `data/manifest.json`.
+
+### Food
+
+| File | Records | Source |
+|---|---|---|
+| `snap-nc.json` and `snap/` | 8,969 SNAP retailers statewide; 225 geohash-4 shards plus `snap/index.json` so the Explorer loads only nearby retailers | USDA FNS SNAP Retailer Locator (ArcGIS layer) |
+| `nc211-food-pantries.json` | 502 | NC 211 |
+| `nc211-soup-kitchens.json` | 188 | NC 211 |
+| `foodbankcenc-locations.json` | 548 | Food Bank of Central and Eastern North Carolina Food Finder |
+| `wic-nc.json` | 158 | NC DHHS WIC agency directory |
+| `summer-meals-nc.json` | 1,118 sites | NC DPI summer meal sites, with the USDA Summer Meals Site Finder as fill |
+| `cep-schools-nc.json` | 1,926 schools | NC DPI Community Eligibility Provision annual notification report |
+| `farmers-markets-ebt-nc.json` | 264 | USDA SNAP retailer file, store type farmers market. Incentive programs are attached only when the program operator names the market |
+| `snap-income-limits-nc.json` | income limit table | NC DHHS FNS 360.02, 200 percent of poverty, effective October 1, 2026 |
+
+### Water
+
+| File | Records | Source |
+|---|---|---|
+| `water-access-nc.json` | 674 | OpenStreetMap drinking water fixtures (Overpass API) |
+| `public-venues-water-nc.json` | 3,679 | OpenStreetMap public venues where water is typically available; inferred |
+| `libraries-nc.json` | 393 | North Carolina public library directory; inferred |
+| `rec-centers-nc.json` | 49 | City of Charlotte and City of Raleigh recreation center pages; inferred |
+| `campus-water-nc.json` | 58 | North Carolina Community College System campuses; inferred |
+| `parks-water-nc.json` | 59 | NC State Parks, Recreation.gov, and OpenStreetMap federal park data; inferred |
+| `rest-areas-nc.json` | 45 | NCDOT rest areas and welcome centers |
+| `healthcare-water-nc.json` | 201 | Hospitals and health departments re-expressed as water venues; derived from the health files below |
+| `well-testing-nc.json` | 100 | County health departments that test private well water |
+| `extension-offices-nc.json` | 101 | NC Cooperative Extension county centers |
+| `testing-labs-nc.json` | 46 | NC State Laboratory of Public Health and NC DEQ certified drinking water laboratory lists |
+| `health-satellites-nc.json` | 9 | County health department satellite clinics |
+| `water-utility-offices-nc.json` | 141 | EPA SDWIS community water systems matched to an office location |
+| `water-utility-contacts-nc.json` | contact lookup by PWSID | EPA SDWIS |
+| `dss-offices-nc.json` | 90 | NC DHHS county DSS directory |
+| `water-assistance-nc.json` | 3 | Utility bill assistance programs confirmed by the team |
+
+### Health
+
+| File | Records | Source |
+|---|---|---|
+| `health-centers-nc.json` | 774 | HRSA Health Center service delivery and look-alike sites |
+| `free-clinics-nc.json` | 58 | NC Association of Free and Charitable Clinics member directory |
+| `health-departments-nc.json` | 96 | NC DHHS Division of Public Health local health department directory |
+| `pharmacies-nc.json` | 2,872 | CMS NPPES NPI Registry |
+| `urgent-care-nc.json` | 354 | CMS NPPES NPI Registry |
+| `hospitals-nc.json` | 110 | CMS Hospital General Information |
+
+### Overlays and reference files
+
+| File | Contents | Source |
+|---|---|---|
+| `nc-food-desert.geojson` | 2,195 tracts, 353 flagged | USDA Food Access Research Atlas 2019 on 2010 census tract geometry |
+| `nc-water-systems.geojson` | 1,921 polygons: 1,840 service areas and 81 county fallbacks | EPA SDWIS violations joined by PWSID to EPA community water system service area boundaries |
+| `nc-health-vulnerability.geojson` | 2,660 tracts | CDC/ATSDR SVI 2022 with American Community Survey 2018-2022 variables; tract geometry from Census TIGERweb (2020) |
+| `gtfs-nc-routes.geojson` | 820 routes, 9,226 stops | GTFS feeds published by North Carolina transit agencies |
+| `nc-counties.geojson` | 100 counties | Census TIGERweb; used for county matching |
+| `volunteer-opportunities.json` | 71 published listings | Volunteer pipeline (see below) |
+| `manifest.json` | last-updated date per file | Built at deploy by `scripts/build-data-manifest.js` |
+
+Pipeline files that the site does not load: `nc-sites.json` (the merged food feed used by the coverage audit), the regional food bank feed caches (`metrolina.json`, `nwnc.json`, `senc.json`, `interfaith.json`, `manna-mobile.json`, `albemarle-mobile.json`, `vivery/`), `overrides.json`, `coverage-audit.json`, and `volunteer-pending.json` (unreviewed listings, excluded from deployment).
+
+### Live requests at search time
+
+Bundled files are the primary source. These requests run when a user searches and fall back to the bundled data if they fail:
+
+- Photon (photon.komoot.io) for address geocoding and Zippopotam.us for ZIP codes
+- USDA FNS ArcGIS SNAP retailer layer when a local shard is missing
+- NC 211 search API for pantries and free meals
+- Food Bank CENC Food Finder
+- Feeding America ArcGIS food bank layers
+- NC DPI and USDA summer meal layers, in season, when the bundled snapshot is empty
+- Overpass API (OpenStreetMap) for drinking water fixtures
+- Map tiles from OpenStreetMap and from CARTO (Voyager and Positron)
+
+## Methods
+
+- Bulk geocoding uses the Census Bureau batch geocoder (`src/lib/census-batch.js`) with a Nominatim second pass for addresses the Census geocoder cannot match (`src/lib/geocode-fallback.js`). Records that still cannot be placed are excluded rather than approximated.
+- Cross-provider deduplication (`src/lib/dedupe.js`) takes candidate pairs from geohash-6 cells and their neighbors. Distance is the primary gate; normalized name and address confirm a match. Records from the same feed merge only on their external ID.
+- Known non-food records are removed at load time (`src/lib/exclusions.js`). Manual corrections that must survive a re-fetch are applied from `data/overrides.json` (`src/lib/overrides.js`).
+- Feed refreshes write added, removed, and changed records to `data/history/<date>/` (`src/lib/feed-cache.js`).
+- Recurring distribution schedules are parsed conservatively (`src/lib/schedule.js`); unparseable text is kept as the original string rather than turned into a date.
+- Water locations carry a `verified` flag. OpenStreetMap-mapped fixtures are verified; libraries, recreation centers, campuses, parks, rest areas, and other public venues are inferred and labeled unverified in the popup.
+- Water quality is aggregated by community water system service area, not by county, so a user sees the system that serves their address. County polygons are used only where service area coverage is missing or below 50 percent (`scripts/prepare-water-quality.mjs`). Polygons are simplified with `@turf/simplify` and coordinates are rounded before writing.
+- The health vulnerability layer joins SVI 2022 themes with counts of mapped safety-net providers (health centers, free clinics, health departments) and other care sites inside each tract (`scripts/prepare-health-vulnerability.mjs`).
+- Overpass requests are retried with growing delays and every successful response is cached under `data/.cache/` (ignored by git), so an interrupted statewide fetch resumes where it stopped.
+
+## Volunteer listings
+
+`scripts/volunteers/run.mjs` collects shifts from the sources in `scripts/volunteers/sources.json`, validates and normalizes them, and publishes trusted listings to `data/volunteer-opportunities.json`. Listings from untrusted sources stay in `data/volunteer-pending.json`, which is removed before deployment.
+
+- Adapters: Galaxy Digital portals, CERVIS, iCal feeds, JSON-LD event markup, Idealist, and a fallback that reduces a page to text and asks Claude Haiku (Anthropic API) to extract only the shifts the page states. Every extracted item is schema-checked and malformed items are dropped.
+- Source discovery (`discover.mjs`) runs every third UTC day: the same model searches for public pages that list dated volunteer shifts at NC food, water, and health organizations; each candidate page is verified (`verify-org.mjs`) before it is appended as an untrusted source.
+- The pipeline runs daily at 10:17 UTC through GitHub Actions (`.github/workflows/volunteers.yml`), commits any data changes, and then triggers the deploy workflow.
+- Organizer submissions from `volunteer-host.html` are emailed to the team and reviewed by hand.
+- Aggregators that are deliberately not scraped, and why, are listed in `scripts/volunteers/README.md`.
+
+## Running locally
+
+Serve the repository over HTTP so the JSON and GeoJSON files load:
 
 ```bash
 python3 -m http.server 8080
-# Open http://localhost:8080/ (landing) or http://localhost:8080/explorer.html
 ```
 
-Deploy to **GitHub Pages** (Settings → Pages → `main`, `/ (root)`).
+Then open http://localhost:8080/ or http://localhost:8080/explorer.html. Node.js 20 or newer and `npm install` are needed only for the scripts below.
 
-### Refresh data (maintainers)
+## Refreshing data
+
+Each `npm run` script rewrites one or more files in `data/`. Scripts that geocode (pharmacies, hospitals, health departments, utilities, WIC) are slow because the Census batch geocoder and Nominatim are rate limited.
+
+| Area | Scripts |
+|---|---|
+| Food | `fetch-snap-nc`, `refresh-food-sources`, `parse-wic`, `retry-wic-geocode`, `fetch-summer-meals`, `fetch-cep-schools`, `fetch-farmers-markets-ebt`, `refresh-vivery`, `refresh-metrolina`, `refresh-nwnc`, `refresh-senc`, `refresh-interfaith`, `refresh-manna-mobile`, `refresh-albemarle-mobile`, `merge-all-sites`, `coverage-audit`, `prepare-food-desert` |
+| Water | `fetch-water-access`, `fetch-public-venues-water`, `fetch-libraries`, `fetch-rec-centers`, `fetch-campus-water`, `fetch-parks-water`, `fetch-rest-areas`, `fetch-well-testing`, `fetch-extension-offices`, `fetch-testing-labs`, `fetch-health-satellites`, `fetch-water-utilities`, `fetch-dss-offices`, `fetch-water-assistance`, `prepare-healthcare-water`, `prepare-water-quality` |
+| Health | `fetch-health-centers`, `fetch-free-clinics`, `fetch-health-departments`, `fetch-hospitals`, `fetch-pharmacies`, `fetch-urgent-care`, `prepare-health-vulnerability` |
+| Transit | `refresh-gtfs` |
+| Checks | `verify-snap-loader`, `test-charlotte-food`, `prove-summer-meals` |
+| Site | `stamp-assets`, `capture-explorer-preview`, `vendor:leaflet` |
+
+The OpenStreetMap fetchers issue statewide Overpass queries, and Overpass blocks an IP after a burst of them. Set `PROVIDE_OVERPASS_CACHE_ONLY=1` to run against `data/.cache/` without touching the network.
+
+## Tests
 
 ```bash
-# SNAP — Mecklenburg cache
-node scripts/refresh-snap-data.mjs
-
-# WIC — fetch PDF, parse, geocode (slow)
-npm run parse-wic
-npm run retry-wic-geocode   # fill geocode gaps after rate limits
-
-# Pantries & soup kitchens — NC 211 statewide hubs + Food Bank CENC
-npm run refresh-food-sources
-npm run test-charlotte-food
-
-# Food desert GeoJSON
-npm run prepare-food-desert
-
-# Water quality county choropleth (EPA SDWIS)
-npm run prepare-water-quality
-
-# Health vulnerability tracts (CDC SVI + provider counts)
-npm run prepare-health-vulnerability
-
-# Drinking water access points (OpenStreetMap / Overpass)
-npm run fetch-water-access
-
-# NC transit GeoJSON
-npm run refresh-gtfs
-
-# Public venues with likely drinking water (OpenStreetMap)
-npm run fetch-public-venues-water
-
-# Water utility offices + pwsid->phone lookup for the tracker popups (EPA SDWIS)
-npm run fetch-water-utilities
-
-# County DSS offices, the water bill help tier (NC DHHS)
-npm run fetch-dss-offices
-
-# Hospitals and health departments re-expressed as water venues (local, no network)
-npm run prepare-healthcare-water
-
-# Healthcare
-npm run fetch-health-centers      # HRSA FQHCs
-npm run fetch-health-departments  # NC DHHS local health departments
-npm run fetch-free-clinics        # NCAFCC member clinics
-npm run fetch-hospitals           # CMS, geocoded
-npm run fetch-pharmacies          # NPPES, geocoded (slow)
-npm run fetch-urgent-care         # NPPES, geocoded
+npm install && npm test                        # dedupe, schedule, and hours-status unit tests (Node test runner)
+cd scripts/volunteers && npm ci && node --test   # volunteer pipeline tests
 ```
 
-**Note on Overpass:** the OpenStreetMap fetchers issue statewide queries and
-Overpass will IP-block after a burst of them, sometimes for hours. Every
-successful class is cached under `data/.cache/`, so re-running the script picks
-up where it left off. `PROVIDE_OVERPASS_CACHE_ONLY=1` runs against the cache
-only, without touching the network.
+## Deployment
 
-Node dependencies are only required for these maintenance scripts, not for day-to-day browsing.
+- A push to `main` runs `.github/workflows/deploy.yml`, which builds `data/manifest.json`, removes `data/volunteer-pending.json`, and mirrors the repository to the web host over FTPS with lftp. Files deleted from the repository are deleted from the host. `.github/`, `scripts/`, and `node_modules/` are not uploaded.
+- Cloudflare caches CSS, JavaScript, and images in front of the host. `npm run stamp-assets` rewrites every local CSS and JavaScript URL in the HTML with a hash of the file contents; run it after editing CSS or JavaScript so a deploy is never masked by a cached asset. Image URLs (favicons, the logo, the explorer preview) carry `?v=` stamps that are changed by hand when the file changes.
 
----
+## Privacy and analytics
 
-## Deploying CSS or JS changes
+- There are no accounts and no server-side database. Search state lives in the URL. Saved places, display preferences, and the mobile tour flag are stored in the browser's localStorage.
+- Google Analytics (gtag.js) is loaded on every page for traffic measurement. See `privacy-policy.html`.
+- The contact, join, and volunteer listing forms post to Web3Forms, which emails the team. The Web3Forms access keys and the NC 211 API key are present in the client-side code.
 
-Cloudflare caches `style.css` for 7 days and the scripts for 4 hours, so a
-deploy can ship new HTML while the edge still serves old assets. That failure
-is confusing rather than obvious: markup for a new feature renders, but the
-code behind it is the previous build, so controls appear and do nothing.
+## Repository layout
 
-Every local CSS and JS reference is therefore linked with a hash of its
-contents (`app.js?v=<sha1>`).
-
-**After editing any CSS or JS, before committing:**
-
-```bash
-npm run stamp-assets
+```
+*.html                      pages (see Pages)
+app.js                      Explorer: map, filters, overlays, results, transit estimates
+data-sources.js             loading and fallback logic for every dataset and live source
+explorer-mobile.js          Explorer layout on small screens
+hours-status.js             open-now status from an hours string
+snap-estimate.js            SNAP eligibility estimate
+volunteer-find.js           volunteer search page
+other *.js                  one script per page feature (navigation, forms, preferences, tooltips)
+style.css                   all styles
+assets/                     images, partner logos, technology icons
+data/                       bundled datasets, SNAP shards, manifest
+scripts/                    data fetch and prepare scripts (Node.js)
+scripts/volunteers/         volunteer listing pipeline, adapters, fixtures, tests
+src/lib/                    shared pipeline library: dedupe, schedule, geocoding, Overpass client, feed caches
+src/providers/states/nc/    per-source providers for NC food feeds
+vendor/leaflet/             Leaflet 1.9.4
+.github/workflows/          deploy.yml, volunteers.yml
 ```
 
-The URL then changes exactly when the bytes change, and a deploy can never be
-masked by a stale cache entry. A date-based version is not enough: two changes
-on the same day reuse the query string. Vendored files under `vendor/` are
-skipped, since they're pinned.
+## Attribution
 
-## Tech stack
-
-- Vanilla HTML, CSS, JavaScript
-- [Leaflet](https://leafletjs.com/) (Explorer map)
-- D3 / TopoJSON (landing hero map only)
-- Nominatim, USDA FNS ArcGIS, Feeding America REST, NC 211 API
-- OpenStreetMap tiles
-
-**Privacy:** no backend database, no user accounts, no in-repo analytics; shareable state lives in the URL hash only.
-
----
-
-## Roadmap: NC first, then nationwide
-
-Today:
-
-- Search and validation are **North Carolina only** (addresses outside NC are rejected with a clear message).
-- SNAP bundled cache is **Mecklenburg County**; live USDA queries cover NC at runtime.
-- Pantries, meals, WIC, drinking water, food-desert, water-quality, and transit layers are **statewide NC**.
-
-Later:
-
-- Replicate the data-pipeline pattern (`scripts/`, per-state JSON caches, state-scoped APIs) for other states.
-- Generalize NC-specific layers (211, DHHS WIC, GTFS) behind state modules while keeping the same Explorer UX.
-
-The landing page and product copy reflect this: *started in North Carolina, expanding nationwide.*
-
----
+Map data is from OpenStreetMap contributors under the Open Database License. Tiles are served by OpenStreetMap and CARTO. Leaflet is used under the BSD 2-Clause license. Federal and state datasets (USDA, EPA, CDC/ATSDR, HRSA, CMS, Census Bureau, NC DHHS, NC DPI, NCDOT) are public data. NC 211, Feeding America, Food Bank of Central and Eastern North Carolina, and NCAFCC data are used as published by those organizations. Icons in the Explorer are from Lucide (ISC license). Fonts are DM Sans, Syne, and Allura from Google Fonts.
 
 ## Team
 
-Built by North Carolina high school students:
+- Alan Cai, North Carolina School of Science and Mathematics, class of 2027
+- Matthew Gervescu, Ballantyne Ridge High School, class of 2028
+- Sohum Vajaria, North Carolina School of Science and Mathematics, class of 2028
 
-- **Alan Cai** — NC School of Science and Mathematics, Class of 2027  
-- **Matthew Gervescu** — Ballantyne Ridge High School, Class of 2028  
-- **Sohum Vajaria** — NCSSM, Class of 2028  
+Contact: https://provide-nc.org/contact-us.html
 
-Origin: Charlotte / Mecklenburg County. Scope today: all of North Carolina.
+## License
 
-*Built for the People.*
-
-Made with ❤️ — Alan Cai NCSSM '27, Matthew Gervescu Ballantyne Ridge '28, Sohum Vajaria NCSSM '28
-
----
-
-## Links
-
-- **Live site:** (https://provide-nc.org/)
-- **Source:** (https://github.com/sohumvajaria/Provide)
+This repository does not yet include a license file. `package.json` declares ISC.

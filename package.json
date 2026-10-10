@@ -1,7 +1,7 @@
 {
   "name": "provide",
   "version": "1.0.0",
-  "description": "A web app that maps food resources in Charlotte, NC by ZIP code. **Provide** opens with a landing page (`index.html`) and interactive US map; the ZIP search tool lives on `explorer.html`.",
+  "description": "Free public web map of food, drinking water, and healthcare resources in North Carolina, with the data refresh scripts behind it.",
   "main": "app.js",
   "scripts": {
     "parse-wic": "node scripts/parse-wic.mjs",
@@ -52,20 +52,29 @@
     "prove-summer-meals": "node scripts/prove-summer-meals.mjs",
     "prepare-health-vulnerability": "node scripts/prepare-health-vulnerability.mjs",
     "stamp-assets": "node scripts/stamp-asset-versions.mjs",
-    "vendor:leaflet": "mkdir -p vendor/leaflet && cp node_modules/leaflet/dist/leaflet.js node_modules/leaflet/dist/leaflet.css vendor/leaflet/ && cp -r node_modules/leaflet/dist/images vendor/leaflet/"
+    "vendor:leaflet": "mkdir -p vendor/leaflet && cp node_modules/leaflet/dist/leaflet.js node_modules/leaflet/dist/leaflet.css vendor/leaflet/ && cp -r node_modules/leaflet/dist/images vendor/leaflet/",
+    "fetch-farmers-markets-ebt": "node scripts/fetch-farmers-markets-ebt.js",
+    "test": "node --test src/lib/dedupe.test.js src/lib/schedule.test.js hours-status.test.js"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/sohumvajaria/charlotte-food-access.git"
+    "url": "git+https://github.com/sohumvajaria/Provide.git"
   },
-  "keywords": [],
+  "keywords": [
+    "north-carolina",
+    "food-access",
+    "drinking-water",
+    "healthcare",
+    "map",
+    "leaflet"
+  ],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/sohumvajaria/charlotte-food-access/issues"
+    "url": "https://github.com/sohumvajaria/Provide/issues"
   },
-  "homepage": "https://github.com/sohumvajaria/charlotte-food-access#readme",
+  "homepage": "https://provide-nc.org/",
   "dependencies": {
     "@mapbox/geojson-rewind": "^0.5.2",
     "@turf/boolean-point-in-polygon": "^7.3.5",
