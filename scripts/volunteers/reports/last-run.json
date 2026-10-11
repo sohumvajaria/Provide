@@ -1,7 +1,7 @@
 {
-  "ranAt": "2026-10-10T15:52:39.307Z",
-  "rawTrusted": 503,
-  "lastSuccessfulRawTrusted": 503,
+  "ranAt": "2026-10-11T16:19:19.388Z",
+  "rawTrusted": 499,
+  "lastSuccessfulRawTrusted": 499,
   "aborted": null,
   "sources": [
     {
@@ -10,11 +10,10 @@
       "stale": false,
       "error": null,
       "raw": 78,
-      "valid": 16,
-      "published": 16,
+      "valid": 17,
+      "published": 17,
       "rejections": {
-        "full / no open spots": 61,
-        ">60 days": 1
+        "full / no open spots": 61
       }
     },
     {
@@ -35,11 +34,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 20,
+      "raw": 18,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "full / no open spots": 20
+        "full / no open spots": 18
       }
     },
     {
@@ -47,11 +46,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 117,
-      "valid": 11,
-      "published": 11,
+      "raw": 116,
+      "valid": 9,
+      "published": 9,
       "rejections": {
-        "full / no open spots": 106
+        "full / no open spots": 107
       }
     },
     {
@@ -71,12 +70,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 109,
-      "valid": 21,
-      "published": 21,
+      "raw": 108,
+      "valid": 23,
+      "published": 23,
       "rejections": {
-        "full / no open spots": 83,
-        ">60 days": 5
+        "full / no open spots": 82,
+        ">60 days": 3
       }
     },
     {
@@ -108,10 +107,10 @@
       "error": null,
       "raw": 40,
       "valid": 29,
-      "published": 22,
+      "published": 21,
       "rejections": {
         "other": 11,
-        "duplicate": 7
+        "duplicate": 8
       }
     },
     {
@@ -119,11 +118,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 5,
+      "raw": 74,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "court-ordered only": 5
+        "court-ordered only": 74
       }
     },
     {
@@ -131,10 +130,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 0,
+      "raw": 4,
       "valid": 0,
       "published": 0,
-      "rejections": {}
+      "rejections": {
+        "out of scope": 4
+      }
     },
     {
       "sourceId": "idealist-nc",
@@ -145,8 +146,8 @@
       "valid": 1,
       "published": 0,
       "rejections": {
-        "out of scope": 71,
-        "remote": 23,
+        "out of scope": 69,
+        "remote": 25,
         "no address": 10,
         "org score below 40": 1
       }
@@ -156,9 +157,9 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 21,
-      "valid": 21,
-      "published": 21,
+      "raw": 22,
+      "valid": 22,
+      "published": 22,
       "rejections": {}
     },
     {
@@ -178,12 +179,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 71,
+      "raw": 73,
       "valid": 38,
       "published": 38,
       "rejections": {
-        "other": 27,
-        "no address": 4,
+        "other": 30,
+        "no address": 3,
         "evidence quote missing": 2
       }
     },
@@ -193,10 +194,10 @@
       "stale": false,
       "error": null,
       "raw": 2,
-      "valid": 1,
-      "published": 1,
+      "valid": 0,
+      "published": 0,
       "rejections": {
-        "other": 1
+        "evidence quote missing": 2
       }
     }
   ],
@@ -434,11 +435,6 @@
     {
       "sourceId": "shfbm-weekday-inspect-sort",
       "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
@@ -672,13 +668,8 @@
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
-      "sourceId": "shfbm-saturday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect & Sort / Age 13 and up",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "shfbm-saturday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect & Sort / Age 13 and up",
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
@@ -2070,21 +2061,6 @@
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
       "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
@@ -2352,6 +2328,371 @@
       "reason": "court-ordered community service only"
     },
     {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "2026-2027 Crayons2Calculators-Shopping, Sorting & Counting Inventory",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "2026-2027 Crayons2Calculators-Shopping, Sorting & Counting Inventory",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "2026-2027 Crayons2Calculators-Shopping, Sorting & Counting Inventory",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "2026-2027 Crayons2Calculators-Shopping, Sorting & Counting Inventory",
+      "reason": "not food, water, or health"
+    },
+    {
       "sourceId": "idealist-nc",
       "title": "Helping Elders is Awesome!",
       "reason": "not food, water, or health"
@@ -2443,6 +2784,11 @@
     },
     {
       "sourceId": "idealist-nc",
+      "title": "Seeking a Substack Growth & Monetization Partner (Volunteer)",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
       "title": "NC Durham Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
       "reason": "not food, water, or health"
     },
@@ -2514,11 +2860,6 @@
     {
       "sourceId": "idealist-nc",
       "title": "Liberty Hospice- Volunteers Needed in Louisburg and Surrounding areas-Flexible Hours",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Join the Board of Directors at The Lupine Community School",
       "reason": "not food, water, or health"
     },
     {
@@ -2618,11 +2959,6 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Help Your Students Connect: Host an International Exchange Student!",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
       "title": "Wilmington Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
       "reason": "not food, water, or health"
     },
@@ -2718,8 +3054,13 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Patient Volunteer Opportunities- Fuquay Varina, Holly Springs and Surrounding areas",
+      "title": "Join the Board of Directors at The Lupine Community School",
       "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "National Chapter President",
+      "reason": "remote or virtual role"
     },
     {
       "sourceId": "idealist-nc",
@@ -2928,7 +3269,7 @@
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "Volunteer Drivers",
+      "title": "Neighborfood Express Volunteer Drivers",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-10-31T09:00:00-04:00"
     },
     {
@@ -3008,7 +3349,7 @@
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "Volunteer Drivers",
+      "title": "Neighborfood Express Volunteer Drivers",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-07T09:00:00-05:00"
     },
     {
@@ -3028,28 +3369,43 @@
     },
     {
       "sourceId": "table-chapel-hill",
+      "title": "Substitutes for Food Pantry Shifts",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-10T09:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Meals on Wheels Drivers",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-10T10:30:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Substitutes for Food Pantry Shifts",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-10T13:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
       "title": "TABLE: Volunteer Shifts",
       "reason": "no address"
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "TABLE: Volunteer Opportunities",
+      "title": "TABLE: Neighborfood Express Volunteer Drivers",
       "reason": "no address"
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "TABLE: Volunteer Drivers",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Volunteer Drivers",
+      "title": "TABLE: Neighborfood Express Volunteer Drivers",
       "reason": "no address"
     },
     {
       "sourceId": "catholic-charities-of-the-diocese-of-raleigh-fayetteville-fa",
-      "title": "Catholic Charities of the Diocese of Raleigh - Fayetteville: Tax Assistance VITA Volunteer",
-      "reason": "type \"other\" and no clear food, water, or health connection"
+      "title": "General Office Work - Food Pantry",
+      "reason": "model evidence quote not found on page"
+    },
+    {
+      "sourceId": "catholic-charities-of-the-diocese-of-raleigh-fayetteville-fa",
+      "title": "Tax Assistance (VITA) Volunteer",
+      "reason": "model evidence quote not found on page"
     },
     {
       "sourceId": "idealist-nc",
@@ -3090,6 +3446,11 @@
       "sourceId": "samaritan-ministries-winston-salem",
       "title": "Samaritan Ministries: Lunch Shift",
       "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20261020-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries: Lunch Shift",
+      "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20261021-0900 (same place and time at another listing)"
     },
     {
       "sourceId": "shfbm-senior-box-packing",
