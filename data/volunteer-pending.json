@@ -1,215 +1,7 @@
 {
-  "updated": "2026-10-14",
+  "updated": "2026-10-15",
   "note": "Auto-discovered listings awaiting human review. This file is never deployed. Approve with: node scripts/volunteers/approve.mjs <id|--all>",
   "opportunities": [
-    {
-      "id": "table-substitutes-for-food-pantry-shifts-hillsborough-20261014-1300",
-      "name": "TABLE: Substitutes for Food Pantry Shifts",
-      "description": "Receive donations and pack orders for recipients.",
-      "type": "pantry",
-      "address": "300 Millstone Drive, Hillsborough",
-      "lat": 36.0512,
-      "lng": -79.0978,
-      "city": "Hillsborough",
-      "scheduleSummary": "Wednesday, October 14 · 1:00 PM – 5:00 PM",
-      "scheduleStart": "2026-10-14T13:00:00-04:00",
-      "scheduleEnd": "2026-10-14T17:00:00-04:00",
-      "timeOfDay": "afternoon",
-      "dayType": "weekday",
-      "contactName": "Kay",
-      "contactEmail": "ocimsrm@embarqmail.com",
-      "contactPhone": "",
-      "website": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "notes": "",
-      "seriesId": "table-substitutes-for-food-pantry-shifts-monday-tuesday-wednesday-thursday-friday-1-13-00-17-00",
-      "recurrenceSummary": "Every weekday · 1-5 PM",
-      "source": "auto",
-      "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
-    },
-    {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261014-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
-      "description": "Help with meal prep and serving, then assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes.",
-      "type": "meal-service",
-      "address": "1863 Capital Blvd., Raleigh",
-      "lat": 35.804,
-      "lng": -78.6182,
-      "city": "Raleigh",
-      "scheduleSummary": "Wednesday, October 14 · 4:30 PM – 7:00 PM",
-      "scheduleStart": "2026-10-14T16:30:00-04:00",
-      "scheduleEnd": "2026-10-14T19:00:00-04:00",
-      "timeOfDay": "afternoon",
-      "dayType": "weekday",
-      "contactName": "Rosemary Weber",
-      "contactEmail": "rosemary.weber@uss.salvationarmy.org",
-      "contactPhone": "(919) 390-6732",
-      "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
-      "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
-      "source": "auto",
-      "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
-    },
-    {
-      "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20261015-0830",
-      "name": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "description": "Help with heavy lifting tasks in the kitchen, assisting kitchen staff with putting food boxes into refrigerator and/or freezer on truck delivery days.",
-      "type": "packing",
-      "address": "1863 Capital Blvd., Raleigh",
-      "lat": 35.804,
-      "lng": -78.6182,
-      "city": "Raleigh",
-      "scheduleSummary": "Thursday, October 15 · 8:30 AM – 11:00 AM",
-      "scheduleStart": "2026-10-15T08:30:00-04:00",
-      "scheduleEnd": "2026-10-15T11:00:00-04:00",
-      "timeOfDay": "morning",
-      "dayType": "weekday",
-      "contactName": "Rosemary Weber",
-      "contactEmail": "rosemary.weber@uss.salvationarmy.org",
-      "contactPhone": "(919) 390-6732",
-      "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-tuesday-wednesday-thursday-1-08-30-11-00",
-      "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
-      "source": "auto",
-      "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
-    },
-    {
-      "id": "table-substitutes-for-food-pantry-shifts-hillsborough-20261015-0900",
-      "name": "TABLE: Substitutes for Food Pantry Shifts",
-      "description": "Receive donations and pack orders for recipients.",
-      "type": "pantry",
-      "address": "300 Millstone Drive, Hillsborough",
-      "lat": 36.0512,
-      "lng": -79.0978,
-      "city": "Hillsborough",
-      "scheduleSummary": "Thursday, October 15 · 9:00 AM – 1:00 PM",
-      "scheduleStart": "2026-10-15T09:00:00-04:00",
-      "scheduleEnd": "2026-10-15T13:00:00-04:00",
-      "timeOfDay": "morning",
-      "dayType": "weekday",
-      "contactName": "Kay",
-      "contactEmail": "ocimsrm@embarqmail.com",
-      "contactPhone": "",
-      "website": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "notes": "",
-      "seriesId": "table-substitutes-for-food-pantry-shifts-monday-tuesday-wednesday-thursday-friday-1-09-00-13-00",
-      "recurrenceSummary": "Every weekday · 9 AM-1 PM",
-      "source": "auto",
-      "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
-    },
-    {
-      "id": "salvation-army-wake-county-center-of-hope-food-pantry-prep-and-packing-raleigh-20261015-0930",
-      "name": "Salvation Army - Wake County Center of Hope: Food Pantry Prep and Packing",
-      "description": "Assist Crisis Case Manager with packing groceries for families in need and distributing groceries, plus help with clean up.",
-      "type": "packing",
-      "address": "1863 Capital Blvd., Raleigh",
-      "lat": 35.804,
-      "lng": -78.6182,
-      "city": "Raleigh",
-      "scheduleSummary": "Thursday, October 15 · 9:30 AM – 2:00 PM",
-      "scheduleStart": "2026-10-15T09:30:00-04:00",
-      "scheduleEnd": "2026-10-15T14:00:00-04:00",
-      "timeOfDay": "morning",
-      "dayType": "weekday",
-      "contactName": "Rosemary Weber",
-      "contactEmail": "rosemary.weber@uss.salvationarmy.org",
-      "contactPhone": "(919) 390-6732",
-      "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-food-pantry-prep-and-packing-tuesday-thursday-1-09-30-14-00",
-      "recurrenceSummary": "Tuesday, Thursday · 9:30 AM-2 PM",
-      "source": "auto",
-      "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
-    },
-    {
-      "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261015-1000",
-      "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
-      "type": "delivery",
-      "address": "153 N. Church Street, Rocky Mount, NC",
-      "lat": 35.9437,
-      "lng": -77.7965,
-      "city": "Rocky Mount",
-      "scheduleSummary": "Thursday, October 15 · 10:00 AM – 12:00 PM",
-      "scheduleStart": "2026-10-15T10:00:00-04:00",
-      "scheduleEnd": "2026-10-15T12:00:00-04:00",
-      "timeOfDay": "morning",
-      "dayType": "weekday",
-      "contactName": "Jan Warren",
-      "contactEmail": "jan@mowrmt.org",
-      "contactPhone": "(252) 446-4336",
-      "website": "https://www.trinityrm.org/mow",
-      "notes": "",
-      "seriesId": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-monday-tuesday-wednesday-thursday-1-10-00-12-00",
-      "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
-      "source": "auto",
-      "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
-    },
-    {
-      "id": "meals-on-wheels-wake-county-volunteer-meal-delivery-drivers-raleigh-20261015-1000",
-      "name": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
-      "description": "Meals on Wheels volunteers deliver hot meals to homebound seniors. Each route has about 8 to 12 stops and takes approximately 60 to 90 minutes to complete. Volunteers pick-up the meals in thermal bags and coolers at one of our 11 convenient pick-up locations located throughout Wake County. Each route comes with complete, turn by turn directions to each stop.",
-      "type": "delivery",
-      "address": "1001 Blair Dr Suite 100, Raleigh, NC 27603",
-      "lat": 35.7703,
-      "lng": -78.6652,
-      "city": "Raleigh",
-      "scheduleSummary": "Thursday, October 15 · 10:00 AM – 12:30 PM",
-      "scheduleStart": "2026-10-15T10:00:00-04:00",
-      "scheduleEnd": "2026-10-15T12:30:00-04:00",
-      "timeOfDay": "morning",
-      "dayType": "weekday",
-      "contactName": "Jill Straight",
-      "contactEmail": "volunteer@wakemow.org",
-      "contactPhone": "(919) 256-3896",
-      "website": "https://www.wakemow.org",
-      "notes": "",
-      "seriesId": "meals-on-wheels-wake-county-volunteer-meal-delivery-drivers-monday-tuesday-wednesday-thursday-friday-1-10-00-12-30",
-      "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
-      "source": "auto",
-      "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
-    },
-    {
-      "id": "table-meals-on-wheels-drivers-hillsborough-20261015-1030",
-      "name": "TABLE: Meals on Wheels Drivers",
-      "description": "Pick up meals and deliver routes. Volunteers use their own cars. Routes take about 1 hour.",
-      "type": "delivery",
-      "address": "300 Millstone Drive, Hillsborough",
-      "lat": 36.0512,
-      "lng": -79.0978,
-      "city": "Hillsborough",
-      "scheduleSummary": "Thursday, October 15 · 10:30 AM – 11:30 AM",
-      "scheduleStart": "2026-10-15T10:30:00-04:00",
-      "scheduleEnd": "2026-10-15T11:30:00-04:00",
-      "timeOfDay": "morning",
-      "dayType": "weekday",
-      "contactName": "Kay",
-      "contactEmail": "ocimsrm@embarqmail.com",
-      "contactPhone": "",
-      "website": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "notes": "",
-      "seriesId": "table-meals-on-wheels-drivers-monday-tuesday-wednesday-thursday-friday-1-10-30-11-30",
-      "recurrenceSummary": "Every weekday · 10:30 AM-11:30 AM",
-      "source": "auto",
-      "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
-    },
     {
       "id": "table-substitutes-for-food-pantry-shifts-hillsborough-20261015-1300",
       "name": "TABLE: Substitutes for Food Pantry Shifts",
@@ -233,12 +25,12 @@
       "recurrenceSummary": "Every weekday · 1-5 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261015-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261015-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
       "description": "Help with meal prep and serving, then assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
@@ -255,11 +47,11 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -285,13 +77,13 @@
       "recurrenceSummary": "Every weekday · 9 AM-1 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261016-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -311,7 +103,7 @@
       "recurrenceSummary": "Every Friday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -337,7 +129,7 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -363,7 +155,7 @@
       "recurrenceSummary": "Every weekday · 10:30 AM-11:30 AM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -389,12 +181,12 @@
       "recurrenceSummary": "Every weekday · 1-5 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261016-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261016-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
       "description": "Help with meal prep and serving, then assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
@@ -411,11 +203,11 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -441,13 +233,13 @@
       "recurrenceSummary": "Every weekday · 9 AM-1 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261019-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -467,7 +259,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -493,7 +285,7 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -519,7 +311,7 @@
       "recurrenceSummary": "Every weekday · 10:30 AM-11:30 AM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -545,12 +337,12 @@
       "recurrenceSummary": "Every weekday · 1-5 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261019-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261019-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
       "description": "Help with meal prep and serving, then assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
@@ -567,11 +359,11 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -597,7 +389,7 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -623,7 +415,7 @@
       "recurrenceSummary": "Every weekday · 9 AM-1 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -649,13 +441,13 @@
       "recurrenceSummary": "Tuesday, Thursday · 9:30 AM-2 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261020-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -675,7 +467,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -701,7 +493,7 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -727,7 +519,7 @@
       "recurrenceSummary": "Every weekday · 10:30 AM-11:30 AM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -753,12 +545,12 @@
       "recurrenceSummary": "Every weekday · 1-5 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261020-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261020-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
       "description": "Help with meal prep and serving, then assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
@@ -775,11 +567,11 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -805,7 +597,7 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -831,13 +623,13 @@
       "recurrenceSummary": "Every weekday · 9 AM-1 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261021-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -857,7 +649,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -883,7 +675,7 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -909,7 +701,7 @@
       "recurrenceSummary": "Every weekday · 10:30 AM-11:30 AM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -935,12 +727,12 @@
       "recurrenceSummary": "Every weekday · 1-5 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261021-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261021-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
       "description": "Help with meal prep and serving, then assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
@@ -957,11 +749,11 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -987,7 +779,7 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -1013,7 +805,7 @@
       "recurrenceSummary": "Every weekday · 9 AM-1 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1039,13 +831,13 @@
       "recurrenceSummary": "Tuesday, Thursday · 9:30 AM-2 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261022-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -1065,7 +857,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1091,7 +883,7 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1117,7 +909,7 @@
       "recurrenceSummary": "Every weekday · 10:30 AM-11:30 AM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1143,12 +935,12 @@
       "recurrenceSummary": "Every weekday · 1-5 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261022-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261022-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
       "description": "Help with meal prep and serving, then assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
@@ -1165,11 +957,11 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -1195,13 +987,13 @@
       "recurrenceSummary": "Every weekday · 9 AM-1 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261023-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -1221,7 +1013,7 @@
       "recurrenceSummary": "Every Friday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1247,7 +1039,7 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1273,7 +1065,7 @@
       "recurrenceSummary": "Every weekday · 10:30 AM-11:30 AM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1299,12 +1091,12 @@
       "recurrenceSummary": "Every weekday · 1-5 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261023-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261023-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
       "description": "Help with meal prep and serving, then assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
@@ -1321,11 +1113,11 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -1351,13 +1143,13 @@
       "recurrenceSummary": "Every weekday · 9 AM-1 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261026-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -1377,7 +1169,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1403,7 +1195,7 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1429,7 +1221,7 @@
       "recurrenceSummary": "Every weekday · 10:30 AM-11:30 AM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1455,12 +1247,12 @@
       "recurrenceSummary": "Every weekday · 1-5 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261026-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261026-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
       "description": "Help with meal prep and serving, then assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
@@ -1477,11 +1269,11 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -1507,7 +1299,7 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -1533,7 +1325,7 @@
       "recurrenceSummary": "Every weekday · 9 AM-1 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1559,13 +1351,13 @@
       "recurrenceSummary": "Tuesday, Thursday · 9:30 AM-2 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261027-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -1585,7 +1377,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1611,7 +1403,7 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1637,7 +1429,7 @@
       "recurrenceSummary": "Every weekday · 10:30 AM-11:30 AM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1663,12 +1455,12 @@
       "recurrenceSummary": "Every weekday · 1-5 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261027-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261027-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
       "description": "Help with meal prep and serving, then assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
@@ -1685,11 +1477,11 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -1715,7 +1507,7 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -1741,13 +1533,13 @@
       "recurrenceSummary": "Every weekday · 9 AM-1 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261028-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -1767,7 +1559,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1793,7 +1585,7 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1819,7 +1611,7 @@
       "recurrenceSummary": "Every weekday · 10:30 AM-11:30 AM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1845,12 +1637,12 @@
       "recurrenceSummary": "Every weekday · 1-5 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261028-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261028-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
       "description": "Help with meal prep and serving, then assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
@@ -1867,11 +1659,11 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -1897,7 +1689,7 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -1923,7 +1715,7 @@
       "recurrenceSummary": "Every weekday · 9 AM-1 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1949,13 +1741,13 @@
       "recurrenceSummary": "Tuesday, Thursday · 9:30 AM-2 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261029-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -1975,7 +1767,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -2001,7 +1793,7 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -2027,7 +1819,7 @@
       "recurrenceSummary": "Every weekday · 10:30 AM-11:30 AM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -2053,12 +1845,12 @@
       "recurrenceSummary": "Every weekday · 1-5 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261029-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261029-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
       "description": "Help with meal prep and serving, then assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
@@ -2075,11 +1867,11 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -2105,13 +1897,13 @@
       "recurrenceSummary": "Every weekday · 9 AM-1 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261030-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -2131,7 +1923,7 @@
       "recurrenceSummary": "Every Friday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -2157,7 +1949,7 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -2183,7 +1975,7 @@
       "recurrenceSummary": "Every weekday · 10:30 AM-11:30 AM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -2209,12 +2001,12 @@
       "recurrenceSummary": "Every weekday · 1-5 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261030-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261030-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
       "description": "Help with meal prep and serving, then assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
@@ -2231,17 +2023,43 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
+    },
+    {
+      "id": "table-substitutes-for-food-pantry-shifts-hillsborough-20261102-0900",
+      "name": "TABLE: Substitutes for Food Pantry Shifts",
+      "description": "Receive donations and pack orders for recipients.",
+      "type": "pantry",
+      "address": "300 Millstone Drive, Hillsborough",
+      "lat": 36.0512,
+      "lng": -79.0978,
+      "city": "Hillsborough",
+      "scheduleSummary": "Monday, November 2 · 9:00 AM – 1:00 PM",
+      "scheduleStart": "2026-11-02T09:00:00-05:00",
+      "scheduleEnd": "2026-11-02T13:00:00-05:00",
+      "timeOfDay": "morning",
+      "dayType": "weekday",
+      "contactName": "Kay",
+      "contactEmail": "ocimsrm@embarqmail.com",
+      "contactPhone": "",
+      "website": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
+      "notes": "",
+      "seriesId": "table-substitutes-for-food-pantry-shifts-monday-tuesday-wednesday-thursday-friday-1-09-00-13-00",
+      "recurrenceSummary": "Every weekday · 9 AM-1 PM",
+      "source": "auto",
+      "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
+      "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261102-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -2261,7 +2079,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -2287,12 +2105,64 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261102-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
+      "id": "table-meals-on-wheels-drivers-hillsborough-20261102-1030",
+      "name": "TABLE: Meals on Wheels Drivers",
+      "description": "Pick up meals and deliver routes. Volunteers use their own cars. Routes take about 1 hour.",
+      "type": "delivery",
+      "address": "300 Millstone Drive, Hillsborough",
+      "lat": 36.0512,
+      "lng": -79.0978,
+      "city": "Hillsborough",
+      "scheduleSummary": "Monday, November 2 · 10:30 AM – 11:30 AM",
+      "scheduleStart": "2026-11-02T10:30:00-05:00",
+      "scheduleEnd": "2026-11-02T11:30:00-05:00",
+      "timeOfDay": "morning",
+      "dayType": "weekday",
+      "contactName": "Kay",
+      "contactEmail": "ocimsrm@embarqmail.com",
+      "contactPhone": "",
+      "website": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
+      "notes": "",
+      "seriesId": "table-meals-on-wheels-drivers-monday-tuesday-wednesday-thursday-friday-1-10-30-11-30",
+      "recurrenceSummary": "Every weekday · 10:30 AM-11:30 AM",
+      "source": "auto",
+      "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
+      "verifiedVia": "Nonprofit registry · 2 independent sources"
+    },
+    {
+      "id": "table-substitutes-for-food-pantry-shifts-hillsborough-20261102-1300",
+      "name": "TABLE: Substitutes for Food Pantry Shifts",
+      "description": "Receive donations and pack orders for recipients.",
+      "type": "pantry",
+      "address": "300 Millstone Drive, Hillsborough",
+      "lat": 36.0512,
+      "lng": -79.0978,
+      "city": "Hillsborough",
+      "scheduleSummary": "Monday, November 2 · 1:00 PM – 5:00 PM",
+      "scheduleStart": "2026-11-02T13:00:00-05:00",
+      "scheduleEnd": "2026-11-02T17:00:00-05:00",
+      "timeOfDay": "afternoon",
+      "dayType": "weekday",
+      "contactName": "Kay",
+      "contactEmail": "ocimsrm@embarqmail.com",
+      "contactPhone": "",
+      "website": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
+      "notes": "",
+      "seriesId": "table-substitutes-for-food-pantry-shifts-monday-tuesday-wednesday-thursday-friday-1-13-00-17-00",
+      "recurrenceSummary": "Every weekday · 1-5 PM",
+      "source": "auto",
+      "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
+      "verifiedVia": "Nonprofit registry · 2 independent sources"
+    },
+    {
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261102-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
       "description": "Help with meal prep and serving, then assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
@@ -2309,11 +2179,11 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -2339,7 +2209,7 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -2365,13 +2235,13 @@
       "recurrenceSummary": "Tuesday, Thursday · 9:30 AM-2 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261103-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -2391,7 +2261,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -2417,12 +2287,12 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261103-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261103-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
       "description": "Help with meal prep and serving, then assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
@@ -2439,11 +2309,11 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -2469,13 +2339,13 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261104-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -2495,7 +2365,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -2521,12 +2391,12 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261104-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261104-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
       "description": "Help with meal prep and serving, then assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
@@ -2543,11 +2413,11 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -2573,7 +2443,7 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -2599,13 +2469,13 @@
       "recurrenceSummary": "Tuesday, Thursday · 9:30 AM-2 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261105-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -2625,7 +2495,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -2651,12 +2521,12 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261105-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261105-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
       "description": "Help with meal prep and serving, then assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
@@ -2673,17 +2543,17 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261106-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -2703,7 +2573,7 @@
       "recurrenceSummary": "Every Friday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -2729,12 +2599,12 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261106-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261106-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
       "description": "Help with meal prep and serving, then assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
@@ -2751,17 +2621,17 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261109-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -2781,7 +2651,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -2807,12 +2677,12 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261109-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261109-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
       "description": "Help with meal prep and serving, then assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
@@ -2829,11 +2699,11 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -2859,7 +2729,7 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -2885,13 +2755,13 @@
       "recurrenceSummary": "Tuesday, Thursday · 9:30 AM-2 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261110-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -2911,7 +2781,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -2937,12 +2807,12 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261110-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261110-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
       "description": "Help with meal prep and serving, then assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
@@ -2959,11 +2829,11 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -2989,13 +2859,13 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261111-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -3015,7 +2885,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -3041,13 +2911,91 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
+    },
+    {
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261111-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
+      "description": "Help with meal prep and serving, then assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes.",
+      "type": "meal-service",
+      "address": "1863 Capital Blvd., Raleigh",
+      "lat": 35.804,
+      "lng": -78.6182,
+      "city": "Raleigh",
+      "scheduleSummary": "Wednesday, November 11 · 4:30 PM – 7:00 PM",
+      "scheduleStart": "2026-11-11T16:30:00-05:00",
+      "scheduleEnd": "2026-11-11T19:00:00-05:00",
+      "timeOfDay": "afternoon",
+      "dayType": "weekday",
+      "contactName": "Rosemary Weber",
+      "contactEmail": "rosemary.weber@uss.salvationarmy.org",
+      "contactPhone": "(919) 390-6732",
+      "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
+      "notes": "",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
+      "source": "auto",
+      "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
+      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+    },
+    {
+      "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20261112-0830",
+      "name": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
+      "description": "Help with heavy lifting tasks in the kitchen, assisting kitchen staff with putting food boxes into refrigerator and/or freezer on truck delivery days.",
+      "type": "packing",
+      "address": "1863 Capital Blvd., Raleigh",
+      "lat": 35.804,
+      "lng": -78.6182,
+      "city": "Raleigh",
+      "scheduleSummary": "Thursday, November 12 · 8:30 AM – 11:00 AM",
+      "scheduleStart": "2026-11-12T08:30:00-05:00",
+      "scheduleEnd": "2026-11-12T11:00:00-05:00",
+      "timeOfDay": "morning",
+      "dayType": "weekday",
+      "contactName": "Rosemary Weber",
+      "contactEmail": "rosemary.weber@uss.salvationarmy.org",
+      "contactPhone": "(919) 390-6732",
+      "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
+      "notes": "",
+      "seriesId": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-tuesday-wednesday-thursday-1-08-30-11-00",
+      "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
+      "source": "auto",
+      "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
+      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+    },
+    {
+      "id": "salvation-army-wake-county-center-of-hope-food-pantry-prep-and-packing-raleigh-20261112-0930",
+      "name": "Salvation Army - Wake County Center of Hope: Food Pantry Prep and Packing",
+      "description": "Assist Crisis Case Manager with packing groceries for families in need and distributing groceries, plus help with clean up.",
+      "type": "packing",
+      "address": "1863 Capital Blvd., Raleigh",
+      "lat": 35.804,
+      "lng": -78.6182,
+      "city": "Raleigh",
+      "scheduleSummary": "Thursday, November 12 · 9:30 AM – 2:00 PM",
+      "scheduleStart": "2026-11-12T09:30:00-05:00",
+      "scheduleEnd": "2026-11-12T14:00:00-05:00",
+      "timeOfDay": "morning",
+      "dayType": "weekday",
+      "contactName": "Rosemary Weber",
+      "contactEmail": "rosemary.weber@uss.salvationarmy.org",
+      "contactPhone": "(919) 390-6732",
+      "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
+      "notes": "",
+      "seriesId": "salvation-army-wake-county-center-of-hope-food-pantry-prep-and-packing-tuesday-thursday-1-09-30-14-00",
+      "recurrenceSummary": "Tuesday, Thursday · 9:30 AM-2 PM",
+      "source": "auto",
+      "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
+      "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261112-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -3067,7 +3015,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -3093,13 +3041,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261113-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
+      "description": "Deliver hot meals to homebound senior citizens in Rocky Mount. Routes take approximately one hour to service. Usually two volunteers work together per route.",
       "type": "delivery",
       "address": "153 N. Church Street, Rocky Mount, NC",
       "lat": 35.9437,
@@ -3119,7 +3067,7 @@
       "recurrenceSummary": "Every Friday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -3145,13 +3093,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "catholic-charities-of-the-diocese-of-raleigh-fayetteville-food-pantry-volunteer-general-office-work-fayetteville-ongoing",
-      "name": "Catholic Charities of the Diocese of Raleigh - Fayetteville: Food Pantry Volunteer - General Office Work",
-      "description": "Working in the food pantry including stocking shelves with food, organizing and implementing logistics for food donations and distribution",
+      "id": "catholic-charities-of-the-diocese-of-raleigh-fayetteville-general-office-work-food-pantry-fayetteville-ongoing",
+      "name": "Catholic Charities of the Diocese of Raleigh - Fayetteville: General Office Work - Food Pantry",
+      "description": "Responsibilities include: filing, reception, working in the food pantry (stocking shelves with food, organizing and implementing logistics for food donations and distribution), entering data, and organizing donated clothes.",
       "type": "pantry",
       "address": "726 Ramsey St., Suites 10 & 11, Fayetteville, NC 28301",
       "lat": 35.0637,
@@ -3169,7 +3117,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://www.catholiccharitiesraleigh.org/locations/fayetteville-newton-grove-regions/",
-      "verifiedAt": "2026-10-14T15:07:29.254Z",
+      "verifiedAt": "2026-10-15T15:01:14.835Z",
       "verifiedVia": "Org website · 2 independent sources"
     }
   ]
