@@ -1,7 +1,7 @@
 {
-  "ranAt": "2026-10-15T15:01:14.835Z",
-  "rawTrusted": 479,
-  "lastSuccessfulRawTrusted": 479,
+  "ranAt": "2026-10-16T14:51:01.851Z",
+  "rawTrusted": 471,
+  "lastSuccessfulRawTrusted": 471,
   "aborted": null,
   "sources": [
     {
@@ -9,11 +9,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 74,
-      "valid": 7,
-      "published": 7,
+      "raw": 72,
+      "valid": 2,
+      "published": 2,
       "rejections": {
-        "full / no open spots": 67
+        "full / no open spots": 70
       }
     },
     {
@@ -34,10 +34,10 @@
       "stale": false,
       "error": null,
       "raw": 18,
-      "valid": 3,
-      "published": 3,
+      "valid": 4,
+      "published": 4,
       "rejections": {
-        "full / no open spots": 13,
+        "full / no open spots": 12,
         ">60 days": 2
       }
     },
@@ -46,13 +46,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 112,
-      "valid": 14,
-      "published": 13,
+      "raw": 110,
+      "valid": 11,
+      "published": 11,
       "rejections": {
-        "full / no open spots": 97,
-        ">60 days": 1,
-        "duplicate": 1
+        "full / no open spots": 98,
+        ">60 days": 1
       }
     },
     {
@@ -60,11 +59,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 112,
-      "valid": 1,
-      "published": 1,
+      "raw": 110,
+      "valid": 4,
+      "published": 4,
       "rejections": {
-        "full / no open spots": 111
+        "full / no open spots": 106
       }
     },
     {
@@ -72,11 +71,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 104,
-      "valid": 23,
-      "published": 23,
+      "raw": 102,
+      "valid": 22,
+      "published": 22,
       "rejections": {
-        "full / no open spots": 74,
+        "full / no open spots": 73,
         ">60 days": 7
       }
     },
@@ -132,23 +131,25 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 0,
+      "raw": 8,
       "valid": 0,
       "published": 0,
-      "rejections": {}
+      "rejections": {
+        "out of scope": 8
+      }
     },
     {
       "sourceId": "idealist-nc",
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 97,
+      "raw": 89,
       "valid": 1,
       "published": 0,
       "rejections": {
-        "out of scope": 51,
-        "remote": 28,
-        "no address": 17,
+        "out of scope": 52,
+        "remote": 27,
+        "no address": 9,
         "org score below 40": 1
       }
     },
@@ -157,9 +158,9 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 21,
-      "valid": 21,
-      "published": 21,
+      "raw": 20,
+      "valid": 20,
+      "published": 20,
       "rejections": {}
     },
     {
@@ -179,13 +180,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 76,
+      "raw": 70,
       "valid": 37,
       "published": 37,
       "rejections": {
-        "other": 29,
-        "no address": 9,
-        "evidence quote missing": 1
+        "other": 26,
+        "no address": 7
       }
     },
     {
@@ -194,10 +194,10 @@
       "stale": false,
       "error": null,
       "raw": 2,
-      "valid": 1,
-      "published": 1,
+      "valid": 0,
+      "published": 0,
       "rejections": {
-        "other": 1
+        "evidence quote missing": 2
       }
     },
     {
@@ -205,11 +205,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 45,
+      "raw": 44,
       "valid": 40,
       "published": 40,
       "rejections": {
-        "other": 4,
+        "other": 3,
         "over per-source cap": 1
       }
     },
@@ -218,9 +218,9 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 21,
-      "valid": 21,
-      "published": 21,
+      "raw": 20,
+      "valid": 20,
+      "published": 20,
       "rejections": {}
     },
     {
@@ -228,11 +228,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 3,
+      "raw": 2,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "evidence quote missing": 3
+        "evidence quote missing": 1,
+        "no address": 1
       }
     }
   ],
@@ -573,8 +574,18 @@
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
-      "sourceId": "shfbm-senior-box-packing",
-      "title": "Second Harvest Food Bank of Metrolina: Senior Box Packing project",
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
@@ -648,8 +659,8 @@
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
-      "sourceId": "shfbm-saturday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect & Sort / Age 13 and up",
+      "sourceId": "shfbm-senior-box-packing",
+      "title": "Second Harvest Food Bank of Metrolina: Senior Box Packing project",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
@@ -1085,6 +1096,11 @@
     {
       "sourceId": "fbcenc-warehouse-raleigh",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
       "reason": "starts more than 60 days out"
     },
     {
@@ -1740,36 +1756,6 @@
     {
       "sourceId": "fbcenc-food-drive-client-services-raleigh",
       "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
@@ -2273,13 +2259,88 @@
       "reason": "not food, water, or health"
     },
     {
+      "sourceId": "nccu-get-connected",
+      "title": "2026-2027 Crayons2Calculators-Shopping, Sorting & Counting Inventory",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "2026-2027 Crayons2Calculators-Shopping, Sorting & Counting Inventory",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "2026-2027 Crayons2Calculators-Shopping, Sorting & Counting Inventory",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "2026-2027 Crayons2Calculators-Shopping, Sorting & Counting Inventory",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "2026-2027 Crayons2Calculators-Shopping, Sorting & Counting Inventory",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "2026-2027 Crayons2Calculators-Shopping, Sorting & Counting Inventory",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "2026-2027 Crayons2Calculators-Shopping, Sorting & Counting Inventory",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "2026-2027 Crayons2Calculators-Shopping, Sorting & Counting Inventory",
+      "reason": "not food, water, or health"
+    },
+    {
       "sourceId": "idealist-nc",
-      "title": "NC Concord Court Order Community Service ANYDAY. Nobel, Prize Winners Library. Hybrid. FLNC",
+      "title": "Weekly Elementary Math Tutor- Activities Provided!",
+      "reason": "out of scope (tutoring)"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Helping Elders is Awesome!",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Help a Neighbor in the Rock Hill, SC area with a Homemade Lasagna",
       "reason": "remote or virtual role"
     },
     {
       "sourceId": "idealist-nc",
-      "title": "NC Charlotte Court Order Community Service ANYDAY Nobel, Prize Winner Library. Hybrid. FLNC",
+      "title": "Host an International High School Exchange Student (Rock Hill, SC)",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Host an International High School Exchange Student (Tega Cay, SC)",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Host an International High School Exchange Student (Fort Mill, SC)",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Host an International High School Exchange Student (Indian Land, SC)",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Concord Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Charlotte Court Order Community Service ANYDAY Nobel, Prize Winner Library. FLNC",
       "reason": "remote or virtual role"
     },
     {
@@ -2319,23 +2380,8 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Energize your community through the Arts! Gallery Attendant",
+      "title": "Helping Elders is Awesome!",
       "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Ushers at the Davis Theatre",
-      "reason": "out of scope (arts)"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "FlightSpan Subscriber Support Specialist",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Have Conversations With People Around the World",
-      "reason": "remote or virtual role"
     },
     {
       "sourceId": "idealist-nc",
@@ -2344,97 +2390,47 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Change a child's story in York County!",
+      "title": "Helping Elders is Awesome!",
       "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Volunteer Photographer - Charlotte Jingle Bell Run",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Serve your community from your home with The Birthday Giving Program - Charlotte, NC",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Virtual Adult Education Instructor (Spring/Summer 2027)",
+      "title": "Help a Neighbor in the Graham, NC area with a Homemade Lasagna",
       "reason": "remote or virtual role"
     },
     {
       "sourceId": "idealist-nc",
-      "title": "NC Cary Court Order Community Service ANYDAY. Hybrid. Nobel, Prize Winners Library. FLNC",
+      "title": "Help a Neighbor in the Mebane, NC area with a Homemade Lasagna",
       "reason": "remote or virtual role"
     },
     {
       "sourceId": "idealist-nc",
-      "title": "NC Durham Court Order Community Service ANYDAY. Nobel, Prize Winners Library.Hybrid. FLNC",
+      "title": "Weekly Elementary Math Tutor- Activities Provided!",
+      "reason": "out of scope (tutoring)"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Help a Neighbor in the Asheboro, NC area with a Homemade Lasagna",
       "reason": "remote or virtual role"
     },
     {
       "sourceId": "idealist-nc",
-      "title": "NC Raleigh Court Order Community Service ANYDAY. Nobel, Prize Winners Library. Hybrid. FLNC",
+      "title": "Help a Neighbor in the Burlington, NC area with a Homemade Lasagna",
       "reason": "remote or virtual role"
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Special Olympics North Carolina - Souvenir & Merchandise Organizer Guru @ Morrisville Warehouse",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Durham Destination Expert",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NAMI Wake County Board of Directors",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Volunteer - Open Help Tech Sessions",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Volunteer Theater Ushers",
-      "reason": "out of scope (arts)"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Patient Volunteer Opportunities- Fuquay Varina, Holly Springs and Surrounding areas",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Volunteers Needed- Hospice Tuck In Program-Raleigh, Cary, and Surrounding areas",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Patient Volunteer - Raleigh, Durham and Surrounding Areas",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Hospice Volunteer- Pet Support",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NC High Point Court Order Community Service ANYDAY. Nobel, Prize Winners Library. Hybrid. FLNC",
+      "title": "NC High Point Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
       "reason": "remote or virtual role"
     },
     {
       "sourceId": "idealist-nc",
-      "title": "NC Winston-Salem Court Order Community Service ANYDAY. Nobel & Prize Winners Library. Hybrid. FLNC",
+      "title": "NC Winston-Salem Court Order Community Service ANYDAY. Nobel & Prize Winners Library. FLNC",
       "reason": "remote or virtual role"
     },
     {
       "sourceId": "idealist-nc",
-      "title": "NC Greensboro Court Order Community Service ANYDAY Nobel, Prize Winner Library. Hybrid. FLNC",
+      "title": "NC Greensboro Court Order Community Service ANYDAY Nobel, Prize Winner Library. FLNC",
       "reason": "remote or virtual role"
     },
     {
@@ -2454,37 +2450,7 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Vendor Check-In & Support (In-person)",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "COMPANIONSHIP/FRIEND AND RESPITE VISITS FOR HOSPICE PATIENTS NEEDED IN GREENSBORO",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Multiple Opportunities for Hospice Volunteers in Guilford County NC.",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "HOSPICE VOLUNTEERS NEEDED **NO HANDS ON CARE REQUIRED**",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Vetern to Veteran Volunteer- Honor and celebrate veterans at end of life.",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Bereavement-Must live within 60 Mile radius of Advance NC- Check in calls- visits if interested",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NC Fayetteville Court Order Community Service ANYDAY Nobel, Prize Winner Library. Hybrid. FLNC",
+      "title": "NC Fayetteville Court Order Community Service ANYDAY Nobel, Prize Winner Library. FLNC",
       "reason": "remote or virtual role"
     },
     {
@@ -2609,18 +2575,93 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Youth Literacy Tutors Needed",
-      "reason": "out of scope (tutoring)"
+      "title": "Volunteer: Hospice Home Store",
+      "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Adult Literacy Tutors",
-      "reason": "out of scope (tutoring)"
+      "title": "Volunteer: Patient Support in Henderson, Polk, Rutherford, or Transylvania Counties",
+      "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
-      "title": "English for Speakers of Other Languages (ESOL) Tutor",
+      "title": "Volunteer: Patient Support in Henderson, Polk, Rutherford, or Transylvania Counties",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Volunteer: Support Hospice Patients in Buncombe, Haywood, & Madison Counties",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Volunteer: Office Support",
+      "reason": "out of scope (admin-only)"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Volunteer: Hospice Home Store (Arden, NC)",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Volunteer: Patient Support in Facilities (Assisted Living & Skilled Nursing)",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Volunteer: Elizabeth House",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Volunteer: Certified Pet Therapy Volunteers",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Volunteer: Office Support",
+      "reason": "out of scope (admin-only)"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Volunteer: Licensed Hair Stylists",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Volunteer: Office Support",
+      "reason": "out of scope (admin-only)"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Volunteer: Hospice Home Store",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Energize your community through the Arts! Gallery Attendant",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Ushers at the Davis Theatre",
+      "reason": "out of scope (arts)"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Have Conversations With People Around the World",
       "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Volunteer Photographer - Charlotte Jingle Bell Run",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Serve your community from your home with The Birthday Giving Program - Charlotte, NC",
+      "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
@@ -2629,22 +2670,7 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Adult Literacy Teacher , , , We are Looking for You! -- Skilled and Compassionate",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
       "title": "Visit a Veteran on Hospice at Palmetto Patriots Home",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Change a child's story in Cherokee County.",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Change a child's story in Union County!",
       "reason": "not food, water, or health"
     },
     {
@@ -2674,27 +2700,7 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Cereal4all: Help Fight Hunger Around America's Breakfast Tables",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "idealist-nc",
       "title": "Well Care Hospice: VOLUNTEER NEEDED DURING CHURCH HOURS ON 2 HOURS AND/OR EVENINGS 2 HOURS",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Well Care Hospice: Vetern to Veteran Volunteer- Honor and celebrate veterans at end of life",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Well Care Hospice: Veteran to Veteran Volunteer- Honor and celebrate veterans at end of life. We Honor Veterans",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Well Care Hospice: URGENT- Veterans Needed-We Honor Veterans- Veteran Pinning Ceremony Volunteer",
       "reason": "no address"
     },
     {
@@ -2710,16 +2716,6 @@
     {
       "sourceId": "idealist-nc",
       "title": "Well Care Hospice: URGENT- Veterans Needed-We Honor Veterans- Veteran Pinning Ceremony Volunteer",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Well Care Hospice: Veteran to Veteran Volunteer-Companionship - Honor and celebrate veterans nearing end of life",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Well Care Hospice: Bereavement-Must live withing 60 Mile radius of Advance NC 27006 or be willing to travel- Check in calls- visits if inte",
       "reason": "no address"
     },
     {
@@ -2743,16 +2739,6 @@
       "reason": "no address"
     },
     {
-      "sourceId": "idealist-nc",
-      "title": "American Red Cross- North Carolina: Shelter Volunteer- Washington, NC",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "American Red Cross- North Carolina: Help with life-saving blood drives - Washington, NC",
-      "reason": "no address"
-    },
-    {
       "sourceId": "the-care-clinic-fayetteville",
       "title": "Ongoing Volunteer in Health Care Clinic",
       "reason": "malformed model output: Too small: expected string to have >=1 characters"
@@ -2761,26 +2747,6 @@
       "sourceId": "the-care-clinic-fayetteville",
       "title": "Ongoing Volunteer in Health Care Clinic",
       "reason": "malformed model output: Too small: expected string to have >=1 characters"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Drivers",
-      "reason": "model evidence quote not found on page"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-03T09:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Meals on Wheels Drivers",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-03T10:30:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-03T13:00:00-05:00"
     },
     {
       "sourceId": "table-chapel-hill",
@@ -2919,27 +2885,17 @@
     },
     {
       "sourceId": "table-chapel-hill",
+      "title": "TABLE: Drivers",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
       "title": "TABLE: Volunteer Shifts",
       "reason": "no address"
     },
     {
       "sourceId": "table-chapel-hill",
       "title": "TABLE: Volunteer Opportunities",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Volunteer Opportunities",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Collecting, Sorting and Delivering Food",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Regular Volunteer Opportunities",
       "reason": "no address"
     },
     {
@@ -2959,27 +2915,27 @@
     },
     {
       "sourceId": "catholic-charities-of-the-diocese-of-raleigh-fayetteville-fa",
-      "title": "Catholic Charities of the Diocese of Raleigh - Fayetteville: Tax Assistance VITA Volunteer",
-      "reason": "type \"other\" and no clear food, water, or health connection"
+      "title": "Food Pantry Volunteer - General Office Work",
+      "reason": "model evidence quote not found on page"
+    },
+    {
+      "sourceId": "catholic-charities-of-the-diocese-of-raleigh-fayetteville-fa",
+      "title": "Tax Assistance (VITA) Volunteer",
+      "reason": "model evidence quote not found on page"
     },
     {
       "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Kitchen/Food Pantry - 3rd Wednesday Monthly Shipment",
+      "title": "Kitchen/Food Pantry - Monthly Shipment",
       "reason": "malformed model output: Too small: expected string to have >=1 characters"
     },
     {
       "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
       "title": "Shelter Monitor Station Volunteer",
-      "reason": "malformed model output: Too big: expected string to have <=500 characters"
+      "reason": "malformed model output: Too small: expected string to have >=1 characters"
     },
     {
       "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Community Kitchen - Meal Prep and Service",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-12T16:30:00-05:00"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Community Kitchen - Meal Prep and Service",
+      "title": "Community Kitchen",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-13T16:30:00-05:00"
     },
     {
@@ -2994,23 +2950,13 @@
     },
     {
       "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
-      "title": "Delivery Volunteer",
-      "reason": "model evidence quote not found on page"
-    },
-    {
-      "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
-      "title": "Group Volunteering",
-      "reason": "model evidence quote not found on page"
+      "title": "Hearts and Hands Food Pantry: Delivery Volunteer",
+      "reason": "no address"
     },
     {
       "sourceId": "idealist-nc",
       "title": "The PARK COMMUNITY DEVELOPMENT CORPORATION: Sunset Farm Garden Helper",
       "reason": "org verification score 20 below 40"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Lunch Shift",
-      "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20261016-0900 (same place and time at another listing)"
     },
     {
       "sourceId": "samaritan-ministries-winston-salem",
@@ -3028,11 +2974,6 @@
       "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20261021-0900 (same place and time at another listing)"
     },
     {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "duplicate of food-bank-of-central-eastern-nc-food-drive-and-client-services-raleigh-20261021-1300 (same place and time at another listing)"
-    },
-    {
       "sourceId": "samaritan-ministries-winston-salem",
       "title": "Samaritan Ministries: Lunch Shift",
       "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20261022-0900 (same place and time at another listing)"
@@ -3046,6 +2987,11 @@
       "sourceId": "samaritan-ministries-winston-salem",
       "title": "Samaritan Ministries: Lunch Shift",
       "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20261026-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries: Lunch Shift",
+      "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20261027-0900 (same place and time at another listing)"
     }
   ]
 }
