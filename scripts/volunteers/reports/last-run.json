@@ -1,7 +1,7 @@
 {
-  "ranAt": "2026-10-16T14:51:01.851Z",
-  "rawTrusted": 471,
-  "lastSuccessfulRawTrusted": 471,
+  "ranAt": "2026-10-17T13:43:14.560Z",
+  "rawTrusted": 464,
+  "lastSuccessfulRawTrusted": 464,
   "aborted": null,
   "sources": [
     {
@@ -9,11 +9,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 72,
-      "valid": 2,
-      "published": 2,
+      "raw": 71,
+      "valid": 3,
+      "published": 3,
       "rejections": {
-        "full / no open spots": 70
+        "full / no open spots": 68
       }
     },
     {
@@ -34,10 +34,10 @@
       "stale": false,
       "error": null,
       "raw": 18,
-      "valid": 4,
-      "published": 4,
+      "valid": 3,
+      "published": 3,
       "rejections": {
-        "full / no open spots": 12,
+        "full / no open spots": 13,
         ">60 days": 2
       }
     },
@@ -46,11 +46,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 110,
-      "valid": 11,
-      "published": 11,
+      "raw": 108,
+      "valid": 10,
+      "published": 10,
       "rejections": {
-        "full / no open spots": 98,
+        "full / no open spots": 97,
         ">60 days": 1
       }
     },
@@ -59,11 +59,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 110,
-      "valid": 4,
-      "published": 4,
+      "raw": 108,
+      "valid": 3,
+      "published": 3,
       "rejections": {
-        "full / no open spots": 106
+        "full / no open spots": 105
       }
     },
     {
@@ -71,12 +71,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 102,
+      "raw": 100,
       "valid": 22,
       "published": 22,
       "rejections": {
-        "full / no open spots": 73,
-        ">60 days": 7
+        "full / no open spots": 72,
+        ">60 days": 6
       }
     },
     {
@@ -131,11 +131,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 8,
-      "valid": 0,
+      "raw": 3,
+      "valid": 3,
       "published": 0,
       "rejections": {
-        "out of scope": 8
+        "org score below 40": 3
       }
     },
     {
@@ -143,12 +143,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 89,
+      "raw": 90,
       "valid": 1,
       "published": 0,
       "rejections": {
         "out of scope": 52,
-        "remote": 27,
+        "remote": 28,
         "no address": 9,
         "org score below 40": 1
       }
@@ -158,9 +158,9 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 20,
-      "valid": 20,
-      "published": 20,
+      "raw": 21,
+      "valid": 21,
+      "published": 21,
       "rejections": {}
     },
     {
@@ -180,12 +180,13 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 70,
-      "valid": 37,
-      "published": 37,
+      "raw": 71,
+      "valid": 40,
+      "published": 40,
       "rejections": {
-        "other": 26,
-        "no address": 7
+        "other": 24,
+        "no address": 6,
+        "evidence quote missing": 1
       }
     },
     {
@@ -218,9 +219,9 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 20,
-      "valid": 20,
-      "published": 20,
+      "raw": 21,
+      "valid": 21,
+      "published": 21,
       "rejections": {}
     },
     {
@@ -579,16 +580,6 @@
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
       "sourceId": "shfbm-senior-box-packing",
       "title": "Second Harvest Food Bank of Metrolina: Senior Box Packing project",
       "reason": "no open spots (full, waitlist, or closed)"
@@ -661,6 +652,11 @@
     {
       "sourceId": "shfbm-senior-box-packing",
       "title": "Second Harvest Food Bank of Metrolina: Senior Box Packing project",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-saturday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect & Sort / Age 13 and up",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
@@ -732,11 +728,6 @@
       "sourceId": "shfbm-saturday-inspect-sort",
       "title": "Second Harvest Food Bank of Metrolina: Inspect & Sort / Age 13 and up",
       "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "fbcenc-warehouse-raleigh",
@@ -1754,11 +1745,6 @@
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
       "reason": "no open spots (full, waitlist, or closed)"
@@ -2022,16 +2008,6 @@
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
       "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
@@ -2259,43 +2235,13 @@
       "reason": "not food, water, or health"
     },
     {
-      "sourceId": "nccu-get-connected",
-      "title": "2026-2027 Crayons2Calculators-Shopping, Sorting & Counting Inventory",
+      "sourceId": "idealist-nc",
+      "title": "Volunteers needed for the Carolina Panthers Games",
       "reason": "not food, water, or health"
     },
     {
-      "sourceId": "nccu-get-connected",
-      "title": "2026-2027 Crayons2Calculators-Shopping, Sorting & Counting Inventory",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "2026-2027 Crayons2Calculators-Shopping, Sorting & Counting Inventory",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "2026-2027 Crayons2Calculators-Shopping, Sorting & Counting Inventory",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "2026-2027 Crayons2Calculators-Shopping, Sorting & Counting Inventory",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "2026-2027 Crayons2Calculators-Shopping, Sorting & Counting Inventory",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "2026-2027 Crayons2Calculators-Shopping, Sorting & Counting Inventory",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "2026-2027 Crayons2Calculators-Shopping, Sorting & Counting Inventory",
+      "sourceId": "idealist-nc",
+      "title": "Volunteers needed for the Carolina Panthers Games",
       "reason": "not food, water, or health"
     },
     {
@@ -2370,12 +2316,7 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Helping Elders is Awesome!",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Advocate for Hospice Patients by making Check-in Phone Calls",
+      "title": "Website Developer",
       "reason": "remote or virtual role"
     },
     {
@@ -2640,6 +2581,16 @@
     },
     {
       "sourceId": "idealist-nc",
+      "title": "Helping Elders is Awesome!",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Advocate for Hospice Patients by making Check-in Phone Calls",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
       "title": "Energize your community through the Arts! Gallery Attendant",
       "reason": "not food, water, or health"
     },
@@ -2656,16 +2607,6 @@
     {
       "sourceId": "idealist-nc",
       "title": "Volunteer Photographer - Charlotte Jingle Bell Run",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Serve your community from your home with The Birthday Giving Program - Charlotte, NC",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Volunteers needed for the 2026 National Feed The Homeless Event in Charlotte",
       "reason": "not food, water, or health"
     },
     {
@@ -2750,23 +2691,13 @@
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-04T09:00:00-05:00"
+      "title": "Drivers",
+      "reason": "model evidence quote not found on page"
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "Meals on Wheels Drivers",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-04T10:30:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-04T13:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-05T09:00:00-05:00"
+      "title": "Volunteer Drivers",
+      "reason": "malformed model output: Too small: expected string to have >=1 characters"
     },
     {
       "sourceId": "table-chapel-hill",
@@ -2792,11 +2723,6 @@
       "sourceId": "table-chapel-hill",
       "title": "Substitutes for Food Pantry Shifts",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-06T13:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Volunteer Drivers",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-07T09:00:00-05:00"
     },
     {
       "sourceId": "table-chapel-hill",
@@ -2875,17 +2801,22 @@
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "Volunteer Drivers",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-14T09:00:00-05:00"
+      "title": "Substitutes for Food Pantry Shifts",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-16T09:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Meals on Wheels Drivers",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-16T10:30:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Substitutes for Food Pantry Shifts",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-16T13:00:00-05:00"
     },
     {
       "sourceId": "table-chapel-hill",
       "title": "TABLE: Pantry Volunteers",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Drivers",
       "reason": "no address"
     },
     {
@@ -2895,27 +2826,27 @@
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "TABLE: Volunteer Opportunities",
+      "title": "A Place at the Table Volunteer Opportunities",
       "reason": "no address"
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "TABLE: Volunteer Drivers",
+      "title": "TABLE: Meals on Wheels Orange County, NC Volunteer Opportunities",
       "reason": "no address"
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "TABLE: Volunteer Drivers",
+      "title": "TABLE: PORCH Chapel Hill-Carrboro Volunteer Opportunities",
       "reason": "no address"
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "TABLE: Volunteer Drivers",
+      "title": "TABLE: PORCH Hillsborough Volunteer Opportunities",
       "reason": "no address"
     },
     {
       "sourceId": "catholic-charities-of-the-diocese-of-raleigh-fayetteville-fa",
-      "title": "Food Pantry Volunteer - General Office Work",
+      "title": "General Office Work - Food Pantry",
       "reason": "model evidence quote not found on page"
     },
     {
@@ -2925,7 +2856,7 @@
     },
     {
       "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Kitchen/Food Pantry - Monthly Shipment",
+      "title": "Kitchen/Food Pantry - 3rd Wednesday Monthly Shipment",
       "reason": "malformed model output: Too small: expected string to have >=1 characters"
     },
     {
@@ -2935,8 +2866,8 @@
     },
     {
       "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Community Kitchen",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-13T16:30:00-05:00"
+      "title": "Community Kitchen - Meal Prep and Service",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-16T16:30:00-05:00"
     },
     {
       "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
@@ -2952,6 +2883,21 @@
       "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
       "title": "Hearts and Hands Food Pantry: Delivery Volunteer",
       "reason": "no address"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "CANDOR Farm Community Workday - Saturdays: Volunteer",
+      "reason": "org verification score 20 below 40"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "CANDOR Farm Community Workday - Saturdays: Volunteer",
+      "reason": "org verification score 20 below 40"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "CANDOR Farm Community Workday - Saturdays: Volunteer",
+      "reason": "org verification score 20 below 40"
     },
     {
       "sourceId": "idealist-nc",
