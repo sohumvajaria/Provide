@@ -1,7 +1,7 @@
 {
-  "ranAt": "2026-10-20T15:03:48.175Z",
-  "rawTrusted": 457,
-  "lastSuccessfulRawTrusted": 457,
+  "ranAt": "2026-10-21T15:18:06.892Z",
+  "rawTrusted": 449,
+  "lastSuccessfulRawTrusted": 449,
   "aborted": null,
   "sources": [
     {
@@ -9,11 +9,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 71,
-      "valid": 1,
-      "published": 1,
+      "raw": 69,
+      "valid": 2,
+      "published": 2,
       "rejections": {
-        "full / no open spots": 70
+        "full / no open spots": 67
       }
     },
     {
@@ -22,10 +22,10 @@
       "stale": false,
       "error": null,
       "raw": 15,
-      "valid": 0,
-      "published": 0,
+      "valid": 1,
+      "published": 1,
       "rejections": {
-        "full / no open spots": 15
+        "full / no open spots": 14
       }
     },
     {
@@ -37,8 +37,7 @@
       "valid": 3,
       "published": 3,
       "rejections": {
-        "full / no open spots": 12,
-        ">60 days": 1
+        "full / no open spots": 13
       }
     },
     {
@@ -46,11 +45,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 106,
-      "valid": 13,
-      "published": 13,
+      "raw": 104,
+      "valid": 14,
+      "published": 14,
       "rejections": {
-        "full / no open spots": 93
+        "full / no open spots": 90
       }
     },
     {
@@ -58,11 +57,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 106,
-      "valid": 2,
-      "published": 2,
+      "raw": 104,
+      "valid": 1,
+      "published": 1,
       "rejections": {
-        "full / no open spots": 104
+        "full / no open spots": 103
       }
     },
     {
@@ -70,9 +69,9 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 99,
-      "valid": 28,
-      "published": 28,
+      "raw": 97,
+      "valid": 26,
+      "published": 26,
       "rejections": {
         "full / no open spots": 68,
         ">60 days": 3
@@ -80,9 +79,9 @@
     },
     {
       "sourceId": "iffs-food-shuttle-farm",
-      "ok": true,
+      "ok": false,
       "stale": false,
-      "error": null,
+      "error": "Anthropic API HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"You have reached your specified API usage limits. You will regain access on 2026-11-01 at 00:00 UTC.\"},\"request_id\":\"req_011CgFc6F7Rp",
       "raw": 0,
       "valid": 0,
       "published": 0,
@@ -107,10 +106,10 @@
       "error": null,
       "raw": 40,
       "valid": 29,
-      "published": 21,
+      "published": 22,
       "rejections": {
         "other": 11,
-        "duplicate": 8
+        "duplicate": 7
       }
     },
     {
@@ -130,12 +129,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 13,
-      "valid": 4,
+      "raw": 18,
+      "valid": 0,
       "published": 0,
       "rejections": {
-        "full / no open spots": 9,
-        "org score below 40": 4
+        "full / no open spots": 10,
+        "out of scope": 8
       }
     },
     {
@@ -143,98 +142,94 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 102,
+      "raw": 105,
       "valid": 1,
       "published": 1,
       "rejections": {
-        "out of scope": 52,
-        "remote": 44,
+        "out of scope": 57,
+        "remote": 42,
         "no address": 5
       }
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "ok": true,
+      "ok": false,
       "stale": false,
-      "error": null,
-      "raw": 22,
-      "valid": 22,
-      "published": 22,
+      "error": "Anthropic API HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"You have reached your specified API usage limits. You will regain access on 2026-11-01 at 00:00 UTC.\"},\"request_id\":\"req_011CgFcBYowG",
+      "raw": 0,
+      "valid": 0,
+      "published": 0,
       "rejections": {}
     },
     {
       "sourceId": "the-care-clinic-fayetteville",
-      "ok": true,
+      "ok": false,
       "stale": false,
-      "error": null,
-      "raw": 2,
+      "error": "Anthropic API HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"You have reached your specified API usage limits. You will regain access on 2026-11-01 at 00:00 UTC.\"},\"request_id\":\"req_011CgFcBgUYp",
+      "raw": 0,
       "valid": 0,
       "published": 0,
-      "rejections": {
-        "other": 2
-      }
+      "rejections": {}
     },
     {
       "sourceId": "table-chapel-hill",
-      "ok": true,
+      "ok": false,
       "stale": false,
-      "error": null,
-      "raw": 75,
-      "valid": 38,
-      "published": 38,
-      "rejections": {
-        "other": 31,
-        "no address": 4,
-        "evidence quote missing": 2
-      }
+      "error": "Anthropic API HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"You have reached your specified API usage limits. You will regain access on 2026-11-01 at 00:00 UTC.\"},\"request_id\":\"req_011CgFcBtvQg",
+      "raw": 0,
+      "valid": 0,
+      "published": 0,
+      "rejections": {}
     },
     {
       "sourceId": "catholic-charities-of-the-diocese-of-raleigh-fayetteville-fa",
-      "ok": true,
+      "ok": false,
       "stale": false,
-      "error": null,
-      "raw": 2,
-      "valid": 1,
-      "published": 1,
-      "rejections": {
-        "other": 1
-      }
+      "error": "Anthropic API HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"You have reached your specified API usage limits. You will regain access on 2026-11-01 at 00:00 UTC.\"},\"request_id\":\"req_011CgFcDVM8B",
+      "raw": 0,
+      "valid": 0,
+      "published": 0,
+      "rejections": {}
     },
     {
       "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "ok": true,
+      "ok": false,
       "stale": false,
-      "error": null,
-      "raw": 49,
-      "valid": 40,
-      "published": 40,
-      "rejections": {
-        "other": 8,
-        "over per-source cap": 1
-      }
+      "error": "Anthropic API HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"You have reached your specified API usage limits. You will regain access on 2026-11-01 at 00:00 UTC.\"},\"request_id\":\"req_011CgFcF7M7V",
+      "raw": 0,
+      "valid": 0,
+      "published": 0,
+      "rejections": {}
     },
     {
       "sourceId": "meals-on-wheels-wake-county-raleigh",
-      "ok": true,
+      "ok": false,
       "stale": false,
-      "error": null,
-      "raw": 22,
-      "valid": 22,
-      "published": 22,
+      "error": "Anthropic API HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"You have reached your specified API usage limits. You will regain access on 2026-11-01 at 00:00 UTC.\"},\"request_id\":\"req_011CgFcFeCz5",
+      "raw": 0,
+      "valid": 0,
+      "published": 0,
       "rejections": {}
     },
     {
       "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
-      "ok": true,
+      "ok": false,
       "stale": false,
-      "error": null,
-      "raw": 3,
+      "error": "Anthropic API HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"You have reached your specified API usage limits. You will regain access on 2026-11-01 at 00:00 UTC.\"},\"request_id\":\"req_011CgFcG5Kb6",
+      "raw": 0,
       "valid": 0,
       "published": 0,
-      "rejections": {
-        "no address": 2,
-        "evidence quote missing": 1
-      }
+      "rejections": {}
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "ok": false,
+      "stale": false,
+      "error": "Anthropic API HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"You have reached your specified API usage limits. You will regain access on 2026-11-01 at 00:00 UTC.\"},\"request_id\":\"req_011CgFcGApEf",
+      "raw": 0,
+      "valid": 0,
+      "published": 0,
+      "rejections": {}
     }
   ],
   "rejected": [
@@ -574,26 +569,6 @@
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "shfbm-senior-box-packing",
-      "title": "Second Harvest Food Bank of Metrolina: Senior Box Packing project",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
       "sourceId": "shfbm-senior-box-packing",
       "title": "Second Harvest Food Bank of Metrolina: Senior Box Packing project",
       "reason": "no open spots (full, waitlist, or closed)"
@@ -726,21 +701,6 @@
     {
       "sourceId": "shfbm-saturday-inspect-sort",
       "title": "Second Harvest Food Bank of Metrolina: Inspect & Sort / Age 13 and up",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
@@ -1191,11 +1151,6 @@
     {
       "sourceId": "fbcenc-warehouse-raleigh",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
@@ -2170,6 +2125,51 @@
     },
     {
       "sourceId": "nccu-get-connected",
+      "title": "2026-2027 Crayons2Calculators-Shopping, Sorting & Counting Inventory",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "2026-2027 Crayons2Calculators-Shopping, Sorting & Counting Inventory",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "2026-2027 Crayons2Calculators-Shopping, Sorting & Counting Inventory",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "2026-2027 Crayons2Calculators-Shopping, Sorting & Counting Inventory",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "2026-2027 Crayons2Calculators-Shopping, Sorting & Counting Inventory",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "2026-2027 Crayons2Calculators-Shopping, Sorting & Counting Inventory",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "2026-2027 Crayons2Calculators-Shopping, Sorting & Counting Inventory",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "2026-2027 Crayons2Calculators-Shopping, Sorting & Counting Inventory",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "nccu-get-connected",
+      "title": "House of Mercy Food Pantry – Weekly volunteer opportunity!: Volunteer",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "nccu-get-connected",
       "title": "House of Mercy Food Pantry – Weekly volunteer opportunity!: Volunteer",
       "reason": "no open spots (full, waitlist, or closed)"
     },
@@ -2215,12 +2215,27 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Helping Elders is Awesome!",
+      "title": "Generalist Volunteer at Habitat for Humanity ReStore - Gaston ReStore",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Campus Safety & Security Officer",
       "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
       "title": "NC Charlotte Court Order Community Service ANYDAY Nobel, Prize Winner Library. FLNC",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Concord Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Helping Elders is Awesome!",
       "reason": "not food, water, or health"
     },
     {
@@ -2237,11 +2252,6 @@
       "sourceId": "idealist-nc",
       "title": "Receptionist",
       "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NC Concord Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
-      "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
@@ -2300,8 +2310,48 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Host an International High School Exchange Student (Indian Land, SC)",
+      "title": "Chapter Project Manager (Remote, NC)",
       "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Business Mentor: Help NC Small Business Owners Succeed (Remote)",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Marketing Lead Mentor (Remote, NC)",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Community Engagement and Outreach Lead Mentor",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Cary Court Order Community Service ANYDAY. Hybrid. Nobel, Prize Winners Library. FLNC",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Durham Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC Raleigh Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "SCORE Raleigh Workshop Chair Mentor (Remote, NC)",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "SCORE Raleigh Event Manager",
+      "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
@@ -2330,21 +2380,6 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "NC Cary Court Order Community Service ANYDAY. Hybrid. Nobel, Prize Winners Library. FLNC",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NC Durham Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NC Raleigh Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
       "title": "Help a Neighbor in the Fuquay-Varina, NC area with a Homemade Lasagna",
       "reason": "remote or virtual role"
     },
@@ -2360,28 +2395,18 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Corporate Partnerships & Strategic Development Consultant",
-      "reason": "remote or virtual role"
+      "title": "NC Greensboro Court Order Community Service ANYDAY Nobel, Prize Winner Library. FLNC",
+      "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Social Media/Digital Marketing Internship",
-      "reason": "remote or virtual role"
+      "title": "NC High Point Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
+      "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Writer/Journalist Internship",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Treasurer for Non-Profit Board of Directors",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Website Developer",
-      "reason": "remote or virtual role"
+      "title": "NC Winston-Salem Court Order Community Service ANYDAY. Nobel & Prize Winners Library. FLNC",
+      "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
@@ -2430,21 +2455,6 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "NC Greensboro Court Order Community Service ANYDAY Nobel, Prize Winner Library. FLNC",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NC High Point Court Order Community Service ANYDAY. Nobel, Prize Winners Library. FLNC",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NC Winston-Salem Court Order Community Service ANYDAY. Nobel & Prize Winners Library. FLNC",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
       "title": "Weekly Elementary Math Tutor- Activities Provided!",
       "reason": "out of scope (tutoring)"
     },
@@ -2455,6 +2465,11 @@
     },
     {
       "sourceId": "idealist-nc",
+      "title": "NC Fayetteville Court Order Community Service ANYDAY Nobel, Prize Winner Library. FLNC",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
       "title": "Help a Neighbor in the Bunnlevel, NC area with a Homemade Lasagna",
       "reason": "remote or virtual role"
     },
@@ -2462,11 +2477,6 @@
       "sourceId": "idealist-nc",
       "title": "Help a Neighbor in the Spring Lake, NC area with a Homemade Lasagna",
       "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NC Fayetteville Court Order Community Service ANYDAY Nobel, Prize Winner Library. FLNC",
-      "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
@@ -2491,6 +2501,21 @@
     {
       "sourceId": "idealist-nc",
       "title": "NC Wilmington Court Order Community Service ANYDAY. Hybrid. Nobel, Prize Winners Library. FLNC",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Gentiva Hospice",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Companionship volunteers needed",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Companionship volunteers needed",
       "reason": "not food, water, or health"
     },
     {
@@ -2561,21 +2586,6 @@
     {
       "sourceId": "idealist-nc",
       "title": "Do you have a special therapy dog who loves visiting people? We'd love to work with you!",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Hospice Office Volunteer Needed - Help Make a Difference with Amedisys (Bolivia, NC)",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Remote \"Tuck-In Call\" Volunteer",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Hospice Office Volunteer Needed - Help Make a Difference with Amedisys (Bolivia, NC)",
       "reason": "not food, water, or health"
     },
     {
@@ -2670,6 +2680,11 @@
     },
     {
       "sourceId": "idealist-nc",
+      "title": "Host an International High School Exchange Student (Indian Land, SC)",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
       "title": "Help a Neighbor in the Lenoir, NC area with a Homemade Lasagna",
       "reason": "remote or virtual role"
     },
@@ -2717,291 +2732,6 @@
       "sourceId": "idealist-nc",
       "title": "Farmville Community Garden: Project Leader",
       "reason": "no address"
-    },
-    {
-      "sourceId": "the-care-clinic-fayetteville",
-      "title": "Ongoing Volunteer in Health Care Clinic",
-      "reason": "malformed model output: Too small: expected string to have >=1 characters"
-    },
-    {
-      "sourceId": "the-care-clinic-fayetteville",
-      "title": "Ongoing Volunteer in Health Care Clinic",
-      "reason": "malformed model output: Too small: expected string to have >=1 characters"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Pantry Volunteers",
-      "reason": "model evidence quote not found on page"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Drivers",
-      "reason": "model evidence quote not found on page"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Meals on Wheels Drivers",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-06T10:30:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-06T13:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Volunteer Drivers",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-07T09:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-09T09:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Meals on Wheels Drivers",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-09T10:30:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-09T13:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-10T09:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Meals on Wheels Drivers",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-10T10:30:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-10T13:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-11T09:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Meals on Wheels Drivers",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-11T10:30:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-11T13:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-12T09:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Meals on Wheels Drivers",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-12T10:30:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-12T13:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-13T09:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Meals on Wheels Drivers",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-13T10:30:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-13T13:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Volunteer Drivers",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-14T09:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-16T09:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Meals on Wheels Drivers",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-16T10:30:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-16T13:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-17T09:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Meals on Wheels Drivers",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-17T10:30:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-17T13:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-18T09:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Meals on Wheels Drivers",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-18T10:30:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-18T13:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-19T09:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Meals on Wheels Drivers",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-19T10:30:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-19T13:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Volunteer Shifts",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Volunteer Opportunities",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Volunteer Drivers",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Volunteer Drivers",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "catholic-charities-of-the-diocese-of-raleigh-fayetteville-fa",
-      "title": "Catholic Charities of the Diocese of Raleigh - Fayetteville: Tax Assistance VITA Volunteer",
-      "reason": "type \"other\" and no clear food, water, or health connection"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Kitchen/Food Pantry - Monthly Shipment",
-      "reason": "malformed model output: Too small: expected string to have >=1 characters"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Shelter Monitor Station Volunteer",
-      "reason": "malformed model output: Too small: expected string to have >=1 characters"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Community Kitchen",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-17T16:30:00-05:00"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Kitchen Donations Helper",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-18T08:30:00-05:00"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Community Kitchen",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-18T16:30:00-05:00"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Kitchen Donations Helper",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-19T08:30:00-05:00"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Food Pantry Prep and Packing",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-19T09:30:00-05:00"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Community Kitchen",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-19T16:30:00-05:00"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Shelter Meals",
-      "reason": "valid, but over the per-source limit of 40 (soonest kept): Ongoing · flexible schedule"
-    },
-    {
-      "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
-      "title": "In-Facility Volunteer",
-      "reason": "model evidence quote not found on page"
-    },
-    {
-      "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
-      "title": "Hearts and Hands Food Pantry: Delivery Volunteer",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
-      "title": "Hearts and Hands Food Pantry: Group Volunteering",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "House of Mercy Food Pantry – Weekly volunteer opportunity!: Volunteer",
-      "reason": "org verification score 20 below 40"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "CANDOR Farm Community Workday - Saturdays: Volunteer",
-      "reason": "org verification score 20 below 40"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "CANDOR Farm Community Workday - Saturdays: Volunteer",
-      "reason": "org verification score 20 below 40"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "CANDOR Farm Community Workday - Saturdays: Volunteer",
-      "reason": "org verification score 20 below 40"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Lunch Shift",
-      "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20261021-0900 (same place and time at another listing)"
     },
     {
       "sourceId": "samaritan-ministries-winston-salem",

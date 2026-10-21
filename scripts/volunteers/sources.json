@@ -655,5 +655,72 @@
       "checkedAt": "2026-10-19T16:59:39.937Z",
       "ein": null
     }
+  },
+  {
+    "id": "cnnc-food-pantry-greensboro",
+    "orgName": "CNNC Food Pantry",
+    "url": "https://cnnc.uncg.edu/get-involved/",
+    "orgWebsite": "https://cnnc.uncg.edu",
+    "adapter": "html-llm",
+    "trusted": false,
+    "defaultType": "clinic-support",
+    "defaultAddress": "915 W Gate City Blvd, Greensboro, NC 27403",
+    "defaultContactEmail": "hhabdelf@uncg.edu",
+    "discovered": {
+      "at": "2026-10-21T15:13:58.395Z",
+      "by": "discover.mjs",
+      "platform": "other",
+      "city": "Greensboro",
+      "evidenceQuote": "Activities are held every Thursday from 10:30 am – 1:00 pm"
+    },
+    "verification": {
+      "score": 50,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": true,
+          "points": 30,
+          "detail": "government or school domain"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": true,
+          "points": 20,
+          "detail": "listing is on the org domain"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": false,
+          "points": 0,
+          "detail": "no independent domain"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": false,
+          "points": 0,
+          "detail": "not in a local directory within 1 mile"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "address is not in North Carolina"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "no content classification"
+        }
+      ],
+      "checkedAt": "2026-10-21T15:16:26.305Z",
+      "ein": null
+    }
   }
 ]
