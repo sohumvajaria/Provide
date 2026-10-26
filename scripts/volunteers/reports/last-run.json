@@ -1,7 +1,7 @@
 {
-  "ranAt": "2026-10-25T14:22:04.942Z",
-  "rawTrusted": 415,
-  "lastSuccessfulRawTrusted": 415,
+  "ranAt": "2026-10-26T16:49:18.832Z",
+  "rawTrusted": 478,
+  "lastSuccessfulRawTrusted": 478,
   "aborted": null,
   "sources": [
     {
@@ -25,8 +25,7 @@
       "valid": 0,
       "published": 0,
       "rejections": {
-        "full / no open spots": 11,
-        "other": 1
+        "full / no open spots": 12
       }
     },
     {
@@ -47,10 +46,10 @@
       "stale": false,
       "error": null,
       "raw": 95,
-      "valid": 10,
-      "published": 10,
+      "valid": 7,
+      "published": 7,
       "rejections": {
-        "full / no open spots": 85
+        "full / no open spots": 88
       }
     },
     {
@@ -71,10 +70,10 @@
       "stale": false,
       "error": null,
       "raw": 90,
-      "valid": 30,
-      "published": 30,
+      "valid": 31,
+      "published": 31,
       "rejections": {
-        "full / no open spots": 60
+        "full / no open spots": 59
       }
     },
     {
@@ -129,12 +128,10 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 2,
+      "raw": 0,
       "valid": 0,
       "published": 0,
-      "rejections": {
-        "out of scope": 2
-      }
+      "rejections": {}
     },
     {
       "sourceId": "idealist-nc",
@@ -145,9 +142,9 @@
       "valid": 2,
       "published": 1,
       "rejections": {
-        "out of scope": 60,
+        "out of scope": 61,
         "remote": 38,
-        "no address": 8,
+        "no address": 7,
         "org score below 40": 1
       }
     },
@@ -178,11 +175,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 74,
+      "raw": 75,
       "valid": 38,
       "published": 38,
       "rejections": {
-        "other": 30,
+        "other": 31,
         "no address": 4,
         "evidence quote missing": 2
       }
@@ -204,12 +201,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 47,
+      "raw": 49,
       "valid": 40,
       "published": 40,
       "rejections": {
-        "other": 6,
-        "over per-source cap": 1
+        "other": 7,
+        "over per-source cap": 2
       }
     },
     {
@@ -231,7 +228,8 @@
       "valid": 0,
       "published": 0,
       "rejections": {
-        "evidence quote missing": 3
+        "no address": 2,
+        "evidence quote missing": 1
       }
     },
     {
@@ -239,13 +237,13 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 61,
-      "valid": 5,
-      "published": 5,
+      "raw": 63,
+      "valid": 6,
+      "published": 6,
       "rejections": {
         "LLM low relevance": 26,
-        "other": 21,
-        "geocode failed": 9
+        "other": 23,
+        "geocode failed": 8
       }
     }
   ],
@@ -578,7 +576,7 @@
     {
       "sourceId": "shfbm-senior-box-packing",
       "title": "Second Harvest Food Bank of Metrolina: Senior Box Packing project",
-      "reason": "end is not after start"
+      "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "shfbm-senior-box-packing",
@@ -1081,11 +1079,21 @@
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
       "sourceId": "fbcenc-food-drive-client-services-raleigh",
       "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
       "reason": "no open spots (full, waitlist, or closed)"
@@ -1571,8 +1579,8 @@
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "sourceId": "fbcenc-food-drive-client-services-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
@@ -1966,13 +1974,8 @@
       "reason": "no address"
     },
     {
-      "sourceId": "nccu-get-connected",
-      "title": "2026-2027 C2C Middle School Project @ First Calvary",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "2026-2027 C2C Middle School Project @ First Calvary",
+      "sourceId": "idealist-nc",
+      "title": "Volunteer at Best Friends National Conference in Charlotte, NC",
       "reason": "not food, water, or health"
     },
     {
@@ -2052,7 +2055,7 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Volunteers needed for the Carolina Panthers Games",
+      "title": "Apex, NC- Host an exchange student - Volunteer families/Individuals needed",
       "reason": "not food, water, or health"
     },
     {
@@ -2107,11 +2110,6 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Rice Distribution at Cornwalis townhomes Durham NC",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
       "title": "Chapter Project Manager (Remote, NC)",
       "reason": "remote or virtual role"
     },
@@ -2142,12 +2140,7 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Tuck- In- Call Volunteer - Gentiva Hospice of Rocky Mount, NC",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Tuck-in-Call Volunteer- Gentiva Hospice of Wake County",
+      "title": "Whitsett NC area Volunteer to Host a Foreign Exchange Student",
       "reason": "not food, water, or health"
     },
     {
@@ -2427,8 +2420,18 @@
     },
     {
       "sourceId": "idealist-nc",
+      "title": "Volunteers needed for the Carolina Panthers Games",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
       "title": "Weekly Elementary Math Tutor- Activities Provided!",
       "reason": "out of scope (tutoring)"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Shelter Volunteer- Washington, NC",
+      "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
@@ -2497,11 +2500,6 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "The Ivey: Parkinson's Power Wellness Program Volunteer",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "idealist-nc",
       "title": "Farmville Community Garden: Project Leader",
       "reason": "no address"
     },
@@ -2524,16 +2522,6 @@
       "sourceId": "table-chapel-hill",
       "title": "Drivers",
       "reason": "model evidence quote not found on page"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-11T13:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-12T09:00:00-05:00"
     },
     {
       "sourceId": "table-chapel-hill",
@@ -2677,6 +2665,21 @@
     },
     {
       "sourceId": "table-chapel-hill",
+      "title": "Substitutes for Food Pantry Shifts",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-25T09:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Meals on Wheels Drivers",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-25T10:30:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Substitutes for Food Pantry Shifts",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-25T13:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
       "title": "TABLE: Volunteer Shifts",
       "reason": "no address"
     },
@@ -2707,11 +2710,6 @@
     },
     {
       "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Shelter Monitor Station Volunteer",
-      "reason": "malformed model output: Too small: expected string to have >=1 characters"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
       "title": "Community Kitchen - Meal Prep and Service",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-23T16:30:00-05:00"
     },
@@ -2732,7 +2730,22 @@
     },
     {
       "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Kitchen Donations Helper",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-25T08:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Community Kitchen - Meal Prep and Service",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-25T16:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
       "title": "Salvation Army - Wake County Center of Hope: Shelter Meals",
+      "reason": "valid, but over the per-source limit of 40 (soonest kept): Ongoing · flexible schedule"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Salvation Army - Wake County Center of Hope: Shelter Monitor Station Volunteer",
       "reason": "valid, but over the per-source limit of 40 (soonest kept): Ongoing · flexible schedule"
     },
     {
@@ -2742,18 +2755,13 @@
     },
     {
       "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
-      "title": "Delivery Volunteer",
-      "reason": "model evidence quote not found on page"
+      "title": "Hearts and Hands Food Pantry: Delivery Volunteer",
+      "reason": "no address"
     },
     {
       "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
-      "title": "Group Volunteering",
-      "reason": "model evidence quote not found on page"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "Food Pantry Distribution Assistant",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-13T14:00:00-05:00"
+      "title": "Hearts and Hands Food Pantry: Group Volunteering",
+      "reason": "no address"
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
@@ -2857,8 +2865,18 @@
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
-      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
+      "title": "Food Pantry Pickup Assistant",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-25T10:00:00-05:00"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "After-School Program Volunteer",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-25T15:00:00-05:00"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "After-School Program Volunteer",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-11-25T15:30:00-05:00"
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
@@ -3038,11 +3056,6 @@
     {
       "sourceId": "samaritan-ministries-winston-salem",
       "title": "Samaritan Ministries: Lunch Shift",
-      "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20261026-0900 (same place and time at another listing)"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Lunch Shift",
       "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20261027-0900 (same place and time at another listing)"
     },
     {
@@ -3074,6 +3087,11 @@
       "sourceId": "samaritan-ministries-winston-salem",
       "title": "Samaritan Ministries: Lunch Shift",
       "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20261104-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries: Lunch Shift",
+      "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20261105-0900 (same place and time at another listing)"
     }
   ]
 }

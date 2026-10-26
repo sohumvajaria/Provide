@@ -250,7 +250,7 @@
           "detail": "If you have one day month between 10:00 a.m. and 12:00 noon please consider volunteering."
         }
       ],
-      "checkedAt": "2026-10-19T16:59:39.937Z",
+      "checkedAt": "2026-10-26T16:47:48.005Z",
       "ein": "561214229"
     }
   },
@@ -317,7 +317,7 @@
           "detail": "Medical clinics are every Tuesday and Thursday and the 2nd and 4th Wednesday of each month. Dental clinics are every Tuesday and 2nd & 4th Wednesday."
         }
       ],
-      "checkedAt": "2026-10-19T16:59:39.937Z",
+      "checkedAt": "2026-10-26T16:47:48.005Z",
       "ein": null
     }
   },
@@ -384,7 +384,7 @@
           "detail": "Volunteering your time is a rewarding way to contribute to the crucial work of our local hunger relief organizations."
         }
       ],
-      "checkedAt": "2026-10-19T16:59:39.937Z",
+      "checkedAt": "2026-10-26T16:47:48.005Z",
       "ein": "845171780"
     }
   },
@@ -451,7 +451,7 @@
           "detail": "Food Pantry & Clothing Closet Hours Monday, Tuesday, Wednesday, Thursday 9:00 a.m. – 12:00 p.m."
         }
       ],
-      "checkedAt": "2026-10-19T16:59:39.937Z",
+      "checkedAt": "2026-10-26T16:47:48.005Z",
       "ein": null
     }
   },
@@ -494,7 +494,7 @@
           "label": "Independent mention",
           "passed": true,
           "points": 20,
-          "detail": "salvationarmyusa.org, portal.goldenvolunteer.com, linkedin.com, wakeforestnc.gov"
+          "detail": "salvationarmyusa.org, portal.goldenvolunteer.com, wakeforestnc.gov, cef.my.salesforce-sites.com"
         },
         {
           "id": "directory",
@@ -518,7 +518,7 @@
           "detail": "Assist the Crisis Case Manager Tuesdays and Thursdays 9:30 to noon packing groceries for the families in need and distributing groceries from 1:00 - 2:00 p.m."
         }
       ],
-      "checkedAt": "2026-10-19T16:59:39.937Z",
+      "checkedAt": "2026-10-26T16:47:48.005Z",
       "ein": null
     }
   },
@@ -561,7 +561,7 @@
           "label": "Independent mention",
           "passed": true,
           "points": 20,
-          "detail": "web.raleighchamber.org, raleighrealty.com, carymagazine.com, handsontriangle.org"
+          "detail": "volunteer.charitynavigator.org, carymagazine.com, handsontriangle.org"
         },
         {
           "id": "directory",
@@ -585,7 +585,7 @@
           "detail": "Meals on Wheels volunteers deliver hot meals to homebound seniors between the hours of 10:00 a.m. and 12:30 p.m. Monday through Friday."
         }
       ],
-      "checkedAt": "2026-10-19T16:59:39.937Z",
+      "checkedAt": "2026-10-26T16:47:48.005Z",
       "ein": "561061085"
     }
   },
@@ -652,7 +652,7 @@
           "detail": "Tuesdays between 11am-5pm Thursdays between 10am-3pm"
         }
       ],
-      "checkedAt": "2026-10-19T16:59:39.937Z",
+      "checkedAt": "2026-10-26T16:47:48.005Z",
       "ein": null
     }
   },
@@ -662,7 +662,7 @@
     "url": "https://cnnc.uncg.edu/get-involved/",
     "orgWebsite": "https://cnnc.uncg.edu",
     "adapter": "html-llm",
-    "trusted": false,
+    "trusted": true,
     "defaultType": "clinic-support",
     "defaultAddress": "915 W Gate City Blvd, Greensboro, NC 27403",
     "defaultContactEmail": "hhabdelf@uncg.edu",
@@ -674,7 +674,7 @@
       "evidenceQuote": "Activities are held every Thursday from 10:30 am – 1:00 pm"
     },
     "verification": {
-      "score": 50,
+      "score": 70,
       "checks": [
         {
           "id": "nonprofit",
@@ -693,9 +693,9 @@
         {
           "id": "mention",
           "label": "Independent mention",
-          "passed": false,
-          "points": 0,
-          "detail": "no independent domain"
+          "passed": true,
+          "points": 20,
+          "detail": "greensborourbanministry.org, ncat.edu, faithaction.org, southernusa.salvationarmy.org"
         },
         {
           "id": "directory",
@@ -716,11 +716,13 @@
           "label": "Content sanity",
           "passed": false,
           "points": 0,
-          "detail": "no content classification"
+          "detail": "Activities are held every Thursday from 10:30 am – 1:00 pm"
         }
       ],
-      "checkedAt": "2026-10-21T15:16:26.305Z",
+      "checkedAt": "2026-10-26T16:47:48.005Z",
       "ein": null
-    }
+    },
+    "trustSource": "auto-verified",
+    "autoTrustedOn": "2026-10-26"
   }
 ]
