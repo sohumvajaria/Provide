@@ -1,163 +1,7 @@
 {
-  "updated": "2026-10-29",
+  "updated": "2026-10-30",
   "note": "Auto-discovered listings awaiting human review. This file is never deployed. Approve with: node scripts/volunteers/approve.mjs <id|--all>",
   "opportunities": [
-    {
-      "id": "table-substitutes-for-food-pantry-shifts-hillsborough-20261029-1300",
-      "name": "TABLE: Substitutes for Food Pantry Shifts",
-      "description": "Receive donations and pack orders for recipients.",
-      "type": "pantry",
-      "address": "300 Millstone Drive, Hillsborough",
-      "lat": 36.0512,
-      "lng": -79.0978,
-      "city": "Hillsborough",
-      "scheduleSummary": "Thursday, October 29 · 1:00 PM – 5:00 PM",
-      "scheduleStart": "2026-10-29T13:00:00-04:00",
-      "scheduleEnd": "2026-10-29T17:00:00-04:00",
-      "timeOfDay": "afternoon",
-      "dayType": "weekday",
-      "contactName": "Kay",
-      "contactEmail": "ocimsrm@embarqmail.com",
-      "contactPhone": "",
-      "website": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "notes": "",
-      "seriesId": "table-substitutes-for-food-pantry-shifts-monday-tuesday-wednesday-thursday-friday-1-13-00-17-00",
-      "recurrenceSummary": "Every weekday · 1-5 PM",
-      "source": "auto",
-      "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
-    },
-    {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261029-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
-      "description": "Help with meal prep and serving. After dinner service, help with washing dishes, running trays, wiping down tables, sweeping, mopping floors, clearing dishes. Must wear hairnets and aprons, no cell phones.",
-      "type": "meal-service",
-      "address": "1863 Capital Blvd., Raleigh",
-      "lat": 35.804,
-      "lng": -78.6182,
-      "city": "Raleigh",
-      "scheduleSummary": "Thursday, October 29 · 4:30 PM – 7:00 PM",
-      "scheduleStart": "2026-10-29T16:30:00-04:00",
-      "scheduleEnd": "2026-10-29T19:00:00-04:00",
-      "timeOfDay": "afternoon",
-      "dayType": "weekday",
-      "contactName": "Rosemary Weber",
-      "contactEmail": "rosemary.weber@uss.salvationarmy.org",
-      "contactPhone": "(919) 390-6732",
-      "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
-      "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
-      "source": "auto",
-      "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
-    },
-    {
-      "id": "table-substitutes-for-food-pantry-shifts-hillsborough-20261030-0900",
-      "name": "TABLE: Substitutes for Food Pantry Shifts",
-      "description": "Receive donations and pack orders for recipients.",
-      "type": "pantry",
-      "address": "300 Millstone Drive, Hillsborough",
-      "lat": 36.0512,
-      "lng": -79.0978,
-      "city": "Hillsborough",
-      "scheduleSummary": "Friday, October 30 · 9:00 AM – 1:00 PM",
-      "scheduleStart": "2026-10-30T09:00:00-04:00",
-      "scheduleEnd": "2026-10-30T13:00:00-04:00",
-      "timeOfDay": "morning",
-      "dayType": "weekday",
-      "contactName": "Kay",
-      "contactEmail": "ocimsrm@embarqmail.com",
-      "contactPhone": "",
-      "website": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "notes": "",
-      "seriesId": "table-substitutes-for-food-pantry-shifts-monday-tuesday-wednesday-thursday-friday-1-09-00-13-00",
-      "recurrenceSummary": "Every weekday · 9 AM-1 PM",
-      "source": "auto",
-      "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
-    },
-    {
-      "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261030-1000",
-      "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "description": "Deliver hot meals to over 130 senior citizens in Rocky Mount. Routes generally take one hour to service. Usually two people go together to deliver each route.",
-      "type": "delivery",
-      "address": "153 N. Church Street, Rocky Mount, NC",
-      "lat": 35.9437,
-      "lng": -77.7965,
-      "city": "Rocky Mount",
-      "scheduleSummary": "Friday, October 30 · 10:00 AM – 12:00 PM",
-      "scheduleStart": "2026-10-30T10:00:00-04:00",
-      "scheduleEnd": "2026-10-30T12:00:00-04:00",
-      "timeOfDay": "morning",
-      "dayType": "weekday",
-      "contactName": "Jan Warren",
-      "contactEmail": "jan@mowrmt.org",
-      "contactPhone": "(252) 446-4336",
-      "website": "https://www.trinityrm.org/mow",
-      "notes": "",
-      "seriesId": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-friday-1-10-00-12-00",
-      "recurrenceSummary": "Every Friday · 10 AM-12 PM",
-      "source": "auto",
-      "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
-    },
-    {
-      "id": "meals-on-wheels-wake-county-volunteer-meal-delivery-drivers-raleigh-20261030-1000",
-      "name": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
-      "description": "Meals on Wheels volunteers deliver hot meals to homebound seniors. Each route has about 8 to 12 stops and takes approximately 60 to 90 minutes to complete. Volunteers pick-up the meals in thermal bags and coolers at one of our 11 convenient pick-up locations located throughout Wake County. Each route comes with complete, turn by turn directions to each stop.",
-      "type": "delivery",
-      "address": "1001 Blair Dr Suite 100, Raleigh, NC 27603",
-      "lat": 35.7703,
-      "lng": -78.6652,
-      "city": "Raleigh",
-      "scheduleSummary": "Friday, October 30 · 10:00 AM – 12:30 PM",
-      "scheduleStart": "2026-10-30T10:00:00-04:00",
-      "scheduleEnd": "2026-10-30T12:30:00-04:00",
-      "timeOfDay": "morning",
-      "dayType": "weekday",
-      "contactName": "Jill Straight",
-      "contactEmail": "volunteer@wakemow.org",
-      "contactPhone": "(919) 256-3896",
-      "website": "https://www.wakemow.org",
-      "notes": "",
-      "seriesId": "meals-on-wheels-wake-county-volunteer-meal-delivery-drivers-monday-tuesday-wednesday-thursday-friday-1-10-00-12-30",
-      "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
-      "source": "auto",
-      "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
-    },
-    {
-      "id": "table-meals-on-wheels-drivers-hillsborough-20261030-1030",
-      "name": "TABLE: Meals on Wheels Drivers",
-      "description": "Pick up meals and deliver routes. Volunteers use their own cars.",
-      "type": "delivery",
-      "address": "300 Millstone Drive, Hillsborough",
-      "lat": 36.0512,
-      "lng": -79.0978,
-      "city": "Hillsborough",
-      "scheduleSummary": "Friday, October 30 · 10:30 AM – 11:30 AM",
-      "scheduleStart": "2026-10-30T10:30:00-04:00",
-      "scheduleEnd": "2026-10-30T11:30:00-04:00",
-      "timeOfDay": "morning",
-      "dayType": "weekday",
-      "contactName": "Kay",
-      "contactEmail": "ocimsrm@embarqmail.com",
-      "contactPhone": "",
-      "website": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "notes": "",
-      "seriesId": "table-meals-on-wheels-drivers-monday-tuesday-wednesday-thursday-friday-1-10-30-11-30",
-      "recurrenceSummary": "Every weekday · 10:30 AM-11:30 AM",
-      "source": "auto",
-      "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
-    },
     {
       "id": "table-substitutes-for-food-pantry-shifts-hillsborough-20261030-1300",
       "name": "TABLE: Substitutes for Food Pantry Shifts",
@@ -181,13 +25,13 @@
       "recurrenceSummary": "Every weekday · 1-5 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261030-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
-      "description": "Help with meal prep and serving. After dinner service, help with washing dishes, running trays, wiping down tables, sweeping, mopping floors, clearing dishes. Must wear hairnets and aprons, no cell phones.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261030-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
+      "description": "Help with meal prep and serving. After dinner service, assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes. Must wear hairnets and aprons, no cell phones. Must be at least 14 years old with adult supervision.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -203,12 +47,38 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
+    },
+    {
+      "id": "crosstrail-community-church-care-pantry-care-pantry-volunteer-chapel-hill-20261031-1045",
+      "name": "CrossTrail Community Church - Care Pantry: Care Pantry Volunteer",
+      "description": "Volunteer at CrossTrail Community Church's Care Pantry, a completely volunteer-run operation distributing free groceries in partnership with Hillside Church, Durham Food Bank, and Wegman's. Training is provided on the job, and shifts are kept to about two hours.",
+      "type": "pantry",
+      "address": "201 Culbreth Rd., Chapel Hill",
+      "lat": 35.8924,
+      "lng": -79.0622,
+      "city": "Chapel Hill",
+      "scheduleSummary": "Saturday, October 31 · 10:45 AM – 12:00 PM",
+      "scheduleStart": "2026-10-31T10:45:00-04:00",
+      "scheduleEnd": "2026-10-31T12:00:00-04:00",
+      "timeOfDay": "morning",
+      "dayType": "weekend",
+      "contactName": "",
+      "contactEmail": "info@crosstrailchurch.com",
+      "contactPhone": "",
+      "website": "https://www.crosstrailchurch.com/care-pantry",
+      "notes": "",
+      "seriesId": "crosstrail-community-church-care-pantry-care-pantry-volunteer-saturday-2-10-45-12-00",
+      "recurrenceSummary": "Every other Saturday · 10:45 AM-12 PM",
+      "source": "auto",
+      "sourceUrl": "https://www.crosstrailchurch.com/care-pantry",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
+      "verifiedVia": "Org website · 2 independent sources"
     },
     {
       "id": "table-substitutes-for-food-pantry-shifts-hillsborough-20261102-0900",
@@ -233,7 +103,7 @@
       "recurrenceSummary": "Every weekday · 9 AM-1 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -259,7 +129,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -285,13 +155,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "table-meals-on-wheels-drivers-hillsborough-20261102-1030",
       "name": "TABLE: Meals on Wheels Drivers",
-      "description": "Pick up meals and deliver routes. Volunteers use their own cars.",
+      "description": "Pick up meals and deliver routes. Volunteers use their own cars. Routes take about 1 hour.",
       "type": "delivery",
       "address": "300 Millstone Drive, Hillsborough",
       "lat": 36.0512,
@@ -311,7 +181,7 @@
       "recurrenceSummary": "Every weekday · 10:30 AM-11:30 AM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -337,13 +207,13 @@
       "recurrenceSummary": "Every weekday · 1-5 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261102-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
-      "description": "Help with meal prep and serving. After dinner service, help with washing dishes, running trays, wiping down tables, sweeping, mopping floors, clearing dishes. Must wear hairnets and aprons, no cell phones.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261102-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
+      "description": "Help with meal prep and serving. After dinner service, assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes. Must wear hairnets and aprons, no cell phones. Must be at least 14 years old with adult supervision.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -359,17 +229,17 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20261103-0830",
       "name": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "description": "Help with heavy lifting tasks in the kitchen for an hour or two. Assist kitchen staff with putting food boxes into refrigerator and/or freezer.",
+      "description": "Help with heavy lifting tasks in the kitchen, assisting kitchen staff with putting food boxes into refrigerator and/or freezer. Truck deliveries on Tuesday, Wednesday, and Thursday.",
       "type": "packing",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -389,7 +259,7 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -415,13 +285,13 @@
       "recurrenceSummary": "Every weekday · 9 AM-1 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-food-pantry-prep-and-packing-raleigh-20261103-0930",
       "name": "Salvation Army - Wake County Center of Hope: Food Pantry Prep and Packing",
-      "description": "Pack groceries for families in need and distribute groceries. Help with clean up.",
+      "description": "Assist Crisis Case Manager with packing groceries for families in need and distributing groceries, plus help with clean up. Tuesdays and Thursdays 9:30am-noon for packing, 1:00-2:00pm for distribution.",
       "type": "packing",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -441,7 +311,7 @@
       "recurrenceSummary": "Tuesday, Thursday · 9:30 AM-2 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -467,7 +337,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -493,13 +363,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "table-meals-on-wheels-drivers-hillsborough-20261103-1030",
       "name": "TABLE: Meals on Wheels Drivers",
-      "description": "Pick up meals and deliver routes. Volunteers use their own cars.",
+      "description": "Pick up meals and deliver routes. Volunteers use their own cars. Routes take about 1 hour.",
       "type": "delivery",
       "address": "300 Millstone Drive, Hillsborough",
       "lat": 36.0512,
@@ -519,7 +389,7 @@
       "recurrenceSummary": "Every weekday · 10:30 AM-11:30 AM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -545,13 +415,13 @@
       "recurrenceSummary": "Every weekday · 1-5 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261103-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
-      "description": "Help with meal prep and serving. After dinner service, help with washing dishes, running trays, wiping down tables, sweeping, mopping floors, clearing dishes. Must wear hairnets and aprons, no cell phones.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261103-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
+      "description": "Help with meal prep and serving. After dinner service, assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes. Must wear hairnets and aprons, no cell phones. Must be at least 14 years old with adult supervision.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -567,17 +437,17 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20261104-0830",
       "name": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "description": "Help with heavy lifting tasks in the kitchen for an hour or two. Assist kitchen staff with putting food boxes into refrigerator and/or freezer.",
+      "description": "Help with heavy lifting tasks in the kitchen, assisting kitchen staff with putting food boxes into refrigerator and/or freezer. Truck deliveries on Tuesday, Wednesday, and Thursday.",
       "type": "packing",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -597,7 +467,7 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -623,7 +493,7 @@
       "recurrenceSummary": "Every weekday · 9 AM-1 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -649,7 +519,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -675,13 +545,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "table-meals-on-wheels-drivers-hillsborough-20261104-1030",
       "name": "TABLE: Meals on Wheels Drivers",
-      "description": "Pick up meals and deliver routes. Volunteers use their own cars.",
+      "description": "Pick up meals and deliver routes. Volunteers use their own cars. Routes take about 1 hour.",
       "type": "delivery",
       "address": "300 Millstone Drive, Hillsborough",
       "lat": 36.0512,
@@ -701,7 +571,7 @@
       "recurrenceSummary": "Every weekday · 10:30 AM-11:30 AM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -727,13 +597,13 @@
       "recurrenceSummary": "Every weekday · 1-5 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261104-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
-      "description": "Help with meal prep and serving. After dinner service, help with washing dishes, running trays, wiping down tables, sweeping, mopping floors, clearing dishes. Must wear hairnets and aprons, no cell phones.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261104-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
+      "description": "Help with meal prep and serving. After dinner service, assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes. Must wear hairnets and aprons, no cell phones. Must be at least 14 years old with adult supervision.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -749,17 +619,17 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20261105-0830",
       "name": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "description": "Help with heavy lifting tasks in the kitchen for an hour or two. Assist kitchen staff with putting food boxes into refrigerator and/or freezer.",
+      "description": "Help with heavy lifting tasks in the kitchen, assisting kitchen staff with putting food boxes into refrigerator and/or freezer. Truck deliveries on Tuesday, Wednesday, and Thursday.",
       "type": "packing",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -779,7 +649,7 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -805,13 +675,13 @@
       "recurrenceSummary": "Every weekday · 9 AM-1 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-food-pantry-prep-and-packing-raleigh-20261105-0930",
       "name": "Salvation Army - Wake County Center of Hope: Food Pantry Prep and Packing",
-      "description": "Pack groceries for families in need and distribute groceries. Help with clean up.",
+      "description": "Assist Crisis Case Manager with packing groceries for families in need and distributing groceries, plus help with clean up. Tuesdays and Thursdays 9:30am-noon for packing, 1:00-2:00pm for distribution.",
       "type": "packing",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -831,7 +701,7 @@
       "recurrenceSummary": "Tuesday, Thursday · 9:30 AM-2 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -857,7 +727,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -883,13 +753,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "table-meals-on-wheels-drivers-hillsborough-20261105-1030",
       "name": "TABLE: Meals on Wheels Drivers",
-      "description": "Pick up meals and deliver routes. Volunteers use their own cars.",
+      "description": "Pick up meals and deliver routes. Volunteers use their own cars. Routes take about 1 hour.",
       "type": "delivery",
       "address": "300 Millstone Drive, Hillsborough",
       "lat": 36.0512,
@@ -909,7 +779,7 @@
       "recurrenceSummary": "Every weekday · 10:30 AM-11:30 AM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -935,13 +805,13 @@
       "recurrenceSummary": "Every weekday · 1-5 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261105-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
-      "description": "Help with meal prep and serving. After dinner service, help with washing dishes, running trays, wiping down tables, sweeping, mopping floors, clearing dishes. Must wear hairnets and aprons, no cell phones.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261105-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
+      "description": "Help with meal prep and serving. After dinner service, assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes. Must wear hairnets and aprons, no cell phones. Must be at least 14 years old with adult supervision.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -957,11 +827,11 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -987,7 +857,7 @@
       "recurrenceSummary": "Every weekday · 9 AM-1 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1013,7 +883,7 @@
       "recurrenceSummary": "Every Friday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1039,13 +909,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "table-meals-on-wheels-drivers-hillsborough-20261106-1030",
       "name": "TABLE: Meals on Wheels Drivers",
-      "description": "Pick up meals and deliver routes. Volunteers use their own cars.",
+      "description": "Pick up meals and deliver routes. Volunteers use their own cars. Routes take about 1 hour.",
       "type": "delivery",
       "address": "300 Millstone Drive, Hillsborough",
       "lat": 36.0512,
@@ -1065,7 +935,7 @@
       "recurrenceSummary": "Every weekday · 10:30 AM-11:30 AM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1091,13 +961,13 @@
       "recurrenceSummary": "Every weekday · 1-5 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261106-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
-      "description": "Help with meal prep and serving. After dinner service, help with washing dishes, running trays, wiping down tables, sweeping, mopping floors, clearing dishes. Must wear hairnets and aprons, no cell phones.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261106-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
+      "description": "Help with meal prep and serving. After dinner service, assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes. Must wear hairnets and aprons, no cell phones. Must be at least 14 years old with adult supervision.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -1113,11 +983,11 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -1143,7 +1013,7 @@
       "recurrenceSummary": "Every weekday · 9 AM-1 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1169,7 +1039,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1195,13 +1065,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "table-meals-on-wheels-drivers-hillsborough-20261109-1030",
       "name": "TABLE: Meals on Wheels Drivers",
-      "description": "Pick up meals and deliver routes. Volunteers use their own cars.",
+      "description": "Pick up meals and deliver routes. Volunteers use their own cars. Routes take about 1 hour.",
       "type": "delivery",
       "address": "300 Millstone Drive, Hillsborough",
       "lat": 36.0512,
@@ -1221,7 +1091,7 @@
       "recurrenceSummary": "Every weekday · 10:30 AM-11:30 AM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1247,13 +1117,13 @@
       "recurrenceSummary": "Every weekday · 1-5 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261109-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
-      "description": "Help with meal prep and serving. After dinner service, help with washing dishes, running trays, wiping down tables, sweeping, mopping floors, clearing dishes. Must wear hairnets and aprons, no cell phones.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261109-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
+      "description": "Help with meal prep and serving. After dinner service, assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes. Must wear hairnets and aprons, no cell phones. Must be at least 14 years old with adult supervision.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -1269,17 +1139,17 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20261110-0830",
       "name": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "description": "Help with heavy lifting tasks in the kitchen for an hour or two. Assist kitchen staff with putting food boxes into refrigerator and/or freezer.",
+      "description": "Help with heavy lifting tasks in the kitchen, assisting kitchen staff with putting food boxes into refrigerator and/or freezer. Truck deliveries on Tuesday, Wednesday, and Thursday.",
       "type": "packing",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -1299,7 +1169,7 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -1325,13 +1195,13 @@
       "recurrenceSummary": "Every weekday · 9 AM-1 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-food-pantry-prep-and-packing-raleigh-20261110-0930",
       "name": "Salvation Army - Wake County Center of Hope: Food Pantry Prep and Packing",
-      "description": "Pack groceries for families in need and distribute groceries. Help with clean up.",
+      "description": "Assist Crisis Case Manager with packing groceries for families in need and distributing groceries, plus help with clean up. Tuesdays and Thursdays 9:30am-noon for packing, 1:00-2:00pm for distribution.",
       "type": "packing",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -1351,7 +1221,7 @@
       "recurrenceSummary": "Tuesday, Thursday · 9:30 AM-2 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -1377,7 +1247,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1403,13 +1273,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "table-meals-on-wheels-drivers-hillsborough-20261110-1030",
       "name": "TABLE: Meals on Wheels Drivers",
-      "description": "Pick up meals and deliver routes. Volunteers use their own cars.",
+      "description": "Pick up meals and deliver routes. Volunteers use their own cars. Routes take about 1 hour.",
       "type": "delivery",
       "address": "300 Millstone Drive, Hillsborough",
       "lat": 36.0512,
@@ -1429,7 +1299,7 @@
       "recurrenceSummary": "Every weekday · 10:30 AM-11:30 AM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1455,13 +1325,13 @@
       "recurrenceSummary": "Every weekday · 1-5 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261110-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
-      "description": "Help with meal prep and serving. After dinner service, help with washing dishes, running trays, wiping down tables, sweeping, mopping floors, clearing dishes. Must wear hairnets and aprons, no cell phones.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261110-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
+      "description": "Help with meal prep and serving. After dinner service, assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes. Must wear hairnets and aprons, no cell phones. Must be at least 14 years old with adult supervision.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -1477,17 +1347,17 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20261111-0830",
       "name": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "description": "Help with heavy lifting tasks in the kitchen for an hour or two. Assist kitchen staff with putting food boxes into refrigerator and/or freezer.",
+      "description": "Help with heavy lifting tasks in the kitchen, assisting kitchen staff with putting food boxes into refrigerator and/or freezer. Truck deliveries on Tuesday, Wednesday, and Thursday.",
       "type": "packing",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -1507,7 +1377,7 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -1533,7 +1403,7 @@
       "recurrenceSummary": "Every weekday · 9 AM-1 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1559,7 +1429,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1585,13 +1455,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "table-meals-on-wheels-drivers-hillsborough-20261111-1030",
       "name": "TABLE: Meals on Wheels Drivers",
-      "description": "Pick up meals and deliver routes. Volunteers use their own cars.",
+      "description": "Pick up meals and deliver routes. Volunteers use their own cars. Routes take about 1 hour.",
       "type": "delivery",
       "address": "300 Millstone Drive, Hillsborough",
       "lat": 36.0512,
@@ -1611,7 +1481,7 @@
       "recurrenceSummary": "Every weekday · 10:30 AM-11:30 AM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1637,13 +1507,13 @@
       "recurrenceSummary": "Every weekday · 1-5 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261111-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
-      "description": "Help with meal prep and serving. After dinner service, help with washing dishes, running trays, wiping down tables, sweeping, mopping floors, clearing dishes. Must wear hairnets and aprons, no cell phones.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261111-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
+      "description": "Help with meal prep and serving. After dinner service, assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes. Must wear hairnets and aprons, no cell phones. Must be at least 14 years old with adult supervision.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -1659,17 +1529,17 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20261112-0830",
       "name": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "description": "Help with heavy lifting tasks in the kitchen for an hour or two. Assist kitchen staff with putting food boxes into refrigerator and/or freezer.",
+      "description": "Help with heavy lifting tasks in the kitchen, assisting kitchen staff with putting food boxes into refrigerator and/or freezer. Truck deliveries on Tuesday, Wednesday, and Thursday.",
       "type": "packing",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -1689,7 +1559,7 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -1715,13 +1585,13 @@
       "recurrenceSummary": "Every weekday · 9 AM-1 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-food-pantry-prep-and-packing-raleigh-20261112-0930",
       "name": "Salvation Army - Wake County Center of Hope: Food Pantry Prep and Packing",
-      "description": "Pack groceries for families in need and distribute groceries. Help with clean up.",
+      "description": "Assist Crisis Case Manager with packing groceries for families in need and distributing groceries, plus help with clean up. Tuesdays and Thursdays 9:30am-noon for packing, 1:00-2:00pm for distribution.",
       "type": "packing",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -1741,7 +1611,7 @@
       "recurrenceSummary": "Tuesday, Thursday · 9:30 AM-2 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -1767,7 +1637,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1793,13 +1663,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "table-meals-on-wheels-drivers-hillsborough-20261112-1030",
       "name": "TABLE: Meals on Wheels Drivers",
-      "description": "Pick up meals and deliver routes. Volunteers use their own cars.",
+      "description": "Pick up meals and deliver routes. Volunteers use their own cars. Routes take about 1 hour.",
       "type": "delivery",
       "address": "300 Millstone Drive, Hillsborough",
       "lat": 36.0512,
@@ -1819,7 +1689,7 @@
       "recurrenceSummary": "Every weekday · 10:30 AM-11:30 AM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1845,13 +1715,13 @@
       "recurrenceSummary": "Every weekday · 1-5 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261112-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
-      "description": "Help with meal prep and serving. After dinner service, help with washing dishes, running trays, wiping down tables, sweeping, mopping floors, clearing dishes. Must wear hairnets and aprons, no cell phones.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261112-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
+      "description": "Help with meal prep and serving. After dinner service, assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes. Must wear hairnets and aprons, no cell phones. Must be at least 14 years old with adult supervision.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -1867,11 +1737,11 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -1897,7 +1767,7 @@
       "recurrenceSummary": "Every weekday · 9 AM-1 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1923,7 +1793,7 @@
       "recurrenceSummary": "Every Friday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -1949,13 +1819,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "table-meals-on-wheels-drivers-hillsborough-20261113-1030",
       "name": "TABLE: Meals on Wheels Drivers",
-      "description": "Pick up meals and deliver routes. Volunteers use their own cars.",
+      "description": "Pick up meals and deliver routes. Volunteers use their own cars. Routes take about 1 hour.",
       "type": "delivery",
       "address": "300 Millstone Drive, Hillsborough",
       "lat": 36.0512,
@@ -1975,7 +1845,7 @@
       "recurrenceSummary": "Every weekday · 10:30 AM-11:30 AM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -2001,13 +1871,13 @@
       "recurrenceSummary": "Every weekday · 1-5 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261113-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
-      "description": "Help with meal prep and serving. After dinner service, help with washing dishes, running trays, wiping down tables, sweeping, mopping floors, clearing dishes. Must wear hairnets and aprons, no cell phones.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261113-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
+      "description": "Help with meal prep and serving. After dinner service, assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes. Must wear hairnets and aprons, no cell phones. Must be at least 14 years old with adult supervision.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -2023,12 +1893,38 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
+    },
+    {
+      "id": "crosstrail-community-church-care-pantry-care-pantry-volunteer-chapel-hill-20261114-1045",
+      "name": "CrossTrail Community Church - Care Pantry: Care Pantry Volunteer",
+      "description": "Volunteer at CrossTrail Community Church's Care Pantry, a completely volunteer-run operation distributing free groceries in partnership with Hillside Church, Durham Food Bank, and Wegman's. Training is provided on the job, and shifts are kept to about two hours.",
+      "type": "pantry",
+      "address": "201 Culbreth Rd., Chapel Hill",
+      "lat": 35.8924,
+      "lng": -79.0622,
+      "city": "Chapel Hill",
+      "scheduleSummary": "Saturday, November 14 · 10:45 AM – 12:00 PM",
+      "scheduleStart": "2026-11-14T10:45:00-05:00",
+      "scheduleEnd": "2026-11-14T12:00:00-05:00",
+      "timeOfDay": "morning",
+      "dayType": "weekend",
+      "contactName": "",
+      "contactEmail": "info@crosstrailchurch.com",
+      "contactPhone": "",
+      "website": "https://www.crosstrailchurch.com/care-pantry",
+      "notes": "",
+      "seriesId": "crosstrail-community-church-care-pantry-care-pantry-volunteer-saturday-2-10-45-12-00",
+      "recurrenceSummary": "Every other Saturday · 10:45 AM-12 PM",
+      "source": "auto",
+      "sourceUrl": "https://www.crosstrailchurch.com/care-pantry",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
+      "verifiedVia": "Org website · 2 independent sources"
     },
     {
       "id": "table-substitutes-for-food-pantry-shifts-hillsborough-20261116-0900",
@@ -2053,7 +1949,7 @@
       "recurrenceSummary": "Every weekday · 9 AM-1 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -2079,7 +1975,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -2105,13 +2001,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "table-meals-on-wheels-drivers-hillsborough-20261116-1030",
       "name": "TABLE: Meals on Wheels Drivers",
-      "description": "Pick up meals and deliver routes. Volunteers use their own cars.",
+      "description": "Pick up meals and deliver routes. Volunteers use their own cars. Routes take about 1 hour.",
       "type": "delivery",
       "address": "300 Millstone Drive, Hillsborough",
       "lat": 36.0512,
@@ -2131,7 +2027,7 @@
       "recurrenceSummary": "Every weekday · 10:30 AM-11:30 AM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -2157,13 +2053,13 @@
       "recurrenceSummary": "Every weekday · 1-5 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261116-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
-      "description": "Help with meal prep and serving. After dinner service, help with washing dishes, running trays, wiping down tables, sweeping, mopping floors, clearing dishes. Must wear hairnets and aprons, no cell phones.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261116-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
+      "description": "Help with meal prep and serving. After dinner service, assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes. Must wear hairnets and aprons, no cell phones. Must be at least 14 years old with adult supervision.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -2179,17 +2075,17 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20261117-0830",
       "name": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "description": "Help with heavy lifting tasks in the kitchen for an hour or two. Assist kitchen staff with putting food boxes into refrigerator and/or freezer.",
+      "description": "Help with heavy lifting tasks in the kitchen, assisting kitchen staff with putting food boxes into refrigerator and/or freezer. Truck deliveries on Tuesday, Wednesday, and Thursday.",
       "type": "packing",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -2209,7 +2105,7 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -2235,13 +2131,13 @@
       "recurrenceSummary": "Every weekday · 9 AM-1 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-food-pantry-prep-and-packing-raleigh-20261117-0930",
       "name": "Salvation Army - Wake County Center of Hope: Food Pantry Prep and Packing",
-      "description": "Pack groceries for families in need and distribute groceries. Help with clean up.",
+      "description": "Assist Crisis Case Manager with packing groceries for families in need and distributing groceries, plus help with clean up. Tuesdays and Thursdays 9:30am-noon for packing, 1:00-2:00pm for distribution.",
       "type": "packing",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -2261,7 +2157,7 @@
       "recurrenceSummary": "Tuesday, Thursday · 9:30 AM-2 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -2287,7 +2183,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -2313,13 +2209,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
       "id": "table-meals-on-wheels-drivers-hillsborough-20261117-1030",
       "name": "TABLE: Meals on Wheels Drivers",
-      "description": "Pick up meals and deliver routes. Volunteers use their own cars.",
+      "description": "Pick up meals and deliver routes. Volunteers use their own cars. Routes take about 1 hour.",
       "type": "delivery",
       "address": "300 Millstone Drive, Hillsborough",
       "lat": 36.0512,
@@ -2339,7 +2235,7 @@
       "recurrenceSummary": "Every weekday · 10:30 AM-11:30 AM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -2365,13 +2261,13 @@
       "recurrenceSummary": "Every weekday · 1-5 PM",
       "source": "auto",
       "sourceUrl": "https://www.weaverstreetmarket.coop/get-involved/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261117-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
-      "description": "Help with meal prep and serving. After dinner service, help with washing dishes, running trays, wiping down tables, sweeping, mopping floors, clearing dishes. Must wear hairnets and aprons, no cell phones.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261117-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
+      "description": "Help with meal prep and serving. After dinner service, assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes. Must wear hairnets and aprons, no cell phones. Must be at least 14 years old with adult supervision.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -2387,17 +2283,17 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20261118-0830",
       "name": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "description": "Help with heavy lifting tasks in the kitchen for an hour or two. Assist kitchen staff with putting food boxes into refrigerator and/or freezer.",
+      "description": "Help with heavy lifting tasks in the kitchen, assisting kitchen staff with putting food boxes into refrigerator and/or freezer. Truck deliveries on Tuesday, Wednesday, and Thursday.",
       "type": "packing",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -2417,7 +2313,7 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -2443,7 +2339,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -2469,13 +2365,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261118-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
-      "description": "Help with meal prep and serving. After dinner service, help with washing dishes, running trays, wiping down tables, sweeping, mopping floors, clearing dishes. Must wear hairnets and aprons, no cell phones.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261118-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
+      "description": "Help with meal prep and serving. After dinner service, assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes. Must wear hairnets and aprons, no cell phones. Must be at least 14 years old with adult supervision.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -2491,17 +2387,17 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20261119-0830",
       "name": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "description": "Help with heavy lifting tasks in the kitchen for an hour or two. Assist kitchen staff with putting food boxes into refrigerator and/or freezer.",
+      "description": "Help with heavy lifting tasks in the kitchen, assisting kitchen staff with putting food boxes into refrigerator and/or freezer. Truck deliveries on Tuesday, Wednesday, and Thursday.",
       "type": "packing",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -2521,13 +2417,13 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-food-pantry-prep-and-packing-raleigh-20261119-0930",
       "name": "Salvation Army - Wake County Center of Hope: Food Pantry Prep and Packing",
-      "description": "Pack groceries for families in need and distribute groceries. Help with clean up.",
+      "description": "Assist Crisis Case Manager with packing groceries for families in need and distributing groceries, plus help with clean up. Tuesdays and Thursdays 9:30am-noon for packing, 1:00-2:00pm for distribution.",
       "type": "packing",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -2547,7 +2443,7 @@
       "recurrenceSummary": "Tuesday, Thursday · 9:30 AM-2 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -2573,7 +2469,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -2599,13 +2495,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261119-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
-      "description": "Help with meal prep and serving. After dinner service, help with washing dishes, running trays, wiping down tables, sweeping, mopping floors, clearing dishes. Must wear hairnets and aprons, no cell phones.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261119-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
+      "description": "Help with meal prep and serving. After dinner service, assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes. Must wear hairnets and aprons, no cell phones. Must be at least 14 years old with adult supervision.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -2621,11 +2517,11 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -2651,7 +2547,7 @@
       "recurrenceSummary": "Every Friday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -2677,13 +2573,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261120-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
-      "description": "Help with meal prep and serving. After dinner service, help with washing dishes, running trays, wiping down tables, sweeping, mopping floors, clearing dishes. Must wear hairnets and aprons, no cell phones.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261120-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
+      "description": "Help with meal prep and serving. After dinner service, assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes. Must wear hairnets and aprons, no cell phones. Must be at least 14 years old with adult supervision.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -2699,11 +2595,11 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -2729,7 +2625,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -2755,13 +2651,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261123-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
-      "description": "Help with meal prep and serving. After dinner service, help with washing dishes, running trays, wiping down tables, sweeping, mopping floors, clearing dishes. Must wear hairnets and aprons, no cell phones.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261123-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
+      "description": "Help with meal prep and serving. After dinner service, assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes. Must wear hairnets and aprons, no cell phones. Must be at least 14 years old with adult supervision.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -2777,17 +2673,17 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20261124-0830",
       "name": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "description": "Help with heavy lifting tasks in the kitchen for an hour or two. Assist kitchen staff with putting food boxes into refrigerator and/or freezer.",
+      "description": "Help with heavy lifting tasks in the kitchen, assisting kitchen staff with putting food boxes into refrigerator and/or freezer. Truck deliveries on Tuesday, Wednesday, and Thursday.",
       "type": "packing",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -2807,13 +2703,13 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-food-pantry-prep-and-packing-raleigh-20261124-0930",
       "name": "Salvation Army - Wake County Center of Hope: Food Pantry Prep and Packing",
-      "description": "Pack groceries for families in need and distribute groceries. Help with clean up.",
+      "description": "Assist Crisis Case Manager with packing groceries for families in need and distributing groceries, plus help with clean up. Tuesdays and Thursdays 9:30am-noon for packing, 1:00-2:00pm for distribution.",
       "type": "packing",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -2833,7 +2729,7 @@
       "recurrenceSummary": "Tuesday, Thursday · 9:30 AM-2 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -2859,7 +2755,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -2885,13 +2781,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261124-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
-      "description": "Help with meal prep and serving. After dinner service, help with washing dishes, running trays, wiping down tables, sweeping, mopping floors, clearing dishes. Must wear hairnets and aprons, no cell phones.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261124-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
+      "description": "Help with meal prep and serving. After dinner service, assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes. Must wear hairnets and aprons, no cell phones. Must be at least 14 years old with adult supervision.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -2907,17 +2803,17 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20261125-0830",
       "name": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "description": "Help with heavy lifting tasks in the kitchen for an hour or two. Assist kitchen staff with putting food boxes into refrigerator and/or freezer.",
+      "description": "Help with heavy lifting tasks in the kitchen, assisting kitchen staff with putting food boxes into refrigerator and/or freezer. Truck deliveries on Tuesday, Wednesday, and Thursday.",
       "type": "packing",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -2937,7 +2833,7 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -2963,7 +2859,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -2989,13 +2885,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-raleigh-20261125-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen",
-      "description": "Help with meal prep and serving. After dinner service, help with washing dishes, running trays, wiping down tables, sweeping, mopping floors, clearing dishes. Must wear hairnets and aprons, no cell phones.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261125-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
+      "description": "Help with meal prep and serving. After dinner service, assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes. Must wear hairnets and aprons, no cell phones. Must be at least 14 years old with adult supervision.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -3011,17 +2907,17 @@
       "contactPhone": "(919) 390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20261126-0830",
       "name": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "description": "Help with heavy lifting tasks in the kitchen for an hour or two. Assist kitchen staff with putting food boxes into refrigerator and/or freezer.",
+      "description": "Help with heavy lifting tasks in the kitchen, assisting kitchen staff with putting food boxes into refrigerator and/or freezer. Truck deliveries on Tuesday, Wednesday, and Thursday.",
       "type": "packing",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -3041,13 +2937,13 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-food-pantry-prep-and-packing-raleigh-20261126-0930",
       "name": "Salvation Army - Wake County Center of Hope: Food Pantry Prep and Packing",
-      "description": "Pack groceries for families in need and distribute groceries. Help with clean up.",
+      "description": "Assist Crisis Case Manager with packing groceries for families in need and distributing groceries, plus help with clean up. Tuesdays and Thursdays 9:30am-noon for packing, 1:00-2:00pm for distribution.",
       "type": "packing",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -3067,7 +2963,7 @@
       "recurrenceSummary": "Tuesday, Thursday · 9:30 AM-2 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
@@ -3093,7 +2989,7 @@
       "recurrenceSummary": "Monday-Thursday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -3119,8 +3015,34 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
+    },
+    {
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-raleigh-20261126-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen - Meal Prep and Service",
+      "description": "Help with meal prep and serving. After dinner service, assist with washing dishes, running trays, wiping down tables, sweeping, mopping floors, and clearing dishes. Must wear hairnets and aprons, no cell phones. Must be at least 14 years old with adult supervision.",
+      "type": "meal-service",
+      "address": "1863 Capital Blvd., Raleigh",
+      "lat": 35.804,
+      "lng": -78.6182,
+      "city": "Raleigh",
+      "scheduleSummary": "Thursday, November 26 · 4:30 PM – 7:00 PM",
+      "scheduleStart": "2026-11-26T16:30:00-05:00",
+      "scheduleEnd": "2026-11-26T19:00:00-05:00",
+      "timeOfDay": "afternoon",
+      "dayType": "weekday",
+      "contactName": "Rosemary Weber",
+      "contactEmail": "rosemary.weber@uss.salvationarmy.org",
+      "contactPhone": "(919) 390-6732",
+      "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
+      "notes": "",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
+      "source": "auto",
+      "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
+      "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261127-1000",
@@ -3145,7 +3067,7 @@
       "recurrenceSummary": "Every Friday · 10 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.trinityrm.org/mow",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
     },
     {
@@ -3171,8 +3093,34 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources"
+    },
+    {
+      "id": "crosstrail-community-church-care-pantry-care-pantry-volunteer-chapel-hill-20261128-1045",
+      "name": "CrossTrail Community Church - Care Pantry: Care Pantry Volunteer",
+      "description": "Volunteer at CrossTrail Community Church's Care Pantry, a completely volunteer-run operation distributing free groceries in partnership with Hillside Church, Durham Food Bank, and Wegman's. Training is provided on the job, and shifts are kept to about two hours.",
+      "type": "pantry",
+      "address": "201 Culbreth Rd., Chapel Hill",
+      "lat": 35.8924,
+      "lng": -79.0622,
+      "city": "Chapel Hill",
+      "scheduleSummary": "Saturday, November 28 · 10:45 AM – 12:00 PM",
+      "scheduleStart": "2026-11-28T10:45:00-05:00",
+      "scheduleEnd": "2026-11-28T12:00:00-05:00",
+      "timeOfDay": "morning",
+      "dayType": "weekend",
+      "contactName": "",
+      "contactEmail": "info@crosstrailchurch.com",
+      "contactPhone": "",
+      "website": "https://www.crosstrailchurch.com/care-pantry",
+      "notes": "",
+      "seriesId": "crosstrail-community-church-care-pantry-care-pantry-volunteer-saturday-2-10-45-12-00",
+      "recurrenceSummary": "Every other Saturday · 10:45 AM-12 PM",
+      "source": "auto",
+      "sourceUrl": "https://www.crosstrailchurch.com/care-pantry",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
+      "verifiedVia": "Org website · 2 independent sources"
     },
     {
       "id": "assist-me-community-volunteer-team-leader-medical-equipment-cleaning-events-charlotte-ongoing",
@@ -3195,11 +3143,11 @@
       "notes": "Charlotte, NC",
       "source": "auto",
       "sourceUrl": "https://www.idealist.org/en/volunteer-opportunity/74a4f9d63d5b43ebaf0a040497edfdf4-community-volunteer-team-leader-medical-equipment-cleaning-events-assist-me-charlotte",
-      "verifiedAt": "2026-10-29T16:55:42.615Z"
+      "verifiedAt": "2026-10-30T16:43:26.621Z"
     },
     {
-      "id": "catholic-charities-of-the-diocese-of-raleigh-fayetteville-food-pantry-volunteer-general-office-work-fayetteville-ongoing",
-      "name": "Catholic Charities of the Diocese of Raleigh - Fayetteville: Food Pantry Volunteer - General Office Work",
+      "id": "catholic-charities-of-the-diocese-of-raleigh-fayetteville-general-office-work-food-pantry-fayetteville-ongoing",
+      "name": "Catholic Charities of the Diocese of Raleigh - Fayetteville: General Office Work - Food Pantry",
       "description": "Responsibilities include: filing, reception, working in the food pantry (stocking shelves with food, organizing and implementing logistics for food donations and distribution), entering data, and organizing donated clothes.",
       "type": "pantry",
       "address": "726 Ramsey St., Suites 10 & 11, Fayetteville, NC 28301",
@@ -3218,7 +3166,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://www.catholiccharitiesraleigh.org/locations/fayetteville-newton-grove-regions/",
-      "verifiedAt": "2026-10-29T16:55:42.615Z",
+      "verifiedAt": "2026-10-30T16:43:26.621Z",
       "verifiedVia": "Org website · 2 independent sources"
     }
   ]

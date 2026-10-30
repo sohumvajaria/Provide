@@ -724,5 +724,72 @@
     },
     "trustSource": "auto-verified",
     "autoTrustedOn": "2026-10-26"
+  },
+  {
+    "id": "crosstrail-community-church-care-pantry-chapel-hill",
+    "orgName": "CrossTrail Community Church - Care Pantry",
+    "url": "https://www.crosstrailchurch.com/care-pantry",
+    "orgWebsite": "https://www.crosstrailchurch.com/care-pantry",
+    "adapter": "html-llm",
+    "trusted": false,
+    "defaultType": "pantry",
+    "defaultAddress": "201 Culbreth Rd., Chapel Hill",
+    "defaultContactEmail": "info@crosstrailchurch.com",
+    "discovered": {
+      "at": "2026-10-30T16:41:44.763Z",
+      "by": "discover.mjs",
+      "platform": "other",
+      "city": "Chapel Hill",
+      "evidenceQuote": "The Care Pantry is currently open for distribution on the first and third Saturdays of each month from 10:45 AM to noon"
+    },
+    "verification": {
+      "score": 40,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": false,
+          "points": 0,
+          "detail": "no ProPublica match in North Carolina"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": true,
+          "points": 20,
+          "detail": "listing is on the org domain"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": true,
+          "points": 20,
+          "detail": "c3huu.org, en.wikipedia.org, yelp.com"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": false,
+          "points": 0,
+          "detail": "not in a local directory within 1 mile"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "city does not match a corroborating source"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "no content classification"
+        }
+      ],
+      "checkedAt": "2026-10-30T16:43:18.425Z",
+      "ein": null
+    }
   }
 ]
