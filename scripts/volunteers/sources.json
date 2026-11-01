@@ -91,7 +91,7 @@
     "orgName": "Samaritan Ministries",
     "url": "https://www.samaritanforsyth.org/volunteer/",
     "adapter": "html-llm",
-    "trusted": true,
+    "trusted": false,
     "defaultType": "food-drive",
     "defaultAddress": "414 E. Northwest Blvd., Winston-Salem, NC 27105",
     "defaultContactEmail": "volunteer@samaritanforsyth.org",
@@ -105,7 +105,7 @@
     "trustSource": "auto-verified",
     "autoTrustedOn": "2026-10-05",
     "verification": {
-      "score": 80,
+      "score": 50,
       "checks": [
         {
           "id": "nonprofit",
@@ -126,31 +126,31 @@
           "label": "Independent mention",
           "passed": true,
           "points": 20,
-          "detail": "causeiq.com, volunteer.loveoutloudws.com, kingdompursuits.com, thegotowinstonsalem.com"
+          "detail": "volunteer.loveoutloudws.com, graceslist.org, kidsthatdogood.com, thegotowinstonsalem.com"
         },
         {
           "id": "directory",
           "label": "Partner directory",
-          "passed": true,
-          "points": 15,
-          "detail": "SAMARITAN MINISTRIES"
+          "passed": false,
+          "points": 0,
+          "detail": "not in a local directory within 1 mile"
         },
         {
           "id": "address",
           "label": "Address sanity",
-          "passed": true,
-          "points": 10,
-          "detail": "Winston Salem"
+          "passed": false,
+          "points": 0,
+          "detail": "address is not in North Carolina"
         },
         {
           "id": "content",
           "label": "Content sanity",
-          "passed": true,
-          "points": 5,
-          "detail": "Providing hope and healing by sharing food, shelter and guidance with the hungry, homeless and people in need through Christian love and service."
+          "passed": false,
+          "points": 0,
+          "detail": "Monday – Friday from 9:00 a.m. to 11:00 a.m."
         }
       ],
-      "checkedAt": "2026-10-05T19:18:16.980Z",
+      "checkedAt": "2026-11-01T16:48:35.016Z",
       "ein": "561490019"
     }
   },
@@ -719,7 +719,7 @@
           "detail": "Activities are held every Thursday from 10:30 am – 1:00 pm"
         }
       ],
-      "checkedAt": "2026-10-26T16:47:48.005Z",
+      "checkedAt": "2026-11-01T16:48:35.016Z",
       "ein": null
     },
     "trustSource": "auto-verified",
