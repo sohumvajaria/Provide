@@ -105,7 +105,7 @@
     "trustSource": "auto-verified",
     "autoTrustedOn": "2026-10-05",
     "verification": {
-      "score": 50,
+      "score": 75,
       "checks": [
         {
           "id": "nonprofit",
@@ -131,16 +131,16 @@
         {
           "id": "directory",
           "label": "Partner directory",
-          "passed": false,
-          "points": 0,
-          "detail": "not in a local directory within 1 mile"
+          "passed": true,
+          "points": 15,
+          "detail": "SAMARITAN MINISTRIES"
         },
         {
           "id": "address",
           "label": "Address sanity",
-          "passed": false,
-          "points": 0,
-          "detail": "address is not in North Carolina"
+          "passed": true,
+          "points": 10,
+          "detail": "Winston Salem"
         },
         {
           "id": "content",
@@ -150,7 +150,7 @@
           "detail": "Monday – Friday from 9:00 a.m. to 11:00 a.m."
         }
       ],
-      "checkedAt": "2026-11-01T16:48:35.016Z",
+      "checkedAt": "2026-11-02T20:22:25.933Z",
       "ein": "561490019"
     }
   },
@@ -250,7 +250,7 @@
           "detail": "If you have one day month between 10:00 a.m. and 12:00 noon please consider volunteering."
         }
       ],
-      "checkedAt": "2026-10-26T16:47:48.005Z",
+      "checkedAt": "2026-11-02T20:22:25.933Z",
       "ein": "561214229"
     }
   },
@@ -317,7 +317,7 @@
           "detail": "Medical clinics are every Tuesday and Thursday and the 2nd and 4th Wednesday of each month. Dental clinics are every Tuesday and 2nd & 4th Wednesday."
         }
       ],
-      "checkedAt": "2026-10-26T16:47:48.005Z",
+      "checkedAt": "2026-11-02T20:22:25.933Z",
       "ein": null
     }
   },
@@ -360,7 +360,7 @@
           "label": "Independent mention",
           "passed": true,
           "points": 20,
-          "detail": "psychology.unc.edu, foodforunc.web.unc.edu, townofchapelhill.org, c3huu.org"
+          "detail": "psychology.unc.edu, foodforunc.web.unc.edu, c3huu.org, chapelhillnc.gov"
         },
         {
           "id": "directory",
@@ -384,7 +384,7 @@
           "detail": "Volunteering your time is a rewarding way to contribute to the crucial work of our local hunger relief organizations."
         }
       ],
-      "checkedAt": "2026-10-26T16:47:48.005Z",
+      "checkedAt": "2026-11-02T20:22:25.933Z",
       "ein": "845171780"
     }
   },
@@ -427,7 +427,7 @@
           "label": "Independent mention",
           "passed": true,
           "points": 20,
-          "detail": "immigrationadvocates.org, catholiccharitiesusa.org, mapquest.com"
+          "detail": "immigrationadvocates.org, catholiccharitiesusa.org, mapquest.com, findhelp.org"
         },
         {
           "id": "directory",
@@ -451,7 +451,7 @@
           "detail": "Food Pantry & Clothing Closet Hours Monday, Tuesday, Wednesday, Thursday 9:00 a.m. – 12:00 p.m."
         }
       ],
-      "checkedAt": "2026-10-26T16:47:48.005Z",
+      "checkedAt": "2026-11-02T20:22:25.933Z",
       "ein": null
     }
   },
@@ -494,7 +494,7 @@
           "label": "Independent mention",
           "passed": true,
           "points": 20,
-          "detail": "salvationarmyusa.org, portal.goldenvolunteer.com, wakeforestnc.gov, cef.my.salesforce-sites.com"
+          "detail": "salvationarmyusa.org, portal.goldenvolunteer.com, handsontriangle.org, mentalhealth.networkofcare.org"
         },
         {
           "id": "directory",
@@ -518,7 +518,7 @@
           "detail": "Assist the Crisis Case Manager Tuesdays and Thursdays 9:30 to noon packing groceries for the families in need and distributing groceries from 1:00 - 2:00 p.m."
         }
       ],
-      "checkedAt": "2026-10-26T16:47:48.005Z",
+      "checkedAt": "2026-11-02T20:22:25.933Z",
       "ein": null
     }
   },
@@ -561,7 +561,7 @@
           "label": "Independent mention",
           "passed": true,
           "points": 20,
-          "detail": "volunteer.charitynavigator.org, carymagazine.com, handsontriangle.org"
+          "detail": "nextdoor.com, raleighrealty.com, handsontriangle.org"
         },
         {
           "id": "directory",
@@ -585,7 +585,7 @@
           "detail": "Meals on Wheels volunteers deliver hot meals to homebound seniors between the hours of 10:00 a.m. and 12:30 p.m. Monday through Friday."
         }
       ],
-      "checkedAt": "2026-10-26T16:47:48.005Z",
+      "checkedAt": "2026-11-02T20:22:25.933Z",
       "ein": "561061085"
     }
   },
@@ -628,7 +628,7 @@
           "label": "Independent mention",
           "passed": true,
           "points": 20,
-          "detail": "yahoo.com, nextdoor.com, guidestar.org, letserve.com"
+          "detail": "nextdoor.com, yahoo.com, guidestar.org, letserve.com"
         },
         {
           "id": "directory",
@@ -652,7 +652,7 @@
           "detail": "Tuesdays between 11am-5pm Thursdays between 10am-3pm"
         }
       ],
-      "checkedAt": "2026-10-26T16:47:48.005Z",
+      "checkedAt": "2026-11-02T20:22:25.933Z",
       "ein": null
     }
   },
@@ -764,7 +764,7 @@
           "label": "Independent mention",
           "passed": true,
           "points": 20,
-          "detail": "c3huu.org, en.wikipedia.org, yelp.com"
+          "detail": "facebook.com, c3huu.org, en.wikipedia.org"
         },
         {
           "id": "directory",
@@ -785,10 +785,10 @@
           "label": "Content sanity",
           "passed": false,
           "points": 0,
-          "detail": "no content classification"
+          "detail": "The Care Pantry is currently open for distribution on the first and third Saturdays of each month from 10:45 AM to noon"
         }
       ],
-      "checkedAt": "2026-10-30T16:43:18.425Z",
+      "checkedAt": "2026-11-02T20:22:25.933Z",
       "ein": null
     }
   }
