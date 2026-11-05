@@ -791,5 +791,72 @@
       "checkedAt": "2026-11-02T20:22:25.933Z",
       "ein": null
     }
+  },
+  {
+    "id": "catholic-charities-diocese-of-charlotte-winston-salem",
+    "orgName": "Catholic Charities Diocese of Charlotte",
+    "url": "https://ccdoc.org/volunteer-in-winston-salem",
+    "orgWebsite": "https://ccdoc.org/",
+    "adapter": "html-llm",
+    "trusted": false,
+    "defaultType": "food-drive",
+    "defaultAddress": "1612 East 14th Street Winston-Salem, NC 27105",
+    "defaultContactEmail": "VolunteerPTO@ccdoc.org",
+    "discovered": {
+      "at": "2026-11-05T18:00:28.566Z",
+      "by": "discover.mjs",
+      "platform": "other",
+      "city": "Winston-Salem",
+      "evidenceQuote": "Packers: Pack food for distribution on Mondays, Tuesdays & Thursdays from 1:00 p.m. to 3:30 p.m., Fridays from 9:30 a.m. – 11:30 a.m."
+    },
+    "verification": {
+      "score": 45,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": false,
+          "points": 0,
+          "detail": "no ProPublica match in North Carolina"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": true,
+          "points": 20,
+          "detail": "listing is on the org domain"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": true,
+          "points": 20,
+          "detail": "charlottediocese.org, sharecharlotte.org, catholiccharitiesusa.org, stleocatholic.org"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": false,
+          "points": 0,
+          "detail": "not in a local directory within 1 mile"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "city does not match a corroborating source"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": true,
+          "points": 5,
+          "detail": "Pack food for distribution on Mondays, Tuesdays & Thursdays from 1:00 p.m. to 3:30 p.m., Fridays from 9:30 a.m. – 11:30 a.m."
+        }
+      ],
+      "checkedAt": "2026-11-05T18:01:19.497Z",
+      "ein": null
+    }
   }
 ]
