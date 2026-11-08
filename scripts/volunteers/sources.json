@@ -858,5 +858,141 @@
       "checkedAt": "2026-11-05T18:01:19.497Z",
       "ein": null
     }
+  },
+  {
+    "id": "hands-on-asheville-buncombe-asheville",
+    "orgName": "Hands On Asheville-Buncombe",
+    "url": "https://www.handsonasheville.org",
+    "orgWebsite": "https://www.handsonasheville.org",
+    "adapter": "html-llm",
+    "trusted": false,
+    "defaultType": "meal-service",
+    "defaultAddress": "",
+    "defaultContactEmail": "",
+    "discovered": {
+      "at": "2026-11-08T16:39:44.264Z",
+      "by": "discover.mjs",
+      "platform": "handson",
+      "city": "Asheville",
+      "evidenceQuote": "Appalachian Community Relief: Volunteers Need for Sorting and Stocking THURSDAY-SATURDAY"
+    },
+    "verification": {
+      "score": 40,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": false,
+          "points": 0,
+          "detail": "no ProPublica match in North Carolina"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": true,
+          "points": 20,
+          "detail": "listing is on the org domain"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": true,
+          "points": 20,
+          "detail": "unitedwayabc.org, asheville.com, wlos.com"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": false,
+          "points": 0,
+          "detail": "not in a local directory within 1 mile"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "address is not in North Carolina"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "no food, water, or health mission"
+        }
+      ],
+      "checkedAt": "2026-11-08T16:40:46.054Z",
+      "ein": null
+    }
+  },
+  {
+    "id": "charlotte-mecklenburg-storm-water-services-charlotte",
+    "orgName": "Charlotte-Mecklenburg Storm Water Services",
+    "url": "https://volunteer.mecknc.gov/agency/detail/StormWaterServices/?agency_id=175094",
+    "orgWebsite": "https://www.charlottenc.gov/Services/Stormwater/Volunteer",
+    "adapter": "html-llm",
+    "trusted": true,
+    "defaultType": "meal-service",
+    "defaultAddress": "2145 Suttle Ave Charlotte, NC 28208",
+    "defaultContactEmail": "Taylor.Mebane@MeckNC.gov",
+    "discovered": {
+      "at": "2026-11-08T16:39:44.264Z",
+      "by": "discover.mjs",
+      "platform": "other",
+      "city": "Charlotte",
+      "evidenceQuote": "CMSWS hosts a volunteer event on the Second Saturday and Last Thursday of every month"
+    },
+    "trustSource": "auto-verified",
+    "autoTrustedOn": "2026-11-08",
+    "verification": {
+      "score": 70,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": true,
+          "points": 30,
+          "detail": "government or school domain"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": true,
+          "points": 20,
+          "detail": "org site links to the listing"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": true,
+          "points": 20,
+          "detail": "ncwildflower.org, spectrumlocalnews.com, stormwaterservices.mecknc.gov, charlotte.kidsoutandabout.com"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": false,
+          "points": 0,
+          "detail": "not in a local directory within 1 mile"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "city does not match a corroborating source"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "CMSWS hosts a volunteer event on the Second Saturday and Last Thursday of every month"
+        }
+      ],
+      "checkedAt": "2026-11-08T16:40:46.054Z",
+      "ein": null
+    }
   }
 ]
