@@ -994,5 +994,139 @@
       "checkedAt": "2026-11-08T16:40:46.054Z",
       "ein": null
     }
+  },
+  {
+    "id": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+    "orgName": "Greensboro Urban Ministry - Client Choice Food Pantry",
+    "url": "https://www.greensborourbanministry.org/volunteer",
+    "orgWebsite": "https://www.greensborourbanministry.org",
+    "adapter": "html-llm",
+    "trusted": false,
+    "defaultType": "meal-service",
+    "defaultAddress": "",
+    "defaultContactEmail": "volunteer@guministry.org",
+    "discovered": {
+      "at": "2026-11-11T17:52:59.875Z",
+      "by": "discover.mjs",
+      "platform": "other",
+      "city": "Greensboro",
+      "evidenceQuote": "The Client Choice Food Pantry is looking for the following weekly floater opportunities (a volunteer who will serve wherever they are needed, no specific volunteer position) 8:30am - 12:30pm & 12:30pm - 4:00pm on Wednesday."
+    },
+    "verification": {
+      "score": 45,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": false,
+          "points": 0,
+          "detail": "no ProPublica match in North Carolina"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": true,
+          "points": 20,
+          "detail": "listing is on the org domain"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": true,
+          "points": 20,
+          "detail": "yesweekly.com, greensboro.com, carolinadigitalphone.com, foodpantries.org"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": false,
+          "points": 0,
+          "detail": "not in a local directory within 1 mile"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "address is not in North Carolina"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": true,
+          "points": 5,
+          "detail": "The Client Choice Food Pantry is looking for the following weekly floater opportunities (a volunteer who will serve wherever they are needed, no specific volunteer position) 8:30am - 12:30pm & 12:30pm - 4:00pm on Wednesday."
+        }
+      ],
+      "checkedAt": "2026-11-11T17:54:51.555Z",
+      "ein": null
+    }
+  },
+  {
+    "id": "pdy-f-community-garden-food-distribution-greensboro",
+    "orgName": "PDY&F Community Garden - Food Distribution",
+    "url": "https://www.pdyfcommunitygarden.org/about",
+    "orgWebsite": "https://www.pdyfcommunitygarden.org",
+    "adapter": "html-llm",
+    "trusted": false,
+    "defaultType": "delivery",
+    "defaultAddress": "",
+    "defaultContactEmail": "feedgso@pdyandf.org",
+    "discovered": {
+      "at": "2026-11-11T17:52:59.875Z",
+      "by": "discover.mjs",
+      "platform": "other",
+      "city": "Greensboro",
+      "evidenceQuote": "EVERY THURSDAY, FROM 11AM - 12PM, WE PARTNER WITH THE PDY&F EMERGENCY & POP-UP FOOD PANTRY AT 2207 EAST CONE BOULEVARD, GREENSBORO, NC"
+    },
+    "verification": {
+      "score": 45,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": false,
+          "points": 0,
+          "detail": "no ProPublica match in North Carolina"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": true,
+          "points": 20,
+          "detail": "listing is on the org domain"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": true,
+          "points": 20,
+          "detail": "cfgg.org, linkedin.com, myfox8.com, wfmynews2.com"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": false,
+          "points": 0,
+          "detail": "not in a local directory within 1 mile"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "address is not in North Carolina"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": true,
+          "points": 5,
+          "detail": "EVERY THURSDAY, FROM 11AM - 12PM, WE PARTNER WITH THE PDY&F EMERGENCY & POP-UP FOOD PANTRY AT 2207 EAST CONE BOULEVARD, GREENSBORO, NC"
+        }
+      ],
+      "checkedAt": "2026-11-11T17:54:51.555Z",
+      "ein": null
+    }
   }
 ]
