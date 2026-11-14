@@ -1128,5 +1128,72 @@
       "checkedAt": "2026-11-11T17:54:51.555Z",
       "ein": null
     }
+  },
+  {
+    "id": "first-presbyterian-church-good-shepherd-ministries-wilmingto",
+    "orgName": "First Presbyterian Church - Good Shepherd Ministries",
+    "url": "https://www.firstonthird.org/good-shepherd-ministries/",
+    "orgWebsite": "https://www.firstonthird.org",
+    "adapter": "html-llm",
+    "trusted": false,
+    "defaultType": "meal-service",
+    "defaultAddress": "",
+    "defaultContactEmail": "ghscott2@gmail.com",
+    "discovered": {
+      "at": "2026-11-14T16:36:01.026Z",
+      "by": "discover.mjs",
+      "platform": "other",
+      "city": "Wilmington",
+      "evidenceQuote": "First Presbyterian has an opportunity on the 4th and 5th Thursdays of every month to prepare and serve dinner to guests."
+    },
+    "verification": {
+      "score": 45,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": false,
+          "points": 0,
+          "detail": "no ProPublica match in North Carolina"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": true,
+          "points": 20,
+          "detail": "listing is on the org domain"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": true,
+          "points": 20,
+          "detail": "en.wikipedia.org, greatnonprofits.org, goodshepherdwilmington.org, cosepiscopal.com"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": false,
+          "points": 0,
+          "detail": "not in a local directory within 1 mile"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "address is not in North Carolina"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": true,
+          "points": 5,
+          "detail": "First Presbyterian has an opportunity on the 4th and 5th Thursdays of every month to prepare and serve dinner to guests."
+        }
+      ],
+      "checkedAt": "2026-11-14T16:37:12.086Z",
+      "ein": null
+    }
   }
 ]
