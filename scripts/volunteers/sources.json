@@ -1195,5 +1195,72 @@
       "checkedAt": "2026-11-16T20:26:44.761Z",
       "ein": null
     }
+  },
+  {
+    "id": "open-door-ministries-of-high-point-free-walk-in-clinic-high",
+    "orgName": "Open Door Ministries of High Point - Free Walk-in Clinic",
+    "url": "https://www.opendoorministrieshp.org/post/an-open-door-to-a-free-community-clinic",
+    "orgWebsite": "https://www.opendoorministrieshp.org",
+    "adapter": "html-llm",
+    "trusted": false,
+    "defaultType": "clinic-support",
+    "defaultAddress": "",
+    "defaultContactEmail": "",
+    "discovered": {
+      "at": "2026-11-17T19:10:26.151Z",
+      "by": "discover.mjs",
+      "platform": "other",
+      "city": "High Point",
+      "evidenceQuote": "We welcome anyone in the High Point community to come and utilize the free walk-in clinic at Open Door Ministries every Monday from 5 pm-7 pm."
+    },
+    "verification": {
+      "score": 40,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": false,
+          "points": 0,
+          "detail": "no ProPublica match in North Carolina"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": true,
+          "points": 20,
+          "detail": "listing is on the org domain"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": true,
+          "points": 20,
+          "detail": "linkedin.com, finance.yahoo.com, greatnonprofits.org, highpointdiscovered.org"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": false,
+          "points": 0,
+          "detail": "not in a local directory within 1 mile"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "address is not in North Carolina"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "We welcome anyone in the High Point community to come and utilize the free walk-in clinic at Open Door Ministries every Monday from 5 pm-7 pm."
+        }
+      ],
+      "checkedAt": "2026-11-17T19:12:57.390Z",
+      "ein": null
+    }
   }
 ]
