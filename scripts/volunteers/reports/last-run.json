@@ -1,7 +1,7 @@
 {
-  "ranAt": "2026-11-21T17:28:47.709Z",
-  "rawTrusted": 319,
-  "lastSuccessfulRawTrusted": 319,
+  "ranAt": "2026-11-22T17:48:53.071Z",
+  "rawTrusted": 316,
+  "lastSuccessfulRawTrusted": 316,
   "aborted": null,
   "sources": [
     {
@@ -33,11 +33,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 14,
+      "raw": 12,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "full / no open spots": 14
+        "full / no open spots": 12
       }
     },
     {
@@ -45,11 +45,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 57,
-      "valid": 8,
-      "published": 8,
+      "raw": 55,
+      "valid": 5,
+      "published": 5,
       "rejections": {
-        "full / no open spots": 49
+        "full / no open spots": 50
       }
     },
     {
@@ -69,9 +69,9 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 55,
-      "valid": 12,
-      "published": 12,
+      "raw": 54,
+      "valid": 11,
+      "published": 11,
       "rejections": {
         "full / no open spots": 43
       }
@@ -105,10 +105,10 @@
       "error": null,
       "raw": 40,
       "valid": 29,
-      "published": 22,
+      "published": 21,
       "rejections": {
         "other": 11,
-        "duplicate": 7
+        "duplicate": 8
       }
     },
     {
@@ -116,11 +116,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 149,
+      "raw": 146,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "court-ordered only": 145,
+        "court-ordered only": 142,
         "no address": 4
       }
     },
@@ -143,8 +143,8 @@
       "valid": 0,
       "published": 0,
       "rejections": {
-        "out of scope": 83,
-        "remote": 44,
+        "out of scope": 87,
+        "remote": 40,
         "no address": 6,
         "not NC": 1,
         "other": 1
@@ -155,9 +155,9 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 21,
-      "valid": 21,
-      "published": 21,
+      "raw": 22,
+      "valid": 22,
+      "published": 22,
       "rejections": {}
     },
     {
@@ -177,12 +177,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 67,
-      "valid": 40,
-      "published": 40,
+      "raw": 74,
+      "valid": 38,
+      "published": 38,
       "rejections": {
-        "other": 23,
-        "no address": 3,
+        "other": 30,
+        "no address": 5,
         "evidence quote missing": 1
       }
     },
@@ -192,10 +192,10 @@
       "stale": false,
       "error": null,
       "raw": 2,
-      "valid": 0,
-      "published": 0,
+      "valid": 1,
+      "published": 1,
       "rejections": {
-        "evidence quote missing": 2
+        "other": 1
       }
     },
     {
@@ -203,11 +203,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 44,
+      "raw": 56,
       "valid": 40,
       "published": 40,
       "rejections": {
-        "other": 3,
+        "other": 15,
         "over per-source cap": 1
       }
     },
@@ -216,9 +216,9 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 21,
-      "valid": 21,
-      "published": 21,
+      "raw": 22,
+      "valid": 22,
+      "published": 22,
       "rejections": {}
     },
     {
@@ -226,12 +226,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 2,
+      "raw": 3,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "evidence quote missing": 1,
-        "no address": 1
+        "no address": 2,
+        "evidence quote missing": 1
       }
     },
     {
@@ -239,12 +239,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 59,
+      "raw": 61,
       "valid": 5,
       "published": 5,
       "rejections": {
         "LLM low relevance": 26,
-        "other": 19,
+        "other": 21,
         "geocode failed": 9
       }
     },
@@ -263,13 +263,14 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 30,
-      "valid": 20,
-      "published": 18,
+      "raw": 36,
+      "valid": 22,
+      "published": 19,
       "rejections": {
+        "LLM low relevance": 8,
         "other": 6,
-        "LLM low relevance": 4,
-        "duplicate": 2
+        "duplicate": 2,
+        "over ongoing cap": 1
       }
     },
     {
@@ -291,7 +292,7 @@
       "valid": 0,
       "published": 0,
       "rejections": {
-        "other": 2
+        "no date": 2
       }
     },
     {
@@ -299,11 +300,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 67,
+      "raw": 65,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "no address": 44,
+        "no address": 42,
         "other": 23
       }
     },
@@ -677,13 +678,8 @@
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
-      "sourceId": "shfbm-saturday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect & Sort / Age 13 and up",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "shfbm-saturday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect & Sort / Age 13 and up",
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
@@ -1783,11 +1779,6 @@
     },
     {
       "sourceId": "handson-nwnc",
-      "title": "Morning Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
       "title": "Afternoon Retail/Donation Volunteer Shift",
       "reason": "court-ordered community service only"
     },
@@ -2009,16 +2000,6 @@
     {
       "sourceId": "handson-nwnc",
       "title": "Afternoon Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Afternoon Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
       "reason": "court-ordered community service only"
     },
     {
@@ -2255,6 +2236,21 @@
       "sourceId": "handson-nwnc",
       "title": "Location Varies - TBA: Citywide Leaders Meeting",
       "reason": "no address"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Helping Elders is Awesome!",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Helping Elders is Awesome!",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Helping Elders is Awesome!",
+      "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
@@ -2338,18 +2334,18 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Art gallery volunteer - art handling and organization",
+      "title": "Helping Elders is Awesome!",
       "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Competitive Portrait Drawing - event volunteer",
+      "title": "Helping Elders is Awesome!",
       "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Host an International High School Exchange Student (Fort Mill, SC)",
-      "reason": "remote or virtual role"
+      "title": "Helping Elders is Awesome!",
+      "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
@@ -2383,22 +2379,7 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Writing cards for Amy's Rays of Sunshine",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Board Director",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
       "title": "Court Monitor Volunteer - Orange County",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Cary Habitat ReStore Volunteer",
       "reason": "not food, water, or health"
     },
     {
@@ -2768,17 +2749,17 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Host an International High School Exchange Student (Tega Cay, SC)",
-      "reason": "remote or virtual role"
+      "title": "Art gallery volunteer - art handling and organization",
+      "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Host an International High School Exchange Student (Indian Land, SC)",
-      "reason": "remote or virtual role"
+      "title": "Competitive Portrait Drawing - event volunteer",
+      "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Host an International High School Exchange Student (Rock Hill, SC)",
+      "title": "Host an International High School Exchange Student (Fort Mill, SC)",
       "reason": "remote or virtual role"
     },
     {
@@ -2948,6 +2929,16 @@
     },
     {
       "sourceId": "table-chapel-hill",
+      "title": "Substitutes for Food Pantry Shifts",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-09T13:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Substitutes for Food Pantry Shifts",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-10T09:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
       "title": "Meals on Wheels Drivers",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-10T10:30:00-05:00"
     },
@@ -2970,6 +2961,11 @@
       "sourceId": "table-chapel-hill",
       "title": "Substitutes for Food Pantry Shifts",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-11T13:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Volunteer Drivers",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-12T09:00:00-05:00"
     },
     {
       "sourceId": "table-chapel-hill",
@@ -3048,6 +3044,11 @@
     },
     {
       "sourceId": "table-chapel-hill",
+      "title": "Volunteer Drivers",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-19T09:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
       "title": "Substitutes for Food Pantry Shifts",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-21T09:00:00-05:00"
     },
@@ -3063,6 +3064,21 @@
     },
     {
       "sourceId": "table-chapel-hill",
+      "title": "Substitutes for Food Pantry Shifts",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-22T09:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Meals on Wheels Drivers",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-22T10:30:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Substitutes for Food Pantry Shifts",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-22T13:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
       "title": "TABLE: Pantry Volunteers",
       "reason": "no address"
     },
@@ -3073,18 +3089,23 @@
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "Volunteer - A Place at the Table",
+      "title": "TABLE: Volunteer Opportunities",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Volunteer Drivers",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Volunteer Drivers",
       "reason": "no address"
     },
     {
       "sourceId": "catholic-charities-of-the-diocese-of-raleigh-fayetteville-fa",
-      "title": "Food Pantry Volunteer - General Office Work",
-      "reason": "model evidence quote not found on page"
-    },
-    {
-      "sourceId": "catholic-charities-of-the-diocese-of-raleigh-fayetteville-fa",
-      "title": "Tax Assistance (VITA) Volunteer",
-      "reason": "model evidence quote not found on page"
+      "title": "Catholic Charities of the Diocese of Raleigh - Fayetteville: Tax Assistance VITA Volunteer",
+      "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
@@ -3099,7 +3120,67 @@
     {
       "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
       "title": "Community Kitchen - Meal Prep and Service",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-15T16:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Kitchen Donations Helper",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-16T08:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Community Kitchen - Meal Prep and Service",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-16T16:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Kitchen Donations Helper",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-17T08:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Food Pantry Prep and Packing",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-17T09:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Food Pantry Distribution",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-17T13:00:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Community Kitchen - Meal Prep and Service",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-17T16:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Community Kitchen - Meal Prep and Service",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-18T16:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Community Kitchen - Meal Prep and Service",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-21T16:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Kitchen Donations Helper",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-22T08:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Food Pantry Prep and Packing",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-22T09:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Food Pantry Distribution",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-22T13:00:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Community Kitchen - Meal Prep and Service",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-22T16:30:00-05:00"
     },
     {
       "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
@@ -3114,6 +3195,11 @@
     {
       "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
       "title": "Hearts and Hands Food Pantry: Delivery Volunteer",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
+      "title": "Hearts and Hands Food Pantry: Group Volunteering",
       "reason": "no address"
     },
     {
@@ -3213,6 +3299,16 @@
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "After-School Program Volunteer",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-22T15:00:00-05:00"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "After-School Program Volunteer",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-22T15:30:00-05:00"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
       "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
       "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
     },
@@ -3388,18 +3484,8 @@
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Item Selection Assistance",
-      "reason": "type \"other\" and no clear food, water, or health connection"
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Donation Sorting & Organization",
+      "title": "Catholic Charities Diocese of Charlotte: Volunteer Ambassadors",
       "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Catholic Charities Volunteer Ambassadors",
-      "reason": "LLM relevance 0.5 below 0.8"
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
@@ -3408,48 +3494,73 @@
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Assembling Food Pantry Toiletry Kits",
+      "title": "Catholic Charities Diocese of Charlotte: Donation Kits - Organizing Drives",
       "reason": "LLM relevance 0.75 below 0.8"
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Organizing Donation Drives",
+      "title": "Catholic Charities Diocese of Charlotte: Host a Donation Drive",
       "reason": "LLM relevance 0.7 below 0.8"
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Greeter & Sign-In",
+      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Greeter/Sign-In",
       "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Greeter & Sign-In",
+      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Item Selection & Donation Support",
+      "reason": "LLM relevance 0.75 below 0.8"
+    },
+    {
+      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
+      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Greeter/Sign-In",
       "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Greeter & Sign-In",
+      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Item Selection & Donation Support",
+      "reason": "LLM relevance 0.75 below 0.8"
+    },
+    {
+      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
+      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Greeter/Sign-In",
       "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Greeter & Sign-In",
+      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Item Selection & Donation Support",
+      "reason": "LLM relevance 0.75 below 0.8"
+    },
+    {
+      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
+      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Greeter/Sign-In",
       "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
+      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Item Selection & Donation Support",
+      "reason": "LLM relevance 0.75 below 0.8"
+    },
+    {
+      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
+      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Greeter/Sign-In",
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
+      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Item Selection & Donation Support",
+      "reason": "LLM relevance 0.75 below 0.8"
     },
     {
       "sourceId": "charlotte-mecklenburg-storm-water-services-charlotte",
-      "title": "Charlotte-Mecklenburg Storm Water Services: Storm Drain Marking",
-      "reason": "no end time"
+      "title": "Charlotte-Mecklenburg Storm Water Services: Storm Drain Marking @ Cornelius Library",
+      "reason": "listing has a date but no shift time"
     },
     {
       "sourceId": "charlotte-mecklenburg-storm-water-services-charlotte",
-      "title": "Charlotte-Mecklenburg Storm Water Services: Tree Maintenance & Storm Drain Marking",
-      "reason": "no end time"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter - Front Desk (Monday-Friday Afternoon)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-10T13:00:00-05:00"
+      "title": "Charlotte-Mecklenburg Storm Water Services: Tree Maintenence & Storm Drain Marking @ Seversville",
+      "reason": "listing has a date but no shift time"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
@@ -3563,17 +3674,12 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Weaver House Shelter - Front Desk (Monday-Friday Afternoon)",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-22T13:00:00-05:00"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
       "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Potter's House - Dinner Meal , November 26, 2026",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Potter's House - Dinner Meal , December 24, 2026",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Potter's House - Dinner Meal , December 26, 2026",
       "reason": "no address"
     },
     {
@@ -3588,11 +3694,6 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk/Meals & Evening",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
       "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk - Afternoon",
       "reason": "no address"
     },
@@ -3782,8 +3883,8 @@
       "reason": "no address"
     },
     {
-      "sourceId": "open-door-ministries-of-high-point-free-walk-in-clinic-high",
-      "title": "Open Door Ministries of High Point - Free Walk-in Clinic: Clinic Support Volunteer",
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk - Afternoon",
       "reason": "no address"
     },
     {
@@ -3805,6 +3906,16 @@
       "sourceId": "open-door-ministries-of-high-point-free-walk-in-clinic-high",
       "title": "Open Door Ministries of High Point - Free Walk-in Clinic: Clinic Support Volunteer",
       "reason": "no address"
+    },
+    {
+      "sourceId": "open-door-ministries-of-high-point-free-walk-in-clinic-high",
+      "title": "Open Door Ministries of High Point - Free Walk-in Clinic: Clinic Support Volunteer",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
+      "title": "Catholic Charities Diocese of Charlotte: Food Pantry - Shoppers",
+      "reason": "ongoing role cap of 3 per org"
     },
     {
       "sourceId": "samaritan-ministries-winston-salem",
@@ -3842,14 +3953,19 @@
       "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20261201-0900 (same place and time at another listing)"
     },
     {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Food Pantry - Organizing",
-      "reason": "duplicate of catholic-charities-diocese-of-charlotte-food-pantry-food-collection-winston-salem-ongoing (same place and time at another listing)"
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries: Lunch Shift",
+      "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20261202-0900 (same place and time at another listing)"
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Food Pantry - Shoppers",
-      "reason": "duplicate of catholic-charities-diocese-of-charlotte-food-pantry-food-collection-winston-salem-ongoing (same place and time at another listing)"
+      "title": "Catholic Charities Diocese of Charlotte: Food Pantry - Food Collection",
+      "reason": "duplicate of catholic-charities-diocese-of-charlotte-donation-kits-assembly-winston-salem-ongoing (same place and time at another listing)"
+    },
+    {
+      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
+      "title": "Catholic Charities Diocese of Charlotte: Food Pantry - Organizing",
+      "reason": "duplicate of catholic-charities-diocese-of-charlotte-donation-kits-assembly-winston-salem-ongoing (same place and time at another listing)"
     }
   ]
 }
