@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "note": "Manually verified volunteer opportunities. Add approved organizer submissions here after review.",
   "opportunities": [
     {
       "id": "cnnc-food-pantry-food-pantry-distribution-assistant-greensboro-20261130-1500",
       "name": "CNNC Food Pantry: Food Pantry Distribution Assistant",
-      "description": "Welcomes clients with warmth and empathy. Assists clients as they line up and ensures all are orderly. Assists clients in shopping, ensures all items are organized appropriately, and assures all clients follow specified guidelines of food available. Assures clients receive what is allotted per individual. Assists clients as they carry items to their cars or their homes that are within walking distance from the center.",
+      "description": "Welcomes clients with warmth and empathy. Assists clients as they line up, and ensures all are orderly. Assists clients in shopping, ensures all items are organized appropriately, and assures all clients follow specified guidelines of food available. Assures clients receive what is allotted per individual. Assists clients as they carry items to their cars or their homes that are within walking distance from the center.",
       "type": "pantry",
       "address": "201 N Westgate Dr, Greensboro, NC",
       "lat": 36.0721,
@@ -25,7 +25,7 @@
       "recurrenceSummary": "Every Monday · 3-5 PM",
       "source": "auto",
       "sourceUrl": "https://cnnc.uncg.edu/get-involved/",
-      "verifiedAt": "2026-11-27T19:28:28.493Z",
+      "verifiedAt": "2026-11-28T18:13:59.468Z",
       "verifiedVia": "Government or school · Org website · 2 independent sources"
     },
     {
@@ -49,7 +49,7 @@
       "notes": "Shift note from the organizer: CS - AG.",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20261202-0900",
@@ -72,7 +72,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261202-1300",
@@ -95,7 +95,7 @@
       "notes": "Shift note from the organizer: CS - AG.",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20261202-1300",
@@ -118,7 +118,30 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
+    },
+    {
+      "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261203-0900",
+      "name": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "description": "The Warehouse Project will be held inside the warehouse at each of our branches. Please know that there might be times when we will hold this opportunity outside weather permitting. While assisting the food bank in this activity, please know that volunteers are expected to participate in the following tasks: Sorting out produce and place them in family – size bags. Cleaning and bagging Capri Sun. Building CSFP boxes for senior citizens. Packing meal kits for children.",
+      "type": "packing",
+      "address": "1607 Hamlin Road, Durham, NC",
+      "lat": 36.0552,
+      "lng": -78.858,
+      "city": "Durham",
+      "scheduleSummary": "Thursday, December 3 · 9:00 AM – 11:30 AM",
+      "scheduleStart": "2026-12-03T09:00:00-05:00",
+      "scheduleEnd": "2026-12-03T11:30:00-05:00",
+      "timeOfDay": "morning",
+      "dayType": "weekday",
+      "contactName": "Colton Tabbert",
+      "contactEmail": "ctabbert@foodbankcenc.org",
+      "contactPhone": "",
+      "website": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
+      "notes": "Shift note from the organizer: CS - AG.",
+      "source": "auto",
+      "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20261203-0900",
@@ -141,7 +164,30 @@
       "notes": "Shift note from the organizer: SS.",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
+    },
+    {
+      "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261203-1300",
+      "name": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "description": "The Warehouse Project will be held inside the warehouse at each of our branches. Please know that there might be times when we will hold this opportunity outside weather permitting. While assisting the food bank in this activity, please know that volunteers are expected to participate in the following tasks: Sorting out produce and place them in family – size bags. Cleaning and bagging Capri Sun. Building CSFP boxes for senior citizens. Packing meal kits for children.",
+      "type": "packing",
+      "address": "1607 Hamlin Road, Durham, NC",
+      "lat": 36.0552,
+      "lng": -78.858,
+      "city": "Durham",
+      "scheduleSummary": "Thursday, December 3 · 1:00 PM – 3:30 PM",
+      "scheduleStart": "2026-12-03T13:00:00-05:00",
+      "scheduleEnd": "2026-12-03T15:30:00-05:00",
+      "timeOfDay": "afternoon",
+      "dayType": "weekday",
+      "contactName": "Colton Tabbert",
+      "contactEmail": "ctabbert@foodbankcenc.org",
+      "contactPhone": "",
+      "website": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
+      "notes": "Shift note from the organizer: CS - AG.",
+      "source": "auto",
+      "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20261204-1300",
@@ -164,12 +210,12 @@
       "notes": "Shift note from the organizer: SS.",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "cnnc-food-pantry-food-pantry-distribution-assistant-greensboro-20261204-1400",
       "name": "CNNC Food Pantry: Food Pantry Distribution Assistant",
-      "description": "Welcomes clients with warmth and empathy. Assists clients as they line up and ensures all are orderly. Assists clients in shopping, ensures all items are organized appropriately, and assures all clients follow specified guidelines of food available. Assures clients receive what is allotted per individual. Assists clients as they carry items to their cars or their homes that are within walking distance from the center.",
+      "description": "Welcomes clients with warmth and empathy. Assists clients as they line up, and ensures all are orderly. Assists clients in shopping, ensures all items are organized appropriately, and assures all clients follow specified guidelines of food available. Assures clients receive what is allotted per individual. Assists clients as they carry items to their cars or their homes that are within walking distance from the center.",
       "type": "pantry",
       "address": "500 Banner Avenue, Greensboro, NC",
       "lat": 36.07,
@@ -189,13 +235,13 @@
       "recurrenceSummary": "Every Friday · 2-4 PM",
       "source": "auto",
       "sourceUrl": "https://cnnc.uncg.edu/get-involved/",
-      "verifiedAt": "2026-11-27T19:28:28.493Z",
+      "verifiedAt": "2026-11-28T18:13:59.468Z",
       "verifiedVia": "Government or school · Org website · 2 independent sources"
     },
     {
       "id": "cnnc-food-pantry-food-pantry-distribution-assistant-greensboro-20261207-1500",
       "name": "CNNC Food Pantry: Food Pantry Distribution Assistant",
-      "description": "Welcomes clients with warmth and empathy. Assists clients as they line up and ensures all are orderly. Assists clients in shopping, ensures all items are organized appropriately, and assures all clients follow specified guidelines of food available. Assures clients receive what is allotted per individual. Assists clients as they carry items to their cars or their homes that are within walking distance from the center.",
+      "description": "Welcomes clients with warmth and empathy. Assists clients as they line up, and ensures all are orderly. Assists clients in shopping, ensures all items are organized appropriately, and assures all clients follow specified guidelines of food available. Assures clients receive what is allotted per individual. Assists clients as they carry items to their cars or their homes that are within walking distance from the center.",
       "type": "pantry",
       "address": "201 N Westgate Dr, Greensboro, NC",
       "lat": 36.0721,
@@ -215,7 +261,7 @@
       "recurrenceSummary": "Every Monday · 3-5 PM",
       "source": "auto",
       "sourceUrl": "https://cnnc.uncg.edu/get-involved/",
-      "verifiedAt": "2026-11-27T19:28:28.493Z",
+      "verifiedAt": "2026-11-28T18:13:59.468Z",
       "verifiedVia": "Government or school · Org website · 2 independent sources"
     },
     {
@@ -239,7 +285,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20261209-1300",
@@ -262,7 +308,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20261211-0900",
@@ -285,12 +331,12 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "cnnc-food-pantry-food-pantry-distribution-assistant-greensboro-20261211-1400",
       "name": "CNNC Food Pantry: Food Pantry Distribution Assistant",
-      "description": "Welcomes clients with warmth and empathy. Assists clients as they line up and ensures all are orderly. Assists clients in shopping, ensures all items are organized appropriately, and assures all clients follow specified guidelines of food available. Assures clients receive what is allotted per individual. Assists clients as they carry items to their cars or their homes that are within walking distance from the center.",
+      "description": "Welcomes clients with warmth and empathy. Assists clients as they line up, and ensures all are orderly. Assists clients in shopping, ensures all items are organized appropriately, and assures all clients follow specified guidelines of food available. Assures clients receive what is allotted per individual. Assists clients as they carry items to their cars or their homes that are within walking distance from the center.",
       "type": "pantry",
       "address": "500 Banner Avenue, Greensboro, NC",
       "lat": 36.07,
@@ -310,13 +356,13 @@
       "recurrenceSummary": "Every Friday · 2-4 PM",
       "source": "auto",
       "sourceUrl": "https://cnnc.uncg.edu/get-involved/",
-      "verifiedAt": "2026-11-27T19:28:28.493Z",
+      "verifiedAt": "2026-11-28T18:13:59.468Z",
       "verifiedVia": "Government or school · Org website · 2 independent sources"
     },
     {
       "id": "cnnc-food-pantry-food-pantry-distribution-assistant-greensboro-20261214-1500",
       "name": "CNNC Food Pantry: Food Pantry Distribution Assistant",
-      "description": "Welcomes clients with warmth and empathy. Assists clients as they line up and ensures all are orderly. Assists clients in shopping, ensures all items are organized appropriately, and assures all clients follow specified guidelines of food available. Assures clients receive what is allotted per individual. Assists clients as they carry items to their cars or their homes that are within walking distance from the center.",
+      "description": "Welcomes clients with warmth and empathy. Assists clients as they line up, and ensures all are orderly. Assists clients in shopping, ensures all items are organized appropriately, and assures all clients follow specified guidelines of food available. Assures clients receive what is allotted per individual. Assists clients as they carry items to their cars or their homes that are within walking distance from the center.",
       "type": "pantry",
       "address": "201 N Westgate Dr, Greensboro, NC",
       "lat": 36.0721,
@@ -336,7 +382,7 @@
       "recurrenceSummary": "Every Monday · 3-5 PM",
       "source": "auto",
       "sourceUrl": "https://cnnc.uncg.edu/get-involved/",
-      "verifiedAt": "2026-11-27T19:28:28.493Z",
+      "verifiedAt": "2026-11-28T18:13:59.468Z",
       "verifiedVia": "Government or school · Org website · 2 independent sources"
     },
     {
@@ -360,30 +406,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
-    },
-    {
-      "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20261216-1300",
-      "name": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "description": "Volunteers age 17 and over, will inspect, sort & pack donated products to be distributed to our partner agencies including homeless shelters, emergency pantries and soup kitchens. Complete project instructions will be given at the beginning of each shift.",
-      "type": "packing",
-      "address": "500-B Spratt Street, Charlotte, NC 28206",
-      "lat": 35.2394,
-      "lng": -80.8379,
-      "city": "Charlotte",
-      "scheduleSummary": "Wednesday, December 16 · 1:00 PM – 4:00 PM",
-      "scheduleStart": "2026-12-16T13:00:00-05:00",
-      "scheduleEnd": "2026-12-16T16:00:00-05:00",
-      "timeOfDay": "afternoon",
-      "dayType": "weekday",
-      "contactName": "Betsy Van Dyne",
-      "contactEmail": "bvandyne@secondharvestmetrolina.org",
-      "contactPhone": "",
-      "website": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "notes": "Minimum age 17.",
-      "source": "auto",
-      "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261217-1300",
@@ -406,7 +429,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20261218-0900",
@@ -429,7 +452,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261218-1300",
@@ -452,7 +475,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20261222-0900",
@@ -475,7 +498,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20261222-1300",
@@ -498,7 +521,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20261223-0900",
@@ -521,7 +544,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20261223-1300",
@@ -544,7 +567,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261229-1300",
@@ -567,7 +590,7 @@
       "notes": "Shift note from the organizer: CSFP.",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261230-0900",
@@ -590,7 +613,7 @@
       "notes": "Shift note from the organizer: CT OOO - CSFP.",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261230-1300",
@@ -613,7 +636,7 @@
       "notes": "Shift note from the organizer: CT OOO - CSFP.",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261231-0900",
@@ -636,7 +659,7 @@
       "notes": "Shift note from the organizer: CT OOO - CSFP.",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20261231-1300",
@@ -659,7 +682,7 @@
       "notes": "Shift note from the organizer: CT OOO - CSFP.",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270105-0900",
@@ -682,30 +705,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
-    },
-    {
-      "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270105-1300",
-      "name": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "description": "Volunteers age 17 and over, will inspect, sort & pack donated products to be distributed to our partner agencies including homeless shelters, emergency pantries and soup kitchens. Complete project instructions will be given at the beginning of each shift.",
-      "type": "packing",
-      "address": "500-B Spratt Street, Charlotte, NC 28206",
-      "lat": 35.2394,
-      "lng": -80.8379,
-      "city": "Charlotte",
-      "scheduleSummary": "Tuesday, January 5 · 1:00 PM – 4:00 PM",
-      "scheduleStart": "2027-01-05T13:00:00-05:00",
-      "scheduleEnd": "2027-01-05T16:00:00-05:00",
-      "timeOfDay": "afternoon",
-      "dayType": "weekday",
-      "contactName": "Betsy Van Dyne",
-      "contactEmail": "bvandyne@secondharvestmetrolina.org",
-      "contactPhone": "",
-      "website": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "notes": "Minimum age 17.",
-      "source": "auto",
-      "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270106-0900",
@@ -728,7 +728,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270106-1300",
@@ -751,7 +751,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270107-0900",
@@ -774,7 +774,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270107-1300",
@@ -797,7 +797,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270108-0900",
@@ -820,7 +820,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270108-1300",
@@ -843,7 +843,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270112-0900",
@@ -866,7 +866,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270112-1300",
@@ -889,7 +889,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270113-0900",
@@ -912,7 +912,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270113-1300",
@@ -935,7 +935,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270114-1300",
@@ -958,7 +958,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270115-0900",
@@ -981,7 +981,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270115-1300",
@@ -1004,7 +1004,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-11-27T19:28:28.493Z"
+      "verifiedAt": "2026-11-28T18:13:59.468Z"
     },
     {
       "id": "neighborup-ongoing-cary-apex",
