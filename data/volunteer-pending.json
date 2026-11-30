@@ -1,59 +1,7 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "note": "Auto-discovered listings awaiting human review. This file is never deployed. Approve with: node scripts/volunteers/approve.mjs <id|--all>",
   "opportunities": [
-    {
-      "id": "samaritan-ministries-dinner-shift-winston-salem-20261129-1700",
-      "name": "Samaritan Ministries: Dinner Shift",
-      "description": "6-8 volunteers are needed to help serve dinner every day. Invite coworkers, friends, & family to experience volunteering at Samaritan during a night of service.",
-      "type": "meal-service",
-      "address": "414 E. Northwest Blvd., Winston-Salem, NC 27105",
-      "lat": 36.1106,
-      "lng": -80.2403,
-      "city": "Winston Salem",
-      "scheduleSummary": "Sunday, November 29 · 5:00 PM – 7:30 PM",
-      "scheduleStart": "2026-11-29T17:00:00-05:00",
-      "scheduleEnd": "2026-11-29T19:30:00-05:00",
-      "timeOfDay": "evening",
-      "dayType": "weekend",
-      "contactName": "",
-      "contactEmail": "volunteer@samaritanforsyth.org",
-      "contactPhone": "",
-      "website": "https://www.samaritanforsyth.org/volunteer/",
-      "notes": "",
-      "seriesId": "samaritan-ministries-dinner-shift-monday-tuesday-wednesday-thursday-friday-saturday-sunday-5-00-p-m-7-30-p-m",
-      "recurrenceSummary": "Every day · 5 PM-7:30 PM",
-      "source": "auto",
-      "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-11-29T18:42:29.417Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
-    },
-    {
-      "id": "samaritan-ministries-grocery-store-pickup-winston-salem-20261130-0900",
-      "name": "Samaritan Ministries: Grocery Store Pickup",
-      "description": "Pick up donations from our partnered grocery stores in Winston-Salem, NC.",
-      "type": "delivery",
-      "address": "414 E. Northwest Blvd., Winston-Salem, NC 27105",
-      "lat": 36.1106,
-      "lng": -80.2403,
-      "city": "Winston Salem",
-      "scheduleSummary": "Monday, November 30 · 9:00 AM – 11:00 AM",
-      "scheduleStart": "2026-11-30T09:00:00-05:00",
-      "scheduleEnd": "2026-11-30T11:00:00-05:00",
-      "timeOfDay": "morning",
-      "dayType": "weekday",
-      "contactName": "",
-      "contactEmail": "volunteer@samaritanforsyth.org",
-      "contactPhone": "",
-      "website": "https://www.samaritanforsyth.org/volunteer/",
-      "notes": "Volunteers must be 18 and older to sign up",
-      "seriesId": "samaritan-ministries-grocery-store-pickup-monday-tuesday-wednesday-thursday-friday-9-00-a-m-11-00-a-m",
-      "recurrenceSummary": "Every weekday · 9-11 AM",
-      "source": "auto",
-      "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-11-29T18:42:29.417Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
-    },
     {
       "id": "meals-on-wheels-of-rocky-mount-meals-on-wheels-delivery-volunteer-rocky-mount-20261130-1000",
       "name": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
@@ -159,32 +107,6 @@
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
     },
     {
-      "id": "samaritan-ministries-dinner-shift-winston-salem-20261130-1700",
-      "name": "Samaritan Ministries: Dinner Shift",
-      "description": "6-8 volunteers are needed to help serve dinner every day. Invite coworkers, friends, & family to experience volunteering at Samaritan during a night of service.",
-      "type": "meal-service",
-      "address": "414 E. Northwest Blvd., Winston-Salem, NC 27105",
-      "lat": 36.1106,
-      "lng": -80.2403,
-      "city": "Winston Salem",
-      "scheduleSummary": "Monday, November 30 · 5:00 PM – 7:30 PM",
-      "scheduleStart": "2026-11-30T17:00:00-05:00",
-      "scheduleEnd": "2026-11-30T19:30:00-05:00",
-      "timeOfDay": "evening",
-      "dayType": "weekday",
-      "contactName": "",
-      "contactEmail": "volunteer@samaritanforsyth.org",
-      "contactPhone": "",
-      "website": "https://www.samaritanforsyth.org/volunteer/",
-      "notes": "",
-      "seriesId": "samaritan-ministries-dinner-shift-monday-tuesday-wednesday-thursday-friday-saturday-sunday-5-00-p-m-7-30-p-m",
-      "recurrenceSummary": "Every day · 5 PM-7:30 PM",
-      "source": "auto",
-      "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-11-29T18:42:29.417Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
-    },
-    {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20261201-0830",
       "name": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
       "description": "Help with heavy lifting tasks in the kitchen, assisting kitchen staff with putting food boxes into refrigerator and/or freezer. Truck deliveries on Tuesday, Wednesday, and Thursday.",
@@ -233,7 +155,7 @@
       "recurrenceSummary": "Every weekday · 9-11 AM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-11-29T18:42:29.417Z",
+      "verifiedAt": "2026-11-30T23:29:19.196Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -389,7 +311,7 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-11-29T18:42:29.417Z",
+      "verifiedAt": "2026-11-30T23:29:19.196Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -441,7 +363,7 @@
       "recurrenceSummary": "Every weekday · 9-11 AM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-11-29T18:42:29.417Z",
+      "verifiedAt": "2026-11-30T23:29:19.196Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -545,7 +467,7 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-11-29T18:42:29.417Z",
+      "verifiedAt": "2026-11-30T23:29:19.196Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -597,7 +519,7 @@
       "recurrenceSummary": "Every weekday · 9-11 AM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-11-29T18:42:29.417Z",
+      "verifiedAt": "2026-11-30T23:29:19.196Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -805,7 +727,7 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-11-29T18:42:29.417Z",
+      "verifiedAt": "2026-11-30T23:29:19.196Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -831,7 +753,7 @@
       "recurrenceSummary": "Every weekday · 9-11 AM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-11-29T18:42:29.417Z",
+      "verifiedAt": "2026-11-30T23:29:19.196Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -961,7 +883,7 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-11-29T18:42:29.417Z",
+      "verifiedAt": "2026-11-30T23:29:19.196Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -987,7 +909,7 @@
       "recurrenceSummary": "Monday-Saturday · 9 AM-1:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-11-29T18:42:29.417Z",
+      "verifiedAt": "2026-11-30T23:29:19.196Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -1039,7 +961,7 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-11-29T18:42:29.417Z",
+      "verifiedAt": "2026-11-30T23:29:19.196Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -1065,7 +987,7 @@
       "recurrenceSummary": "Every Sunday · 10 AM-2:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-11-29T18:42:29.417Z",
+      "verifiedAt": "2026-11-30T23:29:19.196Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -1091,7 +1013,7 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-11-29T18:42:29.417Z",
+      "verifiedAt": "2026-11-30T23:29:19.196Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -1117,7 +1039,7 @@
       "recurrenceSummary": "Every weekday · 9-11 AM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-11-29T18:42:29.417Z",
+      "verifiedAt": "2026-11-30T23:29:19.196Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -1247,7 +1169,7 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-11-29T18:42:29.417Z",
+      "verifiedAt": "2026-11-30T23:29:19.196Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -1299,7 +1221,7 @@
       "recurrenceSummary": "Every weekday · 9-11 AM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-11-29T18:42:29.417Z",
+      "verifiedAt": "2026-11-30T23:29:19.196Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -1455,7 +1377,7 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-11-29T18:42:29.417Z",
+      "verifiedAt": "2026-11-30T23:29:19.196Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -1507,7 +1429,7 @@
       "recurrenceSummary": "Every weekday · 9-11 AM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-11-29T18:42:29.417Z",
+      "verifiedAt": "2026-11-30T23:29:19.196Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -1611,7 +1533,7 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-11-29T18:42:29.417Z",
+      "verifiedAt": "2026-11-30T23:29:19.196Z",
       "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
@@ -1639,6 +1561,32 @@
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "verifiedAt": "2026-11-29T18:42:29.417Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
+    },
+    {
+      "id": "samaritan-ministries-grocery-store-pickup-winston-salem-20261210-0900",
+      "name": "Samaritan Ministries: Grocery Store Pickup",
+      "description": "Pick up donations from our partnered grocery stores in Winston-Salem, NC.",
+      "type": "delivery",
+      "address": "414 E. Northwest Blvd., Winston-Salem, NC 27105",
+      "lat": 36.1106,
+      "lng": -80.2403,
+      "city": "Winston Salem",
+      "scheduleSummary": "Thursday, December 10 · 9:00 AM – 11:00 AM",
+      "scheduleStart": "2026-12-10T09:00:00-05:00",
+      "scheduleEnd": "2026-12-10T11:00:00-05:00",
+      "timeOfDay": "morning",
+      "dayType": "weekday",
+      "contactName": "",
+      "contactEmail": "volunteer@samaritanforsyth.org",
+      "contactPhone": "",
+      "website": "https://www.samaritanforsyth.org/volunteer/",
+      "notes": "Volunteers must be 18 and older to sign up",
+      "seriesId": "samaritan-ministries-grocery-store-pickup-monday-tuesday-wednesday-thursday-friday-9-00-a-m-11-00-a-m",
+      "recurrenceSummary": "Every weekday · 9-11 AM",
+      "source": "auto",
+      "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
+      "verifiedAt": "2026-11-30T23:29:19.196Z",
+      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-food-pantry-prep-and-packing-raleigh-20261210-0930",
@@ -1821,6 +1769,58 @@
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "verifiedAt": "2026-11-29T18:42:29.417Z",
       "verifiedVia": "Org website · 2 independent sources · Partner directory"
+    },
+    {
+      "id": "samaritan-ministries-dinner-shift-winston-salem-20261210-1700",
+      "name": "Samaritan Ministries: Dinner Shift",
+      "description": "6-8 volunteers are needed to help serve dinner every day. Invite coworkers, friends, & family to experience volunteering at Samaritan during a night of service.",
+      "type": "meal-service",
+      "address": "414 E. Northwest Blvd., Winston-Salem, NC 27105",
+      "lat": 36.1106,
+      "lng": -80.2403,
+      "city": "Winston Salem",
+      "scheduleSummary": "Thursday, December 10 · 5:00 PM – 7:30 PM",
+      "scheduleStart": "2026-12-10T17:00:00-05:00",
+      "scheduleEnd": "2026-12-10T19:30:00-05:00",
+      "timeOfDay": "evening",
+      "dayType": "weekday",
+      "contactName": "",
+      "contactEmail": "volunteer@samaritanforsyth.org",
+      "contactPhone": "",
+      "website": "https://www.samaritanforsyth.org/volunteer/",
+      "notes": "",
+      "seriesId": "samaritan-ministries-dinner-shift-monday-tuesday-wednesday-thursday-friday-saturday-sunday-5-00-p-m-7-30-p-m",
+      "recurrenceSummary": "Every day · 5 PM-7:30 PM",
+      "source": "auto",
+      "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
+      "verifiedAt": "2026-11-30T23:29:19.196Z",
+      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
+    },
+    {
+      "id": "samaritan-ministries-grocery-store-pickup-winston-salem-20261211-0900",
+      "name": "Samaritan Ministries: Grocery Store Pickup",
+      "description": "Pick up donations from our partnered grocery stores in Winston-Salem, NC.",
+      "type": "delivery",
+      "address": "414 E. Northwest Blvd., Winston-Salem, NC 27105",
+      "lat": 36.1106,
+      "lng": -80.2403,
+      "city": "Winston Salem",
+      "scheduleSummary": "Friday, December 11 · 9:00 AM – 11:00 AM",
+      "scheduleStart": "2026-12-11T09:00:00-05:00",
+      "scheduleEnd": "2026-12-11T11:00:00-05:00",
+      "timeOfDay": "morning",
+      "dayType": "weekday",
+      "contactName": "",
+      "contactEmail": "volunteer@samaritanforsyth.org",
+      "contactPhone": "",
+      "website": "https://www.samaritanforsyth.org/volunteer/",
+      "notes": "Volunteers must be 18 and older to sign up",
+      "seriesId": "samaritan-ministries-grocery-store-pickup-monday-tuesday-wednesday-thursday-friday-9-00-a-m-11-00-a-m",
+      "recurrenceSummary": "Every weekday · 9-11 AM",
+      "source": "auto",
+      "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
+      "verifiedAt": "2026-11-30T23:29:19.196Z",
+      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
     },
     {
       "id": "catholic-charities-diocese-of-charlotte-food-pantry-packers-winston-salem-20261211-0930",

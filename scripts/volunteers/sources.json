@@ -126,7 +126,7 @@
           "label": "Independent mention",
           "passed": true,
           "points": 20,
-          "detail": "volunteer.loveoutloudws.com, graceslist.org, kidsthatdogood.com, thegotowinstonsalem.com"
+          "detail": "volunteer.loveoutloudws.com, kidsthatdogood.com, thegotowinstonsalem.com"
         },
         {
           "id": "directory",
@@ -150,7 +150,7 @@
           "detail": "Monday – Friday from 9:00 a.m. to 11:00 a.m."
         }
       ],
-      "checkedAt": "2026-11-23T22:03:58.185Z",
+      "checkedAt": "2026-11-30T23:23:32.765Z",
       "ein": "561490019"
     }
   },
@@ -250,7 +250,7 @@
           "detail": "If you have one day month between 10:00 a.m. and 12:00 noon please consider volunteering."
         }
       ],
-      "checkedAt": "2026-11-23T22:03:58.185Z",
+      "checkedAt": "2026-11-30T23:23:32.765Z",
       "ein": "561214229"
     }
   },
@@ -293,7 +293,7 @@
           "label": "Independent mention",
           "passed": true,
           "points": 20,
-          "detail": "linkedin.com, zoominfo.com, capefearvalley.com, chamber.faybiz.com"
+          "detail": "niche.com, linkedin.com, capefearvalley.com, chamber.faybiz.com"
         },
         {
           "id": "directory",
@@ -317,7 +317,7 @@
           "detail": "Medical clinics are every Tuesday and Thursday and the 2nd and 4th Wednesday of each month. Dental clinics are every Tuesday and 2nd & 4th Wednesday."
         }
       ],
-      "checkedAt": "2026-11-23T22:03:58.185Z",
+      "checkedAt": "2026-11-30T23:23:32.765Z",
       "ein": null
     }
   },
@@ -360,7 +360,7 @@
           "label": "Independent mention",
           "passed": true,
           "points": 20,
-          "detail": "psychology.unc.edu, c3huu.org, localwiki.org, handsontriangle.org"
+          "detail": "psychology.unc.edu, c3huu.org, assets.simpleviewinc.com, handsontriangle.org"
         },
         {
           "id": "directory",
@@ -381,10 +381,10 @@
           "label": "Content sanity",
           "passed": true,
           "points": 5,
-          "detail": "Shifts are available Monday through Thursday (both evenings and daytimes) and occasional weekends."
+          "detail": "Volunteering your time is a rewarding way to contribute to the crucial work of our local hunger relief organizations."
         }
       ],
-      "checkedAt": "2026-11-23T22:03:58.185Z",
+      "checkedAt": "2026-11-30T23:23:32.765Z",
       "ein": "845171780"
     }
   },
@@ -404,207 +404,6 @@
       "platform": "other",
       "city": "Fayetteville",
       "evidenceQuote": "Food Pantry & Clothing Closet Hours Monday, Tuesday, Wednesday, Thursday 9:00 a.m. – 12:00 p.m."
-    },
-    "verification": {
-      "score": 45,
-      "checks": [
-        {
-          "id": "nonprofit",
-          "label": "Registered nonprofit",
-          "passed": false,
-          "points": 0,
-          "detail": "no ProPublica match in North Carolina"
-        },
-        {
-          "id": "website",
-          "label": "Official website",
-          "passed": true,
-          "points": 20,
-          "detail": "listing is on the org domain"
-        },
-        {
-          "id": "mention",
-          "label": "Independent mention",
-          "passed": true,
-          "points": 20,
-          "detail": "catholiccharitiesusa.org, immigrationadvocates.org, mapquest.com"
-        },
-        {
-          "id": "directory",
-          "label": "Partner directory",
-          "passed": false,
-          "points": 0,
-          "detail": "not in a local directory within 1 mile"
-        },
-        {
-          "id": "address",
-          "label": "Address sanity",
-          "passed": false,
-          "points": 0,
-          "detail": "address is not in North Carolina"
-        },
-        {
-          "id": "content",
-          "label": "Content sanity",
-          "passed": true,
-          "points": 5,
-          "detail": "Food Pantry & Clothing Closet Hours Monday, Tuesday, Wednesday, Thursday 9:00 a.m. – 12:00 p.m."
-        }
-      ],
-      "checkedAt": "2026-11-23T22:03:58.185Z",
-      "ein": null
-    }
-  },
-  {
-    "id": "salvation-army-wake-county-center-of-hope-raleigh",
-    "orgName": "Salvation Army - Wake County Center of Hope",
-    "url": "https://southernusa.salvationarmy.org/wake/volunteer/",
-    "orgWebsite": "https://southernusa.salvationarmy.org/wake/volunteer/",
-    "adapter": "html-llm",
-    "trusted": false,
-    "defaultType": "meal-service",
-    "defaultAddress": "1863 Capital Blvd., Raleigh",
-    "defaultContactEmail": "rosemary.weber@uss.salvationarmy.org",
-    "discovered": {
-      "at": "2026-10-12T19:48:28.996Z",
-      "by": "discover.mjs",
-      "platform": "other",
-      "city": "Raleigh",
-      "evidenceQuote": "Assist the Crisis Case Manager Tuesdays and Thursdays 9:30 to noon packing groceries for the families in need and distributing groceries from 1:00 - 2:00 p.m."
-    },
-    "verification": {
-      "score": 70,
-      "checks": [
-        {
-          "id": "nonprofit",
-          "label": "Registered nonprofit",
-          "passed": false,
-          "points": 0,
-          "detail": "no ProPublica match in North Carolina"
-        },
-        {
-          "id": "website",
-          "label": "Official website",
-          "passed": true,
-          "points": 20,
-          "detail": "listing is on the org domain"
-        },
-        {
-          "id": "mention",
-          "label": "Independent mention",
-          "passed": true,
-          "points": 20,
-          "detail": "portal.goldenvolunteer.com, salvationarmyusa.org, wakeforestnc.gov, mentalhealth.networkofcare.org"
-        },
-        {
-          "id": "directory",
-          "label": "Partner directory",
-          "passed": true,
-          "points": 15,
-          "detail": "SALVATION ARMY - WAKE COUNTY"
-        },
-        {
-          "id": "address",
-          "label": "Address sanity",
-          "passed": true,
-          "points": 10,
-          "detail": "0 mi from directory match"
-        },
-        {
-          "id": "content",
-          "label": "Content sanity",
-          "passed": true,
-          "points": 5,
-          "detail": "Assist the Crisis Case Manager Tuesdays and Thursdays 9:30 to noon packing groceries for the families in need and distributing groceries from 1:00 - 2:00 p.m."
-        }
-      ],
-      "checkedAt": "2026-11-23T22:03:58.185Z",
-      "ein": null
-    }
-  },
-  {
-    "id": "meals-on-wheels-wake-county-raleigh",
-    "orgName": "Meals on Wheels Wake County",
-    "url": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-    "orgWebsite": "https://www.wakemow.org",
-    "adapter": "html-llm",
-    "trusted": false,
-    "defaultType": "meal-service",
-    "defaultAddress": "1001 Blair Dr Suite 100 Raleigh, NC 27603",
-    "defaultContactEmail": "volunteer@wakemow.org",
-    "discovered": {
-      "at": "2026-10-12T19:48:28.996Z",
-      "by": "discover.mjs",
-      "platform": "other",
-      "city": "Raleigh",
-      "evidenceQuote": "Meals on Wheels volunteers deliver hot meals to homebound seniors between the hours of 10:00 a.m. and 12:30 p.m. Monday through Friday."
-    },
-    "verification": {
-      "score": 65,
-      "checks": [
-        {
-          "id": "nonprofit",
-          "label": "Registered nonprofit",
-          "passed": true,
-          "points": 30,
-          "detail": "EIN 561061085"
-        },
-        {
-          "id": "website",
-          "label": "Official website",
-          "passed": false,
-          "points": 0,
-          "detail": "org site does not link to the listing"
-        },
-        {
-          "id": "mention",
-          "label": "Independent mention",
-          "passed": true,
-          "points": 20,
-          "detail": "raleighrealty.com, linkedin.com, carymagazine.com, handsontriangle.org"
-        },
-        {
-          "id": "directory",
-          "label": "Partner directory",
-          "passed": false,
-          "points": 0,
-          "detail": "not in a local directory within 1 mile"
-        },
-        {
-          "id": "address",
-          "label": "Address sanity",
-          "passed": true,
-          "points": 10,
-          "detail": "Raleigh"
-        },
-        {
-          "id": "content",
-          "label": "Content sanity",
-          "passed": true,
-          "points": 5,
-          "detail": "Meals on Wheels volunteers deliver hot meals to homebound seniors between the hours of 10:00 a.m. and 12:30 p.m. Monday through Friday."
-        }
-      ],
-      "checkedAt": "2026-11-23T22:03:58.185Z",
-      "ein": "561061085"
-    }
-  },
-  {
-    "id": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
-    "orgName": "Hearts and Hands Food Pantry",
-    "url": "https://www.heartsandhandsfoodpantry.com/volunteer",
-    "orgWebsite": "https://www.heartsandhandsfoodpantry.com/volunteer",
-    "adapter": "html-llm",
-    "trusted": false,
-    "defaultType": "pantry",
-    "defaultAddress": "",
-    "defaultContactEmail": "help@heartsandhandsfoodpantry.com",
-    "discovered": {
-      "at": "2026-10-12T19:48:28.996Z",
-      "by": "discover.mjs",
-      "platform": "other",
-      "city": null,
-      "evidenceQuote": "Tuesdays between 11am-5pm Thursdays between 10am-3pm"
     },
     "verification": {
       "score": 40,
@@ -628,7 +427,7 @@
           "label": "Independent mention",
           "passed": true,
           "points": 20,
-          "detail": "nextdoor.com, guidestar.org, yahoo.com, southcharlotte.macaronikid.com"
+          "detail": "wral.com, nc.gov, immigrationadvocates.org, mapquest.com"
         },
         {
           "id": "directory",
@@ -649,10 +448,211 @@
           "label": "Content sanity",
           "passed": false,
           "points": 0,
-          "detail": "content quote not on page"
+          "detail": "no content classification"
         }
       ],
-      "checkedAt": "2026-11-23T22:03:58.185Z",
+      "checkedAt": "2026-11-30T23:23:32.765Z",
+      "ein": null
+    }
+  },
+  {
+    "id": "salvation-army-wake-county-center-of-hope-raleigh",
+    "orgName": "Salvation Army - Wake County Center of Hope",
+    "url": "https://southernusa.salvationarmy.org/wake/volunteer/",
+    "orgWebsite": "https://southernusa.salvationarmy.org/wake/volunteer/",
+    "adapter": "html-llm",
+    "trusted": false,
+    "defaultType": "meal-service",
+    "defaultAddress": "1863 Capital Blvd., Raleigh",
+    "defaultContactEmail": "rosemary.weber@uss.salvationarmy.org",
+    "discovered": {
+      "at": "2026-10-12T19:48:28.996Z",
+      "by": "discover.mjs",
+      "platform": "other",
+      "city": "Raleigh",
+      "evidenceQuote": "Assist the Crisis Case Manager Tuesdays and Thursdays 9:30 to noon packing groceries for the families in need and distributing groceries from 1:00 - 2:00 p.m."
+    },
+    "verification": {
+      "score": 45,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": false,
+          "points": 0,
+          "detail": "no ProPublica match in North Carolina"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": true,
+          "points": 20,
+          "detail": "listing is on the org domain"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": false,
+          "points": 0,
+          "detail": "no independent domain"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": true,
+          "points": 15,
+          "detail": "SALVATION ARMY - WAKE COUNTY"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": true,
+          "points": 10,
+          "detail": "0 mi from directory match"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "no content classification"
+        }
+      ],
+      "checkedAt": "2026-11-30T23:23:32.765Z",
+      "ein": null
+    }
+  },
+  {
+    "id": "meals-on-wheels-wake-county-raleigh",
+    "orgName": "Meals on Wheels Wake County",
+    "url": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
+    "orgWebsite": "https://www.wakemow.org",
+    "adapter": "html-llm",
+    "trusted": false,
+    "defaultType": "meal-service",
+    "defaultAddress": "1001 Blair Dr Suite 100 Raleigh, NC 27603",
+    "defaultContactEmail": "volunteer@wakemow.org",
+    "discovered": {
+      "at": "2026-10-12T19:48:28.996Z",
+      "by": "discover.mjs",
+      "platform": "other",
+      "city": "Raleigh",
+      "evidenceQuote": "Meals on Wheels volunteers deliver hot meals to homebound seniors between the hours of 10:00 a.m. and 12:30 p.m. Monday through Friday."
+    },
+    "verification": {
+      "score": 40,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": true,
+          "points": 30,
+          "detail": "EIN 561061085"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": false,
+          "points": 0,
+          "detail": "org site does not link to the listing"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": false,
+          "points": 0,
+          "detail": "no independent domain"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": false,
+          "points": 0,
+          "detail": "not in a local directory within 1 mile"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": true,
+          "points": 10,
+          "detail": "Raleigh"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "no content classification"
+        }
+      ],
+      "checkedAt": "2026-11-30T23:23:32.765Z",
+      "ein": "561061085"
+    }
+  },
+  {
+    "id": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
+    "orgName": "Hearts and Hands Food Pantry",
+    "url": "https://www.heartsandhandsfoodpantry.com/volunteer",
+    "orgWebsite": "https://www.heartsandhandsfoodpantry.com/volunteer",
+    "adapter": "html-llm",
+    "trusted": false,
+    "defaultType": "pantry",
+    "defaultAddress": "",
+    "defaultContactEmail": "help@heartsandhandsfoodpantry.com",
+    "discovered": {
+      "at": "2026-10-12T19:48:28.996Z",
+      "by": "discover.mjs",
+      "platform": "other",
+      "city": null,
+      "evidenceQuote": "Tuesdays between 11am-5pm Thursdays between 10am-3pm"
+    },
+    "verification": {
+      "score": 20,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": false,
+          "points": 0,
+          "detail": "no ProPublica match in North Carolina"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": true,
+          "points": 20,
+          "detail": "listing is on the org domain"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": false,
+          "points": 0,
+          "detail": "no independent domain"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": false,
+          "points": 0,
+          "detail": "not in a local directory within 1 mile"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "address is not in North Carolina"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "no content classification"
+        }
+      ],
+      "checkedAt": "2026-11-30T23:23:32.765Z",
       "ein": null
     }
   },
@@ -743,7 +743,7 @@
       "evidenceQuote": "The Care Pantry is currently open for distribution on the first and third Saturdays of each month from 10:45 AM to noon"
     },
     "verification": {
-      "score": 45,
+      "score": 20,
       "checks": [
         {
           "id": "nonprofit",
@@ -762,9 +762,9 @@
         {
           "id": "mention",
           "label": "Independent mention",
-          "passed": true,
-          "points": 20,
-          "detail": "issuu.com, facebook.com, c3huu.org, en.wikipedia.org"
+          "passed": false,
+          "points": 0,
+          "detail": "no independent domain"
         },
         {
           "id": "directory",
@@ -783,12 +783,12 @@
         {
           "id": "content",
           "label": "Content sanity",
-          "passed": true,
-          "points": 5,
-          "detail": "The Care Pantry is currently open for distribution on the first and third Saturdays of each month from 10:45 AM to noon"
+          "passed": false,
+          "points": 0,
+          "detail": "no content classification"
         }
       ],
-      "checkedAt": "2026-11-23T22:03:58.185Z",
+      "checkedAt": "2026-11-30T23:23:32.765Z",
       "ein": null
     }
   },
@@ -810,7 +810,7 @@
       "evidenceQuote": "Packers: Pack food for distribution on Mondays, Tuesdays & Thursdays from 1:00 p.m. to 3:30 p.m., Fridays from 9:30 a.m. – 11:30 a.m."
     },
     "verification": {
-      "score": 45,
+      "score": 20,
       "checks": [
         {
           "id": "nonprofit",
@@ -829,9 +829,9 @@
         {
           "id": "mention",
           "label": "Independent mention",
-          "passed": true,
-          "points": 20,
-          "detail": "charlottediocese.org, nc.gov, catholiccharitiesusa.org, stleocatholic.org"
+          "passed": false,
+          "points": 0,
+          "detail": "no independent domain"
         },
         {
           "id": "directory",
@@ -850,12 +850,12 @@
         {
           "id": "content",
           "label": "Content sanity",
-          "passed": true,
-          "points": 5,
-          "detail": "Pack food for distribution on Mondays, Tuesdays & Thursdays from 1:00 p.m. to 3:30 p.m., Fridays from 9:30 a.m. – 11:30 a.m."
+          "passed": false,
+          "points": 0,
+          "detail": "no content classification"
         }
       ],
-      "checkedAt": "2026-11-23T22:03:58.185Z",
+      "checkedAt": "2026-11-30T23:23:32.765Z",
       "ein": null
     }
   },
@@ -877,7 +877,7 @@
       "evidenceQuote": "Appalachian Community Relief: Volunteers Need for Sorting and Stocking THURSDAY-SATURDAY"
     },
     "verification": {
-      "score": 35,
+      "score": 20,
       "checks": [
         {
           "id": "nonprofit",
@@ -896,9 +896,9 @@
         {
           "id": "mention",
           "label": "Independent mention",
-          "passed": true,
-          "points": 10,
-          "detail": "unitedwayabc.org"
+          "passed": false,
+          "points": 0,
+          "detail": "no independent domain"
         },
         {
           "id": "directory",
@@ -917,12 +917,12 @@
         {
           "id": "content",
           "label": "Content sanity",
-          "passed": true,
-          "points": 5,
-          "detail": "Appalachian Community Relief: Volunteers Need for Sorting and Stocking THURSDAY-SATURDAY"
+          "passed": false,
+          "points": 0,
+          "detail": "no content classification"
         }
       ],
-      "checkedAt": "2026-11-23T22:03:58.185Z",
+      "checkedAt": "2026-11-30T23:23:32.765Z",
       "ein": null
     }
   },
@@ -1013,7 +1013,7 @@
       "evidenceQuote": "The Client Choice Food Pantry is looking for the following weekly floater opportunities (a volunteer who will serve wherever they are needed, no specific volunteer position) 8:30am - 12:30pm & 12:30pm - 4:00pm on Wednesday."
     },
     "verification": {
-      "score": 45,
+      "score": 20,
       "checks": [
         {
           "id": "nonprofit",
@@ -1032,9 +1032,9 @@
         {
           "id": "mention",
           "label": "Independent mention",
-          "passed": true,
-          "points": 20,
-          "detail": "yesweekly.com, carolinadigitalphone.com, foodpantries.org"
+          "passed": false,
+          "points": 0,
+          "detail": "no independent domain"
         },
         {
           "id": "directory",
@@ -1053,12 +1053,12 @@
         {
           "id": "content",
           "label": "Content sanity",
-          "passed": true,
-          "points": 5,
-          "detail": "The Client Choice Food Pantry is looking for the following weekly floater opportunities (a volunteer who will serve wherever they are needed, no specific volunteer position) 8:30am - 12:30pm & 12:30pm - 4:00pm on Wednesday."
+          "passed": false,
+          "points": 0,
+          "detail": "no content classification"
         }
       ],
-      "checkedAt": "2026-11-23T22:03:58.185Z",
+      "checkedAt": "2026-11-30T23:23:32.765Z",
       "ein": null
     }
   },
@@ -1080,7 +1080,7 @@
       "evidenceQuote": "EVERY THURSDAY, FROM 11AM - 12PM, WE PARTNER WITH THE PDY&F EMERGENCY & POP-UP FOOD PANTRY AT 2207 EAST CONE BOULEVARD, GREENSBORO, NC"
     },
     "verification": {
-      "score": 45,
+      "score": 20,
       "checks": [
         {
           "id": "nonprofit",
@@ -1099,9 +1099,9 @@
         {
           "id": "mention",
           "label": "Independent mention",
-          "passed": true,
-          "points": 20,
-          "detail": "linkedin.com, myfox8.com, weaverfoundation.com, wfmynews2.com"
+          "passed": false,
+          "points": 0,
+          "detail": "no independent domain"
         },
         {
           "id": "directory",
@@ -1120,12 +1120,12 @@
         {
           "id": "content",
           "label": "Content sanity",
-          "passed": true,
-          "points": 5,
-          "detail": "EVERY THURSDAY, FROM 11AM - 12PM, WE PARTNER WITH THE PDY&F EMERGENCY & POP-UP FOOD PANTRY AT 2207 EAST CONE BOULEVARD, GREENSBORO, NC"
+          "passed": false,
+          "points": 0,
+          "detail": "no content classification"
         }
       ],
-      "checkedAt": "2026-11-23T22:03:58.185Z",
+      "checkedAt": "2026-11-30T23:23:32.765Z",
       "ein": null
     }
   },
@@ -1147,7 +1147,7 @@
       "evidenceQuote": "First Presbyterian has an opportunity on the 4th and 5th Thursdays of every month to prepare and serve dinner to guests."
     },
     "verification": {
-      "score": 45,
+      "score": 20,
       "checks": [
         {
           "id": "nonprofit",
@@ -1166,9 +1166,9 @@
         {
           "id": "mention",
           "label": "Independent mention",
-          "passed": true,
-          "points": 20,
-          "detail": "en.wikipedia.org, greatnonprofits.org, goodshepherdwilmington.org, cosepiscopal.com"
+          "passed": false,
+          "points": 0,
+          "detail": "no independent domain"
         },
         {
           "id": "directory",
@@ -1187,12 +1187,12 @@
         {
           "id": "content",
           "label": "Content sanity",
-          "passed": true,
-          "points": 5,
-          "detail": "First Presbyterian has an opportunity on the 4th and 5th Thursdays of every month to prepare and serve dinner to guests."
+          "passed": false,
+          "points": 0,
+          "detail": "no content classification"
         }
       ],
-      "checkedAt": "2026-11-23T22:03:58.185Z",
+      "checkedAt": "2026-11-30T23:23:32.765Z",
       "ein": null
     }
   },
@@ -1214,7 +1214,7 @@
       "evidenceQuote": "We welcome anyone in the High Point community to come and utilize the free walk-in clinic at Open Door Ministries every Monday from 5 pm-7 pm."
     },
     "verification": {
-      "score": 40,
+      "score": 20,
       "checks": [
         {
           "id": "nonprofit",
@@ -1233,9 +1233,9 @@
         {
           "id": "mention",
           "label": "Independent mention",
-          "passed": true,
-          "points": 20,
-          "detail": "linkedin.com, finance.yahoo.com, guilfordcountync.gov, greatnonprofits.org"
+          "passed": false,
+          "points": 0,
+          "detail": "no independent domain"
         },
         {
           "id": "directory",
@@ -1256,10 +1256,10 @@
           "label": "Content sanity",
           "passed": false,
           "points": 0,
-          "detail": "We welcome anyone in the High Point community to come and utilize the free walk-in clinic at Open Door Ministries every Monday from 5 pm-7 pm."
+          "detail": "no content classification"
         }
       ],
-      "checkedAt": "2026-11-23T22:03:58.185Z",
+      "checkedAt": "2026-11-30T23:23:32.765Z",
       "ein": null
     }
   }
