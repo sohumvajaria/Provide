@@ -1,7 +1,7 @@
 {
-  "ranAt": "2026-12-04T19:03:08.852Z",
-  "rawTrusted": 459,
-  "lastSuccessfulRawTrusted": 459,
+  "ranAt": "2026-12-05T18:48:11.907Z",
+  "rawTrusted": 454,
+  "lastSuccessfulRawTrusted": 454,
   "aborted": null,
   "sources": [
     {
@@ -9,11 +9,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 84,
-      "valid": 37,
-      "published": 37,
+      "raw": 82,
+      "valid": 30,
+      "published": 30,
       "rejections": {
-        "full / no open spots": 47
+        "full / no open spots": 52
       }
     },
     {
@@ -45,13 +45,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 120,
-      "valid": 34,
-      "published": 34,
+      "raw": 118,
+      "valid": 36,
+      "published": 36,
       "rejections": {
-        "full / no open spots": 49,
-        ">60 days": 36,
-        "other": 1
+        "full / no open spots": 48,
+        ">60 days": 34
       }
     },
     {
@@ -59,11 +58,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 40,
+      "raw": 38,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "full / no open spots": 40
+        "full / no open spots": 38
       }
     },
     {
@@ -71,12 +70,13 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 127,
-      "valid": 39,
-      "published": 39,
+      "raw": 125,
+      "valid": 40,
+      "published": 40,
       "rejections": {
-        ">60 days": 58,
-        "full / no open spots": 30
+        ">60 days": 56,
+        "full / no open spots": 26,
+        "over per-source cap": 3
       }
     },
     {
@@ -119,11 +119,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 42,
+      "raw": 41,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "court-ordered only": 36,
+        "court-ordered only": 35,
         "out of scope": 6
       }
     },
@@ -144,12 +144,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 152,
+      "raw": 154,
       "valid": 1,
       "published": 1,
       "rejections": {
         "out of scope": 105,
-        "remote": 35,
+        "remote": 37,
         "no address": 7,
         "not NC": 2,
         "other": 2
@@ -160,12 +160,10 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 2,
-      "valid": 0,
-      "published": 0,
-      "rejections": {
-        "evidence quote missing": 2
-      }
+      "raw": 21,
+      "valid": 21,
+      "published": 21,
+      "rejections": {}
     },
     {
       "sourceId": "the-care-clinic-fayetteville",
@@ -184,13 +182,13 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 68,
-      "valid": 40,
-      "published": 40,
+      "raw": 71,
+      "valid": 38,
+      "published": 38,
       "rejections": {
-        "other": 21,
+        "other": 27,
         "no address": 5,
-        "evidence quote missing": 2
+        "evidence quote missing": 1
       }
     },
     {
@@ -210,12 +208,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 44,
-      "valid": 40,
-      "published": 40,
+      "raw": 73,
+      "valid": 30,
+      "published": 30,
       "rejections": {
-        "other": 3,
-        "over per-source cap": 1
+        "other": 43
       }
     },
     {
@@ -223,9 +220,9 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 20,
-      "valid": 20,
-      "published": 20,
+      "raw": 21,
+      "valid": 21,
+      "published": 21,
       "rejections": {}
     },
     {
@@ -233,12 +230,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 2,
+      "raw": 10,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "evidence quote missing": 1,
-        "no address": 1
+        "no address": 10
       }
     },
     {
@@ -246,13 +242,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 57,
-      "valid": 5,
-      "published": 5,
+      "raw": 59,
+      "valid": 0,
+      "published": 0,
       "rejections": {
-        "LLM low relevance": 27,
-        "other": 17,
-        "geocode failed": 8
+        "other": 45,
+        "geocode failed": 14
       }
     },
     {
@@ -260,9 +255,9 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 3,
-      "valid": 3,
-      "published": 3,
+      "raw": 2,
+      "valid": 2,
+      "published": 2,
       "rejections": {}
     },
     {
@@ -270,14 +265,13 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 27,
-      "valid": 20,
-      "published": 17,
+      "raw": 31,
+      "valid": 19,
+      "published": 18,
       "rejections": {
-        "LLM low relevance": 5,
-        "duplicate": 2,
-        "evidence quote missing": 2,
-        "over ongoing cap": 1
+        "LLM low relevance": 6,
+        "other": 6,
+        "duplicate": 1
       }
     },
     {
@@ -295,11 +289,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 2,
+      "raw": 3,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "other": 2
+        "no date": 2,
+        "evidence quote missing": 1
       }
     },
     {
@@ -307,12 +302,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 64,
+      "raw": 63,
       "valid": 0,
       "published": 0,
       "rejections": {
         "no address": 40,
-        "other": 24
+        "other": 23
       }
     },
     {
@@ -340,11 +335,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 4,
+      "raw": 5,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "no address": 4
+        "no address": 5
       }
     }
   ],
@@ -585,8 +580,28 @@
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
-      "sourceId": "shfbm-senior-box-packing",
-      "title": "Second Harvest Food Bank of Metrolina: Senior Box Packing project",
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
@@ -610,8 +625,8 @@
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
-      "sourceId": "shfbm-saturday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect & Sort / Age 13 and up",
+      "sourceId": "shfbm-senior-box-packing",
+      "title": "Second Harvest Food Bank of Metrolina: Senior Box Packing project",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
@@ -710,8 +725,8 @@
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "sourceId": "shfbm-saturday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect & Sort / Age 13 and up",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
@@ -942,11 +957,6 @@
     {
       "sourceId": "fbcenc-warehouse-raleigh",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "listed twice on the source page (food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270123-1300)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
@@ -958,16 +968,6 @@
       "sourceId": "fbcenc-warehouse-raleigh",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
       "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "starts more than 60 days out"
     },
     {
       "sourceId": "fbcenc-warehouse-raleigh",
@@ -1330,16 +1330,6 @@
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
       "reason": "no open spots (full, waitlist, or closed)"
@@ -1472,26 +1462,6 @@
     {
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
       "reason": "starts more than 60 days out"
     },
     {
@@ -1772,12 +1742,17 @@
     {
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
+      "reason": "valid, but over the per-source limit of 40 (soonest kept): Tuesday, February 2 · 1:00 PM – 3:30 PM"
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
+      "reason": "valid, but over the per-source limit of 40 (soonest kept): Wednesday, February 3 · 9:00 AM – 11:30 AM"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "valid, but over the per-source limit of 40 (soonest kept): Wednesday, February 3 · 1:00 PM – 3:30 PM"
     },
     {
       "sourceId": "ymca-of-greater-charlotte-food-shares-charlotte",
@@ -2060,11 +2035,6 @@
       "reason": "court-ordered community service only"
     },
     {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
       "sourceId": "nccu-get-connected",
       "title": "After-School Teen Engagement & Mentorship",
       "reason": "not food, water, or health"
@@ -2592,6 +2562,16 @@
     {
       "sourceId": "nccu-get-connected",
       "title": "After-School Teen Engagement & Mentorship",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Homelessness Volunteer",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Volunteer at Best Friends National Conference in Charlotte, NC",
       "reason": "not food, water, or health"
     },
     {
@@ -2682,16 +2662,6 @@
     {
       "sourceId": "idealist-nc",
       "title": "MK Station Teacher Assistant (Floater)",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Underage Drinking Programs Presenter - Charlotte Area",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Mentor Coaches Needed: York, Chester, Lancaster County",
       "reason": "not food, water, or health"
     },
     {
@@ -3001,6 +2971,11 @@
     },
     {
       "sourceId": "idealist-nc",
+      "title": "AHOPE Day Center Volunteer",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
       "title": "Volunteer Assets and Readiness Manager",
       "reason": "not food, water, or health"
     },
@@ -3101,6 +3076,11 @@
     },
     {
       "sourceId": "idealist-nc",
+      "title": "Underage Drinking Programs Presenter - Charlotte Area",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
       "title": "Court Monitor Volunteer - Cabarrus County",
       "reason": "not food, water, or health"
     },
@@ -3126,12 +3106,7 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "STEM, Arts, or Life Skills Activity Facilitator",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Adopt-a-Troop Volunteer",
+      "title": "Mentor Coaches Needed: York, Chester, Lancaster County",
       "reason": "not food, water, or health"
     },
     {
@@ -3222,6 +3197,11 @@
     {
       "sourceId": "idealist-nc",
       "title": "Help a Neighbor in the Lenoir, NC area with a Homemade Lasagna",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Help a Neighbor in the Morganton, NC area with a Homemade Lasagna",
       "reason": "remote or virtual role"
     },
     {
@@ -3350,16 +3330,6 @@
       "reason": "no address"
     },
     {
-      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels Delivery Volunteer",
-      "reason": "model evidence quote not found on page"
-    },
-    {
-      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels Delivery Volunteer",
-      "reason": "model evidence quote not found on page"
-    },
-    {
       "sourceId": "the-care-clinic-fayetteville",
       "title": "Ongoing Volunteer in Health Care Clinic",
       "reason": "malformed model output: Too small: expected string to have >=1 characters"
@@ -3368,11 +3338,6 @@
       "sourceId": "the-care-clinic-fayetteville",
       "title": "Ongoing Volunteer in Health Care Clinic",
       "reason": "malformed model output: Too small: expected string to have >=1 characters"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Pantry Volunteers",
-      "reason": "model evidence quote not found on page"
     },
     {
       "sourceId": "table-chapel-hill",
@@ -3381,8 +3346,13 @@
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "Neighborfood Express Volunteer Drivers",
-      "reason": "malformed model output: Too small: expected string to have >=1 characters"
+      "title": "Substitutes for Food Pantry Shifts",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-23T13:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Substitutes for Food Pantry Shifts",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-24T09:00:00-05:00"
     },
     {
       "sourceId": "table-chapel-hill",
@@ -3408,6 +3378,11 @@
       "sourceId": "table-chapel-hill",
       "title": "Substitutes for Food Pantry Shifts",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-25T13:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Volunteer Driver - Neighborfood Express",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-26T09:00:00-05:00"
     },
     {
       "sourceId": "table-chapel-hill",
@@ -3486,27 +3461,47 @@
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "TABLE: Volunteer Shifts",
+      "title": "Volunteer Driver - Neighborfood Express",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-02T09:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Substitutes for Food Pantry Shifts",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-04T09:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Meals on Wheels Drivers",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-04T10:30:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Substitutes for Food Pantry Shifts",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-04T13:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Pantry Volunteers",
       "reason": "no address"
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "A Place at the Table Volunteer Opportunities",
+      "title": "Volunteer Coordinator - TABLE",
       "reason": "no address"
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "TABLE: Meals on Wheels Orange County, NC Volunteer Opportunities",
+      "title": "Volunteer - A Place at the Table",
       "reason": "no address"
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "TABLE: PORCH Chapel Hill-Carrboro Volunteer Opportunities",
+      "title": "TABLE: Volunteer Driver - Neighborfood Express",
       "reason": "no address"
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "TABLE: PORCH Hillsborough Volunteer Opportunities",
+      "title": "TABLE: Volunteer Driver - Neighborfood Express",
       "reason": "no address"
     },
     {
@@ -3526,18 +3521,208 @@
     },
     {
       "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Community Kitchen",
+      "title": "Concession Stand, Score Board, Gate Entry",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-22T17:00:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Kitchen Donations Helper",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-23T08:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Community Kitchen - Meal Prep and Service",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-23T16:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Concession Stand, Score Board, Gate Entry",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-23T17:00:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Kitchen Donations Helper",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-24T08:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Food Pantry Prep and Packing",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-24T09:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Food Pantry Distribution",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-24T13:00:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Community Kitchen - Meal Prep and Service",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-24T16:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Concession Stand, Score Board, Gate Entry",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-24T17:00:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Community Kitchen - Meal Prep and Service",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-25T16:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Concession Stand, Score Board, Gate Entry",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-25T17:00:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Community Kitchen - Meal Prep and Service",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-28T16:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Concession Stand, Score Board, Gate Entry",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-28T17:00:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Kitchen Donations Helper",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-29T08:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Food Pantry Prep and Packing",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-29T09:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Food Pantry Distribution",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-29T13:00:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Community Kitchen - Meal Prep and Service",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-29T16:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Concession Stand, Score Board, Gate Entry",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-29T17:00:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Kitchen Donations Helper",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-30T08:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Community Kitchen - Meal Prep and Service",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-30T16:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Concession Stand, Score Board, Gate Entry",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-30T17:00:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Kitchen Donations Helper",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-31T08:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Food Pantry Prep and Packing",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-31T09:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Food Pantry Distribution",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-31T13:00:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Community Kitchen - Meal Prep and Service",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-31T16:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Concession Stand, Score Board, Gate Entry",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-31T17:00:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Community Kitchen - Meal Prep and Service",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-01T16:30:00-05:00"
     },
     {
       "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Shelter Meals",
-      "reason": "valid, but over the per-source limit of 40 (soonest kept): Ongoing · flexible schedule"
+      "title": "Concession Stand, Score Board, Gate Entry",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-01T17:00:00-05:00"
     },
     {
-      "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
-      "title": "In-Facility Volunteer",
-      "reason": "model evidence quote not found on page"
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Community Kitchen - Meal Prep and Service",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-04T16:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Concession Stand, Score Board, Gate Entry",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-04T17:00:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Salvation Army - Wake County Center of Hope: Concession Stand, Score Board, Gate Entry",
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Salvation Army - Wake County Center of Hope: Concession Stand, Score Board, Gate Entry",
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Salvation Army - Wake County Center of Hope: Concession Stand, Score Board, Gate Entry",
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Salvation Army - Wake County Center of Hope: Concession Stand, Score Board, Gate Entry",
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Salvation Army - Wake County Center of Hope: Concession Stand, Score Board, Gate Entry",
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Salvation Army - Wake County Center of Hope: Concession Stand, Score Board, Gate Entry",
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Salvation Army - Wake County Center of Hope: Concession Stand, Score Board, Gate Entry",
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Salvation Army - Wake County Center of Hope: Concession Stand, Score Board, Gate Entry",
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Salvation Army - Wake County Center of Hope: Concession Stand, Score Board, Gate Entry",
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Salvation Army - Wake County Center of Hope: Concession Stand, Score Board, Gate Entry",
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Salvation Army - Wake County Center of Hope: Concession Stand, Score Board, Gate Entry",
+      "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
@@ -3545,9 +3730,49 @@
       "reason": "no address"
     },
     {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "Food Pantry Pickup Assistant",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-25T10:00:00-05:00"
+      "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
+      "title": "Hearts and Hands Food Pantry: Group Volunteering",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
+      "title": "Hearts and Hands Food Pantry: In-Facility Volunteer",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
+      "title": "Hearts and Hands Food Pantry: In-Facility Volunteer",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
+      "title": "Hearts and Hands Food Pantry: In-Facility Volunteer",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
+      "title": "Hearts and Hands Food Pantry: In-Facility Volunteer",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
+      "title": "Hearts and Hands Food Pantry: In-Facility Volunteer",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
+      "title": "Hearts and Hands Food Pantry: In-Facility Volunteer",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
+      "title": "Hearts and Hands Food Pantry: In-Facility Volunteer",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
+      "title": "Hearts and Hands Food Pantry: In-Facility Volunteer",
+      "reason": "no address"
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
@@ -3566,12 +3791,12 @@
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "After-School Program Volunteer",
+      "title": "Food Pantry Distribution Assistant",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-28T15:00:00-05:00"
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "Food Pantry Distribution Assistant",
+      "title": "After-School Program Volunteer",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-28T15:00:00-05:00"
     },
     {
@@ -3631,8 +3856,43 @@
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "Food Pantry Pickup Assistant",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-04T10:00:00-05:00"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "Food Pantry Distribution Assistant",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-04T15:00:00-05:00"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "After-School Program Volunteer",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-04T15:00:00-05:00"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
+      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: Food Pantry Distribution Assistant",
+      "reason": "address did not geocode (US Census, no match): \"201 N Westgate Dr\""
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
       "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: After-School Program Volunteer",
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: After-School Program Volunteer",
+      "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
@@ -3642,47 +3902,67 @@
     {
       "sourceId": "cnnc-food-pantry-greensboro",
       "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
+      "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
       "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
-      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
+      "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
       "title": "CNNC Food Pantry: Early Childhood Facilitator",
-      "reason": "LLM relevance 0.5 below 0.8"
+      "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
       "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
+      "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
       "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
+      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: Food Pantry Distribution Assistant",
+      "reason": "address did not geocode (US Census, no match): \"500 Banner Avenue\""
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: After-School Program Volunteer",
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
+      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: Food Pantry Distribution Assistant",
+      "reason": "address did not geocode (US Census, no match): \"201 N Westgate Dr\""
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: After-School Program Volunteer",
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: After-School Program Volunteer",
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: After-School Program Volunteer",
+      "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
@@ -3692,57 +3972,67 @@
     {
       "sourceId": "cnnc-food-pantry-greensboro",
       "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
-      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
+      "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
       "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
-      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
+      "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
       "title": "CNNC Food Pantry: Early Childhood Facilitator",
-      "reason": "LLM relevance 0.5 below 0.8"
+      "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
       "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
+      "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
       "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
+      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: Food Pantry Distribution Assistant",
+      "reason": "address did not geocode (US Census, no match): \"500 Banner Avenue\""
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: After-School Program Volunteer",
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
+      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: Food Pantry Distribution Assistant",
+      "reason": "address did not geocode (US Census, no match): \"201 N Westgate Dr\""
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: After-School Program Volunteer",
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: After-School Program Volunteer",
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: After-School Program Volunteer",
+      "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
@@ -3752,112 +4042,107 @@
     {
       "sourceId": "cnnc-food-pantry-greensboro",
       "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
-      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
+      "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
       "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
-      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
+      "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
       "title": "CNNC Food Pantry: Early Childhood Facilitator",
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: After-School Program Volunteer",
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: After-School Program Volunteer",
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
+      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
+    },
+    {
+      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
+      "title": "Catholic Charities Diocese of Charlotte: Food Pantry - Shoppers",
+      "reason": "LLM relevance 0.75 below 0.8"
+    },
+    {
+      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
+      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Donation Sorting and Organization",
+      "reason": "LLM relevance 0.6 below 0.8"
+    },
+    {
+      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
+      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Participant Assistance",
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
+      "title": "Catholic Charities Diocese of Charlotte: Catholic Charities Volunteer Ambassadors",
       "reason": "LLM relevance 0.5 below 0.8"
     },
     {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
+      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
+      "title": "Catholic Charities Diocese of Charlotte: Office Support",
+      "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Volunteer Ambassadors",
-      "reason": "model evidence quote not found on page"
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Office Support",
-      "reason": "model evidence quote not found on page"
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Donation Kits - Organizing Drives",
+      "title": "Catholic Charities Diocese of Charlotte: Assembling Food Pantry Toiletry Kits",
       "reason": "LLM relevance 0.75 below 0.8"
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe",
-      "reason": "LLM relevance 0.75 below 0.8"
+      "title": "Catholic Charities Diocese of Charlotte: Organizing Donation Drives",
+      "reason": "LLM relevance 0.7 below 0.8"
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe",
-      "reason": "LLM relevance 0.75 below 0.8"
+      "title": "Catholic Charities Diocese of Charlotte: Host a Donation Drive",
+      "reason": "LLM relevance 0.7 below 0.8"
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe",
-      "reason": "LLM relevance 0.75 below 0.8"
+      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Greeter and Sign-In",
+      "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe",
-      "reason": "LLM relevance 0.75 below 0.8"
+      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Greeter and Sign-In",
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
+      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Greeter and Sign-In",
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
+      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Greeter and Sign-In",
+      "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "charlotte-mecklenburg-storm-water-services-charlotte",
-      "title": "Charlotte-Mecklenburg Storm Water Services: Storm Drain Marking",
-      "reason": "no end time"
+      "title": "Stream Cleanup @ RL Smith Park",
+      "reason": "model evidence quote not found on page"
     },
     {
       "sourceId": "charlotte-mecklenburg-storm-water-services-charlotte",
-      "title": "Charlotte-Mecklenburg Storm Water Services: Tree Maintenance & Storm Drain Marking",
-      "reason": "no end time"
+      "title": "Charlotte-Mecklenburg Storm Water Services: Storm Drain Marking @ Cornelius Library",
+      "reason": "listing has a date but no shift time"
     },
     {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Client Choice Food Pantry - Weekly Floater (Thursday Morning)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-24T08:30:00-05:00"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Client Choice Food Pantry - Weekly Floater (Thursday Afternoon)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-24T12:30:00-05:00"
+      "sourceId": "charlotte-mecklenburg-storm-water-services-charlotte",
+      "title": "Charlotte-Mecklenburg Storm Water Services: Tree Maintenence & Storm Drain Marking @ Seversville",
+      "reason": "listing has a date but no shift time"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
@@ -3971,13 +4256,8 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Pathways Food Pantry - Weekly Floater Evening",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Pathways Food Pantry - Weekly Floater Morning",
-      "reason": "no address"
+      "title": "Weaver House Shelter - Front Desk (Monday-Friday Afternoon)",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-04T13:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
@@ -4170,8 +4450,13 @@
       "reason": "no address"
     },
     {
-      "sourceId": "open-door-ministries-of-high-point-free-walk-in-clinic-high",
-      "title": "Open Door Ministries of High Point - Free Walk-in Clinic: Clinic Support Volunteer",
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Client Choice Food Pantry - Weekly Floater Morning",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Client Choice Food Pantry - Weekly Floater Afternoon",
       "reason": "no address"
     },
     {
@@ -4190,9 +4475,14 @@
       "reason": "no address"
     },
     {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Food Pantry - Shoppers",
-      "reason": "ongoing role cap of 3 per org"
+      "sourceId": "open-door-ministries-of-high-point-free-walk-in-clinic-high",
+      "title": "Open Door Ministries of High Point - Free Walk-in Clinic: Clinic Support Volunteer",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "open-door-ministries-of-high-point-free-walk-in-clinic-high",
+      "title": "Open Door Ministries of High Point - Free Walk-in Clinic: Clinic Support Volunteer",
+      "reason": "no address"
     },
     {
       "sourceId": "samaritan-ministries-winston-salem",
@@ -4231,13 +4521,8 @@
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Food Pantry - Food Collection",
-      "reason": "duplicate of catholic-charities-diocese-of-charlotte-donation-kits-assembly-winston-salem-ongoing (same place and time at another listing)"
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
       "title": "Catholic Charities Diocese of Charlotte: Food Pantry - Organizing",
-      "reason": "duplicate of catholic-charities-diocese-of-charlotte-donation-kits-assembly-winston-salem-ongoing (same place and time at another listing)"
+      "reason": "duplicate of catholic-charities-diocese-of-charlotte-food-pantry-food-collection-winston-salem-ongoing (same place and time at another listing)"
     }
   ]
 }
