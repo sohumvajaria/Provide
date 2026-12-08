@@ -72,7 +72,7 @@
     if (!office) {
       slot.textContent = t(
         'snap.dssHint',
-        'Search a ZIP on the map to see the closest county DSS office.'
+        'Search an address in the Explorer to see the closest county DSS office.'
       );
       return;
     }
@@ -149,6 +149,15 @@
   }
 
   document.getElementById('snap-check')?.addEventListener('click', paintResult);
+  document.getElementById('snap-income')?.addEventListener('keydown', (event) => {
+    if (event.key === 'Enter') {
+      event.preventDefault();
+      paintResult();
+    }
+  });
+  document.getElementById('snap-size')?.addEventListener('change', () => {
+    if (checked) paintResult();
+  });
   document.getElementById('snap-open')?.addEventListener('click', openSnap);
   document.querySelectorAll('[data-snap-close]').forEach((el) => {
     el.addEventListener('click', closeSnap);
