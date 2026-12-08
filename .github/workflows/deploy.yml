@@ -35,6 +35,9 @@ jobs:
       - name: Remove non-public files
         run: rm -f data/volunteer-pending.json
 
+      # Two passes: CSS, JS and data go up first, then the HTML pages. A page
+      # that names a new ?v= asset must never go live before that asset, or
+      # Cloudflare caches the old file under the new version for a week.
       - name: Deploy via lftp
         env:
           FTP_SERVER: ${{ secrets.FTP_SERVER }}
@@ -49,6 +52,15 @@ jobs:
           set net:reconnect-interval-base 5
           set net:persist-retries 3
           open -u '$FTP_USERNAME','$FTP_PASSWORD' '$FTP_SERVER'
+          mirror --reverse --verbose \
+            --exclude '^\.git/' \
+            --exclude '^\.github/' \
+            --exclude '^\.cursor/' \
+            --exclude '^scripts/' \
+            --exclude '^node_modules/' \
+            --exclude '^data/volunteer-pending\.json\$' \
+            --exclude '\.html\$' \
+            ./ /
           mirror --reverse --delete --verbose \
             --exclude '^\.git/' \
             --exclude '^\.github/' \

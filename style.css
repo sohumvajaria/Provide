@@ -8924,7 +8924,7 @@ html[data-theme="dark"] body.page-explorer .leaflet-control-attribution {
   background: rgba(20, 20, 18, 0.85) !important;
 }
 
-/* ─── Phone menu (built by nav-menu.js) ─────────────────────────── */
+/* ─── Phone menu (built by nav-menu.js; hidden above 760px) ─────── */
 .nav-menu-toggle,
 .nav-mobile-panel {
   display: none;
