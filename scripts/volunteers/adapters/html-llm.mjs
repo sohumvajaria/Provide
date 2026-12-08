@@ -2,7 +2,7 @@
  * Fallback for pages with no feed or structured data: reduce the page to
  * readable text and ask Claude Haiku to extract only the shifts the page
  * explicitly states. Every returned item is schema-checked; anything
- * malformed is dropped. Requires ANTHROPIC_API_KEY.
+ * malformed is dropped. Requires OPENAI_API_KEY or ANTHROPIC_API_KEY.
  *
  * Page text comes from loadPageText(), tried in this order:
  *   1. Galaxy Digital need pages: the server-rendered #shifts-table (the
@@ -18,6 +18,7 @@ import { TYPES, cleanText, createHttp, nyDateString, nyLocalToDate, nyParts, par
 import { isScheduleText } from '../normalize.mjs';
 import { createRenderer } from '../render.mjs';
 import { parseGalaxyDetail } from './galaxy.mjs';
+import { openaiKey, openaiMessages } from '../openai.mjs';
 
 export const MODEL = 'claude-haiku-4-5';
 const API_URL = 'https://api.anthropic.com/v1/messages';
@@ -555,8 +556,15 @@ export function buildPrompt(source, pageText, now) {
   ].join('\n');
 }
 
-export async function callAnthropic(prompt, { apiKey = process.env.ANTHROPIC_API_KEY, fetchImpl = globalThis.fetch } = {}) {
-  if (!apiKey) throw new Error('ANTHROPIC_API_KEY is not set');
+export async function callAnthropic(prompt, { apiKey = process.env.ANTHROPIC_API_KEY, openai = openaiKey(), fetchImpl = globalThis.fetch } = {}) {
+  if (openai) {
+    const reply = await openaiMessages(
+      { max_tokens: 8000, temperature: 0, messages: [{ role: 'user', content: prompt }] },
+      { apiKey: openai, fetchImpl, timeoutMs: 120000 },
+    );
+    return reply.content.map((c) => c.text).join('');
+  }
+  if (!apiKey) throw new Error('Set OPENAI_API_KEY or ANTHROPIC_API_KEY');
   const res = await fetchImpl(API_URL, {
     method: 'POST',
     headers: {
