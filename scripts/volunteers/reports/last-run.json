@@ -1,7 +1,7 @@
 {
-  "ranAt": "2026-12-07T23:54:07.959Z",
-  "rawTrusted": 467,
-  "lastSuccessfulRawTrusted": 467,
+  "ranAt": "2026-12-08T21:58:03.208Z",
+  "rawTrusted": 394,
+  "lastSuccessfulRawTrusted": 394,
   "aborted": null,
   "sources": [
     {
@@ -10,10 +10,10 @@
       "stale": false,
       "error": null,
       "raw": 82,
-      "valid": 35,
-      "published": 35,
+      "valid": 31,
+      "published": 31,
       "rejections": {
-        "full / no open spots": 47
+        "full / no open spots": 51
       }
     },
     {
@@ -45,12 +45,13 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 117,
+      "raw": 116,
       "valid": 40,
       "published": 40,
       "rejections": {
         "full / no open spots": 48,
-        ">60 days": 29
+        ">60 days": 26,
+        "over per-source cap": 2
       }
     },
     {
@@ -58,26 +59,24 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 38,
+      "raw": 0,
       "valid": 0,
       "published": 0,
-      "rejections": {
-        "full / no open spots": 38
-      }
+      "rejections": {}
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 139,
+      "raw": 104,
       "valid": 40,
       "published": 40,
       "rejections": {
-        ">60 days": 59,
-        "full / no open spots": 31,
-        "over per-source cap": 8,
-        "other": 1
+        "full / no open spots": 38,
+        ">60 days": 23,
+        "other": 2,
+        "over per-source cap": 1
       }
     },
     {
@@ -108,11 +107,11 @@
       "stale": false,
       "error": null,
       "raw": 40,
-      "valid": 30,
+      "valid": 29,
       "published": 21,
       "rejections": {
-        "other": 10,
-        "duplicate": 9
+        "other": 11,
+        "duplicate": 8
       }
     },
     {
@@ -120,12 +119,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 36,
+      "raw": 10,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "court-ordered only": 30,
-        "out of scope": 6
+        "out of scope": 6,
+        "no address": 4
       }
     },
     {
@@ -133,11 +132,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 106,
+      "raw": 104,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "out of scope": 106
+        "out of scope": 104
       }
     },
     {
@@ -149,8 +148,8 @@
       "valid": 1,
       "published": 1,
       "rejections": {
-        "out of scope": 94,
-        "remote": 41,
+        "out of scope": 92,
+        "remote": 43,
         "no address": 9,
         "not NC": 2,
         "other": 2
@@ -183,13 +182,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 78,
-      "valid": 40,
-      "published": 40,
+      "raw": 74,
+      "valid": 38,
+      "published": 38,
       "rejections": {
-        "other": 27,
-        "no address": 10,
-        "over per-source cap": 1
+        "other": 30,
+        "no address": 6
       }
     },
     {
@@ -213,8 +211,8 @@
       "valid": 40,
       "published": 40,
       "rejections": {
-        "other": 6,
-        "over per-source cap": 2
+        "other": 7,
+        "over per-source cap": 1
       }
     },
     {
@@ -232,11 +230,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 3,
+      "raw": 2,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "evidence quote missing": 3
+        "evidence quote missing": 1,
+        "no address": 1
       }
     },
     {
@@ -244,12 +243,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 61,
-      "valid": 5,
-      "published": 5,
+      "raw": 62,
+      "valid": 6,
+      "published": 6,
       "rejections": {
-        "LLM low relevance": 26,
-        "other": 21,
+        "LLM low relevance": 25,
+        "other": 22,
         "geocode failed": 9
       }
     },
@@ -268,13 +267,13 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 30,
+      "raw": 37,
       "valid": 21,
       "published": 18,
       "rejections": {
+        "other": 9,
         "LLM low relevance": 7,
         "duplicate": 2,
-        "evidence quote missing": 2,
         "over ongoing cap": 1
       }
     },
@@ -297,7 +296,8 @@
       "valid": 0,
       "published": 0,
       "rejections": {
-        "no date": 3
+        "evidence quote missing": 2,
+        "no date": 1
       }
     },
     {
@@ -305,12 +305,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 65,
+      "raw": 67,
       "valid": 0,
       "published": 0,
       "rejections": {
         "no address": 40,
-        "other": 25
+        "other": 27
       }
     },
     {
@@ -318,9 +318,9 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 4,
-      "valid": 4,
-      "published": 4,
+      "raw": 5,
+      "valid": 5,
+      "published": 5,
       "rejections": {}
     },
     {
@@ -328,9 +328,9 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 4,
-      "valid": 4,
-      "published": 4,
+      "raw": 5,
+      "valid": 5,
+      "published": 5,
       "rejections": {}
     },
     {
@@ -583,8 +583,23 @@
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
-      "sourceId": "shfbm-senior-box-packing",
-      "title": "Second Harvest Food Bank of Metrolina: Senior Box Packing project",
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
@@ -608,8 +623,8 @@
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
-      "sourceId": "shfbm-saturday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect & Sort / Age 13 and up",
+      "sourceId": "shfbm-senior-box-packing",
+      "title": "Second Harvest Food Bank of Metrolina: Senior Box Packing project",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
@@ -698,8 +713,8 @@
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "sourceId": "shfbm-saturday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect & Sort / Age 13 and up",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
@@ -1045,7 +1060,7 @@
     {
       "sourceId": "fbcenc-warehouse-raleigh",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "starts more than 60 days out"
+      "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "fbcenc-warehouse-raleigh",
@@ -1075,201 +1090,21 @@
     {
       "sourceId": "fbcenc-warehouse-raleigh",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "starts more than 60 days out"
+      "reason": "valid, but over the per-source limit of 40 (soonest kept): Friday, February 5 · 1:00 PM – 3:30 PM"
     },
     {
       "sourceId": "fbcenc-warehouse-raleigh",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "starts more than 60 days out"
+      "reason": "valid, but over the per-source limit of 40 (soonest kept): Saturday, February 6 · 1:00 PM – 3:30 PM"
     },
     {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-food-drive-client-services-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Food Drive and Client Services - Raleigh",
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
@@ -1430,92 +1265,32 @@
     {
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
+      "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
+      "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
+      "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
+      "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
+      "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
+      "reason": "end is not after start"
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
@@ -1640,131 +1415,6 @@
     {
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "valid, but over the per-source limit of 40 (soonest kept): Friday, January 29 · 9:00 AM – 11:30 AM"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "valid, but over the per-source limit of 40 (soonest kept): Tuesday, February 2 · 1:00 PM – 3:30 PM"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "valid, but over the per-source limit of 40 (soonest kept): Wednesday, February 3 · 9:00 AM – 11:30 AM"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "valid, but over the per-source limit of 40 (soonest kept): Wednesday, February 3 · 1:00 PM – 3:30 PM"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "valid, but over the per-source limit of 40 (soonest kept): Thursday, February 4 · 9:00 AM – 11:30 AM"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "valid, but over the per-source limit of 40 (soonest kept): Thursday, February 4 · 1:00 PM – 3:30 PM"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "valid, but over the per-source limit of 40 (soonest kept): Friday, February 5 · 9:00 AM – 11:30 AM"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
       "reason": "valid, but over the per-source limit of 40 (soonest kept): Friday, February 5 · 1:00 PM – 3:30 PM"
     },
     {
@@ -1774,7 +1424,7 @@
     },
     {
       "sourceId": "ymca-of-greater-charlotte-food-shares-charlotte",
-      "title": "YMCA of Greater Charlotte - Food Shares: Food Share Volunteer - Stratford Richardson YMCA in partnership with Nourish Up",
+      "title": "YMCA of Greater Charlotte - Food Shares: Food Share Volunteer - Stratford Richardson YMCA in partnership with Nourish Up Reserved Duke Energy",
       "reason": "no address"
     },
     {
@@ -1838,9 +1488,9 @@
       "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
-      "sourceId": "handson-nwnc",
-      "title": "Christmas for the City: Dessert & Donation Pickup",
-      "reason": "not food, water, or health"
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries: Check-In Assistant",
+      "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "handson-nwnc",
@@ -1869,160 +1519,30 @@
     },
     {
       "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
+      "title": "Christmas for the City: Dessert & Donation Pickup",
+      "reason": "not food, water, or health"
     },
     {
       "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
+      "title": "Location Varies - TBA: Citywide Leaders Meeting",
+      "reason": "no address"
     },
     {
       "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
+      "title": "Location Varies - TBA: Citywide Leaders Meeting",
+      "reason": "no address"
     },
     {
       "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
+      "title": "Location Varies - TBA: Citywide Leaders Meeting",
+      "reason": "no address"
     },
     {
       "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
+      "title": "Location Varies - TBA: Citywide Leaders Meeting",
+      "reason": "no address"
     },
     {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "handson-nwnc",
-      "title": "Mid-Day Retail/Donation Volunteer Shift",
-      "reason": "court-ordered community service only"
-    },
-    {
-      "sourceId": "nccu-get-connected",
-      "title": "After-School Teen Engagement & Mentorship",
-      "reason": "not food, water, or health"
-    },
-    {
       "sourceId": "nccu-get-connected",
       "title": "After-School Teen Engagement & Mentorship",
       "reason": "not food, water, or health"
@@ -2543,8 +2063,8 @@
       "reason": "not food, water, or health"
     },
     {
-      "sourceId": "nccu-get-connected",
-      "title": "After-School Teen Engagement & Mentorship",
+      "sourceId": "idealist-nc",
+      "title": "NC: Cabarrus County - Drive cancer patients to and from treatment",
       "reason": "not food, water, or health"
     },
     {
@@ -2639,8 +2159,18 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Helping Elders is Awesome!",
+      "title": "Guide an Exchange Student's Journey. Create Global Connections in Your Community. Volunteer with AFS-USA!",
       "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Grant Writer Assistant",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Homelessness Volunteer",
+      "reason": "remote or virtual role"
     },
     {
       "sourceId": "idealist-nc",
@@ -2680,21 +2210,6 @@
     {
       "sourceId": "idealist-nc",
       "title": "Tuck-in-Call Volunteer- Gentiva Hospice of Wake County",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Court Monitor Volunteer - Franklin County",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "MADD Law Enforcement Support in Johnston County - DWI Events",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Volunteers do not necessarily have the time; they just have the heart- Are you that person?",
       "reason": "not food, water, or health"
     },
     {
@@ -2959,6 +2474,11 @@
     },
     {
       "sourceId": "idealist-nc",
+      "title": "AmeriCorps Seniors RSVP (Retired and Senior Volunteer Program)",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
       "title": "AHOPE Day Center Volunteer",
       "reason": "not food, water, or health"
     },
@@ -3019,8 +2539,8 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Music Therapy Volunteers Needed",
-      "reason": "not food, water, or health"
+      "title": "Education and wellness Volunteer - Fayetteville, NC",
+      "reason": "remote or virtual role"
     },
     {
       "sourceId": "idealist-nc",
@@ -3049,17 +2569,17 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Outreach Manager – North Carolina",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
       "title": "Open your door to an exchange student. Gain family for life.",
       "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
       "title": "Be a Helping Hand in Times of Crisis - Join Our Crisis Assistance Network Volunteer Team!",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC: Catawba - Drive cancer patients to and from treatment",
       "reason": "not food, water, or health"
     },
     {
@@ -3105,11 +2625,6 @@
     {
       "sourceId": "idealist-nc",
       "title": "Open your door to an exchange student. Gain family for life.",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NC: Catawba - Drive cancer patients to and from treatment",
       "reason": "not food, water, or health"
     },
     {
@@ -3299,18 +2814,13 @@
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "Volunteer Drivers",
-      "reason": "malformed model output: Too small: expected string to have >=1 characters"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Meals on Wheels Drivers",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-25T10:30:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
       "title": "Substitutes for Food Pantry Shifts",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-25T13:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Volunteer Drivers",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-26T09:00:00-05:00"
     },
     {
       "sourceId": "table-chapel-hill",
@@ -3389,6 +2899,11 @@
     },
     {
       "sourceId": "table-chapel-hill",
+      "title": "Volunteer Drivers",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-02T09:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
       "title": "Substitutes for Food Pantry Shifts",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-04T09:00:00-05:00"
     },
@@ -3434,6 +2949,21 @@
     },
     {
       "sourceId": "table-chapel-hill",
+      "title": "Substitutes for Food Pantry Shifts",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T09:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Meals on Wheels Drivers",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T10:30:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Substitutes for Food Pantry Shifts",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T13:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
       "title": "TABLE: Pantry Volunteers",
       "reason": "no address"
     },
@@ -3454,38 +2984,13 @@
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "TABLE: Volunteer Opportunities",
+      "title": "TABLE: Volunteer Drivers",
       "reason": "no address"
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "TABLE: Collecting, Sorting and Delivering Food",
+      "title": "TABLE: Volunteer Drivers",
       "reason": "no address"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Monthly Food Drive Coordinator",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Food Receiving and Sorting",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Food Box Packing",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Community Food Distribution Support",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Food Pantry and Meals on Wheels Volunteer Opportunities",
-      "reason": "valid, but over the per-source limit of 40 (soonest kept): Ongoing · flexible schedule"
     },
     {
       "sourceId": "catholic-charities-of-the-diocese-of-raleigh-fayetteville-fa",
@@ -3494,23 +2999,13 @@
     },
     {
       "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Kitchen/Food Pantry - 3rd Wednesday Monthly Shipment",
+      "title": "Kitchen/Food Pantry - Monthly Shipment",
       "reason": "malformed model output: Too small: expected string to have >=1 characters"
     },
     {
       "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Kitchen Donations Helper",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-05T08:30:00-05:00"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Food Pantry Prep and Packing",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-05T09:30:00-05:00"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Community Kitchen - Meal Prep and Service",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-05T16:30:00-05:00"
+      "title": "Shelter Monitor Station Volunteer",
+      "reason": "malformed model output: Too small: expected string to have >=1 characters"
     },
     {
       "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
@@ -3524,12 +3019,22 @@
     },
     {
       "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Shelter Meals",
-      "reason": "valid, but over the per-source limit of 40 (soonest kept): Ongoing · flexible schedule"
+      "title": "Kitchen Donations Helper",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T08:30:00-05:00"
     },
     {
       "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Shelter Monitor Station Volunteer",
+      "title": "Food Pantry Prep and Packing",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T09:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Community Kitchen - Meal Prep and Service",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T16:30:00-05:00"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Salvation Army - Wake County Center of Hope: Shelter Meals",
       "reason": "valid, but over the per-source limit of 40 (soonest kept): Ongoing · flexible schedule"
     },
     {
@@ -3539,23 +3044,8 @@
     },
     {
       "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
-      "title": "Delivery Volunteer",
-      "reason": "model evidence quote not found on page"
-    },
-    {
-      "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
-      "title": "Group Volunteering",
-      "reason": "model evidence quote not found on page"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "After-School Program Volunteer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-28T15:00:00-05:00"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "Food Pantry Distribution Assistant",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-28T15:00:00-05:00"
+      "title": "Hearts and Hands Food Pantry: Delivery Volunteer",
+      "reason": "no address"
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
@@ -3654,73 +3144,18 @@
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
+      "title": "Early Childhood Facilitator",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T10:30:00-05:00"
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
+      "title": "After-School Program Volunteer",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T15:00:00-05:00"
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
-      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: Early Childhood Facilitator",
-      "reason": "LLM relevance 0.5 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
-      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
-      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
+      "title": "After-School Program Volunteer",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T15:30:00-05:00"
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
@@ -3826,16 +3261,81 @@
       "sourceId": "cnnc-food-pantry-greensboro",
       "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
       "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: After-School Program Volunteer",
+      "reason": "LLM relevance 0.6 below 0.8"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: After-School Program Volunteer",
+      "reason": "LLM relevance 0.6 below 0.8"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: After-School Program Volunteer",
+      "reason": "LLM relevance 0.6 below 0.8"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
+      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: After-School Program Volunteer",
+      "reason": "LLM relevance 0.6 below 0.8"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: After-School Program Volunteer",
+      "reason": "LLM relevance 0.6 below 0.8"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: Early Childhood Facilitator",
+      "reason": "LLM relevance 0.5 below 0.8"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: After-School Program Volunteer",
+      "reason": "LLM relevance 0.6 below 0.8"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: After-School Program Volunteer",
+      "reason": "LLM relevance 0.6 below 0.8"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
+      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: After-School Program Volunteer",
+      "reason": "LLM relevance 0.6 below 0.8"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
+      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: After-School Program Volunteer",
+      "reason": "LLM relevance 0.6 below 0.8"
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Volunteer Ambassadors",
-      "reason": "model evidence quote not found on page"
+      "title": "Catholic Charities Diocese of Charlotte: Catholic Charities Volunteer Ambassadors",
+      "reason": "LLM relevance 0.5 below 0.8"
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Office Support",
-      "reason": "model evidence quote not found on page"
+      "title": "Catholic Charities Diocese of Charlotte: Office Support",
+      "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
@@ -3849,48 +3349,78 @@
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe",
-      "reason": "LLM relevance 0.75 below 0.8"
+      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Greeter/Sign-in",
+      "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe",
-      "reason": "LLM relevance 0.75 below 0.8"
+      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Item Selection Assistance",
+      "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe",
-      "reason": "LLM relevance 0.75 below 0.8"
+      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Donation Sorting and Organization",
+      "reason": "LLM relevance 0.65 below 0.8"
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe",
-      "reason": "LLM relevance 0.75 below 0.8"
+      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Greeter/Sign-in",
+      "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe",
-      "reason": "LLM relevance 0.75 below 0.8"
+      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Item Selection Assistance",
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
+      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Donation Sorting and Organization",
+      "reason": "LLM relevance 0.65 below 0.8"
+    },
+    {
+      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
+      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Greeter/Sign-in",
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
+      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Item Selection Assistance",
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
+      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Donation Sorting and Organization",
+      "reason": "LLM relevance 0.65 below 0.8"
+    },
+    {
+      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
+      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Greeter/Sign-in",
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
+      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Item Selection Assistance",
+      "reason": "type \"other\" and no clear food, water, or health connection"
+    },
+    {
+      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
+      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Donation Sorting and Organization",
+      "reason": "LLM relevance 0.65 below 0.8"
+    },
+    {
+      "sourceId": "charlotte-mecklenburg-storm-water-services-charlotte",
+      "title": "Storm Drain Marking @ Cornelius Library",
+      "reason": "model evidence quote not found on page"
+    },
+    {
+      "sourceId": "charlotte-mecklenburg-storm-water-services-charlotte",
+      "title": "Tree Maintenence & Storm Drain Marking @ Seversville",
+      "reason": "model evidence quote not found on page"
     },
     {
       "sourceId": "charlotte-mecklenburg-storm-water-services-charlotte",
       "title": "Charlotte-Mecklenburg Storm Water Services: Stream Cleanup @ RL Smith Park",
       "reason": "listing has a date but no shift time"
-    },
-    {
-      "sourceId": "charlotte-mecklenburg-storm-water-services-charlotte",
-      "title": "Charlotte-Mecklenburg Storm Water Services: Storm Drain Marking @ Cornelius Library",
-      "reason": "listing has a date but no shift time"
-    },
-    {
-      "sourceId": "charlotte-mecklenburg-storm-water-services-charlotte",
-      "title": "Charlotte-Mecklenburg Storm Water Services: Tree Maintenence & Storm Drain Marking @ Seversville",
-      "reason": "listing has a date but no shift time"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Pathways Food Pantry - Weekly Floater (Friday Evening)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-25T15:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
@@ -3899,22 +3429,22 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter - Front Desk/Meals (Weekends)",
+      "title": "Weaver House Shelter - Front Desk/Meals (Saturday & Sunday Evening)",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-26T17:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter - Front Desk/Meals (Weekends)",
+      "title": "Weaver House Shelter - Front Desk/Meals (Saturday & Sunday Evening)",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-27T17:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter - Front Desk (Weekday Afternoons)",
+      "title": "Weaver House Shelter - Front Desk (Monday-Friday Afternoon)",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-28T13:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter - Front Desk (Weekday Afternoons)",
+      "title": "Weaver House Shelter - Front Desk (Monday-Friday Afternoon)",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-29T13:00:00-05:00"
     },
     {
@@ -3934,7 +3464,7 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter - Front Desk (Weekday Afternoons)",
+      "title": "Weaver House Shelter - Front Desk (Monday-Friday Afternoon)",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-30T13:00:00-05:00"
     },
     {
@@ -3949,7 +3479,7 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter - Front Desk (Weekday Afternoons)",
+      "title": "Weaver House Shelter - Front Desk (Monday-Friday Afternoon)",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-31T13:00:00-05:00"
     },
     {
@@ -3959,7 +3489,7 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter - Front Desk (Weekday Afternoons)",
+      "title": "Weaver House Shelter - Front Desk (Monday-Friday Afternoon)",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-01T13:00:00-05:00"
     },
     {
@@ -3974,22 +3504,22 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter - Front Desk/Meals (Weekends)",
+      "title": "Weaver House Shelter - Front Desk/Meals (Saturday & Sunday Evening)",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-02T17:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter - Front Desk/Meals (Weekends)",
+      "title": "Weaver House Shelter - Front Desk/Meals (Saturday & Sunday Evening)",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-03T17:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter - Front Desk (Weekday Afternoons)",
+      "title": "Weaver House Shelter - Front Desk (Monday-Friday Afternoon)",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-04T13:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter - Front Desk (Weekday Afternoons)",
+      "title": "Weaver House Shelter - Front Desk (Monday-Friday Afternoon)",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-05T13:00:00-05:00"
     },
     {
@@ -4009,13 +3539,23 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter - Front Desk (Weekday Afternoons)",
+      "title": "Weaver House Shelter - Front Desk (Monday-Friday Afternoon)",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-06T13:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk Afternoons",
-      "reason": "no address"
+      "title": "Client Choice Food Pantry - Weekly Floater (Thursday Morning)",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T08:30:00-05:00"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Client Choice Food Pantry - Weekly Floater (Thursday Afternoon)",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T12:30:00-05:00"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Weaver House Shelter - Front Desk (Monday-Friday Afternoon)",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T13:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
@@ -4034,7 +3574,7 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk Afternoons",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk - Afternoon",
       "reason": "no address"
     },
     {
@@ -4049,7 +3589,7 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk Afternoons",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk - Afternoon",
       "reason": "no address"
     },
     {
@@ -4059,7 +3599,7 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk Afternoons",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk - Afternoon",
       "reason": "no address"
     },
     {
@@ -4074,22 +3614,22 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk/Meals",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk/Meals & Evening",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk/Meals",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk/Meals & Evening",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk Afternoons",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk - Afternoon",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk Afternoons",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk - Afternoon",
       "reason": "no address"
     },
     {
@@ -4109,7 +3649,7 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk Afternoons",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk - Afternoon",
       "reason": "no address"
     },
     {
@@ -4124,7 +3664,7 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk Afternoons",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk - Afternoon",
       "reason": "no address"
     },
     {
@@ -4134,7 +3674,7 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk Afternoons",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk - Afternoon",
       "reason": "no address"
     },
     {
@@ -4149,22 +3689,22 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk/Meals",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk/Meals & Evening",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk/Meals",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk/Meals & Evening",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk Afternoons",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk - Afternoon",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk Afternoons",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk - Afternoon",
       "reason": "no address"
     },
     {
@@ -4184,7 +3724,7 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk Afternoons",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk - Afternoon",
       "reason": "no address"
     },
     {
@@ -4199,7 +3739,7 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk Afternoons",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk - Afternoon",
       "reason": "no address"
     },
     {
@@ -4209,7 +3749,12 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk Afternoons",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk - Afternoon",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Pathways Food Pantry - Weekly Floater Evening",
       "reason": "no address"
     },
     {
@@ -4236,11 +3781,6 @@
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
       "title": "Catholic Charities Diocese of Charlotte: Food Pantry - Shoppers",
       "reason": "ongoing role cap of 3 per org"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Lunch Shift",
-      "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20261208-0900 (same place and time at another listing)"
     },
     {
       "sourceId": "samaritan-ministries-winston-salem",
