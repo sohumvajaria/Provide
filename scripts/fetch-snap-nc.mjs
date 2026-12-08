@@ -19,7 +19,7 @@ import { fileURLToPath } from 'node:url';
 
 import booleanPointInPolygon from '@turf/boolean-point-in-polygon';
 import { point } from '@turf/helpers';
-import ngeohash from 'ngeohash';
+import { applyOsmPins, writeSnapOutputs } from './snap-shards.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = join(ROOT, 'data');
@@ -183,37 +183,9 @@ async function main() {
   }
   console.log(`NC PIP: ${outsideNc} fell outside NC counties`);
 
-  mkdirSync(SNAP_DIR, { recursive: true });
-
-  /** @type {Map<string, typeof insideNc>} */
-  const byHash = new Map();
-  for (const row of insideNc) {
-    const hash = ngeohash.encode(row.lat, row.lng, 4);
-    if (!byHash.has(hash)) byHash.set(hash, []);
-    byHash.get(hash).push(row);
-  }
-
-  /** @type {Record<string, number>} */
-  const index = {};
-  let largestShardBytes = 0;
-  let largestShardHash = '';
-
-  const sortedHashes = [...byHash.keys()].sort();
-  for (const hash of sortedHashes) {
-    const shard = byHash.get(hash);
-    const shardPath = join(SNAP_DIR, `geohash-${hash}.json`);
-    const body = JSON.stringify(shard);
-    writeFileSync(shardPath, body);
-    index[hash] = shard.length;
-    const bytes = Buffer.byteLength(body);
-    if (bytes > largestShardBytes) {
-      largestShardBytes = bytes;
-      largestShardHash = hash;
-    }
-  }
-
-  writeFileSync(INDEX_OUT, JSON.stringify(index));
-  writeFileSync(FULL_OUT, JSON.stringify(insideNc));
+  const moved = applyOsmPins(insideNc, DATA);
+  if (moved) console.log(`Moved ${moved} pins onto OpenStreetMap store positions (data/snap-osm-pins.json)`);
+  const { index, sortedHashes, largestShardBytes, largestShardHash } = writeSnapOutputs(insideNc, DATA);
 
   const fullBytes = statSync(FULL_OUT).size;
   const finalCount = insideNc.length;
