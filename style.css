@@ -969,7 +969,7 @@ html.is-scrolling .hero-map-shimmer {
 @keyframes hero-scroll-glow {
   0%,
   100% {
-    opacity: 0.4;
+    opacity: 0.7;
     filter: drop-shadow(0 0 0 transparent);
   }
   50% {
@@ -8744,4 +8744,460 @@ body.page-home .site-footer {
     #a274e0 75%,
     #7c4dc4 100%
   );
+}
+
+/* The SNAP estimate card reuses .howto-section for its look but is not a
+   carousel slide; without this it inherits the hidden off-screen slide state. */
+.howto-section.snap-estimate {
+  position: relative;
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: none;
+  margin-top: 28px;
+}
+
+/* The User Guide hosts the SNAP card, whose inputs read the shared
+   --surface/--text tokens. Those default to the dark palette at :root, so
+   give this light page the same light tokens the Explorer uses. */
+body.page-how-to {
+  --bg: var(--cream);
+  --surface: #ffffff;
+  --border: color-mix(in srgb, var(--leaf) 20%, var(--cream-dk));
+  --border-lt: color-mix(in srgb, var(--leaf) 32%, var(--cream-dk));
+  --text: var(--ink);
+  --text-muted: var(--ink-muted);
+  --accent: var(--leaf);
+  --accent-dim: var(--leaf-dark);
+}
+
+html[data-theme="dark"] body.page-how-to {
+  --bg: #141412;
+  --surface: #1c1c1a;
+  --border: #2e2e2a;
+  --border-lt: #3d3d38;
+  --text: #f5f3ee;
+  --text-muted: #a9a69c;
+}
+
+/* Place names are the thing people scan for; show up to two lines instead
+   of cutting "Raleigh Rescue Mission" down to "Raleigh Rescue Missi…". */
+body.page-explorer .result-card .result-name {
+  white-space: normal;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+
+/* Phone: after a search the results bar sits collapsed at the bottom.
+   Say what tapping it does, and keep the open button reachable for
+   keyboard and screen reader users instead of hiding it. */
+@media (max-width: 640px) {
+  body.page-explorer.mobile-has-results.mobile-results-collapsed:not(.results-expanded):not(.mobile-filters-open)
+    #results-drawer-panel
+    .mobile-drawer-actions {
+    display: flex;
+  }
+
+  body.page-explorer.mobile-has-results.mobile-results-collapsed:not(.results-expanded):not(.mobile-filters-open)
+    #results-drawer-panel
+    .mobile-drawer-title::after {
+    content: "  ·  Tap to view list";
+  }
+
+  body.page-explorer.mobile-has-results.mobile-results-collapsed:not(.results-expanded):not(.mobile-filters-open)
+    #results-drawer-panel
+    .mobile-drawer-close {
+    display: none;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--leaf);
+  }
+
+  body.page-explorer {
+    --mobile-results-peek-height: 210px;
+  }
+}
+
+/* Phone and tablet stats bar: a full-width card where every count fits in an equal
+   column, instead of a pill that clipped "WIC" and the last counts. */
+@media (max-width: 1100px) {
+  body.page-explorer #stats-bar {
+    left: 12px;
+    right: 12px;
+    transform: none;
+    max-width: none;
+    overflow: visible;
+    padding: 8px 6px;
+    border-radius: 14px;
+    justify-content: stretch;
+  }
+
+  body.page-explorer #stats-bar .stats-group:not([hidden]) {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: 2px;
+    width: 100%;
+  }
+
+  body.page-explorer #stats-bar .stat-divider {
+    display: none;
+  }
+
+  body.page-explorer #stats-bar .stat-item {
+    min-width: 0;
+    gap: 3px;
+    position: relative;
+  }
+
+  /* Thin divider between columns, standing in for .stat-divider (which
+     would take a grid column of its own). */
+  body.page-explorer #stats-bar .stat-item + .stat-divider + .stat-item::before {
+    content: "";
+    position: absolute;
+    left: -1px;
+    top: 4px;
+    bottom: 4px;
+    width: 1px;
+    background: var(--border);
+  }
+
+  body.page-explorer #stats-bar .stat-num {
+    font-size: 17px;
+  }
+
+  body.page-explorer #stats-bar .stat-label {
+    font-size: 10px;
+    line-height: 1.15;
+    letter-spacing: 0;
+    white-space: normal;
+    text-align: center;
+    overflow-wrap: normal;
+    hyphens: manual;
+  }
+}
+
+@media (max-width: 360px) {
+  body.page-explorer #stats-bar {
+    padding-left: 2px;
+    padding-right: 2px;
+  }
+
+  body.page-explorer #stats-bar .stat-label {
+    font-size: 9px;
+    letter-spacing: -0.1px;
+  }
+
+  /* Zero counts step back so the useful numbers stand out. */
+  body.page-explorer #stats-bar .stat-item.is-zero .stat-num {
+    color: var(--text-muted);
+  }
+}
+
+/* Dark mode greens. The light theme's #2d6a4f is only 2.9:1 on the near-black
+   background, so text and buttons in that green ("Find", the active radius,
+   "Filters & layers", counts) were hard to read. A lighter green keeps the
+   brand and clears WCAG AA both as text and as a button fill under dark text. */
+html[data-theme="dark"].page-explorer,
+html[data-theme="dark"] body.page-explorer,
+html[data-theme="dark"] body.page-how-to {
+  --leaf: #52b788;
+  --leaf-dim: #74c69d;
+  --leaf-dark: #95d5b2;
+  --accent: #52b788;
+  --accent-dim: #74c69d;
+  --text-muted: #a9a69c;
+  --ink-muted: #a9a69c;
+}
+
+html[data-theme="dark"] body.page-explorer .mobile-fab-pill {
+  background: rgba(28, 28, 26, 0.95);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+html[data-theme="dark"] body.page-explorer .leaflet-control-attribution {
+  background: rgba(20, 20, 18, 0.85) !important;
+}
+
+/* ─── Phone menu (built by nav-menu.js) ─────────────────────────── */
+.nav-menu-toggle,
+.nav-mobile-panel {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  #hero-nav {
+    flex-wrap: nowrap;
+    padding-top: 14px;
+    padding-bottom: 14px;
+  }
+
+  .nav-actions {
+    flex-wrap: nowrap;
+    gap: 8px;
+  }
+
+  .nav-actions > .nav-link,
+  .nav-actions > .nav-dropdown {
+    display: none;
+  }
+
+  .nav-logo .logo-sub {
+    white-space: nowrap;
+  }
+
+  .nav-btn {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 14px;
+    font-size: 13px;
+  }
+
+  .nav-menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0 12px;
+    border: 1px solid color-mix(in srgb, var(--leaf) 30%, transparent);
+    border-radius: var(--radius-sm);
+    background: transparent;
+    color: var(--ink);
+    font: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .nav-menu-toggle .nav-menu-icon-close { display: none; }
+  #hero-nav.is-menu-open .nav-menu-toggle .nav-menu-icon-open { display: none; }
+  #hero-nav.is-menu-open .nav-menu-toggle .nav-menu-icon-close { display: inline; }
+
+  .nav-mobile-panel:not([hidden]) {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: clamp(12px, 4vw, 20px);
+    right: clamp(12px, 4vw, 20px);
+    z-index: 60;
+    padding: 6px;
+    border-radius: var(--radius-md);
+    background: #ffffff;
+    border: 1px solid color-mix(in srgb, var(--leaf) 16%, var(--cream-dk));
+    box-shadow: 0 14px 36px rgba(28, 27, 24, 0.16);
+  }
+
+  .nav-mobile-item {
+    display: flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0 14px;
+    border-radius: var(--radius-sm);
+    color: var(--ink);
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+  }
+
+  .nav-mobile-item + .nav-mobile-item {
+    border-top: 1px solid color-mix(in srgb, var(--ink) 6%, transparent);
+  }
+
+  .nav-mobile-item:hover,
+  .nav-mobile-item:focus-visible,
+  .nav-mobile-item[aria-current="page"] {
+    background: color-mix(in srgb, var(--leaf) 9%, #ffffff);
+    color: var(--leaf-dark);
+  }
+
+  html[data-theme="dark"] .nav-mobile-panel:not([hidden]) {
+    background: #1c1c1a;
+    border-color: rgba(255, 255, 255, 0.12);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+  }
+
+  html[data-theme="dark"] .nav-mobile-item:hover,
+  html[data-theme="dark"] .nav-mobile-item:focus-visible,
+  html[data-theme="dark"] .nav-mobile-item[aria-current="page"] {
+    background: color-mix(in srgb, var(--leaf) 22%, #1c1c1a);
+    color: var(--ink);
+  }
+}
+
+@media (max-width: 360px) {
+  .nav-logo .logo-sub { display: none; }
+  .nav-menu-toggle span { display: none; }
+}
+
+/* Category tags: the marker colour is kept for the tint, but the text is a
+   darker (light theme) or lighter (dark theme) shade of it so it is readable.
+   Raw marker yellow on a pale yellow tint was 1.8:1. */
+.result-badge--tinted,
+#detail-type-badge {
+  color: color-mix(in srgb, var(--badge, currentColor) 52%, #000);
+}
+
+html[data-theme="dark"] .result-badge--tinted,
+html[data-theme="dark"] #detail-type-badge {
+  color: color-mix(in srgb, var(--badge, currentColor) 55%, #fff);
+}
+
+/* Dark mode: the detail sheet's light-tinted ghost button ("Copy address")
+   kept a near-white fill behind white text. */
+html[data-theme="dark"] body.page-explorer #detail-actions .detail-btn--ghost {
+  background: color-mix(in srgb, var(--leaf) 14%, var(--surface));
+  color: var(--text);
+}
+
+/* Large text: let addresses wrap to two lines rather than cut off. */
+html[data-font-scale] body.page-explorer .result-card .result-address {
+  white-space: normal;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
+
+/* ─── Tap targets and faint text (accessibility pass) ─────────── */
+
+/* Guide step dots stay small to look at but get a 24px tap area. */
+.howto-carousel-dots {
+  gap: 0;
+}
+
+.howto-carousel-dot {
+  width: 24px;
+  height: 24px;
+  background: transparent;
+  position: relative;
+}
+
+.howto-carousel-dot::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--leaf) 22%, transparent);
+  transition: background var(--transition), transform var(--transition);
+}
+
+.howto-carousel-dot.is-active {
+  background: transparent;
+  transform: none;
+}
+
+.howto-carousel-dot.is-active::before {
+  background: var(--leaf);
+  transform: scale(1.2);
+}
+
+.howto-carousel-dot:focus-visible {
+  outline: 2px solid var(--leaf);
+  outline-offset: -2px;
+  border-radius: 50%;
+}
+
+/* Volunteer results: Directions / Email / Website / See more dates were
+   17px-tall text links. */
+.vol-result-link,
+.vol-more-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 0 2px;
+}
+
+.vol-locate-btn {
+  min-height: 40px;
+}
+
+.home-involve-secondary {
+  display: inline-block;
+  padding: 6px 0 3px;
+}
+
+.site-footer-social-link {
+  width: 40px;
+  height: 40px;
+}
+
+/* Hero "Scroll" hint and the team credit line were below 4.5:1. */
+.hero-scroll {
+  font-size: 10px;
+  color: var(--ink);
+  padding: 6px;
+}
+
+.home-closing-footer {
+  opacity: 1;
+}
+
+/* Filter checkboxes were display:none: Tab skipped them (no keyboard or
+   screen reader way to change filters) and on/off showed only as a faded
+   dot. Show a real checkbox in the brand green. */
+.filter-item:not(.filter-item--switch):not(.filter-item--toggle) input[type="checkbox"] {
+  display: inline-block;
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: var(--leaf);
+  cursor: pointer;
+}
+
+.filter-item:not(.filter-item--switch):not(.filter-item--toggle) input[type="checkbox"]:focus-visible {
+  outline: 2px solid var(--leaf);
+  outline-offset: 2px;
+}
+
+/* Tablet: the map card is inset 8px inside its column, so match that inset. */
+@media (min-width: 641px) and (max-width: 1100px) {
+  body.page-explorer #stats-bar {
+    left: 20px;
+    right: 20px;
+  }
+}
+
+/* Dark mode: the search overlay and the guide's "Step 1" pills kept their
+   light-theme fills under light text. */
+html[data-theme="dark"] body.page-explorer #loading-overlay {
+  background: rgba(20, 20, 18, 0.72);
+}
+
+html[data-theme="dark"] .page-how-to .howto-step-num,
+html[data-theme="dark"] .howto-step-num {
+  background: color-mix(in srgb, var(--leaf) 18%, #1c1c1a);
+}
+
+/* Remaining small tap targets. */
+.locate-btn {
+  min-height: 32px;
+  padding: 4px 10px;
+  font-size: 11px;
+}
+
+.nav-link,
+.nav-dropdown-toggle {
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+
+.home-water-link {
+  display: inline-block;
+  padding: 4px 0;
+}
+
+.snap-sources > summary {
+  padding: 6px 0;
+  cursor: pointer;
 }

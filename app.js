@@ -3122,6 +3122,12 @@ async function doSearch() {
     showResultsMessage(buildResultsEmptyHtml('Address not found', 'Check the spelling or try a nearby ZIP code.'), {
       hideStats: true,
     });
+    // On phones the results list is tucked away, so say it by the search box.
+    showAddressError(
+      window.ProvideDataSources.lastGeocodeError === 'network'
+        ? "The address lookup didn't answer. Check your connection and try again, or search a ZIP code."
+        : "We couldn't find that place. Check the spelling, or try a ZIP code."
+    );
     if (radiusCircle) {
       map.removeLayer(radiusCircle);
       radiusCircle = null;
@@ -3140,9 +3146,21 @@ async function doSearch() {
     return;
   }
 
+  const generationBefore = searchGeneration;
   await runSearchAt(geocoded.lat, geocoded.lng, {
     showHomeMarker: !isZipOnlyQuery(addressInput),
   });
+  // Say where we searched. A typo can still match somewhere in NC, and the
+  // only clue would otherwise be an unfamiliar map.
+  if (searchGeneration === generationBefore + 1 && geocoded.displayName) {
+    const place = String(geocoded.displayName)
+      .replace(/,\s*United States(?: of America)?$/i, '')
+      .replace(/,\s*North Carolina(?=,|$)/i, ', NC')
+      // Drop a business name in front of a street address
+      // ("Dr Smith & Associates, 100 North Tryon Street, ...").
+      .replace(/^[^,\d][^,]*,\s*(?=\d)/, '');
+    setSearchStatus(`Showing places near <strong>${escapeHtml(place)}</strong>`);
+  }
 }
 
 function isZipOnlyQuery(query) {
@@ -3464,10 +3482,12 @@ function showDetailPanelForResource(resource, marker) {
   detailTypeBadge.style.borderRadius = '';
   if (badgeColor) {
     detailTypeBadge.style.background = `${badgeColor}22`;
-    detailTypeBadge.style.color = badgeColor;
+    detailTypeBadge.style.setProperty('--badge', badgeColor);
+    detailTypeBadge.style.color = '';
     detailTypeBadge.style.border = `1px solid ${badgeColor}55`;
   } else {
     detailTypeBadge.style.background = 'transparent';
+    detailTypeBadge.style.removeProperty('--badge');
     detailTypeBadge.style.border = '1px solid rgba(148,163,184,0.4)';
     detailTypeBadge.style.color = 'var(--text)';
   }
@@ -3534,7 +3554,10 @@ function showDetailPanelForResource(resource, marker) {
             : storeCategory === 'convenience'
               ? 'Convenience Store'
               : 'SNAP Store';
-        return `${escapeValueForHtml(snapStoreType)} · ${label}`;
+        // Skip the raw USDA type when it already says the same thing.
+        return snapStoreType.toLowerCase() === label.toLowerCase()
+          ? escapeValueForHtml(label)
+          : `${escapeValueForHtml(snapStoreType)} · ${label}`;
       })()
     : '';
 
@@ -4215,7 +4238,7 @@ function renderResultsPanel(visibleEntries) {
         <div class="result-name">${escapeHtml(resource.name)}</div>
         <div class="result-address">${escapeHtml(resource.address || '')}</div>
         <div class="result-tags">
-          <span class="result-badge" style="background: ${badgeColor}22; color: ${badgeColor};">
+          <span class="result-badge result-badge--tinted" style="--badge: ${badgeColor}; background: ${badgeColor}22;">
             ${escapeHtml(displayLabel)}
           </span>
           ${seasonBadge}
@@ -4294,7 +4317,9 @@ function countResourcesByCategory(resources) {
 function applyStatsCounts(counts) {
   document.querySelectorAll('#stats-bar .stat-item[data-stat]').forEach((item) => {
     const num = item.querySelector('.stat-num');
-    if (num) num.textContent = String(counts[item.dataset.stat] || 0);
+    const value = counts[item.dataset.stat] || 0;
+    if (num) num.textContent = String(value);
+    item.classList.toggle('is-zero', value === 0);
   });
 
   document.querySelectorAll('#stats-bar .stats-group[data-domain]').forEach((group) => {

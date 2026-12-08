@@ -418,7 +418,7 @@
       grab.addEventListener('click', () => {
         if (!canInteract() || panel.dataset.resultsAnimating === 'true') return;
         if (document.body.classList.contains('mobile-results-collapsed')) {
-          showResultsPeek();
+          expandResults();
           return;
         }
         if (!document.body.classList.contains('results-expanded')) {
@@ -433,7 +433,8 @@
         if (!canInteract() || panel.dataset.resultsAnimating === 'true') return;
         if (!document.body.classList.contains('mobile-results-collapsed')) return;
         if (event.target.closest('button')) return;
-        showResultsPeek();
+        // A tap on the bar means "show me the list": open it in one step.
+        expandResults();
       });
     }
   }
@@ -515,12 +516,16 @@
     bindFiltersPanel();
     bindDetailPanelSheet();
     updateExpandButton();
-    openFiltersDrawer();
+    // On phones the filters drawer covers the search box, so start with it
+    // closed: the first thing a visitor needs is where to type an address.
+    if (isMobile()) closeFiltersDrawer();
+    else openFiltersDrawer();
     updateBackdrop();
     try { localStorage.removeItem('provide-tour-seen'); } catch (err) {}
 
     MOBILE_MQ.addEventListener('change', () => {
       if (!isMobile()) {
+        document.getElementById('filters-drawer-panel')?.classList.add('is-open');
         setBodyClass('mobile-filters-open', false);
         setBodyClass('mobile-results-collapsed', false);
         document.getElementById('results-drawer-panel')?.classList.remove('is-open');

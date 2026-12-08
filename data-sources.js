@@ -614,7 +614,50 @@
     );
   }
 
+  /**
+   * OpenStreetMap's postcode point (via Photon) sits where people live. The
+   * Zippopotam/Census centroid is the middle of the ZIP's land, which for
+   * large ZIPs can be miles away: 28401's lands in the Cape Fear River, so a
+   * 2 mile search missed downtown Wilmington entirely.
+   */
+  async function geocodeZipWithPhoton(zip) {
+    const url = new URL('https://photon.komoot.io/api/');
+    url.searchParams.set('q', zip);
+    url.searchParams.set('osm_tag', 'place:postcode');
+    url.searchParams.set('limit', '5');
+    url.searchParams.set('lang', 'en');
+    url.searchParams.set('lat', '35.5');
+    url.searchParams.set('lon', '-79.4');
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 3000);
+    try {
+      const res = await fetch(url.toString(), { signal: controller.signal });
+      if (!res.ok) return null;
+      const data = await res.json();
+      const feature = (data.features || []).find(
+        (f) => f?.properties?.name === zip && isNcState(f.properties.state)
+      );
+      const coords = feature?.geometry?.coordinates;
+      if (!coords) return null;
+      const [lng, lat] = coords;
+      if (!Number.isFinite(lat) || !Number.isFinite(lng)) return null;
+      const city = feature.properties.city || '';
+      return {
+        lat,
+        lng,
+        displayName: [city, 'North Carolina', zip].filter(Boolean).join(', '),
+        inNC: true,
+      };
+    } catch {
+      return null;
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
   async function geocodeZipCode(zip) {
+    const photon = await geocodeZipWithPhoton(zip);
+    if (photon) return photon;
     const res = await fetch(`https://api.zippopotam.us/us/${zip}`);
     if (!res.ok) return null;
     const data = await res.json();
@@ -637,17 +680,59 @@
     };
   }
 
+  const GEOCODE_IGNORED_WORDS = new Set([
+    'north', 'carolina', 'nc', 'usa', 'us', 'the', 'and', 'of',
+    'st', 'street', 'rd', 'road', 'ave', 'avenue', 'dr', 'drive', 'ln', 'lane',
+    'blvd', 'ct', 'court', 'hwy', 'highway', 'way', 'pl', 'place', 'cir',
+    'n', 's', 'e', 'w', 'apt', 'suite', 'unit',
+  ]);
+
+  /**
+   * Photon fuzzy-matches anything: "asdkjh qwe" came back as a street in
+   * Raleigh and "123" as an office in Chapel Hill, so a typo silently showed
+   * results for a random place. Accept a match only if it shares a word with
+   * what was typed (first three letters, so "Raliegh" still finds Raleigh)
+   * or, for a bare number, the same house number or ZIP.
+   */
+  function photonMatchesQuery(query, props) {
+    if (!props) return false;
+    if (['state', 'country', 'continent'].includes(props.type)) return false;
+    const words = String(query)
+      .toLowerCase()
+      .split(/[^a-z0-9]+/)
+      .filter((w) => w && !GEOCODE_IGNORED_WORDS.has(w));
+    if (!words.length) return false;
+    const haystack = [
+      props.name, props.street, props.housenumber, props.city,
+      props.district, props.locality, props.county, props.postcode,
+    ]
+      .filter(Boolean)
+      .join(' ')
+      .toLowerCase()
+      .split(/[^a-z0-9]+/)
+      .filter(Boolean);
+    return words.some((w) => {
+      if (/^\d+$/.test(w)) return haystack.includes(w);
+      if (w.length < 3) return false;
+      const stem = w.slice(0, 3);
+      return haystack.some((h) => h.startsWith(stem));
+    });
+  }
+
   async function geocodeWithPhoton(query) {
     const url = new URL('https://photon.komoot.io/api/');
     url.searchParams.set('q', query);
-    url.searchParams.set('limit', '1');
+    url.searchParams.set('limit', '5');
     url.searchParams.set('lang', 'en');
 
     const res = await fetch(url.toString());
     if (!res.ok) return null;
 
     const data = await res.json();
-    const feature = Array.isArray(data.features) ? data.features[0] : null;
+    const typed = String(query).replace(/,?\s*North Carolina$/i, '');
+    const feature = Array.isArray(data.features)
+      ? data.features.find((f) => photonMatchesQuery(typed, f?.properties))
+      : null;
     if (!feature?.geometry?.coordinates) return null;
 
     const [lng, lat] = feature.geometry.coordinates;
@@ -725,8 +810,14 @@
   }
 
   async function geocodeAddress(query) {
-    const cleaned = query.trim().replace(/\s+/g, ' ');
+    if (global.ProvideDataSources) global.ProvideDataSources.lastGeocodeError = null;
+    let cleaned = query.trim().replace(/\s+/g, ' ');
     if (!cleaned) return null;
+    // ZIP+4 ("27601-1234") searches as its five-digit ZIP.
+    const zipPlus4 = cleaned.match(/^(\d{5})-\d{4}$/);
+    if (zipPlus4) cleaned = zipPlus4[1];
+    // A bare number that is not a ZIP ("123") is too vague to place.
+    if (/^\d+$/.test(cleaned) && cleaned.length !== 5) return null;
 
     try {
       if (/^\d{5}$/.test(cleaned)) {
@@ -741,6 +832,9 @@
 
       return null;
     } catch {
+      // The lookup service did not answer (offline, busy, or rate limited).
+      // Tell the caller so it does not blame the spelling.
+      if (global.ProvideDataSources) global.ProvideDataSources.lastGeocodeError = 'network';
       return null;
     }
   }
@@ -770,6 +864,26 @@
     return nc211FoodCache;
   }
 
+  // The 211 API does not send CORS headers, so browsers block it on the live
+  // site. After the first failure, go straight to the bundled NC 211 files for
+  // the rest of the visit instead of paying for two blocked requests and a
+  // reverse geocode on every search.
+  let nc211LiveBlocked = false;
+  try {
+    nc211LiveBlocked = sessionStorage.getItem('provide-nc211-live') === 'blocked';
+  } catch {
+    /* storage unavailable */
+  }
+
+  function markNC211LiveBlocked() {
+    nc211LiveBlocked = true;
+    try {
+      sessionStorage.setItem('provide-nc211-live', 'blocked');
+    } catch {
+      /* storage unavailable */
+    }
+  }
+
   async function fetchNC211KeywordFromApi(
     centerLat,
     centerLng,
@@ -777,6 +891,7 @@
     keyword,
     category
   ) {
+    if (nc211LiveBlocked) throw new Error('NC 211 live search unavailable');
     const zip = await resolveZipForCoords(centerLat, centerLng);
     const location =
       zip || `${centerLat.toFixed(4)},${centerLng.toFixed(4)}`;
@@ -788,9 +903,16 @@
     url.searchParams.set('skip', '0');
     url.searchParams.set('top', '100');
 
-    const res = await fetch(url.toString(), {
-      headers: { 'Api-Key': NC211_API_KEY },
-    });
+    let res;
+    try {
+      res = await fetch(url.toString(), {
+        headers: { 'Api-Key': NC211_API_KEY },
+      });
+    } catch (err) {
+      // A network-level failure here is the CORS block, not a bad search.
+      markNC211LiveBlocked();
+      throw err;
+    }
     if (!res.ok) throw new Error(`NC 211 search failed: ${res.status}`);
     const data = await res.json();
 
@@ -2396,11 +2518,17 @@
     return merged;
   }
 
+  // Live Overpass answers are remembered per search so switching dashboards
+  // or re-running the same search does not wait on the network again.
+  const overpassMemo = new Map();
+
   async function fetchWaterAccessOverpassLive(
     centerLat,
     centerLng,
     radiusMiles
   ) {
+    const memoKey = `${Number(centerLat).toFixed(4)},${Number(centerLng).toFixed(4)},${radiusMiles}`;
+    if (overpassMemo.has(memoKey)) return overpassMemo.get(memoKey);
     const radiusM = Math.max(1, Math.round(Number(radiusMiles) * 1609.34));
     const query = `
 [out:json][timeout:25];
@@ -2422,7 +2550,9 @@ out center tags;
 `.trim();
 
     const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 6000);
+    // Every dashboard's search waits on this call, and a bundled copy of the
+    // same OpenStreetMap data is the fallback, so do not hold results long.
+    const timer = setTimeout(() => controller.abort(), 2500);
     try {
       const res = await fetch(OVERPASS_URL, {
         method: 'POST',
@@ -2445,7 +2575,9 @@ out center tags;
         if (!site) continue;
         byId.set(site.osmId, site);
       }
-      return [...byId.values()];
+      const sites = [...byId.values()];
+      overpassMemo.set(memoKey, sites);
+      return sites;
     } finally {
       clearTimeout(timer);
     }
