@@ -22,6 +22,7 @@ import { fileURLToPath } from 'node:url';
 import { checkRedFlags } from './validate.mjs';
 import { milesBetween, tokenSetRatio } from './limits.mjs';
 import { cleanText, createGeocoder, createHttp, hostOf, nyDateString, nyParts, slugify } from './lib.mjs';
+import { openaiKey, openaiMessages } from './openai.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, '..', '..');
@@ -289,11 +290,11 @@ export async function scoreListingOrg(org, deps = {}) {
   const mentionDomains = [];
   if (org.aggregatorHost) mentionDomains.push(org.aggregatorHost);
   const usageBox = { current: usage };
-  if (!deps.searchMentions && (deps.apiKey || process.env.ANTHROPIC_API_KEY) && usage.estimatedCostUsd < ORG_VERIFY_BUDGET_USD) {
+  if (!deps.searchMentions && (deps.apiKey || process.env.ANTHROPIC_API_KEY || openaiKey()) && usage.estimatedCostUsd < ORG_VERIFY_BUDGET_USD) {
     try {
       const more = await liveMentions(
         { orgName: org.orgName, discovered: { city: org.city || '' } },
-        { fetchImpl: deps.fetchImpl || globalThis.fetch, apiKey: deps.apiKey ?? process.env.ANTHROPIC_API_KEY, cacheDir, now, usage: usageBox },
+        { fetchImpl: deps.fetchImpl || globalThis.fetch, apiKey: deps.apiKey ?? (process.env.ANTHROPIC_API_KEY || openaiKey()), cacheDir, now, usage: usageBox },
       );
       mentionDomains.push(...more);
     } catch (err) {
@@ -360,6 +361,8 @@ function costOf(usage) {
 }
 
 async function anthropic(body, fetchImpl, apiKey) {
+  const openai = openaiKey();
+  if (openai) return openaiMessages(body, { apiKey: openai, fetchImpl, timeoutMs: 120000 });
   const res = await fetchImpl('https://api.anthropic.com/v1/messages', {
     method: 'POST',
     headers: {
@@ -498,7 +501,7 @@ export async function main(argv = process.argv.slice(2), deps = {}) {
   const fetchImpl = deps.fetchImpl || globalThis.fetch;
   const cacheDir = paths.cache || PATHS.cache;
   const usageBox = { current: { inputTokens: 0, outputTokens: 0, webSearches: 0, estimatedCostUsd: 0 } };
-  const apiKey = deps.apiKey ?? process.env.ANTHROPIC_API_KEY;
+  const apiKey = deps.apiKey ?? (process.env.ANTHROPIC_API_KEY || openaiKey());
   const decisions = [];
 
   for (const source of targets) {

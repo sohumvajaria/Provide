@@ -28,6 +28,7 @@ import { inferType } from './normalize.mjs';
 import { createRenderer } from './render.mjs';
 import { lostTrustedSources } from './verify-org.mjs';
 import { PATHS as RUN_PATHS, readJson, writeJson } from './run.mjs';
+import { openaiKey, openaiMessages, openaiModel } from './openai.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 export const PATHS = {
@@ -206,8 +207,13 @@ export function estimateCost(usage = {}) {
 }
 
 /** One Messages API call with web search. Returns the reply text, usage, and stop reason. */
-export async function callModel(prompt, { apiKey = process.env.ANTHROPIC_API_KEY, fetchImpl = globalThis.fetch, maxUses = SEARCHES_PER_CALL } = {}) {
-  if (!apiKey) throw new Error('ANTHROPIC_API_KEY is not set');
+export async function callModel(prompt, { apiKey = process.env.ANTHROPIC_API_KEY, openai = openaiKey(), fetchImpl = globalThis.fetch, maxUses = SEARCHES_PER_CALL } = {}) {
+  if (openai) {
+    const reply = await openaiMessages(requestBody(prompt, maxUses), { apiKey: openai, fetchImpl });
+    const text = reply.content.map((c) => c.text).join('');
+    return { text, usage: reply.usage, stopReason: reply.stop_reason };
+  }
+  if (!apiKey) throw new Error('Set OPENAI_API_KEY or ANTHROPIC_API_KEY');
   const res = await fetchImpl(API_URL, {
     method: 'POST',
     headers: {
@@ -498,7 +504,7 @@ export async function main(argv = process.argv.slice(2), deps = {}) {
   const sources = readJson(paths.sources, null);
   if (!Array.isArray(sources)) throw new Error(`${paths.sources} must be a JSON array`);
 
-  log(`Asking ${MODEL} with ${WEB_SEARCH_TOOL} (max ${MAX_SEARCHES} searches, $${BUDGET_USD} cap)...`);
+  log(`Asking ${openaiKey() ? `${openaiModel()} (OpenAI) with web_search` : `${MODEL} with ${WEB_SEARCH_TOOL}`} (max ${MAX_SEARCHES} searches, $${BUDGET_USD} cap)...`);
   const queries = querySetFor(now);
   log(`  weekday ${queries.day}: ${queries.cities.join(', ')}`);
   let usage = { inputTokens: 0, outputTokens: 0, webSearches: 0, estimatedCostUsd: 0 };
