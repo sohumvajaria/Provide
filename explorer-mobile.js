@@ -1,6 +1,5 @@
 (function initExplorerMobile() {
   const MOBILE_MQ = window.matchMedia('(max-width: 640px)');
-  const SWIPE_THRESHOLD = 50;
 
   function isMobile() {
     return MOBILE_MQ.matches;
@@ -48,18 +47,105 @@
     document.dispatchEvent(new CustomEvent('provide:mobile-results-changed'));
   }
 
-  function collapseResultsBar() {
+  function applyCollapsedBar() {
     if (!document.body.classList.contains('mobile-has-results')) return;
     collapseResults();
     setBodyClass('mobile-results-collapsed', true);
     document.dispatchEvent(new CustomEvent('provide:mobile-results-changed'));
   }
 
-  function showResultsPeek() {
+  function applyPeek() {
     if (!document.body.classList.contains('mobile-has-results')) return;
     setBodyClass('mobile-results-collapsed', false);
     collapseResults();
     document.dispatchEvent(new CustomEvent('provide:mobile-results-changed'));
+  }
+
+  // ── Results sheet motion ───────────────────────────────────────────
+  // The sheet's three states (bar, peek, full list) differ in height,
+  // side insets and corner radius, which CSS cannot transition between
+  // class changes. withSheetMotion measures the sheet, applies the state,
+  // then glides inline geometry from the old box to the new one.
+  const SHEET_MS = 340;
+  const SHEET_EASE = 'cubic-bezier(0.32, 0.72, 0, 1)';
+  const REDUCED_MOTION = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const SHEET_INLINE = ['transition', 'top', 'left', 'width', 'height', 'bottom', 'right', 'maxHeight', 'transform', 'borderTopLeftRadius', 'borderTopRightRadius', 'zIndex'];
+
+  function resultsPanel() {
+    return document.getElementById('results-drawer-panel');
+  }
+
+  function clearSheetInline(panel) {
+    window.clearTimeout(panel._sheetTimer);
+    for (const prop of SHEET_INLINE) panel.style[prop] = '';
+    delete panel.dataset.sheetMoving;
+  }
+
+  function isRect(value) {
+    return Boolean(value && typeof value.top === 'number' && typeof value.height === 'number');
+  }
+
+  function withSheetMotion(change, fromRect) {
+    const panel = resultsPanel();
+    const animate = panel && isMobile() && !REDUCED_MOTION.matches
+      && document.body.classList.contains('mobile-has-results');
+    if (!animate) {
+      if (panel) clearSheetInline(panel);
+      change();
+      return;
+    }
+    const before = isRect(fromRect) ? fromRect : panel.getBoundingClientRect();
+    const radiusBefore = getComputedStyle(panel).borderTopLeftRadius;
+    panel.classList.remove('is-dragging');
+    clearSheetInline(panel);
+    change();
+    const after = panel.getBoundingClientRect();
+    const radiusAfter = getComputedStyle(panel).borderTopLeftRadius;
+    const moved = Math.abs(before.top - after.top) + Math.abs(before.height - after.height)
+      + Math.abs(before.left - after.left) + Math.abs(before.width - after.width);
+    if (!before.height || !after.height || moved < 2) return;
+
+    const style = panel.style;
+    Object.assign(style, {
+      transition: 'none',
+      top: `${before.top}px`,
+      left: `${before.left}px`,
+      width: `${before.width}px`,
+      height: `${before.height}px`,
+      bottom: 'auto',
+      right: 'auto',
+      maxHeight: 'none',
+      transform: 'none',
+      borderTopLeftRadius: radiusBefore,
+      borderTopRightRadius: radiusBefore,
+      zIndex: '1125',
+    });
+    panel.dataset.sheetMoving = 'true';
+    void panel.offsetHeight;
+    style.transition = ['top', 'left', 'width', 'height', 'border-top-left-radius', 'border-top-right-radius']
+      .map((prop) => `${prop} ${SHEET_MS}ms ${SHEET_EASE}`)
+      .join(', ');
+    Object.assign(style, {
+      top: `${after.top}px`,
+      left: `${after.left}px`,
+      width: `${after.width}px`,
+      height: `${after.height}px`,
+      borderTopLeftRadius: radiusAfter,
+      borderTopRightRadius: radiusAfter,
+    });
+    panel._sheetTimer = window.setTimeout(() => clearSheetInline(panel), SHEET_MS + 40);
+  }
+
+  function collapseResultsBar(fromRect) {
+    withSheetMotion(applyCollapsedBar, fromRect);
+  }
+
+  function showResultsPeek(fromRect) {
+    withSheetMotion(applyPeek, fromRect);
+  }
+
+  function expandResults(fromRect) {
+    withSheetMotion(applyExpanded, fromRect);
   }
 
   function closeDrawers() {
@@ -91,7 +177,7 @@
     updateFiltersButtons();
   }
 
-  function expandResults() {
+  function applyExpanded() {
     if (!document.body.classList.contains('mobile-has-results')) return;
     setBodyClass('mobile-filters-open', false);
     document.getElementById('filters-drawer-panel')?.classList.remove('is-open');
@@ -161,17 +247,18 @@
     const panel = document.getElementById('results-drawer-panel');
     if (!panel) return;
 
-    const ANIM_MS = 320;
-    const EASING = 'cubic-bezier(0.32, 0.72, 0, 1)';
-
     let startY = 0;
     let startX = 0;
-    let dragY = 0;
+    let lastY = 0;
+    let lastT = 0;
+    let velocity = 0;
+    let startRect = null;
     let isDragging = false;
     let dragAllowed = false;
     let touchStartedOnHandle = false;
     let touchStartedInList = false;
     let listDismissCandidate = false;
+    let suppressClickUntil = 0;
 
     function canInteract() {
       return isMobile()
@@ -201,104 +288,109 @@
       return readHeightVar('--mobile-fab-stack', 52);
     }
 
-    function getTravelDownOneStep() {
-      const peek = readHeightVar('--mobile-results-peek-height', 132);
-      const collapsed = readHeightVar('--mobile-results-collapsed-height', 52);
-      const state = getState();
-
-      if (state === 'expanded') {
-        return Math.max(0, window.innerHeight - getFabStackPx() - peek);
-      }
-      if (state === 'peek') {
-        return Math.max(0, peek - collapsed);
-      }
-      return 0;
+    /** Where the sheet's top edge sits in each state. */
+    function stateTops() {
+      const base = window.innerHeight - getFabStackPx();
+      return {
+        expanded: 0,
+        peek: base - readHeightVar('--mobile-results-peek-height', 132),
+        collapsed: base - readHeightVar('--mobile-results-collapsed-height', 52),
+      };
     }
 
     function isDragHandle(target) {
       return Boolean(target.closest('.mobile-drawer-header, .mobile-results-grab'));
     }
 
-    function resetDragStyles() {
-      panel.classList.remove('is-dragging');
-      panel.style.transition = '';
-      panel.style.transform = '';
-    }
-
-    function setDragOffset(y) {
-      dragY = Math.max(0, y);
-      panel.classList.add('is-dragging');
-      panel.style.transition = 'none';
-      panel.style.transform = dragY > 0 ? `translateY(${dragY}px)` : '';
-    }
-
-    function animateOffset(toY, then) {
-      panel.classList.remove('is-dragging');
-      panel.style.transition = `transform ${ANIM_MS}ms ${EASING}`;
-      panel.style.transform = toY > 0 ? `translateY(${toY}px)` : 'translateY(0)';
-
-      let settled = false;
-      const finish = () => {
-        if (settled) return;
-        settled = true;
-        panel.removeEventListener('transitionend', onEnd);
-        resetDragStyles();
-        then?.();
-      };
-
-      const onEnd = (event) => {
-        if (event.target !== panel || event.propertyName !== 'transform') return;
-        finish();
-      };
-
-      panel.addEventListener('transitionend', onEnd);
-      window.setTimeout(finish, ANIM_MS + 80);
-    }
-
+    /** Close one step: full list -> peek -> bar. */
     function dismissOneStep() {
-      if (panel.dataset.resultsAnimating === 'true') return;
       const state = getState();
-      const travel = getTravelDownOneStep();
-      if (travel <= 0 || state === 'collapsed') return;
-
-      panel.dataset.resultsAnimating = 'true';
-      const target = Math.max(travel, dragY);
-
-      animateOffset(target, () => {
-        if (state === 'expanded') {
-          showResultsPeek();
-        } else if (state === 'peek') {
-          collapseResultsBar();
-        }
-        delete panel.dataset.resultsAnimating;
-      });
+      if (state === 'expanded') showResultsPeek();
+      else if (state === 'peek') collapseResultsBar();
     }
 
     window.ProvideExplorerMobileDismiss = dismissOneStep;
 
-    function releaseDrag() {
-      const travel = getTravelDownOneStep();
-      const shouldDismiss = dragY > SWIPE_THRESHOLD || dragY > travel * 0.2;
+    function beginDrag(deltaY) {
+      isDragging = true;
+      window.clearTimeout(panel._sheetTimer);
+      delete panel.dataset.sheetMoving;
+      // Pulling up from the bar or peek: show the full list now, so it is
+      // already there as the sheet grows under the finger.
+      if (deltaY < 0 && getState() !== 'expanded') applyExpanded();
+      panel.classList.add('is-dragging');
+      Object.assign(panel.style, {
+        transition: 'none',
+        transform: 'none',
+        bottom: 'auto',
+        right: 'auto',
+        maxHeight: 'none',
+        left: `${startRect.left}px`,
+        width: `${startRect.width}px`,
+        zIndex: '1125',
+      });
+    }
 
-      if (shouldDismiss && (getState() === 'expanded' || getState() === 'peek')) {
-        dismissOneStep();
-      } else {
-        animateOffset(0, null);
+    /** Top edge follows the finger; the bottom edge stays put. */
+    function moveTo(deltaY) {
+      const bottom = startRect.bottom;
+      const lowest = bottom - readHeightVar('--mobile-results-collapsed-height', 52);
+      let top = startRect.top + deltaY;
+      if (top < 0) top = 0;
+      if (top > lowest) top = lowest + (top - lowest) * 0.25;
+      panel.style.top = `${top}px`;
+      panel.style.height = `${Math.max(0, bottom - top)}px`;
+    }
+
+    function release(timeStamp) {
+      const rect = panel.getBoundingClientRect();
+      if (timeStamp - lastT > 90) velocity = 0;
+      // A flick goes to the next stop in its direction; a slow release
+      // settles on the nearest stop.
+      const stops = Object.entries(stateTops()).sort((a, b) => a[1] - b[1]);
+      let target = null;
+      if (velocity < -0.25) {
+        target = stops.filter(([, top]) => top < rect.top - 4).pop()?.[0];
+      } else if (velocity > 0.25) {
+        target = stops.find(([, top]) => top > rect.top + 4)?.[0];
       }
-
+      if (!target) {
+        let best = Infinity;
+        for (const [name, top] of stops) {
+          const distance = Math.abs(rect.top - top);
+          if (distance < best) {
+            best = distance;
+            target = name;
+          }
+        }
+      }
+      panel.classList.remove('is-dragging');
+      if (target === 'expanded') expandResults(rect);
+      else if (target === 'peek') showResultsPeek(rect);
+      else collapseResultsBar(rect);
+      suppressClickUntil = Date.now() + 400;
       isDragging = false;
       dragAllowed = false;
-      dragY = 0;
+      velocity = 0;
+    }
+
+    function resetTouch() {
+      touchStartedOnHandle = false;
+      touchStartedInList = false;
+      listDismissCandidate = false;
     }
 
     panel.addEventListener('touchstart', (event) => {
-      if (!canInteract() || panel.dataset.resultsAnimating === 'true') return;
+      if (!canInteract()) return;
       const touch = event.touches[0];
       startY = touch.clientY;
       startX = touch.clientX;
+      lastY = touch.clientY;
+      lastT = event.timeStamp;
+      velocity = 0;
+      startRect = panel.getBoundingClientRect();
       isDragging = false;
       dragAllowed = false;
-      dragY = 0;
 
       const state = getState();
       const resultsList = document.getElementById('results-list');
@@ -317,106 +409,64 @@
     }, { passive: true });
 
     panel.addEventListener('touchmove', (event) => {
-      if (!canInteract() || panel.dataset.resultsAnimating === 'true') return;
+      if (!canInteract()) return;
 
       const touch = event.touches[0];
       const deltaY = touch.clientY - startY;
       const deltaX = touch.clientX - startX;
       const resultsList = document.getElementById('results-list');
-      const state = getState();
 
-      if (touchStartedInList && !touchStartedOnHandle) {
-        if (resultsList && resultsList.scrollTop > 0) {
-          if (isDragging) {
-            isDragging = false;
-            dragAllowed = false;
-            dragY = 0;
-            animateOffset(0, null);
-          }
-          return;
-        }
-        if (deltaY <= 0) {
-          return;
-        }
+      if (touchStartedInList && !touchStartedOnHandle && !isDragging) {
+        // In the list, scrolling wins; only a pull down from the very top
+        // of the full list drags the sheet.
+        if (resultsList && resultsList.scrollTop > 0) return;
+        if (deltaY <= 0) return;
         if (listDismissCandidate && deltaY > 10) {
           dragAllowed = true;
-        } else if (!listDismissCandidate) {
+        } else {
           return;
         }
       }
 
       if (!dragAllowed) return;
 
-      if (!isDragging && Math.abs(deltaX) > Math.abs(deltaY)) return;
+      if (!isDragging) {
+        if (Math.abs(deltaY) < 6 || Math.abs(deltaX) > Math.abs(deltaY)) return;
+        const state = getState();
+        if (deltaY < 0 && state === 'expanded') return;
+        if (deltaY > 0 && state === 'collapsed') return;
+        beginDrag(deltaY);
+      }
 
-      if (deltaY <= 0 || (state !== 'expanded' && state !== 'peek')) return;
-
-      isDragging = true;
-      setDragOffset(deltaY);
+      const dt = event.timeStamp - lastT;
+      if (dt > 0) {
+        const sample = (touch.clientY - lastY) / dt;
+        velocity = velocity === 0 ? sample : 0.7 * sample + 0.3 * velocity;
+        lastY = touch.clientY;
+        lastT = event.timeStamp;
+      }
+      moveTo(deltaY);
       if (event.cancelable) {
         event.preventDefault();
       }
     }, { passive: false });
 
     panel.addEventListener('touchend', (event) => {
-      if (!canInteract() || panel.dataset.resultsAnimating === 'true') return;
-
-      if (isDragging) {
-        releaseDrag();
-        touchStartedOnHandle = false;
-        touchStartedInList = false;
-        listDismissCandidate = false;
-        return;
-      }
-
-      if (!touchStartedOnHandle) {
-        touchStartedOnHandle = false;
-        touchStartedInList = false;
-        listDismissCandidate = false;
-        return;
-      }
-
-      const endY = event.changedTouches[0].clientY;
-      const endX = event.changedTouches[0].clientX;
-      const deltaY = endY - startY;
-      const deltaX = endX - startX;
-      const state = getState();
-
-      touchStartedOnHandle = false;
-      touchStartedInList = false;
-      listDismissCandidate = false;
-
-      if (Math.abs(deltaY) < SWIPE_THRESHOLD || Math.abs(deltaX) > Math.abs(deltaY)) return;
-
-      if (deltaY > 0) {
-        if (state === 'expanded' || state === 'peek') {
-          dismissOneStep();
-        }
-        return;
-      }
-
-      if (state === 'collapsed') {
-        showResultsPeek();
-        return;
-      }
-
-      if (state === 'peek') {
-        expandResults();
-      }
+      if (isDragging) release(event.timeStamp);
+      resetTouch();
     }, { passive: true });
 
-    panel.addEventListener('touchcancel', () => {
-      if (!isDragging || panel.dataset.resultsAnimating === 'true') return;
-      releaseDrag();
-      touchStartedOnHandle = false;
-      touchStartedInList = false;
-      listDismissCandidate = false;
+    panel.addEventListener('touchcancel', (event) => {
+      if (isDragging) release(event.timeStamp);
+      resetTouch();
     }, { passive: true });
+
+    const clickSuppressed = () => Date.now() < suppressClickUntil;
 
     const grab = panel.querySelector('.mobile-results-grab');
     if (grab) {
       grab.addEventListener('click', () => {
-        if (!canInteract() || panel.dataset.resultsAnimating === 'true') return;
+        if (!canInteract() || clickSuppressed()) return;
         if (document.body.classList.contains('mobile-results-collapsed')) {
           expandResults();
           return;
@@ -430,7 +480,7 @@
     const header = panel.querySelector('.mobile-drawer-header');
     if (header) {
       header.addEventListener('click', (event) => {
-        if (!canInteract() || panel.dataset.resultsAnimating === 'true') return;
+        if (!canInteract() || clickSuppressed()) return;
         if (!document.body.classList.contains('mobile-results-collapsed')) return;
         if (event.target.closest('button')) return;
         // A tap on the bar means "show me the list": open it in one step.

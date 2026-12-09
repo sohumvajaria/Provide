@@ -9243,8 +9243,10 @@ html[data-theme="dark"] .howto-step-num {
     height: 100%;
   }
 
-  body.page-explorer.map-expanded #stats-bar {
-    bottom: calc(16px + env(safe-area-inset-bottom));
+  /* Beats the phone rules that lift the strip above the results sheet,
+     which is hidden under the full-screen map. */
+  body.page-explorer.map-expanded #stats-bar:not(.hidden) {
+    bottom: calc(16px + env(safe-area-inset-bottom)) !important;
   }
 }
 
