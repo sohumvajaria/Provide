@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=e0c64844b5" />
+  <link rel="stylesheet" href="style.css?v=9abecf3902" />
   <link rel="icon" href="favicon.svg?v=f0eeee9301" type="image/svg+xml">
   <link rel="icon" href="favicon-32.png?v=f0eeee9301" type="image/png" sizes="32x32">
   <link rel="icon" href="favicon-180.png?v=f0eeee9301" type="image/png" sizes="180x180">
@@ -118,8 +118,8 @@
         <span id="address-error" style="display:none" class="input-error" role="alert"></span>
         <p id="search-status" class="search-status" role="status" aria-live="polite" hidden></p>
         <div id="radius-row">
-          <label class="field-label">How far</label>
-          <div id="radius-options">
+          <span class="field-label" id="radius-label">How far</span>
+          <div id="radius-options" role="group" aria-labelledby="radius-label">
             <button class="radius-btn active" type="button" data-miles="2">2 mi</button>
             <button class="radius-btn" type="button" data-miles="5">5 mi</button>
             <button class="radius-btn" type="button" data-miles="10">10 mi</button>
@@ -787,7 +787,7 @@
   <script defer src="preferences.js?v=86f7b97ab3"></script>
   <script defer src="vendor/leaflet/leaflet.js"></script>
   <script defer src="data-sources.js?v=631edab560"></script>
-  <script defer src="app.js?v=bf6587a8dd"></script>
+  <script defer src="app.js?v=9a1bcb4412"></script>
   <script defer src="explorer-mobile.js?v=a86db8b1b4"></script>
   <script defer src="back-to-top.js?v=e925b2e174"></script>
 </body>
