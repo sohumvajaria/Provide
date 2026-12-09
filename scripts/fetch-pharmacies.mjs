@@ -40,6 +40,7 @@ import {
   npiLocationAddress,
   titleCase,
 } from '../src/lib/nppes.js';
+import { applyPlacePins } from '../src/lib/place-pins.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = join(ROOT, 'data');
@@ -212,6 +213,9 @@ async function main() {
     );
   }
 
+  // Saved OpenStreetMap positions (scripts/refine-place-pins.mjs).
+  const pinned = applyPlacePins('pharmacies-nc', sites);
+  if (pinned) console.log(`Moved ${pinned} pins onto the building (data/place-osm-pins.json)`);
   writeFileSync(OUT_PATH, `${JSON.stringify(sites, null, 2)}\n`);
   console.log(`\n✓ Wrote ${OUT_PATH}`);
   console.log(`Pharmacy locations: ${sites.length}`);
