@@ -24,6 +24,7 @@ import {
   WATER_VENUE_TYPES,
   normalizeWaterResource,
 } from '../src/lib/water-resources.js';
+import { applyPlacePins } from '../src/lib/place-pins.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = join(ROOT, 'data');
@@ -437,6 +438,9 @@ async function main() {
     );
   }
 
+  // Saved OpenStreetMap positions (scripts/refine-place-pins.mjs).
+  const pinned = applyPlacePins('campus-water-nc', sites);
+  if (pinned) console.log(`Moved ${pinned} pins onto the building (data/place-osm-pins.json)`);
   writeFileSync(OUT_PATH, `${JSON.stringify(sites, null, 2)}\n`);
 
   const verifiedTrue = sites.filter((s) => s.verified).length;

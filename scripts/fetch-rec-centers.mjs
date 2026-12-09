@@ -22,6 +22,7 @@ import {
   geocodeCensusBatch,
   splitNcAddress,
 } from '../src/lib/census-batch.js';
+import { applyPlacePins } from '../src/lib/place-pins.mjs';
 import {
   WATER_RESOURCE_TYPES,
   WATER_VENUE_TYPES,
@@ -145,9 +146,9 @@ function parseRaleigh(html, meta) {
     /<h4>([^<]+)<\/h4>\s*<p>Phone:\s*<a href="tel:([^"]+)">[^<]+<\/a><br>\s*Address:\s*([^<]+)</gi;
   let m;
   while ((m = re.exec(html)) !== null) {
-    const name = m[1].trim();
+    const name = m[1].replace(/&nbsp;?/g, ' ').trim();
     const phone = m[2].trim();
-    let address = m[3].trim().replace(/\s+/g, ' ');
+    let address = m[3].replace(/&nbsp;?/g, ' ').replace(/(,\s*)+,/g, ',').replace(/\s+/g, ' ').trim();
     // Raleigh often omits city; append Raleigh, NC when ZIP present alone
     if (/^\d/.test(address) && !/,\s*NC/i.test(address)) {
       const zipMatch = address.match(/(\d{5})\s*$/);
@@ -173,6 +174,16 @@ function parseRaleigh(html, meta) {
  * @param {{ operator: string, county: string, url: string }} meta
  * @returns {Promise<object[]>}
  */
+/**
+ * "1520 Clanton Rd&nbsp;Charlotte, NC 28208" -> "1520 Clanton Rd, Charlotte, NC 28208"
+ * @param {string} raw
+ */
+function tidyAddress(raw) {
+  const s = String(raw).replace(/&nbsp;?/g, ' ').replace(/\s+/g, ' ').trim();
+  const m = s.match(/^(.*?\S)\s*,?\s+(Charlotte|Huntersville|Cornelius|Davidson|Matthews|Mint Hill|Pineville),?\s+NC,?\s*(\d{5})?/i);
+  return m ? `${m[1].replace(/,$/, '')}, ${m[2]}, NC${m[3] ? ` ${m[3]}` : ''}` : s;
+}
+
 async function parseMecklenburg(listHtml, meta) {
   const hrefs = [
     ...new Set(
@@ -194,19 +205,25 @@ async function parseMecklenburg(listHtml, meta) {
         headers: { 'User-Agent': USER_AGENT, Accept: 'text/html' },
       });
       if (!res.ok) continue;
-      const html = await res.text();
+      // The page header and footer carry the department's own phone and
+      // office (5841 Brookshire Blvd); read only the page body, from the
+      // center's heading to the footer, and prefer its "Address:" line.
+      const full = await res.text();
+      const h1At = full.search(/<h1[\s>]/i);
+      const footerAt = full.search(/<footer\b/i);
+      const html = full.slice(Math.max(h1At, 0), footerAt > h1At ? footerAt : undefined);
       const nameMatch = html.match(
         /<h1[^>]*>\s*([^<]+?)\s*<\/h1>/i
       ) || html.match(/property="og:title" content="([^"]+)"/i);
       const name = nameMatch ? nameMatch[1].trim() : null;
-      const streetMatch = html.match(
+      const streetMatch = html.match(/Address:(?:\s|&nbsp;)*(?:<a[^>]*>)?\s*([^<]+?)\s*</i) || html.match(
         /(\d{2,5}\s+[A-Za-z0-9 .#'-]+(?:Street|St\.?|Road|Rd\.?|Avenue|Ave\.?|Drive|Dr\.?|Blvd\.?|Boulevard|Lane|Ln\.?|Way|Circle|Cir\.?)[^<\n,]{0,40})/
       );
       const phoneMatch = html.match(
         /href="tel:([^"]+)"/i
       ) || html.match(/(\(?\d{3}\)?[-.\s]?\d{3}[-.\s]?\d{4})/);
       if (!name || !streetMatch) continue;
-      let address = streetMatch[1].trim();
+      let address = tidyAddress(streetMatch[1]);
       if (!/,\s*NC/i.test(address)) {
         address = `${address}, Charlotte, NC`;
       }
@@ -447,8 +464,17 @@ async function main() {
     );
   }
 
+  // A directory that starts refusing us (Raleigh answers 403 to scripts
+  // some days) must not wipe its centers off the map.
+  const previous = existsSync(OUT_PATH) ? JSON.parse(readFileSync(OUT_PATH, 'utf8')) : [];
+  if (sites.length < previous.length / 2) {
+    console.error(`Only ${sites.length} centers this run (${previous.length} in the current file); not overwriting it.`);
+    process.exitCode = 1;
+    return;
+  }
+  const pinned = applyPlacePins('rec-centers-nc', sites);
   writeFileSync(OUT_PATH, `${JSON.stringify(sites, null, 2)}\n`);
-  console.log(`✓ Wrote ${OUT_PATH}`);
+  console.log(`✓ Wrote ${OUT_PATH} (${pinned} pins moved onto the building)`);
   console.log(`Rec center records: ${sites.length}`);
   console.log(`Geocode failures: ${geocodeFailed}`);
   console.log('\nMunicipalities COVERED:');
