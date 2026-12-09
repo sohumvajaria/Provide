@@ -277,15 +277,14 @@
       return Number.isFinite(value) ? value : fallback;
     }
 
+    /** Space under the results bar: the iPhone home-indicator inset. */
     function getFabStackPx() {
-      const fabBar = document.querySelector('.mobile-fab-bar');
-      if (fabBar) {
-        const rect = fabBar.getBoundingClientRect();
-        if (rect.height > 0) {
-          return window.innerHeight - rect.top;
-        }
-      }
-      return readHeightVar('--mobile-fab-stack', 52);
+      const probe = document.createElement('div');
+      probe.style.cssText = 'position:fixed;visibility:hidden;pointer-events:none;height:var(--mobile-fab-stack, 0px)';
+      document.body.appendChild(probe);
+      const px = probe.getBoundingClientRect().height;
+      probe.remove();
+      return Number.isFinite(px) ? px : 0;
     }
 
     /** Where the sheet's top edge sits in each state. */
