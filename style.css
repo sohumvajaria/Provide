@@ -6912,7 +6912,10 @@ html[data-theme="dark"] .howto-resource-item:hover {
     overflow: hidden;
     --mobile-results-collapsed-height: 52px;
     --mobile-results-peek-height: 132px;
-    --mobile-fab-stack: calc(52px + env(safe-area-inset-bottom));
+    /* Nothing sits under the results bar any more (the old floating
+       Filters pill was replaced by "Filters & layers"), so the bar rests
+       on the bottom edge, clear of the iPhone home indicator. */
+    --mobile-fab-stack: env(safe-area-inset-bottom);
     --mobile-results-stack: calc(var(--mobile-fab-stack) + var(--mobile-results-peek-height));
   }
 
@@ -6973,7 +6976,12 @@ html[data-theme="dark"] .howto-resource-item:hover {
     min-height: 0;
     height: auto;
     order: 1;
-    padding: 8px 12px 72px;
+    /* Room for the collapsed results bar at the bottom edge, plus a gap. */
+    padding: 8px 12px calc(var(--mobile-results-collapsed-height) + var(--mobile-fab-stack) + 8px);
+  }
+
+  body.page-explorer:not(.mobile-has-results) #map-container {
+    padding-bottom: calc(12px + env(safe-area-inset-bottom));
   }
 
   body.page-explorer #map {
