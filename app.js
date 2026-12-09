@@ -410,7 +410,63 @@ function initMap() {
       handleMapClickToSearch(event);
     });
     initMobileMapSearchGestures();
+    initMapExpand();
   }
+  keepMapSizedToBox();
+}
+
+/**
+ * Leaflet only measures its box when told to. On phones the box changes size
+ * when the browser bar shows or hides, the results sheet moves, or the map
+ * goes full screen; without a re-measure the map drifts off the searched area
+ * and pins fall outside the visible part.
+ */
+function keepMapSizedToBox() {
+  const box = document.getElementById('map');
+  if (!box || typeof ResizeObserver !== 'function') return;
+  let queued = false;
+  new ResizeObserver(() => {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(() => {
+      queued = false;
+      map.invalidateSize();
+    });
+  }).observe(box);
+}
+
+const MAP_EXPAND_ICON =
+  '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg>';
+const MAP_COLLAPSE_ICON =
+  '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14h6v6"/><path d="M20 10h-6V4"/><path d="M14 10l7-7"/><path d="M3 21l7-7"/></svg>';
+
+/** Full-screen map button (phones and tablets; hidden on desktop by CSS). */
+function initMapExpand() {
+  const control = L.control({ position: 'topright' });
+  let button;
+  const setExpanded = (on) => {
+    document.body.classList.toggle('map-expanded', on);
+    button.setAttribute('aria-pressed', String(on));
+    button.setAttribute('aria-label', on ? 'Close full-screen map' : 'Full-screen map');
+    button.innerHTML = `${on ? MAP_COLLAPSE_ICON : MAP_EXPAND_ICON}<span>${on ? 'Close' : 'Expand'}</span>`;
+    const center = map.getCenter();
+    requestAnimationFrame(() => {
+      map.invalidateSize();
+      map.panTo(center, { animate: false });
+    });
+  };
+  control.onAdd = () => {
+    button = L.DomUtil.create('button', 'map-expand-btn');
+    button.type = 'button';
+    L.DomEvent.disableClickPropagation(button);
+    button.addEventListener('click', () => setExpanded(!document.body.classList.contains('map-expanded')));
+    return button;
+  };
+  control.addTo(map);
+  setExpanded(false);
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && document.body.classList.contains('map-expanded')) setExpanded(false);
+  });
 }
 
 /**
