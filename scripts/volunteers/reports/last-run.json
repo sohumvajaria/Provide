@@ -1,7 +1,7 @@
 {
-  "ranAt": "2026-12-08T21:58:03.208Z",
-  "rawTrusted": 394,
-  "lastSuccessfulRawTrusted": 394,
+  "ranAt": "2026-12-10T00:53:17.929Z",
+  "rawTrusted": 346,
+  "lastSuccessfulRawTrusted": 346,
   "aborted": null,
   "sources": [
     {
@@ -9,11 +9,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 82,
-      "valid": 31,
-      "published": 31,
+      "raw": 80,
+      "valid": 33,
+      "published": 33,
       "rejections": {
-        "full / no open spots": 51
+        "full / no open spots": 47
       }
     },
     {
@@ -21,11 +21,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 5,
+      "raw": 3,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "full / no open spots": 5
+        "full / no open spots": 3
       }
     },
     {
@@ -37,7 +37,8 @@
       "valid": 0,
       "published": 0,
       "rejections": {
-        "full / no open spots": 18
+        "full / no open spots": 16,
+        ">60 days": 2
       }
     },
     {
@@ -45,13 +46,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 116,
-      "valid": 40,
-      "published": 40,
+      "raw": 115,
+      "valid": 38,
+      "published": 38,
       "rejections": {
-        "full / no open spots": 48,
-        ">60 days": 26,
-        "over per-source cap": 2
+        "full / no open spots": 51,
+        ">60 days": 26
       }
     },
     {
@@ -69,14 +69,13 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 104,
-      "valid": 40,
-      "published": 40,
+      "raw": 102,
+      "valid": 37,
+      "published": 37,
       "rejections": {
-        "full / no open spots": 38,
+        "full / no open spots": 40,
         ">60 days": 23,
-        "other": 2,
-        "over per-source cap": 1
+        "other": 2
       }
     },
     {
@@ -94,11 +93,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 4,
+      "raw": 3,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "no address": 4
+        "no address": 3
       }
     },
     {
@@ -108,10 +107,10 @@
       "error": null,
       "raw": 40,
       "valid": 29,
-      "published": 21,
+      "published": 22,
       "rejections": {
         "other": 11,
-        "duplicate": 8
+        "duplicate": 7
       }
     },
     {
@@ -119,11 +118,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 10,
+      "raw": 161,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "out of scope": 6,
+        "court-ordered only": 157,
         "no address": 4
       }
     },
@@ -144,12 +143,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 149,
+      "raw": 148,
       "valid": 1,
       "published": 1,
       "rejections": {
-        "out of scope": 92,
-        "remote": 43,
+        "out of scope": 93,
+        "remote": 41,
         "no address": 9,
         "not NC": 2,
         "other": 2
@@ -161,9 +160,11 @@
       "stale": false,
       "error": null,
       "raw": 22,
-      "valid": 22,
-      "published": 22,
-      "rejections": {}
+      "valid": 0,
+      "published": 0,
+      "rejections": {
+        "not NC": 22
+      }
     },
     {
       "sourceId": "the-care-clinic-fayetteville",
@@ -182,12 +183,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 74,
-      "valid": 38,
-      "published": 38,
+      "raw": 66,
+      "valid": 0,
+      "published": 0,
       "rejections": {
-        "other": 30,
-        "no address": 6
+        "no address": 40,
+        "other": 26
       }
     },
     {
@@ -195,24 +196,22 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 2,
-      "valid": 1,
-      "published": 1,
-      "rejections": {
-        "other": 1
-      }
+      "raw": 17,
+      "valid": 17,
+      "published": 17,
+      "rejections": {}
     },
     {
       "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 48,
+      "raw": 45,
       "valid": 40,
-      "published": 40,
+      "published": 39,
       "rejections": {
-        "other": 7,
-        "over per-source cap": 1
+        "other": 5,
+        "duplicate": 1
       }
     },
     {
@@ -230,12 +229,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 2,
+      "raw": 5,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "evidence quote missing": 1,
-        "no address": 1
+        "no address": 4,
+        "evidence quote missing": 1
       }
     },
     {
@@ -243,13 +242,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 62,
-      "valid": 6,
-      "published": 6,
+      "raw": 22,
+      "valid": 0,
+      "published": 0,
       "rejections": {
-        "LLM low relevance": 25,
-        "other": 22,
-        "geocode failed": 9
+        "geocode failed": 22
       }
     },
     {
@@ -267,14 +264,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 37,
+      "raw": 22,
       "valid": 21,
-      "published": 18,
+      "published": 19,
       "rejections": {
-        "other": 9,
-        "LLM low relevance": 7,
         "duplicate": 2,
-        "over ongoing cap": 1
+        "evidence quote missing": 1
       }
     },
     {
@@ -293,11 +288,10 @@
       "stale": false,
       "error": null,
       "raw": 3,
-      "valid": 0,
-      "published": 0,
+      "valid": 1,
+      "published": 1,
       "rejections": {
-        "evidence quote missing": 2,
-        "no date": 1
+        "evidence quote missing": 2
       }
     },
     {
@@ -305,12 +299,13 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 67,
+      "raw": 59,
       "valid": 0,
       "published": 0,
       "rejections": {
         "no address": 40,
-        "other": 27
+        "other": 17,
+        "evidence quote missing": 2
       }
     },
     {
@@ -583,36 +578,6 @@
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "shfbm-senior-box-packing",
-      "title": "Second Harvest Food Bank of Metrolina: Senior Box Packing project",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "shfbm-senior-box-packing",
-      "title": "Second Harvest Food Bank of Metrolina: Senior Box Packing project",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
       "sourceId": "shfbm-senior-box-packing",
       "title": "Second Harvest Food Bank of Metrolina: Senior Box Packing project",
       "reason": "no open spots (full, waitlist, or closed)"
@@ -690,7 +655,7 @@
     {
       "sourceId": "shfbm-saturday-inspect-sort",
       "title": "Second Harvest Food Bank of Metrolina: Inspect & Sort / Age 13 and up",
-      "reason": "no open spots (full, waitlist, or closed)"
+      "reason": "starts more than 60 days out"
     },
     {
       "sourceId": "shfbm-saturday-inspect-sort",
@@ -710,7 +675,7 @@
     {
       "sourceId": "shfbm-saturday-inspect-sort",
       "title": "Second Harvest Food Bank of Metrolina: Inspect & Sort / Age 13 and up",
-      "reason": "no open spots (full, waitlist, or closed)"
+      "reason": "starts more than 60 days out"
     },
     {
       "sourceId": "shfbm-saturday-inspect-sort",
@@ -955,6 +920,21 @@
     {
       "sourceId": "fbcenc-warehouse-raleigh",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
       "reason": "starts more than 60 days out"
     },
     {
@@ -1086,16 +1066,6 @@
       "sourceId": "fbcenc-warehouse-raleigh",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
       "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "valid, but over the per-source limit of 40 (soonest kept): Friday, February 5 · 1:00 PM – 3:30 PM"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "valid, but over the per-source limit of 40 (soonest kept): Saturday, February 6 · 1:00 PM – 3:30 PM"
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
@@ -1290,6 +1260,16 @@
     {
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
       "reason": "end is not after start"
     },
     {
@@ -1411,16 +1391,6 @@
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
       "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "valid, but over the per-source limit of 40 (soonest kept): Friday, February 5 · 1:00 PM – 3:30 PM"
-    },
-    {
-      "sourceId": "ymca-of-greater-charlotte-food-shares-charlotte",
-      "title": "YMCA of Greater Charlotte - Food Shares: Food Share Volunteer - Keith Family YMCA in partnership with Nourish Up",
-      "reason": "no address"
     },
     {
       "sourceId": "ymca-of-greater-charlotte-food-shares-charlotte",
@@ -1494,33 +1464,788 @@
     },
     {
       "sourceId": "handson-nwnc",
-      "title": "Christmas for the City: Dessert & Donation Pickup",
-      "reason": "not food, water, or health"
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
     },
     {
       "sourceId": "handson-nwnc",
-      "title": "Christmas for the City: Dessert & Donation Pickup",
-      "reason": "not food, water, or health"
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
     },
     {
       "sourceId": "handson-nwnc",
-      "title": "Christmas for the City: Dessert & Donation Pickup",
-      "reason": "not food, water, or health"
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
     },
     {
       "sourceId": "handson-nwnc",
-      "title": "Christmas for the City: Dessert & Donation Pickup",
-      "reason": "not food, water, or health"
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
     },
     {
       "sourceId": "handson-nwnc",
-      "title": "Christmas for the City: Dessert & Donation Pickup",
-      "reason": "not food, water, or health"
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
     },
     {
       "sourceId": "handson-nwnc",
-      "title": "Christmas for the City: Dessert & Donation Pickup",
-      "reason": "not food, water, or health"
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Morning Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Mid-Day Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
+    },
+    {
+      "sourceId": "handson-nwnc",
+      "title": "Afternoon Retail/Donation Volunteer Shift",
+      "reason": "court-ordered community service only"
     },
     {
       "sourceId": "handson-nwnc",
@@ -2109,11 +2834,6 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Homelessness Volunteer",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
       "title": "Volunteer at Best Friends National Conference in Charlotte, NC",
       "reason": "not food, water, or health"
     },
@@ -2155,6 +2875,21 @@
     {
       "sourceId": "idealist-nc",
       "title": "Helping Elders is Awesome!",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Helping Elders is Awesome!",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Set Up Volunteers Needed! 2027 Raleigh Walk to Cure Arthritis",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Vibrant Volunteers Needed! 2027 Raleigh Walk to Cure Arthritis",
       "reason": "not food, water, or health"
     },
     {
@@ -2204,13 +2939,13 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Tuck-in-Call Volunteer- Gentiva Hospice of Wake County",
+      "title": "Volunteers Needed for the American Heart Association's Triad Go Red for Women Luncheon",
       "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Tuck-in-Call Volunteer- Gentiva Hospice of Wake County",
-      "reason": "not food, water, or health"
+      "title": "Education and Wellness Mentoring Volunteer",
+      "reason": "remote or virtual role"
     },
     {
       "sourceId": "idealist-nc",
@@ -2306,16 +3041,6 @@
       "sourceId": "idealist-nc",
       "title": "NC: Winston-Salem area - Drive cancer patients to and from treatment",
       "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NC: Guilford/Greensboro Area - Drive cancer patients to and from treatment",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Board Member - Multiple Seats Open",
-      "reason": "remote or virtual role"
     },
     {
       "sourceId": "idealist-nc",
@@ -2539,6 +3264,16 @@
     },
     {
       "sourceId": "idealist-nc",
+      "title": "Education and wellness Volunteer - Cary, NC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Homelessness Volunteer - Cary, NC",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
       "title": "Education and wellness Volunteer - Fayetteville, NC",
       "reason": "remote or virtual role"
     },
@@ -2550,21 +3285,6 @@
     {
       "sourceId": "idealist-nc",
       "title": "Homelessness Volunteer - Fayetteville, NC",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Education and wellness Volunteer - Fayetteville, NC",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Project Director - Cary, NC",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Project Director - Fayetteville, NC",
       "reason": "remote or virtual role"
     },
     {
@@ -2803,44 +3523,124 @@
       "reason": "no address"
     },
     {
+      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
+    },
+    {
+      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
+    },
+    {
+      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
+    },
+    {
+      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
+    },
+    {
+      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
+    },
+    {
+      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
+    },
+    {
+      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
+    },
+    {
+      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
+    },
+    {
+      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
+    },
+    {
+      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
+    },
+    {
+      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
+    },
+    {
+      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
+    },
+    {
+      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
+    },
+    {
+      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
+    },
+    {
+      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
+    },
+    {
+      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
+    },
+    {
+      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
+    },
+    {
+      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
+    },
+    {
+      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
+    },
+    {
+      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
+    },
+    {
+      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
+    },
+    {
+      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
+    },
+    {
       "sourceId": "the-care-clinic-fayetteville",
-      "title": "Ongoing Volunteer in Health Care Clinic",
+      "title": "Medical Clinic Volunteer",
       "reason": "malformed model output: Too small: expected string to have >=1 characters"
     },
     {
       "sourceId": "the-care-clinic-fayetteville",
-      "title": "Ongoing Volunteer in Health Care Clinic",
+      "title": "Dental Clinic Volunteer",
       "reason": "malformed model output: Too small: expected string to have >=1 characters"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-25T13:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Volunteer Drivers",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-26T09:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-28T09:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Meals on Wheels Drivers",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-28T10:30:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-28T13:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-29T09:00:00-05:00"
     },
     {
       "sourceId": "table-chapel-hill",
@@ -2896,11 +3696,6 @@
       "sourceId": "table-chapel-hill",
       "title": "Substitutes for Food Pantry Shifts",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-01T13:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Volunteer Drivers",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-02T09:00:00-05:00"
     },
     {
       "sourceId": "table-chapel-hill",
@@ -2964,57 +3759,222 @@
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "TABLE: Pantry Volunteers",
+      "title": "Substitutes for Food Pantry Shifts",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-08T09:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Meals on Wheels Drivers",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-08T10:30:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Substitutes for Food Pantry Shifts",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-08T13:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
       "reason": "no address"
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "TABLE: Drivers",
+      "title": "TABLE: Meals on Wheels Drivers",
       "reason": "no address"
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "TABLE: Volunteer Shifts",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
       "reason": "no address"
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "TABLE: Volunteer Opportunities",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
       "reason": "no address"
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "TABLE: Volunteer Drivers",
+      "title": "TABLE: Meals on Wheels Drivers",
       "reason": "no address"
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "TABLE: Volunteer Drivers",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
       "reason": "no address"
     },
     {
-      "sourceId": "catholic-charities-of-the-diocese-of-raleigh-fayetteville-fa",
-      "title": "Catholic Charities of the Diocese of Raleigh - Fayetteville: Tax Assistance VITA Volunteer",
-      "reason": "type \"other\" and no clear food, water, or health connection"
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Meals on Wheels Drivers",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Meals on Wheels Drivers",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Meals on Wheels Drivers",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Meals on Wheels Drivers",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Meals on Wheels Drivers",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Meals on Wheels Drivers",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Meals on Wheels Drivers",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Meals on Wheels Drivers",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Meals on Wheels Drivers",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Meals on Wheels Drivers",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Meals on Wheels Drivers",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
+      "reason": "no address"
     },
     {
       "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Kitchen/Food Pantry - Monthly Shipment",
-      "reason": "malformed model output: Too small: expected string to have >=1 characters"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Shelter Monitor Station Volunteer",
-      "reason": "malformed model output: Too small: expected string to have >=1 characters"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Kitchen Donations Helper",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-06T08:30:00-05:00"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Community Kitchen - Meal Prep and Service",
+      "title": "Community Kitchen Meal Service",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-06T16:30:00-05:00"
     },
     {
@@ -3029,13 +3989,13 @@
     },
     {
       "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Community Kitchen - Meal Prep and Service",
+      "title": "Community Kitchen Meal Service",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T16:30:00-05:00"
     },
     {
       "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Shelter Meals",
-      "reason": "valid, but over the per-source limit of 40 (soonest kept): Ongoing · flexible schedule"
+      "title": "Community Kitchen Meal Service",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-08T16:30:00-05:00"
     },
     {
       "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
@@ -3044,118 +4004,33 @@
     },
     {
       "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
-      "title": "Hearts and Hands Food Pantry: Delivery Volunteer",
+      "title": "Hearts and Hands Food Pantry: In-Facility Volunteer",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
+      "title": "Hearts and Hands Food Pantry: In-Facility Volunteer",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
+      "title": "Hearts and Hands Food Pantry: In-Facility Volunteer",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
+      "title": "Hearts and Hands Food Pantry: In-Facility Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "After-School Program Volunteer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-29T15:00:00-05:00"
+      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
+      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "After-School Program Volunteer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-29T15:30:00-05:00"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "Food Pantry Pickup Assistant",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-30T10:00:00-05:00"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "After-School Program Volunteer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-30T15:00:00-05:00"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "After-School Program Volunteer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-30T15:30:00-05:00"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "Early Childhood Facilitator",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-31T10:30:00-05:00"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "After-School Program Volunteer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-31T15:00:00-05:00"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "After-School Program Volunteer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-31T15:30:00-05:00"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "Food Pantry Pickup Assistant",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-01T10:00:00-05:00"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "Food Pantry Distribution Assistant",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-01T14:00:00-05:00"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "After-School Program Volunteer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-01T15:30:00-05:00"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "Food Pantry Pickup Assistant",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-04T10:00:00-05:00"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "After-School Program Volunteer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-04T15:00:00-05:00"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "Food Pantry Distribution Assistant",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-04T15:00:00-05:00"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "After-School Program Volunteer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-05T15:00:00-05:00"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "After-School Program Volunteer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-05T15:30:00-05:00"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "Food Pantry Pickup Assistant",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-06T10:00:00-05:00"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "After-School Program Volunteer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-06T15:00:00-05:00"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "After-School Program Volunteer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-06T15:30:00-05:00"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "Early Childhood Facilitator",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T10:30:00-05:00"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "After-School Program Volunteer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T15:00:00-05:00"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "After-School Program Volunteer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T15:30:00-05:00"
+      "title": "CNNC Food Pantry: Food Pantry Distribution Assistant",
+      "reason": "address did not geocode (US Census, no match): \"500 Banner Avenue\""
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
@@ -3164,28 +4039,8 @@
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: Early Childhood Facilitator",
-      "reason": "LLM relevance 0.5 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
+      "title": "CNNC Food Pantry: Food Pantry Distribution Assistant",
+      "reason": "address did not geocode (US Census, no match): \"201 N Westgate Dr\""
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
@@ -3194,8 +4049,13 @@
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
+      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
+      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: Food Pantry Distribution Assistant",
+      "reason": "address did not geocode (US Census, no match): \"500 Banner Avenue\""
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
@@ -3204,18 +4064,8 @@
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
+      "title": "CNNC Food Pantry: Food Pantry Distribution Assistant",
+      "reason": "address did not geocode (US Census, no match): \"201 N Westgate Dr\""
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
@@ -3224,28 +4074,13 @@
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
+      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
+      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: Early Childhood Facilitator",
-      "reason": "LLM relevance 0.5 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
+      "title": "CNNC Food Pantry: Food Pantry Distribution Assistant",
+      "reason": "address did not geocode (US Census, no match): \"500 Banner Avenue\""
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
@@ -3254,8 +4089,8 @@
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
+      "title": "CNNC Food Pantry: Food Pantry Distribution Assistant",
+      "reason": "address did not geocode (US Census, no match): \"201 N Westgate Dr\""
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
@@ -3264,18 +4099,13 @@
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
+      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
+      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
+      "title": "CNNC Food Pantry: Food Pantry Distribution Assistant",
+      "reason": "address did not geocode (US Census, no match): \"500 Banner Avenue\""
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
@@ -3284,28 +4114,8 @@
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: Early Childhood Facilitator",
-      "reason": "LLM relevance 0.5 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
+      "title": "CNNC Food Pantry: Food Pantry Distribution Assistant",
+      "reason": "address did not geocode (US Census, no match): \"201 N Westgate Dr\""
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
@@ -3314,98 +4124,23 @@
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
       "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
       "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: After-School Program Volunteer",
-      "reason": "LLM relevance 0.6 below 0.8"
+      "title": "CNNC Food Pantry: Food Pantry Distribution Assistant",
+      "reason": "address did not geocode (US Census, no match): \"500 Banner Avenue\""
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Catholic Charities Volunteer Ambassadors",
-      "reason": "LLM relevance 0.5 below 0.8"
+      "title": "Wee Care Shoppe Volunteer",
+      "reason": "model evidence quote not found on page"
     },
     {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Office Support",
-      "reason": "type \"other\" and no clear food, water, or health connection"
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Organizing Donation Drives",
-      "reason": "LLM relevance 0.75 below 0.8"
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Host a Donation Drive",
-      "reason": "LLM relevance 0.75 below 0.8"
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Greeter/Sign-in",
-      "reason": "type \"other\" and no clear food, water, or health connection"
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Item Selection Assistance",
-      "reason": "type \"other\" and no clear food, water, or health connection"
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Donation Sorting and Organization",
-      "reason": "LLM relevance 0.65 below 0.8"
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Greeter/Sign-in",
-      "reason": "type \"other\" and no clear food, water, or health connection"
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Item Selection Assistance",
-      "reason": "type \"other\" and no clear food, water, or health connection"
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Donation Sorting and Organization",
-      "reason": "LLM relevance 0.65 below 0.8"
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Greeter/Sign-in",
-      "reason": "type \"other\" and no clear food, water, or health connection"
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Item Selection Assistance",
-      "reason": "type \"other\" and no clear food, water, or health connection"
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Donation Sorting and Organization",
-      "reason": "LLM relevance 0.65 below 0.8"
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Greeter/Sign-in",
-      "reason": "type \"other\" and no clear food, water, or health connection"
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Item Selection Assistance",
-      "reason": "type \"other\" and no clear food, water, or health connection"
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Wee Care Shoppe - Donation Sorting and Organization",
-      "reason": "LLM relevance 0.65 below 0.8"
+      "sourceId": "charlotte-mecklenburg-storm-water-services-charlotte",
+      "title": "Tree Maintenance & Storm Drain Marking @ Seversville",
+      "reason": "model evidence quote not found on page"
     },
     {
       "sourceId": "charlotte-mecklenburg-storm-water-services-charlotte",
@@ -3413,379 +4148,319 @@
       "reason": "model evidence quote not found on page"
     },
     {
-      "sourceId": "charlotte-mecklenburg-storm-water-services-charlotte",
-      "title": "Tree Maintenence & Storm Drain Marking @ Seversville",
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Client Choice Food Pantry Weekly Floater",
       "reason": "model evidence quote not found on page"
     },
     {
-      "sourceId": "charlotte-mecklenburg-storm-water-services-charlotte",
-      "title": "Charlotte-Mecklenburg Storm Water Services: Stream Cleanup @ RL Smith Park",
-      "reason": "listing has a date but no shift time"
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Client Choice Food Pantry Weekly Floater",
+      "reason": "model evidence quote not found on page"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Pathways Food Pantry - Weekly Floater (Saturday Morning)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-26T09:00:00-05:00"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter - Front Desk/Meals (Saturday & Sunday Evening)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-26T17:00:00-05:00"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter - Front Desk/Meals (Saturday & Sunday Evening)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-27T17:00:00-05:00"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter - Front Desk (Monday-Friday Afternoon)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-28T13:00:00-05:00"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter - Front Desk (Monday-Friday Afternoon)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-29T13:00:00-05:00"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Client Choice Food Pantry - Weekly Floater (Wednesday Morning)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-30T08:30:00-05:00"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Emergency Assistance Program - Receptionist (Wednesday or Friday)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-30T08:30:00-05:00"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Client Choice Food Pantry - Weekly Floater (Wednesday Afternoon)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-30T12:30:00-05:00"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter - Front Desk (Monday-Friday Afternoon)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-30T13:00:00-05:00"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Client Choice Food Pantry - Weekly Floater (Thursday Morning)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-31T08:30:00-05:00"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Client Choice Food Pantry - Weekly Floater (Thursday Afternoon)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-31T12:30:00-05:00"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter - Front Desk (Monday-Friday Afternoon)",
+      "title": "Weaver House Shelter Weekday Afternoon Volunteer",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2026-12-31T13:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Emergency Assistance Program - Receptionist (Wednesday or Friday)",
+      "title": "Emergency Assistance Program Volunteer",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-01T08:30:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter - Front Desk (Monday-Friday Afternoon)",
+      "title": "Weaver House Shelter Weekday Afternoon Volunteer",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-01T13:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Pathways Food Pantry - Weekly Floater (Friday Evening)",
+      "title": "Pathways Food Pantry Weekly Floater",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-01T15:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Pathways Food Pantry - Weekly Floater (Saturday Morning)",
+      "title": "Pathways Food Pantry Weekly Floater",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-02T09:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter - Front Desk/Meals (Saturday & Sunday Evening)",
+      "title": "Weaver House Shelter Weekend Volunteer",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-02T17:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter - Front Desk/Meals (Saturday & Sunday Evening)",
+      "title": "Weaver House Shelter Weekend Volunteer",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-03T17:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter - Front Desk (Monday-Friday Afternoon)",
+      "title": "Weaver House Shelter Weekday Afternoon Volunteer",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-04T13:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter - Front Desk (Monday-Friday Afternoon)",
+      "title": "Weaver House Shelter Weekday Afternoon Volunteer",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-05T13:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Client Choice Food Pantry - Weekly Floater (Wednesday Morning)",
+      "title": "Emergency Assistance Program Volunteer",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-06T08:30:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Emergency Assistance Program - Receptionist (Wednesday or Friday)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-06T08:30:00-05:00"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Client Choice Food Pantry - Weekly Floater (Wednesday Afternoon)",
+      "title": "Client Choice Food Pantry Weekly Floater",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-06T12:30:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter - Front Desk (Monday-Friday Afternoon)",
+      "title": "Weaver House Shelter Weekday Afternoon Volunteer",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-06T13:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Client Choice Food Pantry - Weekly Floater (Thursday Morning)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T08:30:00-05:00"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Client Choice Food Pantry - Weekly Floater (Thursday Afternoon)",
+      "title": "Client Choice Food Pantry Weekly Floater",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T12:30:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter - Front Desk (Monday-Friday Afternoon)",
+      "title": "Weaver House Shelter Weekday Afternoon Volunteer",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T13:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Client Choice Food Pantry - Weekly Floater Morning",
+      "title": "Emergency Assistance Program Volunteer",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-08T08:30:00-05:00"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Weaver House Shelter Weekday Afternoon Volunteer",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-08T13:00:00-05:00"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Pathways Food Pantry Weekly Floater",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-08T15:00:00-05:00"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Client Choice Food Pantry Weekly Floater",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program - Receptionist or",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Afternoon Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Client Choice Food Pantry - Weekly Floater Afternoon",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk - Afternoon",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Afternoon Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Client Choice Food Pantry - Weekly Floater Morning",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Pathways Food Pantry Weekly Floater",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Client Choice Food Pantry - Weekly Floater Afternoon",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Pathways Food Pantry Weekly Floater",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk - Afternoon",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program - Receptionist or",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk - Afternoon",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Afternoon Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Pathways Food Pantry - Weekly Floater Evening",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Afternoon Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Pathways Food Pantry - Weekly Floater Morning",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk/Meals & Evening",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Client Choice Food Pantry Weekly Floater",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk/Meals & Evening",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Afternoon Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk - Afternoon",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Client Choice Food Pantry Weekly Floater",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk - Afternoon",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Afternoon Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Client Choice Food Pantry - Weekly Floater Morning",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program - Receptionist or",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Afternoon Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Client Choice Food Pantry - Weekly Floater Afternoon",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Pathways Food Pantry Weekly Floater",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk - Afternoon",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Pathways Food Pantry Weekly Floater",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Client Choice Food Pantry - Weekly Floater Morning",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Client Choice Food Pantry - Weekly Floater Afternoon",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk - Afternoon",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Afternoon Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program - Receptionist or",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Afternoon Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk - Afternoon",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Pathways Food Pantry - Weekly Floater Evening",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Client Choice Food Pantry Weekly Floater",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Pathways Food Pantry - Weekly Floater Morning",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Afternoon Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk/Meals & Evening",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Client Choice Food Pantry Weekly Floater",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk/Meals & Evening",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Afternoon Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk - Afternoon",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk - Afternoon",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Afternoon Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Client Choice Food Pantry - Weekly Floater Morning",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Pathways Food Pantry Weekly Floater",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program - Receptionist or",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Pathways Food Pantry Weekly Floater",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Client Choice Food Pantry - Weekly Floater Afternoon",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk - Afternoon",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Client Choice Food Pantry - Weekly Floater Morning",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Afternoon Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Client Choice Food Pantry - Weekly Floater Afternoon",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Afternoon Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk - Afternoon",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program - Receptionist or",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Client Choice Food Pantry Weekly Floater",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter - Front Desk - Afternoon",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Afternoon Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Pathways Food Pantry - Weekly Floater Evening",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Client Choice Food Pantry Weekly Floater",
       "reason": "no address"
     },
     {
       "sourceId": "open-door-ministries-of-high-point-free-walk-in-clinic-high",
-      "title": "Open Door Ministries of High Point - Free Walk-in Clinic: Clinic Support Volunteer",
+      "title": "Open Door Ministries of High Point - Free Walk-in Clinic: Volunteer Nurse or Nurse Practitioner at Free Walk-in Clinic",
       "reason": "no address"
     },
     {
       "sourceId": "open-door-ministries-of-high-point-free-walk-in-clinic-high",
-      "title": "Open Door Ministries of High Point - Free Walk-in Clinic: Clinic Support Volunteer",
+      "title": "Open Door Ministries of High Point - Free Walk-in Clinic: Volunteer Nurse or Nurse Practitioner at Free Walk-in Clinic",
       "reason": "no address"
     },
     {
       "sourceId": "open-door-ministries-of-high-point-free-walk-in-clinic-high",
-      "title": "Open Door Ministries of High Point - Free Walk-in Clinic: Clinic Support Volunteer",
+      "title": "Open Door Ministries of High Point - Free Walk-in Clinic: Volunteer Nurse or Nurse Practitioner at Free Walk-in Clinic",
       "reason": "no address"
     },
     {
       "sourceId": "open-door-ministries-of-high-point-free-walk-in-clinic-high",
-      "title": "Open Door Ministries of High Point - Free Walk-in Clinic: Clinic Support Volunteer",
+      "title": "Open Door Ministries of High Point - Free Walk-in Clinic: Volunteer Nurse or Nurse Practitioner at Free Walk-in Clinic",
       "reason": "no address"
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Food Pantry - Shoppers",
-      "reason": "ongoing role cap of 3 per org"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Lunch Shift",
-      "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20261209-0900 (same place and time at another listing)"
     },
     {
       "sourceId": "samaritan-ministries-winston-salem",
@@ -3808,6 +4483,11 @@
       "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20261215-0900 (same place and time at another listing)"
     },
     {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Salvation Army - Wake County Center of Hope: Kitchen/Food Pantry Monthly Volunteer",
+      "reason": "duplicate of salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20261216-0830 (same place and time at another listing)"
+    },
+    {
       "sourceId": "samaritan-ministries-winston-salem",
       "title": "Samaritan Ministries: Lunch Shift",
       "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20261216-0900 (same place and time at another listing)"
@@ -3824,13 +4504,13 @@
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Food Pantry - Food Collection",
-      "reason": "duplicate of catholic-charities-diocese-of-charlotte-assembling-food-pantry-toiletry-kits-winston-salem-ongoing (same place and time at another listing)"
+      "title": "Catholic Charities Diocese of Charlotte: Organizing the food pantry",
+      "reason": "duplicate of catholic-charities-diocese-of-charlotte-food-collection-winston-salem-ongoing (same place and time at another listing)"
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Food Pantry - Organizing",
-      "reason": "duplicate of catholic-charities-diocese-of-charlotte-assembling-food-pantry-toiletry-kits-winston-salem-ongoing (same place and time at another listing)"
+      "title": "Catholic Charities Diocese of Charlotte: Shoppers",
+      "reason": "duplicate of catholic-charities-diocese-of-charlotte-food-collection-winston-salem-ongoing (same place and time at another listing)"
     }
   ]
 }
