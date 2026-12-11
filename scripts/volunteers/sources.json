@@ -1262,5 +1262,139 @@
       "checkedAt": "2026-12-07T23:49:01.791Z",
       "ein": null
     }
+  },
+  {
+    "id": "knollwood-baptist-church-winston-salem",
+    "orgName": "Knollwood Baptist Church",
+    "url": "https://www.knollwood.org/groups/meals-on-wheels",
+    "orgWebsite": "https://www.knollwood.org/groups/meals-on-wheels",
+    "adapter": "html-llm",
+    "trusted": false,
+    "defaultType": "meal-service",
+    "defaultAddress": "",
+    "defaultContactEmail": "khhites@gmail.com",
+    "discovered": {
+      "at": "2026-12-11T03:23:48.408Z",
+      "by": "discover.mjs",
+      "platform": "other",
+      "city": "Winston-Salem",
+      "evidenceQuote": "Meals are picked up at Senior Services, and deliveries go out each week, Monday-Friday. The KBC route serves seniors living on the Northeast side of Winston Salem."
+    },
+    "verification": {
+      "score": 50,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": true,
+          "points": 30,
+          "detail": "EIN 560670668"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": true,
+          "points": 20,
+          "detail": "listing is on the org domain"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": false,
+          "points": 0,
+          "detail": "no independent domain"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": false,
+          "points": 0,
+          "detail": "not in a local directory within 1 mile"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "address is not in North Carolina"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "no food, water, or health mission"
+        }
+      ],
+      "checkedAt": "2026-12-11T03:25:35.457Z",
+      "ein": "560670668"
+    }
+  },
+  {
+    "id": "second-harvest-food-bank-of-northwest-north-carolina-winston",
+    "orgName": "Second Harvest Food Bank of Northwest North Carolina",
+    "url": "https://www.secondharvestnwnc.org/volunteer/index.html",
+    "orgWebsite": "https://www.secondharvestnwnc.org",
+    "adapter": "html-llm",
+    "trusted": false,
+    "defaultType": "food-drive",
+    "defaultAddress": "",
+    "defaultContactEmail": "jmoore@secondharvestnwnc.org",
+    "discovered": {
+      "at": "2026-12-11T03:23:48.408Z",
+      "by": "discover.mjs",
+      "platform": "other",
+      "city": "Winston-Salem",
+      "evidenceQuote": "Blood Drive being held at our headquarters (3330 Shorefair Drive in Winston-Salem) on Friday, December 15th."
+    },
+    "verification": {
+      "score": 50,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": true,
+          "points": 30,
+          "detail": "EIN 581457912"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": true,
+          "points": 20,
+          "detail": "listing is on the org domain"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": false,
+          "points": 0,
+          "detail": "no independent domain"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": false,
+          "points": 0,
+          "detail": "not in a local directory within 1 mile"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "address is not in North Carolina"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "Blood Drive being held at our headquarters (3330 Shorefair Drive in Winston-Salem) on Friday, December 15th."
+        }
+      ],
+      "checkedAt": "2026-12-11T03:25:35.457Z",
+      "ein": "581457912"
+    }
   }
 ]
