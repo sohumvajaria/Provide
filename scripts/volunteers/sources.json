@@ -1396,5 +1396,273 @@
       "checkedAt": "2026-12-11T03:25:35.457Z",
       "ein": "581457912"
     }
+  },
+  {
+    "id": "humane-society-of-charlotte-charlotte",
+    "orgName": "Humane Society of Charlotte",
+    "url": "https://humanecharlotte.galaxydigital.com/need/detail/?need_id=609569",
+    "orgWebsite": "https://humanecharlotte.galaxydigital.com",
+    "adapter": "html-llm",
+    "trusted": false,
+    "defaultType": "delivery",
+    "defaultAddress": "",
+    "defaultContactEmail": "petfoodbank@humanecharlotte.org",
+    "discovered": {
+      "at": "2026-12-14T01:53:41.326Z",
+      "by": "discover.mjs",
+      "platform": "galaxydigital",
+      "city": "Charlotte",
+      "evidenceQuote": "Deliveries occur every Sunday starting at 9:30am, and depending on how many stops on the route can last a couple of hours."
+    },
+    "verification": {
+      "score": 55,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": true,
+          "points": 30,
+          "detail": "EIN 581342479"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": true,
+          "points": 20,
+          "detail": "listing is on the org domain"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": false,
+          "points": 0,
+          "detail": "no independent domain"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": false,
+          "points": 0,
+          "detail": "not in a local directory within 1 mile"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "address is not in North Carolina"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": true,
+          "points": 5,
+          "detail": "Deliveries occur every Sunday starting at 9:30am, and depending on how many stops on the route can last a couple of hours."
+        }
+      ],
+      "checkedAt": "2026-12-14T01:56:04.629Z",
+      "ein": "581342479"
+    }
+  },
+  {
+    "id": "crew-charlotte-charlotte",
+    "orgName": "CREW Charlotte",
+    "url": "https://crewcharlotte.org/events/list/?tribe-bar-date=2026-12-28",
+    "orgWebsite": "https://crewcharlotte.org",
+    "adapter": "html-llm",
+    "trusted": false,
+    "defaultType": "meal-service",
+    "defaultAddress": "",
+    "defaultContactEmail": "",
+    "discovered": {
+      "at": "2026-12-14T01:53:41.326Z",
+      "by": "discover.mjs",
+      "platform": "signupgenius",
+      "city": "Charlotte",
+      "evidenceQuote": "WHEN: Various dates Both volunteer slots reoccur monthly – 1st Tuesday and 3rd Thursday of the month. Click the link below to register for your preferred day and time."
+    },
+    "verification": {
+      "score": 60,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": true,
+          "points": 30,
+          "detail": "EIN 562170925"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": true,
+          "points": 20,
+          "detail": "listing is on the org domain"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": true,
+          "points": 10,
+          "detail": "google.com"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": false,
+          "points": 0,
+          "detail": "not in a local directory within 1 mile"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "address is not in North Carolina"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "no content classification"
+        }
+      ],
+      "checkedAt": "2026-12-14T01:56:04.629Z",
+      "ein": "562170925"
+    }
+  },
+  {
+    "id": "hope-street-food-pantry-charlotte",
+    "orgName": "Hope Street Food Pantry",
+    "url": "https://hopestreetfoodpantry.com/about/volunteer/",
+    "orgWebsite": "https://hopestreetfoodpantry.com/about/volunteer/",
+    "adapter": "html-llm",
+    "trusted": false,
+    "defaultType": "pantry",
+    "defaultAddress": "",
+    "defaultContactEmail": "food@hopestreetfoodpantry.com",
+    "discovered": {
+      "at": "2026-12-14T01:53:41.326Z",
+      "by": "discover.mjs",
+      "platform": "other",
+      "city": "Charlotte",
+      "evidenceQuote": "HSFP Distribution Times Hope Street Food Pantry 4100 Johnston Oehler Road Charlotte, NC 28269 Thursdays: 4-7 PM"
+    },
+    "verification": {
+      "score": 55,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": true,
+          "points": 30,
+          "detail": "EIN 833577031"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": true,
+          "points": 20,
+          "detail": "listing is on the org domain"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": false,
+          "points": 0,
+          "detail": "no independent domain"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": false,
+          "points": 0,
+          "detail": "not in a local directory within 1 mile"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "address is not in North Carolina"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": true,
+          "points": 5,
+          "detail": "HSFP Distribution Times Hope Street Food Pantry 4100 Johnston Oehler Road Charlotte, NC 28269 Thursdays: 4-7 PM"
+        }
+      ],
+      "checkedAt": "2026-12-14T01:56:04.629Z",
+      "ein": "833577031"
+    }
+  },
+  {
+    "id": "asheville-poverty-initiative-asheville",
+    "orgName": "Asheville Poverty Initiative",
+    "url": "https://www.ashevillepovertyinitiative.org/volunteer",
+    "orgWebsite": "https://www.ashevillepovertyinitiative.org",
+    "adapter": "html-llm",
+    "trusted": false,
+    "defaultType": "meal-service",
+    "defaultAddress": "",
+    "defaultContactEmail": "contact@ashevillepovertyinitiative.org",
+    "discovered": {
+      "at": "2026-12-14T01:53:41.326Z",
+      "by": "discover.mjs",
+      "platform": "cervis",
+      "city": "Asheville",
+      "evidenceQuote": "Cafe Help We serve hot lunch as well as operate a grocery store out of our community cafe Monday, Tuesday, Thursday, and Friday from 11 - 1 pm. If you would like to volunteer during that time we encourage you to come to a new volunteer orientation. If that doesn't work for your schedule, please send us an email (contact@ashevillepovertyinitiative.org) or come pitch in around 10:30 am."
+    },
+    "verification": {
+      "score": 55,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": true,
+          "points": 30,
+          "detail": "EIN 810757744"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": true,
+          "points": 20,
+          "detail": "listing is on the org domain"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": false,
+          "points": 0,
+          "detail": "no independent domain"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": false,
+          "points": 0,
+          "detail": "not in a local directory within 1 mile"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "address is not in North Carolina"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": true,
+          "points": 5,
+          "detail": "We serve hot lunch as well as operate a grocery store out of our community cafe Monday, Tuesday, Thursday, and Friday from 11 - 1 pm. If you would like to volunteer during that time we encourage you to come to a new volunteer orientation."
+        }
+      ],
+      "checkedAt": "2026-12-14T01:56:04.629Z",
+      "ein": "810757744"
+    }
   }
 ]
