@@ -1,7 +1,7 @@
 {
-  "ranAt": "2026-12-19T15:28:25.649Z",
-  "rawTrusted": 296,
-  "lastSuccessfulRawTrusted": 296,
+  "ranAt": "2026-12-20T15:45:06.942Z",
+  "rawTrusted": 295,
+  "lastSuccessfulRawTrusted": 295,
   "aborted": null,
   "sources": [
     {
@@ -10,12 +10,11 @@
       "stale": false,
       "error": null,
       "raw": 67,
-      "valid": 0,
-      "published": 0,
+      "valid": 40,
+      "published": 40,
       "rejections": {
-        "geocode failed": 39,
-        "full / no open spots": 15,
-        ">60 days": 13
+        "full / no open spots": 16,
+        ">60 days": 11
       }
     },
     {
@@ -24,10 +23,10 @@
       "stale": false,
       "error": null,
       "raw": 10,
-      "valid": 0,
+      "valid": 5,
       "published": 0,
       "rejections": {
-        "geocode failed": 5,
+        "duplicate": 5,
         "full / no open spots": 4,
         ">60 days": 1
       }
@@ -37,12 +36,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 16,
-      "valid": 0,
-      "published": 0,
+      "raw": 14,
+      "valid": 2,
+      "published": 2,
       "rejections": {
-        "full / no open spots": 15,
-        "geocode failed": 1
+        "full / no open spots": 9,
+        ">60 days": 3
       }
     },
     {
@@ -50,13 +49,13 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 99,
-      "valid": 0,
-      "published": 0,
+      "raw": 97,
+      "valid": 40,
+      "published": 40,
       "rejections": {
         "full / no open spots": 43,
-        "geocode failed": 41,
-        ">60 days": 15
+        ">60 days": 12,
+        "over per-source cap": 2
       }
     },
     {
@@ -74,13 +73,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 87,
-      "valid": 0,
-      "published": 0,
+      "raw": 86,
+      "valid": 36,
+      "published": 36,
       "rejections": {
-        "geocode failed": 40,
-        "full / no open spots": 33,
-        ">60 days": 13,
+        "full / no open spots": 37,
+        ">60 days": 12,
         "other": 1
       }
     },
@@ -112,11 +110,11 @@
       "stale": false,
       "error": null,
       "raw": 40,
-      "valid": 0,
-      "published": 0,
+      "valid": 29,
+      "published": 21,
       "rejections": {
-        "geocode failed": 29,
-        "other": 11
+        "other": 11,
+        "duplicate": 8
       }
     },
     {
@@ -144,13 +142,13 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 155,
+      "raw": 158,
       "valid": 0,
       "published": 0,
       "rejections": {
         "out of scope": 105,
-        "remote": 34,
-        "no address": 13,
+        "remote": 36,
+        "no address": 14,
         "not NC": 2,
         "other": 1
       }
@@ -160,11 +158,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 21,
+      "raw": 18,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "geocode failed": 21
+        "not NC": 18
       }
     },
     {
@@ -184,12 +182,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 63,
+      "raw": 66,
       "valid": 0,
       "published": 0,
       "rejections": {
         "no address": 40,
-        "other": 23
+        "other": 26
       }
     },
     {
@@ -209,13 +207,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 50,
-      "valid": 0,
-      "published": 0,
+      "raw": 37,
+      "valid": 36,
+      "published": 35,
       "rejections": {
-        "geocode failed": 40,
-        "other": 9,
-        "no date": 1
+        "duplicate": 1,
+        "evidence quote missing": 1
       }
     },
     {
@@ -223,23 +220,21 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 21,
-      "valid": 0,
-      "published": 0,
-      "rejections": {
-        "geocode failed": 21
-      }
+      "raw": 22,
+      "valid": 22,
+      "published": 22,
+      "rejections": {}
     },
     {
       "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 5,
+      "raw": 6,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "no address": 4,
+        "no address": 5,
         "evidence quote missing": 1
       }
     },
@@ -252,7 +247,8 @@
       "valid": 0,
       "published": 0,
       "rejections": {
-        "geocode failed": 16
+        "geocode failed": 13,
+        "no date": 3
       }
     },
     {
@@ -260,23 +256,21 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 3,
-      "valid": 0,
-      "published": 0,
-      "rejections": {
-        "geocode failed": 3
-      }
+      "raw": 2,
+      "valid": 2,
+      "published": 2,
+      "rejections": {}
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 21,
-      "valid": 0,
-      "published": 0,
+      "raw": 22,
+      "valid": 21,
+      "published": 19,
       "rejections": {
-        "geocode failed": 20,
+        "duplicate": 2,
         "evidence quote missing": 1
       }
     },
@@ -295,10 +289,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 0,
+      "raw": 4,
       "valid": 0,
       "published": 0,
-      "rejections": {}
+      "rejections": {
+        "other": 4
+      }
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
@@ -320,11 +316,9 @@
       "stale": false,
       "error": null,
       "raw": 4,
-      "valid": 0,
-      "published": 0,
-      "rejections": {
-        "geocode failed": 4
-      }
+      "valid": 4,
+      "published": 4,
+      "rejections": {}
     },
     {
       "sourceId": "first-presbyterian-church-good-shepherd-ministries-wilmingto",
@@ -375,13 +369,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 22,
+      "raw": 10,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "geocode failed": 13,
-        "full / no open spots": 5,
-        ">60 days": 4
+        "evidence quote missing": 10
       }
     },
     {
@@ -389,12 +381,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 3,
+      "raw": 2,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "other": 2,
-        "no address": 1
+        "other": 2
       }
     },
     {
@@ -412,11 +403,36 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 22,
+      "raw": 23,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "no address": 22
+        "no address": 23
+      }
+    },
+    {
+      "sourceId": "charlotte-garden-club-charlotte",
+      "ok": true,
+      "stale": false,
+      "error": null,
+      "raw": 1,
+      "valid": 0,
+      "published": 0,
+      "rejections": {
+        "evidence quote missing": 1
+      }
+    },
+    {
+      "sourceId": "second-harvest-food-bank-of-metrolina-charlotte",
+      "ok": true,
+      "stale": false,
+      "error": null,
+      "raw": 37,
+      "valid": 35,
+      "published": 24,
+      "rejections": {
+        "duplicate": 11,
+        "evidence quote missing": 2
       }
     }
   ],
@@ -444,12 +460,7 @@
     {
       "sourceId": "shfbm-weekday-inspect-sort",
       "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
+      "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "shfbm-weekday-inspect-sort",
@@ -459,42 +470,12 @@
     {
       "sourceId": "shfbm-weekday-inspect-sort",
       "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
+      "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "shfbm-weekday-inspect-sort",
       "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
+      "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "shfbm-weekday-inspect-sort",
@@ -519,21 +500,6 @@
     {
       "sourceId": "shfbm-weekday-inspect-sort",
       "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
@@ -549,157 +515,7 @@
     {
       "sourceId": "shfbm-weekday-inspect-sort",
       "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
       "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "starts more than 60 days out"
     },
     {
       "sourceId": "shfbm-weekday-inspect-sort",
@@ -759,37 +575,12 @@
     {
       "sourceId": "shfbm-senior-box-packing",
       "title": "Second Harvest Food Bank of Metrolina: Senior Box Packing project",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-senior-box-packing",
-      "title": "Second Harvest Food Bank of Metrolina: Senior Box Packing project",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "shfbm-senior-box-packing",
       "title": "Second Harvest Food Bank of Metrolina: Senior Box Packing project",
       "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "shfbm-senior-box-packing",
-      "title": "Second Harvest Food Bank of Metrolina: Senior Box Packing project",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-senior-box-packing",
-      "title": "Second Harvest Food Bank of Metrolina: Senior Box Packing project",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-senior-box-packing",
-      "title": "Second Harvest Food Bank of Metrolina: Senior Box Packing project",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
-    },
-    {
-      "sourceId": "shfbm-senior-box-packing",
-      "title": "Second Harvest Food Bank of Metrolina: Senior Box Packing project",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
     },
     {
       "sourceId": "shfbm-senior-box-packing",
@@ -849,37 +640,17 @@
     {
       "sourceId": "shfbm-saturday-inspect-sort",
       "title": "Second Harvest Food Bank of Metrolina: Inspect & Sort / Age 13 and up",
-      "reason": "address did not geocode (US Census, no match): \"500-B Spratt Street, Charlotte, NC 28206\""
+      "reason": "starts more than 60 days out"
     },
     {
       "sourceId": "shfbm-saturday-inspect-sort",
       "title": "Second Harvest Food Bank of Metrolina: Inspect & Sort / Age 13 and up",
-      "reason": "no open spots (full, waitlist, or closed)"
+      "reason": "starts more than 60 days out"
     },
     {
       "sourceId": "shfbm-saturday-inspect-sort",
       "title": "Second Harvest Food Bank of Metrolina: Inspect & Sort / Age 13 and up",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "shfbm-saturday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect & Sort / Age 13 and up",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "shfbm-saturday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect & Sort / Age 13 and up",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "shfbm-saturday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect & Sort / Age 13 and up",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "shfbm-saturday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect & Sort / Age 13 and up",
-      "reason": "no open spots (full, waitlist, or closed)"
+      "reason": "starts more than 60 days out"
     },
     {
       "sourceId": "shfbm-saturday-inspect-sort",
@@ -894,17 +665,7 @@
     {
       "sourceId": "fbcenc-warehouse-raleigh",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
       "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
     },
     {
       "sourceId": "fbcenc-warehouse-raleigh",
@@ -1004,17 +765,7 @@
     {
       "sourceId": "fbcenc-warehouse-raleigh",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
+      "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "fbcenc-warehouse-raleigh",
@@ -1024,7 +775,7 @@
     {
       "sourceId": "fbcenc-warehouse-raleigh",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
+      "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "fbcenc-warehouse-raleigh",
@@ -1034,17 +785,17 @@
     {
       "sourceId": "fbcenc-warehouse-raleigh",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
+      "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "fbcenc-warehouse-raleigh",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
+      "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "fbcenc-warehouse-raleigh",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
+      "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "fbcenc-warehouse-raleigh",
@@ -1104,207 +855,7 @@
     {
       "sourceId": "fbcenc-warehouse-raleigh",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
       "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "address did not geocode (US Census, no match): \"1924 Capital Boulevard, Raleigh, NC 27604\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "starts more than 60 days out"
     },
     {
       "sourceId": "fbcenc-warehouse-raleigh",
@@ -1382,29 +933,14 @@
       "reason": "starts more than 60 days out"
     },
     {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "no open spots (full, waitlist, or closed)"
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "valid, but over the per-source limit of 40 (soonest kept): Wednesday, February 17 · 6:00 PM – 8:00 PM"
     },
     {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "no open spots (full, waitlist, or closed)"
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "valid, but over the per-source limit of 40 (soonest kept): Thursday, February 18 · 9:00 AM – 11:30 AM"
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
@@ -1454,12 +990,22 @@
     {
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
+      "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
@@ -1484,17 +1030,7 @@
     {
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
+      "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
@@ -1509,42 +1045,7 @@
     {
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
       "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
@@ -1569,7 +1070,7 @@
     {
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
+      "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
@@ -1579,72 +1080,7 @@
     {
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
       "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
@@ -1664,92 +1100,32 @@
     {
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
+      "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
+      "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
+      "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
+      "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
+      "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
       "reason": "end is not after start"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "address did not geocode (US Census, no match): \"1607 Hamlin Road, Durham, NC\""
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
@@ -1823,8 +1199,8 @@
     },
     {
       "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Dinner Shift",
-      "reason": "address did not geocode (US Census, no match): \"414 E. Northwest Blvd., Winston-Salem, NC 27105\""
+      "title": "Samaritan Ministries: Check-In Assistant",
+      "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "samaritan-ministries-winston-salem",
@@ -1833,13 +1209,8 @@
     },
     {
       "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Lunch Shift",
-      "reason": "address did not geocode (US Census, no match): \"414 E. Northwest Blvd., Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Dinner Shift",
-      "reason": "address did not geocode (US Census, no match): \"414 E. Northwest Blvd., Winston-Salem, NC 27105\""
+      "title": "Samaritan Ministries: Check-In Assistant",
+      "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "samaritan-ministries-winston-salem",
@@ -1848,18 +1219,8 @@
     },
     {
       "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Lunch Shift",
-      "reason": "address did not geocode (US Census, no match): \"414 E. Northwest Blvd., Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Grocery Store Pickup",
-      "reason": "address did not geocode (US Census, no match): \"414 E. Northwest Blvd., Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Dinner Shift",
-      "reason": "address did not geocode (US Census, no match): \"414 E. Northwest Blvd., Winston-Salem, NC 27105\""
+      "title": "Samaritan Ministries: Check-In Assistant",
+      "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "samaritan-ministries-winston-salem",
@@ -1868,18 +1229,8 @@
     },
     {
       "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Lunch Shift",
-      "reason": "address did not geocode (US Census, no match): \"414 E. Northwest Blvd., Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Grocery Store Pickup",
-      "reason": "address did not geocode (US Census, no match): \"414 E. Northwest Blvd., Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Dinner Shift",
-      "reason": "address did not geocode (US Census, no match): \"414 E. Northwest Blvd., Winston-Salem, NC 27105\""
+      "title": "Samaritan Ministries: Check-In Assistant",
+      "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "samaritan-ministries-winston-salem",
@@ -1888,18 +1239,8 @@
     },
     {
       "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Lunch Shift",
-      "reason": "address did not geocode (US Census, no match): \"414 E. Northwest Blvd., Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Grocery Store Pickup",
-      "reason": "address did not geocode (US Census, no match): \"414 E. Northwest Blvd., Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Dinner Shift",
-      "reason": "address did not geocode (US Census, no match): \"414 E. Northwest Blvd., Winston-Salem, NC 27105\""
+      "title": "Samaritan Ministries: Check-In Assistant",
+      "reason": "type \"other\" and no clear food, water, or health connection"
     },
     {
       "sourceId": "samaritan-ministries-winston-salem",
@@ -1908,118 +1249,8 @@
     },
     {
       "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Lunch Shift",
-      "reason": "address did not geocode (US Census, no match): \"414 E. Northwest Blvd., Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Grocery Store Pickup",
-      "reason": "address did not geocode (US Census, no match): \"414 E. Northwest Blvd., Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Dinner Shift",
-      "reason": "address did not geocode (US Census, no match): \"414 E. Northwest Blvd., Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
       "title": "Samaritan Ministries: Check-In Assistant",
       "reason": "type \"other\" and no clear food, water, or health connection"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Lunch Shift",
-      "reason": "address did not geocode (US Census, no match): \"414 E. Northwest Blvd., Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Grocery Store Pickup",
-      "reason": "address did not geocode (US Census, no match): \"414 E. Northwest Blvd., Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Dinner Shift",
-      "reason": "address did not geocode (US Census, no match): \"414 E. Northwest Blvd., Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Check-In Assistant",
-      "reason": "type \"other\" and no clear food, water, or health connection"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Lunch Shift",
-      "reason": "address did not geocode (US Census, no match): \"414 E. Northwest Blvd., Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Dinner Shift",
-      "reason": "address did not geocode (US Census, no match): \"414 E. Northwest Blvd., Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Check-In Assistant",
-      "reason": "type \"other\" and no clear food, water, or health connection"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Lunch Shift",
-      "reason": "address did not geocode (US Census, no match): \"414 E. Northwest Blvd., Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Dinner Shift",
-      "reason": "address did not geocode (US Census, no match): \"414 E. Northwest Blvd., Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Check-In Assistant",
-      "reason": "type \"other\" and no clear food, water, or health connection"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Lunch Shift",
-      "reason": "address did not geocode (US Census, no match): \"414 E. Northwest Blvd., Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Grocery Store Pickup",
-      "reason": "address did not geocode (US Census, no match): \"414 E. Northwest Blvd., Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Dinner Shift",
-      "reason": "address did not geocode (US Census, no match): \"414 E. Northwest Blvd., Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Check-In Assistant",
-      "reason": "type \"other\" and no clear food, water, or health connection"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Lunch Shift",
-      "reason": "address did not geocode (US Census, no match): \"414 E. Northwest Blvd., Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Grocery Store Pickup",
-      "reason": "address did not geocode (US Census, no match): \"414 E. Northwest Blvd., Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Dinner Shift",
-      "reason": "address did not geocode (US Census, no match): \"414 E. Northwest Blvd., Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Check-In Assistant",
-      "reason": "type \"other\" and no clear food, water, or health connection"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Lunch Shift",
-      "reason": "address did not geocode (US Census, no match): \"414 E. Northwest Blvd., Winston-Salem, NC 27105\""
     },
     {
       "sourceId": "idealist-nc",
@@ -2100,6 +1331,16 @@
       "sourceId": "idealist-nc",
       "title": "Join our board of directors and support literacy in our underserved communities",
       "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Literacy Tutor",
+      "reason": "out of scope (tutoring)"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Regional Director",
+      "reason": "remote or virtual role"
     },
     {
       "sourceId": "idealist-nc",
@@ -2224,11 +1465,6 @@
     {
       "sourceId": "idealist-nc",
       "title": "Court Monitor Volunteer - Guilford County",
-      "reason": "not food, water, or health"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Help Your Students Connect: Host an International Exchange Student!",
       "reason": "not food, water, or health"
     },
     {
@@ -2533,8 +1769,8 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Literacy Tutor",
-      "reason": "out of scope (tutoring)"
+      "title": "Administrative Intern - Summer 2027",
+      "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
@@ -2550,6 +1786,11 @@
       "sourceId": "idealist-nc",
       "title": "NC: Catawba - Drive cancer patients to and from treatment",
       "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Volunteer Coordinator",
+      "reason": "remote or virtual role"
     },
     {
       "sourceId": "idealist-nc",
@@ -2643,6 +1884,11 @@
     },
     {
       "sourceId": "idealist-nc",
+      "title": "Help a Neighbor in the Lenoir, NC area with a Homemade Lasagna",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
       "title": "Volunteer Adult Female Mentor for Long-Term Youth Mentoring Program",
       "reason": "not food, water, or health"
     },
@@ -2718,11 +1964,6 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Help a Neighbor in the Lenoir, NC area with a Homemade Lasagna",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
       "title": "Help a Neighbor in the Boone, NC area with a Homemade Lasagna",
       "reason": "remote or virtual role"
     },
@@ -2734,6 +1975,11 @@
     {
       "sourceId": "idealist-nc",
       "title": "Carolina Wildlife Rehabilitation Center: Onsite Clinic and Outdoor Enclosure Site Volunteers",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "VIBRANT HEALTH: Greensboro, NC Licensed Nurse to Perform Free Health Screenings",
       "reason": "no address"
     },
     {
@@ -2799,117 +2045,102 @@
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
       "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"153 N. Church Street\""
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
       "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"153 N. Church Street\""
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
       "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"153 N. Church Street\""
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
       "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"153 N. Church Street\""
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
       "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"153 N. Church Street\""
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
       "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"153 N. Church Street\""
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
       "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"153 N. Church Street\""
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
       "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"153 N. Church Street\""
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
       "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"153 N. Church Street\""
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
       "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"153 N. Church Street\""
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
       "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"153 N. Church Street\""
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
       "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"153 N. Church Street\""
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
       "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"153 N. Church Street\""
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
       "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"153 N. Church Street\""
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
       "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"153 N. Church Street\""
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
       "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"153 N. Church Street\""
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
       "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"153 N. Church Street\""
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
       "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"153 N. Church Street\""
-    },
-    {
-      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"153 N. Church Street\""
-    },
-    {
-      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"153 N. Church Street\""
-    },
-    {
-      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"153 N. Church Street\""
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "the-care-clinic-fayetteville",
       "title": "Medical Clinic Volunteer",
-      "reason": "malformed model output: Invalid input: expected object, received array"
+      "reason": "malformed model output: Too small: expected string to have >=1 characters"
     },
     {
       "sourceId": "the-care-clinic-fayetteville",
       "title": "Dental Clinic Volunteer",
-      "reason": "malformed model output: Invalid input: expected object, received array"
+      "reason": "malformed model output: Too small: expected string to have >=1 characters"
     },
     {
       "sourceId": "table-chapel-hill",
@@ -3025,6 +2256,21 @@
       "sourceId": "table-chapel-hill",
       "title": "Substitutes for Food Pantry Shifts",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-18T13:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Substitutes for Food Pantry Shifts",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-19T09:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Meals on Wheels Drivers",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-19T10:30:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Substitutes for Food Pantry Shifts",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-19T13:00:00-05:00"
     },
     {
       "sourceId": "table-chapel-hill",
@@ -3233,358 +2479,8 @@
     },
     {
       "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Community Kitchen Volunteer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-12T16:30:00-05:00"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Kitchen Donations Helper",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-13T08:30:00-05:00"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Community Kitchen Volunteer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-13T16:30:00-05:00"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Kitchen Donations Helper",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-14T08:30:00-05:00"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
       "title": "Food Pantry Prep and Packing",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-14T09:30:00-05:00"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Food Pantry Distribution",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-14T13:00:00-05:00"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Community Kitchen Volunteer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-14T16:30:00-05:00"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Community Kitchen Volunteer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-15T16:30:00-05:00"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Community Kitchen Volunteer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-18T16:30:00-05:00"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Kitchen/Food Pantry Volunteer",
-      "reason": "listing has a date but no shift time"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Community Kitchen Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Food Pantry Prep and Packing",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Food Pantry Distribution",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Community Kitchen Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Community Kitchen Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Food Pantry Prep and Packing",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Food Pantry Distribution",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Community Kitchen Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Community Kitchen Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Community Kitchen Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Food Pantry Prep and Packing",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Food Pantry Distribution",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Community Kitchen Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Community Kitchen Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Food Pantry Prep and Packing",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Food Pantry Distribution",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Community Kitchen Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Community Kitchen Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Community Kitchen Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Food Pantry Prep and Packing",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Food Pantry Distribution",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Community Kitchen Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Community Kitchen Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Food Pantry Prep and Packing",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Food Pantry Distribution",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Community Kitchen Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Community Kitchen Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Community Kitchen Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Food Pantry Prep and Packing",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Food Pantry Distribution",
-      "reason": "address did not geocode (US Census, no match): \"1863 Capital Blvd., Raleigh\""
-    },
-    {
-      "sourceId": "meals-on-wheels-wake-county-raleigh",
-      "title": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
-      "reason": "address did not geocode (US Census, no match): \"1001 Blair Dr Suite 100, Raleigh, NC 27603\""
-    },
-    {
-      "sourceId": "meals-on-wheels-wake-county-raleigh",
-      "title": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
-      "reason": "address did not geocode (US Census, no match): \"1001 Blair Dr Suite 100, Raleigh, NC 27603\""
-    },
-    {
-      "sourceId": "meals-on-wheels-wake-county-raleigh",
-      "title": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
-      "reason": "address did not geocode (US Census, no match): \"1001 Blair Dr Suite 100, Raleigh, NC 27603\""
-    },
-    {
-      "sourceId": "meals-on-wheels-wake-county-raleigh",
-      "title": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
-      "reason": "address did not geocode (US Census, no match): \"1001 Blair Dr Suite 100, Raleigh, NC 27603\""
-    },
-    {
-      "sourceId": "meals-on-wheels-wake-county-raleigh",
-      "title": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
-      "reason": "address did not geocode (US Census, no match): \"1001 Blair Dr Suite 100, Raleigh, NC 27603\""
-    },
-    {
-      "sourceId": "meals-on-wheels-wake-county-raleigh",
-      "title": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
-      "reason": "address did not geocode (US Census, no match): \"1001 Blair Dr Suite 100, Raleigh, NC 27603\""
-    },
-    {
-      "sourceId": "meals-on-wheels-wake-county-raleigh",
-      "title": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
-      "reason": "address did not geocode (US Census, no match): \"1001 Blair Dr Suite 100, Raleigh, NC 27603\""
-    },
-    {
-      "sourceId": "meals-on-wheels-wake-county-raleigh",
-      "title": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
-      "reason": "address did not geocode (US Census, no match): \"1001 Blair Dr Suite 100, Raleigh, NC 27603\""
-    },
-    {
-      "sourceId": "meals-on-wheels-wake-county-raleigh",
-      "title": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
-      "reason": "address did not geocode (US Census, no match): \"1001 Blair Dr Suite 100, Raleigh, NC 27603\""
-    },
-    {
-      "sourceId": "meals-on-wheels-wake-county-raleigh",
-      "title": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
-      "reason": "address did not geocode (US Census, no match): \"1001 Blair Dr Suite 100, Raleigh, NC 27603\""
-    },
-    {
-      "sourceId": "meals-on-wheels-wake-county-raleigh",
-      "title": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
-      "reason": "address did not geocode (US Census, no match): \"1001 Blair Dr Suite 100, Raleigh, NC 27603\""
-    },
-    {
-      "sourceId": "meals-on-wheels-wake-county-raleigh",
-      "title": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
-      "reason": "address did not geocode (US Census, no match): \"1001 Blair Dr Suite 100, Raleigh, NC 27603\""
-    },
-    {
-      "sourceId": "meals-on-wheels-wake-county-raleigh",
-      "title": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
-      "reason": "address did not geocode (US Census, no match): \"1001 Blair Dr Suite 100, Raleigh, NC 27603\""
-    },
-    {
-      "sourceId": "meals-on-wheels-wake-county-raleigh",
-      "title": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
-      "reason": "address did not geocode (US Census, no match): \"1001 Blair Dr Suite 100, Raleigh, NC 27603\""
-    },
-    {
-      "sourceId": "meals-on-wheels-wake-county-raleigh",
-      "title": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
-      "reason": "address did not geocode (US Census, no match): \"1001 Blair Dr Suite 100, Raleigh, NC 27603\""
-    },
-    {
-      "sourceId": "meals-on-wheels-wake-county-raleigh",
-      "title": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
-      "reason": "address did not geocode (US Census, no match): \"1001 Blair Dr Suite 100, Raleigh, NC 27603\""
-    },
-    {
-      "sourceId": "meals-on-wheels-wake-county-raleigh",
-      "title": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
-      "reason": "address did not geocode (US Census, no match): \"1001 Blair Dr Suite 100, Raleigh, NC 27603\""
-    },
-    {
-      "sourceId": "meals-on-wheels-wake-county-raleigh",
-      "title": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
-      "reason": "address did not geocode (US Census, no match): \"1001 Blair Dr Suite 100, Raleigh, NC 27603\""
-    },
-    {
-      "sourceId": "meals-on-wheels-wake-county-raleigh",
-      "title": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
-      "reason": "address did not geocode (US Census, no match): \"1001 Blair Dr Suite 100, Raleigh, NC 27603\""
-    },
-    {
-      "sourceId": "meals-on-wheels-wake-county-raleigh",
-      "title": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
-      "reason": "address did not geocode (US Census, no match): \"1001 Blair Dr Suite 100, Raleigh, NC 27603\""
-    },
-    {
-      "sourceId": "meals-on-wheels-wake-county-raleigh",
-      "title": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
-      "reason": "address did not geocode (US Census, no match): \"1001 Blair Dr Suite 100, Raleigh, NC 27603\""
+      "reason": "model evidence quote not found on page"
     },
     {
       "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
@@ -3612,19 +2508,24 @@
       "reason": "no address"
     },
     {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: Food Pantry Distribution Assistant",
-      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
+      "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
+      "title": "Hearts and Hands Food Pantry: In-Facility Volunteer",
+      "reason": "no address"
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
       "title": "CNNC Food Pantry: Food Pantry Distribution Assistant",
-      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
+      "reason": "listing has a date but no shift time"
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
       "title": "CNNC Food Pantry: Food Pantry Distribution Assistant",
-      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
+      "reason": "listing has a date but no shift time"
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: Food Pantry Distribution Assistant",
+      "reason": "listing has a date but no shift time"
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
@@ -3690,21 +2591,6 @@
       "sourceId": "cnnc-food-pantry-greensboro",
       "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
       "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
-    },
-    {
-      "sourceId": "crosstrail-community-church-care-pantry-chapel-hill",
-      "title": "CrossTrail Community Church - Care Pantry: Care Pantry Volunteer Shift",
-      "reason": "address did not geocode (US Census, no match): \"201 Culbreth Rd., Chapel Hill\""
-    },
-    {
-      "sourceId": "crosstrail-community-church-care-pantry-chapel-hill",
-      "title": "CrossTrail Community Church - Care Pantry: Care Pantry Volunteer Shift",
-      "reason": "address did not geocode (US Census, no match): \"201 Culbreth Rd., Chapel Hill\""
-    },
-    {
-      "sourceId": "crosstrail-community-church-care-pantry-chapel-hill",
-      "title": "CrossTrail Community Church - Care Pantry: Care Pantry Volunteer Shift",
-      "reason": "address did not geocode (US Census, no match): \"201 Culbreth Rd., Chapel Hill\""
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
@@ -3712,104 +2598,24 @@
       "reason": "model evidence quote not found on page"
     },
     {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Organizing the food pantry",
-      "reason": "address did not geocode (US Census, no match): \"1612 East 14th Street, Winston-Salem, NC 27105\""
+      "sourceId": "charlotte-mecklenburg-storm-water-services-charlotte",
+      "title": "Charlotte-Mecklenburg Storm Water Services: Stream Cleanup @ RL Smith Park",
+      "reason": "end is not after start"
     },
     {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Food collection",
-      "reason": "address did not geocode (US Census, no match): \"1612 East 14th Street Winston-Salem, NC 27105\""
+      "sourceId": "charlotte-mecklenburg-storm-water-services-charlotte",
+      "title": "Charlotte-Mecklenburg Storm Water Services: Storm Drain Marking @ Cornelius Library",
+      "reason": "end is not after start"
     },
     {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Shoppers",
-      "reason": "address did not geocode (US Census, no match): \"1612 East 14th Street Winston-Salem, NC 27105\""
+      "sourceId": "charlotte-mecklenburg-storm-water-services-charlotte",
+      "title": "Charlotte-Mecklenburg Storm Water Services: Stream Cleanup @ Stewart Creek Greenway",
+      "reason": "end is not after start"
     },
     {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Packers",
-      "reason": "address did not geocode (US Census, no match): \"1612 East 14th Street, Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Packers",
-      "reason": "address did not geocode (US Census, no match): \"1612 East 14th Street, Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Packers",
-      "reason": "address did not geocode (US Census, no match): \"1612 East 14th Street, Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Packers",
-      "reason": "address did not geocode (US Census, no match): \"1612 East 14th Street, Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Packers",
-      "reason": "address did not geocode (US Census, no match): \"1612 East 14th Street, Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Packers",
-      "reason": "address did not geocode (US Census, no match): \"1612 East 14th Street, Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Packers",
-      "reason": "address did not geocode (US Census, no match): \"1612 East 14th Street, Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Packers",
-      "reason": "address did not geocode (US Census, no match): \"1612 East 14th Street, Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Packers",
-      "reason": "address did not geocode (US Census, no match): \"1612 East 14th Street, Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Packers",
-      "reason": "address did not geocode (US Census, no match): \"1612 East 14th Street, Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Packers",
-      "reason": "address did not geocode (US Census, no match): \"1612 East 14th Street, Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Packers",
-      "reason": "address did not geocode (US Census, no match): \"1612 East 14th Street, Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Packers",
-      "reason": "address did not geocode (US Census, no match): \"1612 East 14th Street, Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Packers",
-      "reason": "address did not geocode (US Census, no match): \"1612 East 14th Street, Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Packers",
-      "reason": "address did not geocode (US Census, no match): \"1612 East 14th Street, Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Packers",
-      "reason": "address did not geocode (US Census, no match): \"1612 East 14th Street, Winston-Salem, NC 27105\""
-    },
-    {
-      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Packers",
-      "reason": "address did not geocode (US Census, no match): \"1612 East 14th Street, Winston-Salem, NC 27105\""
+      "sourceId": "charlotte-mecklenburg-storm-water-services-charlotte",
+      "title": "Charlotte-Mecklenburg Storm Water Services: Stream Cleanup @ Long Creek Greenway",
+      "reason": "end is not after start"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
@@ -3820,11 +2626,6 @@
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
       "title": "Client Choice Food Pantry Weekly Floater",
       "reason": "model evidence quote not found on page"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter Weekend Front Desk/Meals Volunteer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-10T17:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
@@ -3838,7 +2639,7 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Emergency Assistance Program Receptionist",
+      "title": "Emergency Assistance Program Receptionist Volunteer",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-13T08:30:00-05:00"
     },
     {
@@ -3863,7 +2664,7 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Emergency Assistance Program Receptionist",
+      "title": "Emergency Assistance Program Receptionist Volunteer",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-15T08:30:00-05:00"
     },
     {
@@ -3883,12 +2684,12 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter Weekend Front Desk/Meals Volunteer",
+      "title": "Weaver House Shelter Weekend Front Desk Volunteer",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-16T17:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter Weekend Front Desk/Meals Volunteer",
+      "title": "Weaver House Shelter Weekend Front Desk Volunteer",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-17T17:00:00-05:00"
     },
     {
@@ -3898,13 +2699,8 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk/Meals Volunteer",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk/Meals Volunteer",
-      "reason": "no address"
+      "title": "Weaver House Shelter Weekday Front Desk Volunteer",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-19T13:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
@@ -3918,7 +2714,12 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Receptionist",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Receptionist Volunteer",
       "reason": "no address"
     },
     {
@@ -3943,7 +2744,7 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Receptionist",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Receptionist Volunteer",
       "reason": "no address"
     },
     {
@@ -3963,12 +2764,12 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk/Meals Volunteer",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk/Meals Volunteer",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
       "reason": "no address"
     },
     {
@@ -3983,7 +2784,7 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Receptionist",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Receptionist Volunteer",
       "reason": "no address"
     },
     {
@@ -4008,7 +2809,7 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Receptionist",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Receptionist Volunteer",
       "reason": "no address"
     },
     {
@@ -4028,12 +2829,12 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk/Meals Volunteer",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk/Meals Volunteer",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
       "reason": "no address"
     },
     {
@@ -4048,7 +2849,7 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Receptionist",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Receptionist Volunteer",
       "reason": "no address"
     },
     {
@@ -4073,7 +2874,7 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Receptionist",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Receptionist Volunteer",
       "reason": "no address"
     },
     {
@@ -4093,28 +2894,13 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk/Meals Volunteer",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
       "reason": "no address"
     },
     {
-      "sourceId": "pdy-f-community-garden-food-distribution-greensboro",
-      "title": "PDY&F Community Garden - Food Distribution: Food Distribution Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"2207 East Cone Boulevard, Greensboro, NC\""
-    },
-    {
-      "sourceId": "pdy-f-community-garden-food-distribution-greensboro",
-      "title": "PDY&F Community Garden - Food Distribution: Food Distribution Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"2207 East Cone Boulevard, Greensboro, NC\""
-    },
-    {
-      "sourceId": "pdy-f-community-garden-food-distribution-greensboro",
-      "title": "PDY&F Community Garden - Food Distribution: Food Distribution Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"2207 East Cone Boulevard, Greensboro, NC\""
-    },
-    {
-      "sourceId": "pdy-f-community-garden-food-distribution-greensboro",
-      "title": "PDY&F Community Garden - Food Distribution: Food Distribution Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"2207 East Cone Boulevard, Greensboro, NC\""
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
+      "reason": "no address"
     },
     {
       "sourceId": "open-door-ministries-of-high-point-free-walk-in-clinic-high",
@@ -4148,113 +2934,53 @@
     },
     {
       "sourceId": "humane-society-of-charlotte-charlotte",
-      "title": "Humane Society of Charlotte: Pet Food Bank Delivery Shift",
-      "reason": "no open spots (full, waitlist, or closed)"
+      "title": "Pet Food Bank Delivery",
+      "reason": "model evidence quote not found on page"
     },
     {
       "sourceId": "humane-society-of-charlotte-charlotte",
-      "title": "Humane Society of Charlotte: Pet Food Bank Delivery Shift",
-      "reason": "no open spots (full, waitlist, or closed)"
+      "title": "Pet Food Bank Delivery",
+      "reason": "model evidence quote not found on page"
     },
     {
       "sourceId": "humane-society-of-charlotte-charlotte",
-      "title": "Humane Society of Charlotte: Pet Food Bank Delivery Shift",
-      "reason": "address did not geocode (US Census, no match): \"1348 Parker Drive Charlotte, NC 28208\""
+      "title": "Pet Food Bank Delivery",
+      "reason": "model evidence quote not found on page"
     },
     {
       "sourceId": "humane-society-of-charlotte-charlotte",
-      "title": "Humane Society of Charlotte: Pet Food Bank Delivery Shift",
-      "reason": "no open spots (full, waitlist, or closed)"
+      "title": "Pet Food Bank Delivery",
+      "reason": "model evidence quote not found on page"
     },
     {
       "sourceId": "humane-society-of-charlotte-charlotte",
-      "title": "Humane Society of Charlotte: Pet Food Bank Delivery Shift",
-      "reason": "address did not geocode (US Census, no match): \"1348 Parker Drive Charlotte, NC 28208\""
+      "title": "Pet Food Bank Delivery",
+      "reason": "model evidence quote not found on page"
     },
     {
       "sourceId": "humane-society-of-charlotte-charlotte",
-      "title": "Humane Society of Charlotte: Pet Food Bank Delivery Shift",
-      "reason": "no open spots (full, waitlist, or closed)"
+      "title": "Pet Food Bank Delivery",
+      "reason": "model evidence quote not found on page"
     },
     {
       "sourceId": "humane-society-of-charlotte-charlotte",
-      "title": "Humane Society of Charlotte: Pet Food Bank Delivery Shift",
-      "reason": "address did not geocode (US Census, no match): \"1348 Parker Drive Charlotte, NC 28208\""
+      "title": "Pet Food Bank Delivery",
+      "reason": "model evidence quote not found on page"
     },
     {
       "sourceId": "humane-society-of-charlotte-charlotte",
-      "title": "Humane Society of Charlotte: Pet Food Bank Delivery Shift",
-      "reason": "no open spots (full, waitlist, or closed)"
+      "title": "Pet Food Bank Delivery",
+      "reason": "model evidence quote not found on page"
     },
     {
       "sourceId": "humane-society-of-charlotte-charlotte",
-      "title": "Humane Society of Charlotte: Pet Food Bank Delivery Shift",
-      "reason": "address did not geocode (US Census, no match): \"1348 Parker Drive Charlotte, NC 28208\""
+      "title": "Pet Food Bank Delivery",
+      "reason": "model evidence quote not found on page"
     },
     {
       "sourceId": "humane-society-of-charlotte-charlotte",
-      "title": "Humane Society of Charlotte: Pet Food Bank Delivery Shift",
-      "reason": "address did not geocode (US Census, no match): \"1348 Parker Drive Charlotte, NC 28208\""
-    },
-    {
-      "sourceId": "humane-society-of-charlotte-charlotte",
-      "title": "Humane Society of Charlotte: Pet Food Bank Delivery Shift",
-      "reason": "address did not geocode (US Census, no match): \"1348 Parker Drive Charlotte, NC 28208\""
-    },
-    {
-      "sourceId": "humane-society-of-charlotte-charlotte",
-      "title": "Humane Society of Charlotte: Pet Food Bank Delivery Shift",
-      "reason": "address did not geocode (US Census, no match): \"1348 Parker Drive Charlotte, NC 28208\""
-    },
-    {
-      "sourceId": "humane-society-of-charlotte-charlotte",
-      "title": "Humane Society of Charlotte: Pet Food Bank Delivery Shift",
-      "reason": "address did not geocode (US Census, no match): \"1348 Parker Drive Charlotte, NC 28208\""
-    },
-    {
-      "sourceId": "humane-society-of-charlotte-charlotte",
-      "title": "Humane Society of Charlotte: Pet Food Bank Delivery Shift",
-      "reason": "address did not geocode (US Census, no match): \"1348 Parker Drive Charlotte, NC 28208\""
-    },
-    {
-      "sourceId": "humane-society-of-charlotte-charlotte",
-      "title": "Humane Society of Charlotte: Pet Food Bank Delivery Shift",
-      "reason": "address did not geocode (US Census, no match): \"1348 Parker Drive Charlotte, NC 28208\""
-    },
-    {
-      "sourceId": "humane-society-of-charlotte-charlotte",
-      "title": "Humane Society of Charlotte: Pet Food Bank Delivery Shift",
-      "reason": "address did not geocode (US Census, no match): \"1348 Parker Drive Charlotte, NC 28208\""
-    },
-    {
-      "sourceId": "humane-society-of-charlotte-charlotte",
-      "title": "Humane Society of Charlotte: Pet Food Bank Delivery Shift",
-      "reason": "address did not geocode (US Census, no match): \"1348 Parker Drive Charlotte, NC 28208\""
-    },
-    {
-      "sourceId": "humane-society-of-charlotte-charlotte",
-      "title": "Humane Society of Charlotte: Pet Food Bank Delivery Shift",
-      "reason": "address did not geocode (US Census, no match): \"1348 Parker Drive Charlotte, NC 28208\""
-    },
-    {
-      "sourceId": "humane-society-of-charlotte-charlotte",
-      "title": "Humane Society of Charlotte: Pet Food Bank Delivery Shift",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "humane-society-of-charlotte-charlotte",
-      "title": "Humane Society of Charlotte: Pet Food Bank Delivery Shift",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "humane-society-of-charlotte-charlotte",
-      "title": "Humane Society of Charlotte: Pet Food Bank Delivery Shift",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "humane-society-of-charlotte-charlotte",
-      "title": "Humane Society of Charlotte: Pet Food Bank Delivery Shift",
-      "reason": "starts more than 60 days out"
+      "title": "Pet Food Bank Delivery",
+      "reason": "model evidence quote not found on page"
     },
     {
       "sourceId": "crew-charlotte-charlotte",
@@ -4265,11 +2991,6 @@
       "sourceId": "crew-charlotte-charlotte",
       "title": "Volunteer with CREW Charlotte for Safe Alliance - Kitchen Preparation and Meal Service",
       "reason": "malformed model output: Too small: expected string to have >=1 characters"
-    },
-    {
-      "sourceId": "crew-charlotte-charlotte",
-      "title": "Volunteer with CREW Charlotte for Safe Alliance - Kitchen Preparation and Meal Service",
-      "reason": "no address"
     },
     {
       "sourceId": "asheville-poverty-initiative-asheville",
@@ -4380,6 +3101,161 @@
       "sourceId": "asheville-poverty-initiative-asheville",
       "title": "Asheville Poverty Initiative: Cafe Help",
       "reason": "no address"
+    },
+    {
+      "sourceId": "asheville-poverty-initiative-asheville",
+      "title": "Asheville Poverty Initiative: Cafe Help",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "charlotte-garden-club-charlotte",
+      "title": "Garden Clean-Up Volunteer Shift",
+      "reason": "model evidence quote not found on page"
+    },
+    {
+      "sourceId": "second-harvest-food-bank-of-metrolina-charlotte",
+      "title": "Volunteer Shift",
+      "reason": "model evidence quote not found on page"
+    },
+    {
+      "sourceId": "second-harvest-food-bank-of-metrolina-charlotte",
+      "title": "Volunteer Shift",
+      "reason": "model evidence quote not found on page"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries: Lunch Shift",
+      "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20261221-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries: Lunch Shift",
+      "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20261222-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
+      "title": "Salvation Army - Wake County Center of Hope: Kitchen/Food Pantry Monthly Unloading",
+      "reason": "duplicate of salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20261223-0830 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries: Lunch Shift",
+      "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20261223-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries: Lunch Shift",
+      "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20261224-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries: Lunch Shift",
+      "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20261225-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries: Lunch Shift",
+      "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20261228-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries: Lunch Shift",
+      "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20261229-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries: Lunch Shift",
+      "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20261230-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "second-harvest-food-bank-of-metrolina-charlotte",
+      "title": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
+      "reason": "duplicate of second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270105-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "second-harvest-food-bank-of-metrolina-charlotte",
+      "title": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
+      "reason": "duplicate of second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270106-1300 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "second-harvest-food-bank-of-metrolina-charlotte",
+      "title": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
+      "reason": "duplicate of second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270107-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "second-harvest-food-bank-of-metrolina-charlotte",
+      "title": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
+      "reason": "duplicate of second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270107-1300 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "second-harvest-food-bank-of-metrolina-charlotte",
+      "title": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
+      "reason": "duplicate of second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270108-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "second-harvest-food-bank-of-metrolina-charlotte",
+      "title": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
+      "reason": "duplicate of second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270108-1300 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "shfbm-senior-box-packing",
+      "title": "Second Harvest Food Bank of Metrolina: Senior Box Packing project",
+      "reason": "duplicate of second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270112-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "second-harvest-food-bank-of-metrolina-charlotte",
+      "title": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
+      "reason": "duplicate of second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270112-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "second-harvest-food-bank-of-metrolina-charlotte",
+      "title": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
+      "reason": "duplicate of second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270112-1300 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "second-harvest-food-bank-of-metrolina-charlotte",
+      "title": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
+      "reason": "duplicate of second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270113-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "second-harvest-food-bank-of-metrolina-charlotte",
+      "title": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
+      "reason": "duplicate of second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270115-1300 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "second-harvest-food-bank-of-metrolina-charlotte",
+      "title": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
+      "reason": "duplicate of second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270119-1300 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "shfbm-senior-box-packing",
+      "title": "Second Harvest Food Bank of Metrolina: Senior Box Packing project",
+      "reason": "duplicate of second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270128-1300 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "shfbm-senior-box-packing",
+      "title": "Second Harvest Food Bank of Metrolina: Senior Box Packing project",
+      "reason": "duplicate of second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270129-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "shfbm-senior-box-packing",
+      "title": "Second Harvest Food Bank of Metrolina: Senior Box Packing project",
+      "reason": "duplicate of second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270209-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "shfbm-senior-box-packing",
+      "title": "Second Harvest Food Bank of Metrolina: Senior Box Packing project",
+      "reason": "duplicate of second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270209-1300 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
+      "title": "Catholic Charities Diocese of Charlotte: Organizing the food pantry",
+      "reason": "duplicate of catholic-charities-diocese-of-charlotte-food-collection-winston-salem-ongoing (same place and time at another listing)"
+    },
+    {
+      "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
+      "title": "Catholic Charities Diocese of Charlotte: Shoppers",
+      "reason": "duplicate of catholic-charities-diocese-of-charlotte-food-collection-winston-salem-ongoing (same place and time at another listing)"
     }
   ]
 }

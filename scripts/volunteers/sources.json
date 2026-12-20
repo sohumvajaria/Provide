@@ -1664,5 +1664,139 @@
       "checkedAt": "2026-12-14T01:56:04.629Z",
       "ein": "810757744"
     }
+  },
+  {
+    "id": "charlotte-garden-club-charlotte",
+    "orgName": "Charlotte Garden Club",
+    "url": "https://charlottegardenclub.com/event/dig-in-at-duke-mansion/",
+    "orgWebsite": "https://charlottegardenclub.com",
+    "adapter": "html-llm",
+    "trusted": false,
+    "defaultType": "outreach",
+    "defaultAddress": "",
+    "defaultContactEmail": "",
+    "discovered": {
+      "at": "2026-12-20T15:41:45.606Z",
+      "by": "discover.mjs",
+      "platform": "other",
+      "city": "Charlotte",
+      "evidenceQuote": "Multiple dates are available beginning October 6 through February 23, 2027!"
+    },
+    "verification": {
+      "score": 50,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": true,
+          "points": 30,
+          "detail": "EIN 570729180"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": true,
+          "points": 20,
+          "detail": "listing is on the org domain"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": false,
+          "points": 0,
+          "detail": "no independent domain"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": false,
+          "points": 0,
+          "detail": "not in a local directory within 1 mile"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "address is not in North Carolina"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "no content classification"
+        }
+      ],
+      "checkedAt": "2026-12-20T15:44:33.216Z",
+      "ein": "570729180"
+    }
+  },
+  {
+    "id": "second-harvest-food-bank-of-metrolina-charlotte",
+    "orgName": "Second Harvest Food Bank of Metrolina",
+    "url": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
+    "orgWebsite": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
+    "adapter": "html-llm",
+    "trusted": false,
+    "defaultType": "pantry",
+    "defaultAddress": "500-B Spratt Street, Charlotte NC 28206",
+    "defaultContactEmail": "bvandyne@secondharvestmetrolina.org",
+    "discovered": {
+      "at": "2026-12-20T15:41:45.606Z",
+      "by": "discover.mjs",
+      "platform": "volunteermatch",
+      "city": "Charlotte",
+      "evidenceQuote": "We ask that you only sign up for ONE shift on a Saturday so we can accommodate as many people as possible. These spots tend to book up about 2-3 months in advance so please plan early."
+    },
+    "verification": {
+      "score": 65,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": true,
+          "points": 30,
+          "detail": "EIN 561352593"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": true,
+          "points": 20,
+          "detail": "listing is on the org domain"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": false,
+          "points": 0,
+          "detail": "no independent domain"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": false,
+          "points": 0,
+          "detail": "not in a local directory within 1 mile"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": true,
+          "points": 10,
+          "detail": "Charlotte"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": true,
+          "points": 5,
+          "detail": "We ask that you only sign up for ONE shift on a Saturday so we can accommodate as many people as possible. These spots tend to book up about 2-3 months in advance so please plan early."
+        }
+      ],
+      "checkedAt": "2026-12-20T15:44:33.216Z",
+      "ein": "561352593"
+    }
   }
 ]
