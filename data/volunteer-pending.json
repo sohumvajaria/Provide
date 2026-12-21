@@ -1,115 +1,11 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "note": "Auto-discovered listings awaiting human review. This file is never deployed. Approve with: node scripts/volunteers/approve.mjs <id|--all>",
   "opportunities": [
     {
-      "id": "samaritan-ministries-dinner-shift-winston-salem-20261220-1700",
-      "name": "Samaritan Ministries: Dinner Shift",
-      "description": "6-8 volunteers are needed to help serve dinner every day. Invite coworkers, friends, & family to experience volunteering at Samaritan during a night of service.",
-      "type": "meal-service",
-      "address": "414 E. Northwest Blvd., Winston-Salem, NC 27105",
-      "lat": 36.1106,
-      "lng": -80.2403,
-      "city": "Winston Salem",
-      "scheduleSummary": "Sunday, December 20 · 5:00 PM – 7:30 PM",
-      "scheduleStart": "2026-12-20T17:00:00-05:00",
-      "scheduleEnd": "2026-12-20T19:30:00-05:00",
-      "timeOfDay": "evening",
-      "dayType": "weekend",
-      "contactName": "",
-      "contactEmail": "volunteer@samaritanforsyth.org",
-      "contactPhone": "",
-      "website": "https://www.samaritanforsyth.org/volunteer/",
-      "notes": "",
-      "seriesId": "samaritan-ministries-dinner-shift-monday-tuesday-wednesday-thursday-friday-saturday-sunday-5-00-p-m-7-30-p-m",
-      "recurrenceSummary": "Every day · 5 PM-7:30 PM",
-      "source": "auto",
-      "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
-    },
-    {
-      "id": "samaritan-ministries-grocery-store-pickup-winston-salem-20261221-0900",
-      "name": "Samaritan Ministries: Grocery Store Pickup",
-      "description": "Pick up donations from our partnered grocery stores in Winston-Salem, NC.",
-      "type": "delivery",
-      "address": "414 E. Northwest Blvd., Winston-Salem, NC 27105",
-      "lat": 36.1106,
-      "lng": -80.2403,
-      "city": "Winston Salem",
-      "scheduleSummary": "Monday, December 21 · 9:00 AM – 11:00 AM",
-      "scheduleStart": "2026-12-21T09:00:00-05:00",
-      "scheduleEnd": "2026-12-21T11:00:00-05:00",
-      "timeOfDay": "morning",
-      "dayType": "weekday",
-      "contactName": "",
-      "contactEmail": "volunteer@samaritanforsyth.org",
-      "contactPhone": "",
-      "website": "https://www.samaritanforsyth.org/volunteer/",
-      "notes": "Volunteers must be 18 and older to sign up",
-      "seriesId": "samaritan-ministries-grocery-store-pickup-monday-tuesday-wednesday-thursday-friday-9-00-a-m-11-00-a-m",
-      "recurrenceSummary": "Every weekday · 9-11 AM",
-      "source": "auto",
-      "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
-    },
-    {
-      "id": "meals-on-wheels-wake-county-volunteer-meal-delivery-drivers-raleigh-20261221-1000",
-      "name": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
-      "description": "Meals on Wheels volunteers deliver hot meals to homebound seniors between the hours of 10:00 a.m. and 12:30 p.m. Monday through Friday. Each route has about 8 to 12 stops and takes approximately 60 to 90 minutes to complete. Volunteers pick-up the meals in thermal bags and coolers at one of our 11 convenient pick-up locations located throughout Wake County. From there they make the deliveries. Each route comes with complete, turn by turn directions to each stop.",
-      "type": "meal-service",
-      "address": "1001 Blair Dr Suite 100, Raleigh, NC 27603",
-      "lat": 35.7703,
-      "lng": -78.6652,
-      "city": "Raleigh",
-      "scheduleSummary": "Monday, December 21 · 10:00 AM – 12:30 PM",
-      "scheduleStart": "2026-12-21T10:00:00-05:00",
-      "scheduleEnd": "2026-12-21T12:30:00-05:00",
-      "timeOfDay": "morning",
-      "dayType": "weekday",
-      "contactName": "Jill Straight",
-      "contactEmail": "volunteer@wakemow.org",
-      "contactPhone": "(919) 256-3896",
-      "website": "https://www.wakemow.org",
-      "notes": "",
-      "seriesId": "meals-on-wheels-wake-county-volunteer-meal-delivery-drivers-monday-tuesday-wednesday-thursday-friday-1-10-00-12-30",
-      "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
-      "source": "auto",
-      "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
-    },
-    {
-      "id": "catholic-charities-diocese-of-charlotte-packers-winston-salem-20261221-1300",
-      "name": "Catholic Charities Diocese of Charlotte: Packers",
-      "description": "Pack food for distribution on Mondays, Tuesdays & Thursdays from 1:00 p.m. to 3:30 p.m., Fridays from 9:30 a.m. – 11:30 a.m.",
-      "type": "pantry",
-      "address": "1612 East 14th Street, Winston-Salem, NC 27105",
-      "lat": 36.1128,
-      "lng": -80.2254,
-      "city": "Winston Salem",
-      "scheduleSummary": "Monday, December 21 · 1:00 PM – 3:30 PM",
-      "scheduleStart": "2026-12-21T13:00:00-05:00",
-      "scheduleEnd": "2026-12-21T15:30:00-05:00",
-      "timeOfDay": "afternoon",
-      "dayType": "weekday",
-      "contactName": "Robin Pardella",
-      "contactEmail": "VolunteerPTO@ccdoc.org",
-      "contactPhone": "336-714-3213",
-      "website": "https://ccdoc.org/volunteer-in-winston-salem",
-      "notes": "",
-      "seriesId": "catholic-charities-diocese-of-charlotte-packers-monday-tuesday-thursday-1-13-00-15-30",
-      "recurrenceSummary": "Monday, Tuesday, Thursday · 1 PM-3:30 PM",
-      "source": "auto",
-      "sourceUrl": "https://ccdoc.org/volunteer-in-winston-salem",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources"
-    },
-    {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-raleigh-20261221-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Prep and Serving",
-      "description": "Help with meal prep, serving, and cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-raleigh-20261221-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Service",
+      "description": "Help with meal prep and serving dinner, then assist with cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -125,12 +21,12 @@
       "contactPhone": "919-390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "samaritan-ministries-dinner-shift-winston-salem-20261221-1700",
@@ -155,8 +51,8 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20261222-0830",
@@ -181,8 +77,8 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "samaritan-ministries-grocery-store-pickup-winston-salem-20261222-0900",
@@ -207,13 +103,13 @@
       "recurrenceSummary": "Every weekday · 9-11 AM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20261222-0900",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts are 3 hours long.",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -233,7 +129,7 @@
       "recurrenceSummary": "Tuesday-Friday · 9 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -259,8 +155,8 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry"
     },
     {
       "id": "catholic-charities-diocese-of-charlotte-packers-winston-salem-20261222-1300",
@@ -285,13 +181,13 @@
       "recurrenceSummary": "Monday, Tuesday, Thursday · 1 PM-3:30 PM",
       "source": "auto",
       "sourceUrl": "https://ccdoc.org/volunteer-in-winston-salem",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20261222-1300",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts are 3 hours long.",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -311,13 +207,13 @@
       "recurrenceSummary": "Tuesday-Friday · 1-4 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-raleigh-20261222-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Prep and Serving",
-      "description": "Help with meal prep, serving, and cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-raleigh-20261222-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Service",
+      "description": "Help with meal prep and serving dinner, then assist with cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -333,12 +229,12 @@
       "contactPhone": "919-390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "samaritan-ministries-dinner-shift-winston-salem-20261222-1700",
@@ -363,8 +259,8 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20261223-0830",
@@ -389,8 +285,8 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "samaritan-ministries-grocery-store-pickup-winston-salem-20261223-0900",
@@ -415,13 +311,13 @@
       "recurrenceSummary": "Every weekday · 9-11 AM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20261223-0900",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts are 3 hours long.",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -441,7 +337,7 @@
       "recurrenceSummary": "Tuesday-Friday · 9 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -467,13 +363,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20261223-1300",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts are 3 hours long.",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -493,13 +389,13 @@
       "recurrenceSummary": "Tuesday-Friday · 1-4 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-raleigh-20261223-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Prep and Serving",
-      "description": "Help with meal prep, serving, and cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-raleigh-20261223-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Service",
+      "description": "Help with meal prep and serving dinner, then assist with cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -515,12 +411,12 @@
       "contactPhone": "919-390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "samaritan-ministries-dinner-shift-winston-salem-20261223-1700",
@@ -545,8 +441,8 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20261224-0830",
@@ -571,8 +467,8 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "samaritan-ministries-grocery-store-pickup-winston-salem-20261224-0900",
@@ -597,13 +493,13 @@
       "recurrenceSummary": "Every weekday · 9-11 AM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20261224-0900",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts are 3 hours long.",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -623,7 +519,7 @@
       "recurrenceSummary": "Tuesday-Friday · 9 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -649,8 +545,8 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry"
     },
     {
       "id": "pdy-f-community-garden-food-distribution-food-distribution-volunteer-greensboro-20261224-1100",
@@ -675,8 +571,8 @@
       "recurrenceSummary": "Every Thursday · 11 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.pdyfcommunitygarden.org/about",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source"
     },
     {
       "id": "catholic-charities-diocese-of-charlotte-packers-winston-salem-20261224-1300",
@@ -701,13 +597,13 @@
       "recurrenceSummary": "Monday, Tuesday, Thursday · 1 PM-3:30 PM",
       "source": "auto",
       "sourceUrl": "https://ccdoc.org/volunteer-in-winston-salem",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20261224-1300",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts are 3 hours long.",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -727,7 +623,7 @@
       "recurrenceSummary": "Tuesday-Friday · 1-4 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -753,13 +649,13 @@
       "recurrenceSummary": "Every Thursday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://www.firstonthird.org/good-shepherd-ministries/",
-      "verifiedAt": "2026-12-18T16:13:36.785Z",
-      "verifiedVia": "Org website · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-raleigh-20261224-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Prep and Serving",
-      "description": "Help with meal prep, serving, and cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-raleigh-20261224-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Service",
+      "description": "Help with meal prep and serving dinner, then assist with cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -775,12 +671,12 @@
       "contactPhone": "919-390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "samaritan-ministries-dinner-shift-winston-salem-20261224-1700",
@@ -805,8 +701,8 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
       "id": "samaritan-ministries-grocery-store-pickup-winston-salem-20261225-0900",
@@ -831,13 +727,13 @@
       "recurrenceSummary": "Every weekday · 9-11 AM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20261225-0900",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts are 3 hours long.",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -857,7 +753,7 @@
       "recurrenceSummary": "Tuesday-Friday · 9 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -883,8 +779,8 @@
       "recurrenceSummary": "Every Friday · 9:30 AM-11:30 AM",
       "source": "auto",
       "sourceUrl": "https://ccdoc.org/volunteer-in-winston-salem",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source"
     },
     {
       "id": "meals-on-wheels-wake-county-volunteer-meal-delivery-drivers-raleigh-20261225-1000",
@@ -909,13 +805,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20261225-1300",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts are 3 hours long.",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -935,13 +831,13 @@
       "recurrenceSummary": "Tuesday-Friday · 1-4 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-raleigh-20261225-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Prep and Serving",
-      "description": "Help with meal prep, serving, and cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-raleigh-20261225-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Service",
+      "description": "Help with meal prep and serving dinner, then assist with cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -957,12 +853,12 @@
       "contactPhone": "919-390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "samaritan-ministries-dinner-shift-winston-salem-20261225-1700",
@@ -987,8 +883,8 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
       "id": "samaritan-ministries-lunch-shift-winston-salem-20261226-0900",
@@ -1013,13 +909,13 @@
       "recurrenceSummary": "Monday-Saturday · 9 AM-1:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
       "id": "crosstrail-community-church-care-pantry-care-pantry-volunteer-shift-chapel-hill-20261226-1045",
       "name": "CrossTrail Community Church - Care Pantry: Care Pantry Volunteer Shift",
-      "description": "Volunteer to help distribute free groceries at the Care Pantry operated in partnership with Hillside Church, Durham Food Bank, and Wegman’s grocery store. Shifts are about two hours long with on-the-job training.",
+      "description": "Volunteer to help distribute free groceries at the Care Pantry, operated in partnership with Hillside Church, Durham Food Bank, and Wegman’s grocery store. Shifts are about two hours long and training is on the job.",
       "type": "pantry",
       "address": "201 Culbreth Rd., Chapel Hill",
       "lat": 35.8924,
@@ -1035,12 +931,12 @@
       "contactPhone": "",
       "website": "https://www.crosstrailchurch.com/care-pantry",
       "notes": "",
-      "seriesId": "crosstrail-community-church-care-pantry-care-pantry-volunteer-shift-saturday-2-10-45-12-00",
-      "recurrenceSummary": "Every other Saturday · 10:45 AM-12 PM",
+      "seriesId": "crosstrail-community-church-care-pantry-care-pantry-volunteer-shift-saturday-1-10-45-12-00",
+      "recurrenceSummary": "Every Saturday · 10:45 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.crosstrailchurch.com/care-pantry",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website"
     },
     {
       "id": "samaritan-ministries-dinner-shift-winston-salem-20261226-1700",
@@ -1065,8 +961,32 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Partner directory"
+    },
+    {
+      "id": "humane-society-of-charlotte-pet-food-bank-delivery-charlotte-20261227-0930",
+      "name": "Humane Society of Charlotte: Pet Food Bank Delivery",
+      "description": "Directly delivering pet food and supplies to homes for those in need in our Charlotte community. Deliveries occur every Sunday starting at 9:30am, and depending on how many stops on the route can last a couple of hours. Volunteers meet at the shelter at a set time (9:30am or 10:15am) and load up vehicles with pet food and supplies needed for each stop.",
+      "type": "delivery",
+      "address": "1348 Parker Drive Charlotte, NC 28208",
+      "lat": 35.2206,
+      "lng": -80.8796,
+      "city": "Charlotte",
+      "scheduleSummary": "Sunday, December 27 · 9:30 AM – 11:30 AM",
+      "scheduleStart": "2026-12-27T09:30:00-05:00",
+      "scheduleEnd": "2026-12-27T11:30:00-05:00",
+      "timeOfDay": "morning",
+      "dayType": "weekend",
+      "contactName": "",
+      "contactEmail": "petfoodbank@humanecharlotte.org",
+      "contactPhone": "",
+      "website": "https://humanecharlotte.galaxydigital.com/need/detail/?need_id=609569",
+      "notes": "",
+      "source": "auto",
+      "sourceUrl": "https://humanecharlotte.galaxydigital.com/need/detail/?need_id=609569",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Org website"
     },
     {
       "id": "samaritan-ministries-lunch-shift-winston-salem-20261227-1000",
@@ -1091,8 +1011,8 @@
       "recurrenceSummary": "Every Sunday · 10 AM-2:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
       "id": "samaritan-ministries-dinner-shift-winston-salem-20261227-1700",
@@ -1117,8 +1037,8 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
       "id": "samaritan-ministries-grocery-store-pickup-winston-salem-20261228-0900",
@@ -1143,8 +1063,8 @@
       "recurrenceSummary": "Every weekday · 9-11 AM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
       "id": "meals-on-wheels-wake-county-volunteer-meal-delivery-drivers-raleigh-20261228-1000",
@@ -1169,8 +1089,8 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry"
     },
     {
       "id": "catholic-charities-diocese-of-charlotte-packers-winston-salem-20261228-1300",
@@ -1195,13 +1115,13 @@
       "recurrenceSummary": "Monday, Tuesday, Thursday · 1 PM-3:30 PM",
       "source": "auto",
       "sourceUrl": "https://ccdoc.org/volunteer-in-winston-salem",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-raleigh-20261228-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Prep and Serving",
-      "description": "Help with meal prep, serving, and cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-raleigh-20261228-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Service",
+      "description": "Help with meal prep and serving dinner, then assist with cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -1217,12 +1137,12 @@
       "contactPhone": "919-390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "samaritan-ministries-dinner-shift-winston-salem-20261228-1700",
@@ -1247,8 +1167,8 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20261229-0830",
@@ -1273,8 +1193,8 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "samaritan-ministries-grocery-store-pickup-winston-salem-20261229-0900",
@@ -1299,13 +1219,13 @@
       "recurrenceSummary": "Every weekday · 9-11 AM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20261229-0900",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts are 3 hours long.",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -1325,7 +1245,7 @@
       "recurrenceSummary": "Tuesday-Friday · 9 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -1351,8 +1271,8 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry"
     },
     {
       "id": "catholic-charities-diocese-of-charlotte-packers-winston-salem-20261229-1300",
@@ -1377,13 +1297,13 @@
       "recurrenceSummary": "Monday, Tuesday, Thursday · 1 PM-3:30 PM",
       "source": "auto",
       "sourceUrl": "https://ccdoc.org/volunteer-in-winston-salem",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20261229-1300",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts are 3 hours long.",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -1403,13 +1323,13 @@
       "recurrenceSummary": "Tuesday-Friday · 1-4 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-raleigh-20261229-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Prep and Serving",
-      "description": "Help with meal prep, serving, and cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-raleigh-20261229-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Service",
+      "description": "Help with meal prep and serving dinner, then assist with cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -1425,12 +1345,12 @@
       "contactPhone": "919-390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "samaritan-ministries-dinner-shift-winston-salem-20261229-1700",
@@ -1455,8 +1375,8 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20261230-0830",
@@ -1481,8 +1401,8 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "samaritan-ministries-grocery-store-pickup-winston-salem-20261230-0900",
@@ -1507,13 +1427,13 @@
       "recurrenceSummary": "Every weekday · 9-11 AM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20261230-0900",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts are 3 hours long.",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -1533,7 +1453,7 @@
       "recurrenceSummary": "Tuesday-Friday · 9 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -1559,13 +1479,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20261230-1300",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts are 3 hours long.",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -1585,13 +1505,13 @@
       "recurrenceSummary": "Tuesday-Friday · 1-4 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-raleigh-20261230-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Prep and Serving",
-      "description": "Help with meal prep, serving, and cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-raleigh-20261230-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Service",
+      "description": "Help with meal prep and serving dinner, then assist with cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -1607,12 +1527,12 @@
       "contactPhone": "919-390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "samaritan-ministries-dinner-shift-winston-salem-20261230-1700",
@@ -1637,8 +1557,8 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20261231-0830",
@@ -1663,13 +1583,39 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
+    },
+    {
+      "id": "samaritan-ministries-grocery-store-pickup-winston-salem-20261231-0900",
+      "name": "Samaritan Ministries: Grocery Store Pickup",
+      "description": "Pick up donations from our partnered grocery stores in Winston-Salem, NC.",
+      "type": "delivery",
+      "address": "414 E. Northwest Blvd., Winston-Salem, NC 27105",
+      "lat": 36.1106,
+      "lng": -80.2403,
+      "city": "Winston Salem",
+      "scheduleSummary": "Thursday, December 31 · 9:00 AM – 11:00 AM",
+      "scheduleStart": "2026-12-31T09:00:00-05:00",
+      "scheduleEnd": "2026-12-31T11:00:00-05:00",
+      "timeOfDay": "morning",
+      "dayType": "weekday",
+      "contactName": "",
+      "contactEmail": "volunteer@samaritanforsyth.org",
+      "contactPhone": "",
+      "website": "https://www.samaritanforsyth.org/volunteer/",
+      "notes": "Volunteers must be 18 and older to sign up",
+      "seriesId": "samaritan-ministries-grocery-store-pickup-monday-tuesday-wednesday-thursday-friday-9-00-a-m-11-00-a-m",
+      "recurrenceSummary": "Every weekday · 9-11 AM",
+      "source": "auto",
+      "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20261231-0900",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts are 3 hours long.",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -1689,7 +1635,7 @@
       "recurrenceSummary": "Tuesday-Friday · 9 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -1715,8 +1661,8 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry"
     },
     {
       "id": "pdy-f-community-garden-food-distribution-food-distribution-volunteer-greensboro-20261231-1100",
@@ -1741,8 +1687,8 @@
       "recurrenceSummary": "Every Thursday · 11 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.pdyfcommunitygarden.org/about",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source"
     },
     {
       "id": "catholic-charities-diocese-of-charlotte-packers-winston-salem-20261231-1300",
@@ -1767,13 +1713,13 @@
       "recurrenceSummary": "Monday, Tuesday, Thursday · 1 PM-3:30 PM",
       "source": "auto",
       "sourceUrl": "https://ccdoc.org/volunteer-in-winston-salem",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20261231-1300",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts are 3 hours long.",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -1793,7 +1739,7 @@
       "recurrenceSummary": "Tuesday-Friday · 1-4 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -1819,13 +1765,13 @@
       "recurrenceSummary": "Every Thursday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://www.firstonthird.org/good-shepherd-ministries/",
-      "verifiedAt": "2026-12-18T16:13:36.785Z",
-      "verifiedVia": "Org website · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-raleigh-20261231-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Prep and Serving",
-      "description": "Help with meal prep, serving, and cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-raleigh-20261231-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Service",
+      "description": "Help with meal prep and serving dinner, then assist with cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -1841,17 +1787,43 @@
       "contactPhone": "919-390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
+    },
+    {
+      "id": "samaritan-ministries-dinner-shift-winston-salem-20261231-1700",
+      "name": "Samaritan Ministries: Dinner Shift",
+      "description": "6-8 volunteers are needed to help serve dinner every day. Invite coworkers, friends, & family to experience volunteering at Samaritan during a night of service.",
+      "type": "meal-service",
+      "address": "414 E. Northwest Blvd., Winston-Salem, NC 27105",
+      "lat": 36.1106,
+      "lng": -80.2403,
+      "city": "Winston Salem",
+      "scheduleSummary": "Thursday, December 31 · 5:00 PM – 7:30 PM",
+      "scheduleStart": "2026-12-31T17:00:00-05:00",
+      "scheduleEnd": "2026-12-31T19:30:00-05:00",
+      "timeOfDay": "evening",
+      "dayType": "weekday",
+      "contactName": "",
+      "contactEmail": "volunteer@samaritanforsyth.org",
+      "contactPhone": "",
+      "website": "https://www.samaritanforsyth.org/volunteer/",
+      "notes": "",
+      "seriesId": "samaritan-ministries-dinner-shift-monday-tuesday-wednesday-thursday-friday-saturday-sunday-5-00-p-m-7-30-p-m",
+      "recurrenceSummary": "Every day · 5 PM-7:30 PM",
+      "source": "auto",
+      "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20270101-0900",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts are 3 hours long.",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -1871,7 +1843,7 @@
       "recurrenceSummary": "Tuesday-Friday · 9 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -1897,8 +1869,8 @@
       "recurrenceSummary": "Every Friday · 9:30 AM-11:30 AM",
       "source": "auto",
       "sourceUrl": "https://ccdoc.org/volunteer-in-winston-salem",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source"
     },
     {
       "id": "meals-on-wheels-wake-county-volunteer-meal-delivery-drivers-raleigh-20270101-1000",
@@ -1923,13 +1895,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20270101-1300",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts are 3 hours long.",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -1949,13 +1921,13 @@
       "recurrenceSummary": "Tuesday-Friday · 1-4 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-raleigh-20270101-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Prep and Serving",
-      "description": "Help with meal prep, serving, and cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-raleigh-20270101-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Service",
+      "description": "Help with meal prep and serving dinner, then assist with cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -1971,12 +1943,62 @@
       "contactPhone": "919-390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
+    },
+    {
+      "id": "crosstrail-community-church-care-pantry-care-pantry-volunteer-shift-chapel-hill-20270102-1045",
+      "name": "CrossTrail Community Church - Care Pantry: Care Pantry Volunteer Shift",
+      "description": "Volunteer to help distribute free groceries at the Care Pantry, operated in partnership with Hillside Church, Durham Food Bank, and Wegman’s grocery store. Shifts are about two hours long and training is on the job.",
+      "type": "pantry",
+      "address": "201 Culbreth Rd., Chapel Hill",
+      "lat": 35.8924,
+      "lng": -79.0622,
+      "city": "Chapel Hill",
+      "scheduleSummary": "Saturday, January 2 · 10:45 AM – 12:00 PM",
+      "scheduleStart": "2027-01-02T10:45:00-05:00",
+      "scheduleEnd": "2027-01-02T12:00:00-05:00",
+      "timeOfDay": "morning",
+      "dayType": "weekend",
+      "contactName": "",
+      "contactEmail": "info@crosstrailchurch.com",
+      "contactPhone": "",
+      "website": "https://www.crosstrailchurch.com/care-pantry",
+      "notes": "",
+      "seriesId": "crosstrail-community-church-care-pantry-care-pantry-volunteer-shift-saturday-1-10-45-12-00",
+      "recurrenceSummary": "Every Saturday · 10:45 AM-12 PM",
+      "source": "auto",
+      "sourceUrl": "https://www.crosstrailchurch.com/care-pantry",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website"
+    },
+    {
+      "id": "humane-society-of-charlotte-pet-food-bank-delivery-charlotte-20270103-0930",
+      "name": "Humane Society of Charlotte: Pet Food Bank Delivery",
+      "description": "Directly delivering pet food and supplies to homes for those in need in our Charlotte community. Deliveries occur every Sunday starting at 9:30am, and depending on how many stops on the route can last a couple of hours. Volunteers meet at the shelter at a set time (9:30am or 10:15am) and load up vehicles with pet food and supplies needed for each stop.",
+      "type": "delivery",
+      "address": "1348 Parker Drive Charlotte, NC 28208",
+      "lat": 35.2206,
+      "lng": -80.8796,
+      "city": "Charlotte",
+      "scheduleSummary": "Sunday, January 3 · 9:30 AM – 11:30 AM",
+      "scheduleStart": "2027-01-03T09:30:00-05:00",
+      "scheduleEnd": "2027-01-03T11:30:00-05:00",
+      "timeOfDay": "morning",
+      "dayType": "weekend",
+      "contactName": "",
+      "contactEmail": "petfoodbank@humanecharlotte.org",
+      "contactPhone": "",
+      "website": "https://humanecharlotte.galaxydigital.com/need/detail/?need_id=609569",
+      "notes": "",
+      "source": "auto",
+      "sourceUrl": "https://humanecharlotte.galaxydigital.com/need/detail/?need_id=609569",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Org website"
     },
     {
       "id": "meals-on-wheels-wake-county-volunteer-meal-delivery-drivers-raleigh-20270104-1000",
@@ -2001,8 +2023,8 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry"
     },
     {
       "id": "catholic-charities-diocese-of-charlotte-packers-winston-salem-20270104-1300",
@@ -2027,13 +2049,13 @@
       "recurrenceSummary": "Monday, Tuesday, Thursday · 1 PM-3:30 PM",
       "source": "auto",
       "sourceUrl": "https://ccdoc.org/volunteer-in-winston-salem",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-raleigh-20270104-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Prep and Serving",
-      "description": "Help with meal prep, serving, and cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-raleigh-20270104-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Service",
+      "description": "Help with meal prep and serving dinner, then assist with cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -2049,12 +2071,12 @@
       "contactPhone": "919-390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20270105-0830",
@@ -2079,8 +2101,8 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "meals-on-wheels-wake-county-volunteer-meal-delivery-drivers-raleigh-20270105-1000",
@@ -2105,8 +2127,8 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry"
     },
     {
       "id": "catholic-charities-diocese-of-charlotte-packers-winston-salem-20270105-1300",
@@ -2131,13 +2153,13 @@
       "recurrenceSummary": "Monday, Tuesday, Thursday · 1 PM-3:30 PM",
       "source": "auto",
       "sourceUrl": "https://ccdoc.org/volunteer-in-winston-salem",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20270105-1300",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts are 3 hours long.",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -2157,13 +2179,13 @@
       "recurrenceSummary": "Tuesday-Friday · 1-4 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-raleigh-20270105-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Prep and Serving",
-      "description": "Help with meal prep, serving, and cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-raleigh-20270105-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Service",
+      "description": "Help with meal prep and serving dinner, then assist with cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -2179,12 +2201,12 @@
       "contactPhone": "919-390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20270106-0830",
@@ -2209,13 +2231,13 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20270106-0900",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts are 3 hours long.",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -2235,7 +2257,7 @@
       "recurrenceSummary": "Tuesday-Friday · 9 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -2261,13 +2283,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-raleigh-20270106-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Prep and Serving",
-      "description": "Help with meal prep, serving, and cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-raleigh-20270106-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Service",
+      "description": "Help with meal prep and serving dinner, then assist with cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -2283,12 +2305,12 @@
       "contactPhone": "919-390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20270107-0830",
@@ -2313,8 +2335,8 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "meals-on-wheels-wake-county-volunteer-meal-delivery-drivers-raleigh-20270107-1000",
@@ -2339,8 +2361,8 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry"
     },
     {
       "id": "pdy-f-community-garden-food-distribution-food-distribution-volunteer-greensboro-20270107-1100",
@@ -2365,8 +2387,8 @@
       "recurrenceSummary": "Every Thursday · 11 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.pdyfcommunitygarden.org/about",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source"
     },
     {
       "id": "catholic-charities-diocese-of-charlotte-packers-winston-salem-20270107-1300",
@@ -2391,8 +2413,8 @@
       "recurrenceSummary": "Monday, Tuesday, Thursday · 1 PM-3:30 PM",
       "source": "auto",
       "sourceUrl": "https://ccdoc.org/volunteer-in-winston-salem",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source"
     },
     {
       "id": "first-presbyterian-church-good-shepherd-ministries-soup-kitchen-dinner-volunteer-wilmington-20270107-1630",
@@ -2417,13 +2439,13 @@
       "recurrenceSummary": "Every Thursday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://www.firstonthird.org/good-shepherd-ministries/",
-      "verifiedAt": "2026-12-18T16:13:36.785Z",
-      "verifiedVia": "Org website · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-raleigh-20270107-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Prep and Serving",
-      "description": "Help with meal prep, serving, and cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-raleigh-20270107-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Service",
+      "description": "Help with meal prep and serving dinner, then assist with cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -2439,12 +2461,12 @@
       "contactPhone": "919-390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "catholic-charities-diocese-of-charlotte-packers-winston-salem-20270108-0930",
@@ -2469,8 +2491,8 @@
       "recurrenceSummary": "Every Friday · 9:30 AM-11:30 AM",
       "source": "auto",
       "sourceUrl": "https://ccdoc.org/volunteer-in-winston-salem",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source"
     },
     {
       "id": "meals-on-wheels-wake-county-volunteer-meal-delivery-drivers-raleigh-20270108-1000",
@@ -2495,13 +2517,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-raleigh-20270108-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Prep and Serving",
-      "description": "Help with meal prep, serving, and cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-raleigh-20270108-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Service",
+      "description": "Help with meal prep and serving dinner, then assist with cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -2517,17 +2539,17 @@
       "contactPhone": "919-390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "crosstrail-community-church-care-pantry-care-pantry-volunteer-shift-chapel-hill-20270109-1045",
       "name": "CrossTrail Community Church - Care Pantry: Care Pantry Volunteer Shift",
-      "description": "Volunteer to help distribute free groceries at the Care Pantry operated in partnership with Hillside Church, Durham Food Bank, and Wegman’s grocery store. Shifts are about two hours long with on-the-job training.",
+      "description": "Volunteer to help distribute free groceries at the Care Pantry, operated in partnership with Hillside Church, Durham Food Bank, and Wegman’s grocery store. Shifts are about two hours long and training is on the job.",
       "type": "pantry",
       "address": "201 Culbreth Rd., Chapel Hill",
       "lat": 35.8924,
@@ -2543,12 +2565,36 @@
       "contactPhone": "",
       "website": "https://www.crosstrailchurch.com/care-pantry",
       "notes": "",
-      "seriesId": "crosstrail-community-church-care-pantry-care-pantry-volunteer-shift-saturday-2-10-45-12-00",
-      "recurrenceSummary": "Every other Saturday · 10:45 AM-12 PM",
+      "seriesId": "crosstrail-community-church-care-pantry-care-pantry-volunteer-shift-saturday-1-10-45-12-00",
+      "recurrenceSummary": "Every Saturday · 10:45 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.crosstrailchurch.com/care-pantry",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website"
+    },
+    {
+      "id": "humane-society-of-charlotte-pet-food-bank-delivery-charlotte-20270110-0930",
+      "name": "Humane Society of Charlotte: Pet Food Bank Delivery",
+      "description": "Directly delivering pet food and supplies to homes for those in need in our Charlotte community. Deliveries occur every Sunday starting at 9:30am, and depending on how many stops on the route can last a couple of hours. Volunteers meet at the shelter at a set time (9:30am or 10:15am) and load up vehicles with pet food and supplies needed for each stop.",
+      "type": "delivery",
+      "address": "1348 Parker Drive Charlotte, NC 28208",
+      "lat": 35.2206,
+      "lng": -80.8796,
+      "city": "Charlotte",
+      "scheduleSummary": "Sunday, January 10 · 9:30 AM – 11:30 AM",
+      "scheduleStart": "2027-01-10T09:30:00-05:00",
+      "scheduleEnd": "2027-01-10T11:30:00-05:00",
+      "timeOfDay": "morning",
+      "dayType": "weekend",
+      "contactName": "",
+      "contactEmail": "petfoodbank@humanecharlotte.org",
+      "contactPhone": "",
+      "website": "https://humanecharlotte.galaxydigital.com/need/detail/?need_id=609569",
+      "notes": "",
+      "source": "auto",
+      "sourceUrl": "https://humanecharlotte.galaxydigital.com/need/detail/?need_id=609569",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Org website"
     },
     {
       "id": "meals-on-wheels-wake-county-volunteer-meal-delivery-drivers-raleigh-20270111-1000",
@@ -2573,8 +2619,8 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry"
     },
     {
       "id": "catholic-charities-diocese-of-charlotte-packers-winston-salem-20270111-1300",
@@ -2599,13 +2645,13 @@
       "recurrenceSummary": "Monday, Tuesday, Thursday · 1 PM-3:30 PM",
       "source": "auto",
       "sourceUrl": "https://ccdoc.org/volunteer-in-winston-salem",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-raleigh-20270111-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Prep and Serving",
-      "description": "Help with meal prep, serving, and cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-raleigh-20270111-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Service",
+      "description": "Help with meal prep and serving dinner, then assist with cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -2621,12 +2667,12 @@
       "contactPhone": "919-390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20270112-0830",
@@ -2651,8 +2697,8 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "meals-on-wheels-wake-county-volunteer-meal-delivery-drivers-raleigh-20270112-1000",
@@ -2677,8 +2723,8 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry"
     },
     {
       "id": "catholic-charities-diocese-of-charlotte-packers-winston-salem-20270112-1300",
@@ -2703,13 +2749,13 @@
       "recurrenceSummary": "Monday, Tuesday, Thursday · 1 PM-3:30 PM",
       "source": "auto",
       "sourceUrl": "https://ccdoc.org/volunteer-in-winston-salem",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-raleigh-20270112-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Prep and Serving",
-      "description": "Help with meal prep, serving, and cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-raleigh-20270112-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Service",
+      "description": "Help with meal prep and serving dinner, then assist with cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -2725,12 +2771,12 @@
       "contactPhone": "919-390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20270113-0830",
@@ -2755,8 +2801,8 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "meals-on-wheels-wake-county-volunteer-meal-delivery-drivers-raleigh-20270113-1000",
@@ -2781,13 +2827,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20270113-1300",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts are 3 hours long.",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -2807,13 +2853,13 @@
       "recurrenceSummary": "Tuesday-Friday · 1-4 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-raleigh-20270113-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Prep and Serving",
-      "description": "Help with meal prep, serving, and cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-raleigh-20270113-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Service",
+      "description": "Help with meal prep and serving dinner, then assist with cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -2829,12 +2875,12 @@
       "contactPhone": "919-390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20270114-0830",
@@ -2859,13 +2905,13 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20270114-0900",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts are 3 hours long.",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -2885,7 +2931,7 @@
       "recurrenceSummary": "Tuesday-Friday · 9 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -2911,8 +2957,8 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry"
     },
     {
       "id": "pdy-f-community-garden-food-distribution-food-distribution-volunteer-greensboro-20270114-1100",
@@ -2937,8 +2983,8 @@
       "recurrenceSummary": "Every Thursday · 11 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.pdyfcommunitygarden.org/about",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source"
     },
     {
       "id": "catholic-charities-diocese-of-charlotte-packers-winston-salem-20270114-1300",
@@ -2963,13 +3009,13 @@
       "recurrenceSummary": "Monday, Tuesday, Thursday · 1 PM-3:30 PM",
       "source": "auto",
       "sourceUrl": "https://ccdoc.org/volunteer-in-winston-salem",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20270114-1300",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts are 3 hours long.",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -2989,7 +3035,7 @@
       "recurrenceSummary": "Tuesday-Friday · 1-4 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -3015,13 +3061,13 @@
       "recurrenceSummary": "Every Thursday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://www.firstonthird.org/good-shepherd-ministries/",
-      "verifiedAt": "2026-12-18T16:13:36.785Z",
-      "verifiedVia": "Org website · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-raleigh-20270114-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Prep and Serving",
-      "description": "Help with meal prep, serving, and cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-raleigh-20270114-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Service",
+      "description": "Help with meal prep and serving dinner, then assist with cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -3037,17 +3083,17 @@
       "contactPhone": "919-390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20270115-0900",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts are 3 hours long.",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -3067,7 +3113,7 @@
       "recurrenceSummary": "Tuesday-Friday · 9 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -3093,8 +3139,8 @@
       "recurrenceSummary": "Every Friday · 9:30 AM-11:30 AM",
       "source": "auto",
       "sourceUrl": "https://ccdoc.org/volunteer-in-winston-salem",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source"
     },
     {
       "id": "meals-on-wheels-wake-county-volunteer-meal-delivery-drivers-raleigh-20270115-1000",
@@ -3119,13 +3165,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-raleigh-20270115-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Prep and Serving",
-      "description": "Help with meal prep, serving, and cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-raleigh-20270115-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Service",
+      "description": "Help with meal prep and serving dinner, then assist with cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -3141,12 +3187,86 @@
       "contactPhone": "919-390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
+    },
+    {
+      "id": "crosstrail-community-church-care-pantry-care-pantry-volunteer-shift-chapel-hill-20270116-1045",
+      "name": "CrossTrail Community Church - Care Pantry: Care Pantry Volunteer Shift",
+      "description": "Volunteer to help distribute free groceries at the Care Pantry, operated in partnership with Hillside Church, Durham Food Bank, and Wegman’s grocery store. Shifts are about two hours long and training is on the job.",
+      "type": "pantry",
+      "address": "201 Culbreth Rd., Chapel Hill",
+      "lat": 35.8924,
+      "lng": -79.0622,
+      "city": "Chapel Hill",
+      "scheduleSummary": "Saturday, January 16 · 10:45 AM – 12:00 PM",
+      "scheduleStart": "2027-01-16T10:45:00-05:00",
+      "scheduleEnd": "2027-01-16T12:00:00-05:00",
+      "timeOfDay": "morning",
+      "dayType": "weekend",
+      "contactName": "",
+      "contactEmail": "info@crosstrailchurch.com",
+      "contactPhone": "",
+      "website": "https://www.crosstrailchurch.com/care-pantry",
+      "notes": "",
+      "seriesId": "crosstrail-community-church-care-pantry-care-pantry-volunteer-shift-saturday-1-10-45-12-00",
+      "recurrenceSummary": "Every Saturday · 10:45 AM-12 PM",
+      "source": "auto",
+      "sourceUrl": "https://www.crosstrailchurch.com/care-pantry",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website"
+    },
+    {
+      "id": "humane-society-of-charlotte-pet-food-bank-delivery-charlotte-20270117-0930",
+      "name": "Humane Society of Charlotte: Pet Food Bank Delivery",
+      "description": "Directly delivering pet food and supplies to homes for those in need in our Charlotte community. Deliveries occur every Sunday starting at 9:30am, and depending on how many stops on the route can last a couple of hours. Volunteers meet at the shelter at a set time (9:30am or 10:15am) and load up vehicles with pet food and supplies needed for each stop.",
+      "type": "delivery",
+      "address": "1348 Parker Drive Charlotte, NC 28208",
+      "lat": 35.2206,
+      "lng": -80.8796,
+      "city": "Charlotte",
+      "scheduleSummary": "Sunday, January 17 · 9:30 AM – 11:30 AM",
+      "scheduleStart": "2027-01-17T09:30:00-05:00",
+      "scheduleEnd": "2027-01-17T11:30:00-05:00",
+      "timeOfDay": "morning",
+      "dayType": "weekend",
+      "contactName": "",
+      "contactEmail": "petfoodbank@humanecharlotte.org",
+      "contactPhone": "",
+      "website": "https://humanecharlotte.galaxydigital.com/need/detail/?need_id=609569",
+      "notes": "",
+      "source": "auto",
+      "sourceUrl": "https://humanecharlotte.galaxydigital.com/need/detail/?need_id=609569",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Org website"
+    },
+    {
+      "id": "humane-society-of-charlotte-pet-food-bank-delivery-charlotte-20270117-1015",
+      "name": "Humane Society of Charlotte: Pet Food Bank Delivery",
+      "description": "Directly delivering pet food and supplies to homes for those in need in our Charlotte community. Deliveries occur every Sunday starting at 9:30am, and depending on how many stops on the route can last a couple of hours. Volunteers meet at the shelter at a set time (9:30am or 10:15am) and load up vehicles with pet food and supplies needed for each stop.",
+      "type": "delivery",
+      "address": "1348 Parker Drive Charlotte, NC 28208",
+      "lat": 35.2206,
+      "lng": -80.8796,
+      "city": "Charlotte",
+      "scheduleSummary": "Sunday, January 17 · 10:15 AM – 12:15 PM",
+      "scheduleStart": "2027-01-17T10:15:00-05:00",
+      "scheduleEnd": "2027-01-17T12:15:00-05:00",
+      "timeOfDay": "morning",
+      "dayType": "weekend",
+      "contactName": "",
+      "contactEmail": "petfoodbank@humanecharlotte.org",
+      "contactPhone": "",
+      "website": "https://humanecharlotte.galaxydigital.com/need/detail/?need_id=609569",
+      "notes": "",
+      "source": "auto",
+      "sourceUrl": "https://humanecharlotte.galaxydigital.com/need/detail/?need_id=609569",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Org website"
     },
     {
       "id": "meals-on-wheels-wake-county-volunteer-meal-delivery-drivers-raleigh-20270118-1000",
@@ -3171,8 +3291,8 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry"
     },
     {
       "id": "catholic-charities-diocese-of-charlotte-packers-winston-salem-20270118-1300",
@@ -3197,13 +3317,13 @@
       "recurrenceSummary": "Monday, Tuesday, Thursday · 1 PM-3:30 PM",
       "source": "auto",
       "sourceUrl": "https://ccdoc.org/volunteer-in-winston-salem",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-raleigh-20270118-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Prep and Serving",
-      "description": "Help with meal prep, serving, and cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-raleigh-20270118-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Service",
+      "description": "Help with meal prep and serving dinner, then assist with cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -3219,12 +3339,12 @@
       "contactPhone": "919-390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20270119-0830",
@@ -3249,13 +3369,13 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20270119-0900",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts are 3 hours long.",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -3275,7 +3395,7 @@
       "recurrenceSummary": "Tuesday-Friday · 9 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -3301,8 +3421,8 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Nonprofit registry · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry"
     },
     {
       "id": "catholic-charities-diocese-of-charlotte-packers-winston-salem-20270119-1300",
@@ -3327,13 +3447,39 @@
       "recurrenceSummary": "Monday, Tuesday, Thursday · 1 PM-3:30 PM",
       "source": "auto",
       "sourceUrl": "https://ccdoc.org/volunteer-in-winston-salem",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source"
     },
     {
-      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-raleigh-20270119-1630",
-      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Prep and Serving",
-      "description": "Help with meal prep, serving, and cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
+      "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20270119-1300",
+      "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
+      "type": "packing",
+      "address": "500-B Spratt Street, Charlotte, NC 28206",
+      "lat": 35.2394,
+      "lng": -80.8379,
+      "city": "Charlotte",
+      "scheduleSummary": "Tuesday, January 19 · 1:00 PM – 4:00 PM",
+      "scheduleStart": "2027-01-19T13:00:00-05:00",
+      "scheduleEnd": "2027-01-19T16:00:00-05:00",
+      "timeOfDay": "afternoon",
+      "dayType": "weekday",
+      "contactName": "Betsy Van Dyne",
+      "contactEmail": "bvandyne@secondharvestmetrolina.org",
+      "contactPhone": "704-805-1712",
+      "website": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
+      "notes": "",
+      "seriesId": "second-harvest-food-bank-of-metrolina-volunteer-shift-tuesday-wednesday-thursday-friday-1-13-00-16-00",
+      "recurrenceSummary": "Tuesday-Friday · 1-4 PM",
+      "source": "auto",
+      "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Org website"
+    },
+    {
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-raleigh-20270119-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Service",
+      "description": "Help with meal prep and serving dinner, then assist with cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
       "type": "meal-service",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -3349,12 +3495,238 @@
       "contactPhone": "919-390-6732",
       "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
       "notes": "",
-      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-prep-and-serving-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
       "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources · Partner directory"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
+    },
+    {
+      "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20270120-0830",
+      "name": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
+      "description": "Help with heavy lifting tasks in the kitchen for an hour or two on truck delivery days.",
+      "type": "pantry",
+      "address": "1863 Capital Blvd., Raleigh",
+      "lat": 35.804,
+      "lng": -78.6182,
+      "city": "Raleigh",
+      "scheduleSummary": "Wednesday, January 20 · 8:30 AM – 11:00 AM",
+      "scheduleStart": "2027-01-20T08:30:00-05:00",
+      "scheduleEnd": "2027-01-20T11:00:00-05:00",
+      "timeOfDay": "morning",
+      "dayType": "weekday",
+      "contactName": "Rosemary Weber",
+      "contactEmail": "rosemary.weber@uss.salvationarmy.org",
+      "contactPhone": "919-390-6732",
+      "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
+      "notes": "",
+      "seriesId": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-tuesday-wednesday-thursday-1-08-30-11-00",
+      "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
+      "source": "auto",
+      "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
+    },
+    {
+      "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20270120-0900",
+      "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
+      "type": "packing",
+      "address": "500-B Spratt Street, Charlotte, NC 28206",
+      "lat": 35.2394,
+      "lng": -80.8379,
+      "city": "Charlotte",
+      "scheduleSummary": "Wednesday, January 20 · 9:00 AM – 12:00 PM",
+      "scheduleStart": "2027-01-20T09:00:00-05:00",
+      "scheduleEnd": "2027-01-20T12:00:00-05:00",
+      "timeOfDay": "morning",
+      "dayType": "weekday",
+      "contactName": "Betsy Van Dyne",
+      "contactEmail": "bvandyne@secondharvestmetrolina.org",
+      "contactPhone": "704-805-1712",
+      "website": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
+      "notes": "",
+      "seriesId": "second-harvest-food-bank-of-metrolina-volunteer-shift-tuesday-wednesday-thursday-friday-1-09-00-12-00",
+      "recurrenceSummary": "Tuesday-Friday · 9 AM-12 PM",
+      "source": "auto",
+      "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Org website"
+    },
+    {
+      "id": "meals-on-wheels-wake-county-volunteer-meal-delivery-drivers-raleigh-20270120-1000",
+      "name": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
+      "description": "Meals on Wheels volunteers deliver hot meals to homebound seniors between the hours of 10:00 a.m. and 12:30 p.m. Monday through Friday. Each route has about 8 to 12 stops and takes approximately 60 to 90 minutes to complete. Volunteers pick-up the meals in thermal bags and coolers at one of our 11 convenient pick-up locations located throughout Wake County. From there they make the deliveries. Each route comes with complete, turn by turn directions to each stop.",
+      "type": "meal-service",
+      "address": "1001 Blair Dr Suite 100, Raleigh, NC 27603",
+      "lat": 35.7703,
+      "lng": -78.6652,
+      "city": "Raleigh",
+      "scheduleSummary": "Wednesday, January 20 · 10:00 AM – 12:30 PM",
+      "scheduleStart": "2027-01-20T10:00:00-05:00",
+      "scheduleEnd": "2027-01-20T12:30:00-05:00",
+      "timeOfDay": "morning",
+      "dayType": "weekday",
+      "contactName": "Jill Straight",
+      "contactEmail": "volunteer@wakemow.org",
+      "contactPhone": "(919) 256-3896",
+      "website": "https://www.wakemow.org",
+      "notes": "",
+      "seriesId": "meals-on-wheels-wake-county-volunteer-meal-delivery-drivers-monday-tuesday-wednesday-thursday-friday-1-10-00-12-30",
+      "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
+      "source": "auto",
+      "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry"
+    },
+    {
+      "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20270120-1300",
+      "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
+      "type": "packing",
+      "address": "500-B Spratt Street, Charlotte, NC 28206",
+      "lat": 35.2394,
+      "lng": -80.8379,
+      "city": "Charlotte",
+      "scheduleSummary": "Wednesday, January 20 · 1:00 PM – 4:00 PM",
+      "scheduleStart": "2027-01-20T13:00:00-05:00",
+      "scheduleEnd": "2027-01-20T16:00:00-05:00",
+      "timeOfDay": "afternoon",
+      "dayType": "weekday",
+      "contactName": "Betsy Van Dyne",
+      "contactEmail": "bvandyne@secondharvestmetrolina.org",
+      "contactPhone": "704-805-1712",
+      "website": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
+      "notes": "",
+      "seriesId": "second-harvest-food-bank-of-metrolina-volunteer-shift-tuesday-wednesday-thursday-friday-1-13-00-16-00",
+      "recurrenceSummary": "Tuesday-Friday · 1-4 PM",
+      "source": "auto",
+      "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Org website"
+    },
+    {
+      "id": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-raleigh-20270120-1630",
+      "name": "Salvation Army - Wake County Center of Hope: Community Kitchen Meal Service",
+      "description": "Help with meal prep and serving dinner, then assist with cleaning tasks Monday-Friday 4:30 p.m. - 7:00 p.m.",
+      "type": "meal-service",
+      "address": "1863 Capital Blvd., Raleigh",
+      "lat": 35.804,
+      "lng": -78.6182,
+      "city": "Raleigh",
+      "scheduleSummary": "Wednesday, January 20 · 4:30 PM – 7:00 PM",
+      "scheduleStart": "2027-01-20T16:30:00-05:00",
+      "scheduleEnd": "2027-01-20T19:00:00-05:00",
+      "timeOfDay": "afternoon",
+      "dayType": "weekday",
+      "contactName": "Rosemary Weber",
+      "contactEmail": "rosemary.weber@uss.salvationarmy.org",
+      "contactPhone": "919-390-6732",
+      "website": "https://southernusa.salvationarmy.org/wake/volunteer/",
+      "notes": "",
+      "seriesId": "salvation-army-wake-county-center-of-hope-community-kitchen-meal-service-monday-tuesday-wednesday-thursday-friday-1-16-30-19-00",
+      "recurrenceSummary": "Every weekday · 4:30 PM-7 PM",
+      "source": "auto",
+      "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source · Partner directory"
+    },
+    {
+      "id": "humane-society-of-charlotte-pet-food-bank-delivery-charlotte-20270124-0930",
+      "name": "Humane Society of Charlotte: Pet Food Bank Delivery",
+      "description": "Directly delivering pet food and supplies to homes for those in need in our Charlotte community. Deliveries occur every Sunday starting at 9:30am, and depending on how many stops on the route can last a couple of hours. Volunteers meet at the shelter at a set time (9:30am or 10:15am) and load up vehicles with pet food and supplies needed for each stop.",
+      "type": "delivery",
+      "address": "1348 Parker Drive Charlotte, NC 28208",
+      "lat": 35.2206,
+      "lng": -80.8796,
+      "city": "Charlotte",
+      "scheduleSummary": "Sunday, January 24 · 9:30 AM – 11:30 AM",
+      "scheduleStart": "2027-01-24T09:30:00-05:00",
+      "scheduleEnd": "2027-01-24T11:30:00-05:00",
+      "timeOfDay": "morning",
+      "dayType": "weekend",
+      "contactName": "",
+      "contactEmail": "petfoodbank@humanecharlotte.org",
+      "contactPhone": "",
+      "website": "https://humanecharlotte.galaxydigital.com/need/detail/?need_id=609569",
+      "notes": "",
+      "source": "auto",
+      "sourceUrl": "https://humanecharlotte.galaxydigital.com/need/detail/?need_id=609569",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Org website"
+    },
+    {
+      "id": "humane-society-of-charlotte-pet-food-bank-delivery-charlotte-20270124-1015",
+      "name": "Humane Society of Charlotte: Pet Food Bank Delivery",
+      "description": "Directly delivering pet food and supplies to homes for those in need in our Charlotte community. Deliveries occur every Sunday starting at 9:30am, and depending on how many stops on the route can last a couple of hours. Volunteers meet at the shelter at a set time (9:30am or 10:15am) and load up vehicles with pet food and supplies needed for each stop.",
+      "type": "delivery",
+      "address": "1348 Parker Drive Charlotte, NC 28208",
+      "lat": 35.2206,
+      "lng": -80.8796,
+      "city": "Charlotte",
+      "scheduleSummary": "Sunday, January 24 · 10:15 AM – 12:15 PM",
+      "scheduleStart": "2027-01-24T10:15:00-05:00",
+      "scheduleEnd": "2027-01-24T12:15:00-05:00",
+      "timeOfDay": "morning",
+      "dayType": "weekend",
+      "contactName": "",
+      "contactEmail": "petfoodbank@humanecharlotte.org",
+      "contactPhone": "",
+      "website": "https://humanecharlotte.galaxydigital.com/need/detail/?need_id=609569",
+      "notes": "",
+      "source": "auto",
+      "sourceUrl": "https://humanecharlotte.galaxydigital.com/need/detail/?need_id=609569",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Org website"
+    },
+    {
+      "id": "humane-society-of-charlotte-pet-food-bank-delivery-charlotte-20270131-0930",
+      "name": "Humane Society of Charlotte: Pet Food Bank Delivery",
+      "description": "Directly delivering pet food and supplies to homes for those in need in our Charlotte community. Deliveries occur every Sunday starting at 9:30am, and depending on how many stops on the route can last a couple of hours. Volunteers meet at the shelter at a set time (9:30am or 10:15am) and load up vehicles with pet food and supplies needed for each stop.",
+      "type": "delivery",
+      "address": "1348 Parker Drive Charlotte, NC 28208",
+      "lat": 35.2206,
+      "lng": -80.8796,
+      "city": "Charlotte",
+      "scheduleSummary": "Sunday, January 31 · 9:30 AM – 11:30 AM",
+      "scheduleStart": "2027-01-31T09:30:00-05:00",
+      "scheduleEnd": "2027-01-31T11:30:00-05:00",
+      "timeOfDay": "morning",
+      "dayType": "weekend",
+      "contactName": "",
+      "contactEmail": "petfoodbank@humanecharlotte.org",
+      "contactPhone": "",
+      "website": "https://humanecharlotte.galaxydigital.com/need/detail/?need_id=609569",
+      "notes": "",
+      "source": "auto",
+      "sourceUrl": "https://humanecharlotte.galaxydigital.com/need/detail/?need_id=609569",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Org website"
+    },
+    {
+      "id": "humane-society-of-charlotte-pet-food-bank-delivery-charlotte-20270131-1015",
+      "name": "Humane Society of Charlotte: Pet Food Bank Delivery",
+      "description": "Directly delivering pet food and supplies to homes for those in need in our Charlotte community. Deliveries occur every Sunday starting at 9:30am, and depending on how many stops on the route can last a couple of hours. Volunteers meet at the shelter at a set time (9:30am or 10:15am) and load up vehicles with pet food and supplies needed for each stop.",
+      "type": "delivery",
+      "address": "1348 Parker Drive Charlotte, NC 28208",
+      "lat": 35.2206,
+      "lng": -80.8796,
+      "city": "Charlotte",
+      "scheduleSummary": "Sunday, January 31 · 10:15 AM – 12:15 PM",
+      "scheduleStart": "2027-01-31T10:15:00-05:00",
+      "scheduleEnd": "2027-01-31T12:15:00-05:00",
+      "timeOfDay": "morning",
+      "dayType": "weekend",
+      "contactName": "",
+      "contactEmail": "petfoodbank@humanecharlotte.org",
+      "contactPhone": "",
+      "website": "https://humanecharlotte.galaxydigital.com/need/detail/?need_id=609569",
+      "notes": "",
+      "source": "auto",
+      "sourceUrl": "https://humanecharlotte.galaxydigital.com/need/detail/?need_id=609569",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Nonprofit registry · Org website"
     },
     {
       "id": "catholic-charities-diocese-of-charlotte-food-collection-winston-salem-ongoing",
@@ -3377,13 +3749,13 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://ccdoc.org/volunteer-in-winston-salem",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
-      "verifiedVia": "Org website · 2 independent sources"
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
+      "verifiedVia": "Org website · 1 independent source"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-kids-backpack-packing-charlotte-ongoing",
       "name": "Second Harvest Food Bank of Metrolina: Kids Backpack Packing",
-      "description": "Youth ages 6-12 years old can volunteer once a month for Kids Backpack packing with their parents. Everyone volunteering must have a profile and be on the waitlist.",
+      "description": "Youth ages 6-12 years old can volunteer once a month for Kids Backpack packing with their parents. Everyone volunteering must have a profile and be on the waitlist. Volunteer Coordinator will contact when availability opens.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -3401,7 +3773,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-20T15:45:06.942Z",
+      "verifiedAt": "2026-12-21T19:56:16.042Z",
       "verifiedVia": "Nonprofit registry · Org website"
     }
   ]
