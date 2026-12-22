@@ -23,6 +23,7 @@ import { checkRedFlags } from './validate.mjs';
 import { milesBetween, tokenSetRatio } from './limits.mjs';
 import { cleanText, createGeocoder, createHttp, hostOf, nyDateString, nyParts, slugify } from './lib.mjs';
 import { openaiKey, openaiMessages } from './openai.mjs';
+import { STATE, STATE_NAME, TIMEZONE } from './region.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, '..', '..');
@@ -122,7 +123,7 @@ export function websiteScore({ listingUrl, orgWebsite, homepageHtml = '', volunt
 }
 
 export function addressScore(geo, { propublicaCity = '', directory = null } = {}) {
-  if (!geo || geo.state !== 'NC') return { id: 'address', label: 'Address sanity', passed: false, points: 0, detail: 'address is not in North Carolina' };
+  if (!geo || geo.state !== STATE) return { id: 'address', label: 'Address sanity', passed: false, points: 0, detail: `address is not in ${STATE_NAME}` };
   if (propublicaCity && slugify(geo.city) === slugify(propublicaCity)) {
     return { id: 'address', label: 'Address sanity', passed: true, points: 10, detail: geo.city };
   }
@@ -160,7 +161,7 @@ export function buildChecks(input) {
     ? { id: 'nonprofit', label: 'Registered nonprofit', passed: true, points: 30, detail: 'government or school domain' }
     : hit
       ? { id: 'nonprofit', label: 'Registered nonprofit', passed: true, points: 30, detail: `EIN ${hit.ein}`.trim(), ein: hit.ein }
-      : { id: 'nonprofit', label: 'Registered nonprofit', passed: false, points: 0, detail: 'no ProPublica match in North Carolina' };
+      : { id: 'nonprofit', label: 'Registered nonprofit', passed: false, points: 0, detail: `no ProPublica match in ${STATE_NAME}` };
   const directory = findDirectoryHit(input.orgName, input.geo, input.directories);
   const checks = [
     nonprofit,
@@ -397,8 +398,8 @@ async function liveMentions(source, { fetchImpl, apiKey, cacheDir, now, usage })
       model: 'claude-haiku-4-5',
       max_tokens: 400,
       temperature: 0,
-      messages: [{ role: 'user', content: `Search for independent pages, not the organization's own site, that mention "${source.orgName}" ${source.discovered?.city || ''} NC volunteer. Reply with the urls you found, one per line.` }],
-      tools: [{ type: 'web_search_20250305', name: 'web_search', max_uses: 1, user_location: { type: 'approximate', region: 'North Carolina', country: 'US', timezone: 'America/New_York' } }],
+      messages: [{ role: 'user', content: `Search for independent pages, not the organization's own site, that mention "${source.orgName}" ${source.discovered?.city || ''} ${STATE} volunteer. Reply with the urls you found, one per line.` }],
+      tools: [{ type: 'web_search_20250305', name: 'web_search', max_uses: 1, user_location: { type: 'approximate', region: STATE_NAME, country: 'US', timezone: TIMEZONE } }],
     },
     fetchImpl,
     apiKey,
@@ -451,7 +452,7 @@ async function defaultPropublica(name, { fetchImpl, cacheDir, now }) {
   const key = `propublica:${slugify(name)}`;
   const hit = cacheRead(cacheDir, key, now);
   if (hit) return hit;
-  const url = `${PROPUBLICA_URL}?q=${encodeURIComponent(name)}&state%5Bid%5D=NC`;
+  const url = `${PROPUBLICA_URL}?q=${encodeURIComponent(name)}&state%5Bid%5D=${STATE}`;
   const res = await fetchImpl(url, { headers: { accept: 'application/json' }, signal: AbortSignal.timeout(20000) });
   if (!res.ok) throw new Error(`ProPublica HTTP ${res.status}`);
   const body = await res.json();

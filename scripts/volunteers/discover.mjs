@@ -29,6 +29,7 @@ import { createRenderer } from './render.mjs';
 import { lostTrustedSources } from './verify-org.mjs';
 import { PATHS as RUN_PATHS, readJson, writeJson } from './run.mjs';
 import { openaiKey, openaiMessages, openaiModel } from './openai.mjs';
+import { STATE, STATE_NAME } from './region.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 export const PATHS = {
@@ -68,15 +69,15 @@ export const CATEGORIES = [
   'community fridge volunteer',
 ];
 export const PLATFORM_QUERIES = [
-  'site:galaxydigital.com North Carolina volunteer shifts',
-  'site:cervistech.com/acts/webreg North Carolina food bank volunteer',
-  'site:volunteerhub.com North Carolina food pantry volunteer',
-  'site:signupgenius.com North Carolina soup kitchen volunteer',
-  'site:volunteermatters.org North Carolina food volunteer',
-  'site:justserve.org North Carolina food pantry',
-  'site:idealist.org North Carolina volunteer food bank',
-  'site:volunteermatch.org North Carolina food volunteer',
-  'HandsOn North Carolina food pantry volunteer shifts',
+  `site:galaxydigital.com ${STATE_NAME} volunteer shifts`,
+  `site:cervistech.com/acts/webreg ${STATE_NAME} food bank volunteer`,
+  `site:volunteerhub.com ${STATE_NAME} food pantry volunteer`,
+  `site:signupgenius.com ${STATE_NAME} soup kitchen volunteer`,
+  `site:volunteermatters.org ${STATE_NAME} food volunteer`,
+  `site:justserve.org ${STATE_NAME} food pantry`,
+  `site:idealist.org ${STATE_NAME} volunteer food bank`,
+  `site:volunteermatch.org ${STATE_NAME} food volunteer`,
+  `HandsOn ${STATE_NAME} food pantry volunteer shifts`,
 ];
 
 /** Rotate cities, categories, and platform queries by New York weekday. */
@@ -116,7 +117,7 @@ export function openWebQueries(now) {
   const { cities } = querySetFor(now);
   const lines = [];
   for (const city of cities) {
-    lines.push(`volunteer opportunities ${city} NC`);
+    lines.push(`volunteer opportunities ${city} ${STATE}`);
     lines.push(`food pantry volunteer ${city} NC`);
     lines.push(`free clinic volunteer ${city} NC`);
     lines.push(`community garden volunteer ${city} NC`);

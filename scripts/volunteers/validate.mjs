@@ -5,6 +5,7 @@
  */
 import { z } from 'zod';
 import { DAY_TYPES, TIMES_OF_DAY, TYPES, cleanText, hostOf, parseDateTime, slugify } from './lib.mjs';
+import { STATE, STATE_NAME } from './region.mjs';
 
 export const WINDOW_DAYS = 60;
 export const MAX_HOURS = 12;
@@ -60,7 +61,7 @@ export function checkSchedule(item, raw, now) {
 /** geo is the Census result ({ state, lat, lng, city }) or null for no match. */
 export function checkNorthCarolina(geo) {
   if (!geo) return 'address did not geocode (US Census, no match)';
-  if (geo.state !== 'NC') return `address geocodes outside North Carolina (${geo.state || 'unknown state'})`;
+  if (geo.state !== STATE) return `address geocodes outside ${STATE_NAME} (${geo.state || 'unknown state'})`;
   return null;
 }
 

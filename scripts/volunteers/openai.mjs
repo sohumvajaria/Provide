@@ -10,6 +10,7 @@
  * OPENAI_MODEL picks the model (default below). Web search uses OpenAI's
  * built-in web_search tool, capped per call with max_tool_calls.
  */
+import { STATE_NAME, TIMEZONE } from './region.mjs';
 
 export const OPENAI_URL = 'https://api.openai.com/v1/responses';
 export const DEFAULT_OPENAI_MODEL = 'gpt-4.1-mini';
@@ -47,7 +48,7 @@ export function toResponsesRequest(body, model = openaiModel()) {
     out.tools = [
       {
         type: 'web_search',
-        user_location: { type: 'approximate', country: loc.country || 'US', region: loc.region || 'North Carolina', timezone: loc.timezone || 'America/New_York' },
+        user_location: { type: 'approximate', country: loc.country || 'US', region: loc.region || STATE_NAME, timezone: loc.timezone || TIMEZONE },
       },
     ];
     out.max_tool_calls = search.max_uses || 1;

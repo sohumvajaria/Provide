@@ -246,4 +246,4 @@ Contact: https://provide-nc.org/contact-us.html
 
 ## License
 
-This repository does not yet include a license file. `package.json` declares ISC.
+ISC. See `LICENSE`.
