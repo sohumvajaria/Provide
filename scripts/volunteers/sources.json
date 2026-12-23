@@ -1798,5 +1798,340 @@
       "checkedAt": "2026-12-21T19:49:03.593Z",
       "ein": "561352593"
     }
+  },
+  {
+    "id": "blessed-table-food-pantry-greensboro",
+    "orgName": "Blessed Table Food Pantry",
+    "url": "https://www.blessedtable.org/volunteer-opportunities/greensboro-nc",
+    "orgWebsite": "https://www.blessedtable.org",
+    "adapter": "html-llm",
+    "trusted": false,
+    "defaultType": "pantry",
+    "defaultAddress": "",
+    "defaultContactEmail": "ljam1410@msn.com",
+    "discovered": {
+      "at": "2026-12-23T17:15:03.823Z",
+      "by": "discover.mjs",
+      "platform": "other",
+      "city": "Greensboro",
+      "evidenceQuote": "Volunteering opportunities include assisting with food distribution, organizing donations, and helping with fund-raising events."
+    },
+    "verification": {
+      "score": 55,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": true,
+          "points": 30,
+          "detail": "EIN 204721282"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": true,
+          "points": 20,
+          "detail": "listing is on the org domain"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": false,
+          "points": 0,
+          "detail": "no independent domain"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": false,
+          "points": 0,
+          "detail": "not in a local directory within 1 mile"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "address is not in North Carolina"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": true,
+          "points": 5,
+          "detail": "Volunteering opportunities include assisting with food distribution, organizing donations, and helping with fund-raising events."
+        }
+      ],
+      "checkedAt": "2026-12-23T17:20:08.227Z",
+      "ein": "204721282"
+    }
+  },
+  {
+    "id": "senior-resources-of-guilford-greensboro",
+    "orgName": "Senior Resources of Guilford",
+    "url": "https://www.senior-resources-guilford.org/meals-wheels",
+    "orgWebsite": "https://www.senior-resources-guilford.org/",
+    "adapter": "html-llm",
+    "trusted": false,
+    "defaultType": "meal-service",
+    "defaultAddress": "",
+    "defaultContactEmail": "volcoord@senior-resources-guilford.org",
+    "discovered": {
+      "at": "2026-12-23T17:15:03.823Z",
+      "by": "discover.mjs",
+      "platform": "other",
+      "city": "Greensboro",
+      "evidenceQuote": "Deliveries generally take about an 1.5 hours Monday through Friday between the hours of 9:00 a.m. to 11:30 a.m."
+    },
+    "verification": {
+      "score": 55,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": true,
+          "points": 30,
+          "detail": "EIN 561181577"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": true,
+          "points": 20,
+          "detail": "listing is on the org domain"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": false,
+          "points": 0,
+          "detail": "no independent domain"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": false,
+          "points": 0,
+          "detail": "not in a local directory within 1 mile"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "address is not in North Carolina"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": true,
+          "points": 5,
+          "detail": "When volunteers come to the door with a hot meal Monday through Friday, the food and visit help these seniors stay healthy and independent longer."
+        }
+      ],
+      "checkedAt": "2026-12-23T17:20:08.227Z",
+      "ein": "561181577"
+    }
+  },
+  {
+    "id": "feednc-feednc-org",
+    "orgName": "FeedNC",
+    "url": "https://www.feednc.org/iwanttovolunteer",
+    "orgWebsite": "https://www.feednc.org/iwanttovolunteer",
+    "adapter": "html-llm",
+    "trusted": false,
+    "defaultType": "meal-service",
+    "defaultAddress": "2456 Charlotte Hwy, Mooresville NC 28117",
+    "defaultContactEmail": "",
+    "discovered": {
+      "at": "2026-12-23T17:15:03.823Z",
+      "by": "discover.mjs",
+      "platform": "other",
+      "city": null,
+      "evidenceQuote": "Volunteer opportunities are available for youth, adults, and groups!"
+    },
+    "verification": {
+      "score": 60,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": false,
+          "points": 0,
+          "detail": "no ProPublica match in North Carolina"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": true,
+          "points": 20,
+          "detail": "listing is on the org domain"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": true,
+          "points": 10,
+          "detail": "wsoctv.com"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": true,
+          "points": 15,
+          "detail": "FEEDNC"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": true,
+          "points": 10,
+          "detail": "0 mi from directory match"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": true,
+          "points": 5,
+          "detail": "Volunteer opportunities are available for youth, adults, and groups!"
+        }
+      ],
+      "checkedAt": "2026-12-23T17:20:08.227Z",
+      "ein": null
+    }
+  },
+  {
+    "id": "cabarrus-arts-council-concord",
+    "orgName": "Cabarrus Arts Council",
+    "url": "https://cabarrusartscouncil.org/get-involved/",
+    "orgWebsite": "https://cabarrusartscouncil.org",
+    "adapter": "html-llm",
+    "trusted": false,
+    "defaultType": "pantry",
+    "defaultAddress": "65 Union Street South, Concord, NC 28025",
+    "defaultContactEmail": "info@cabarrusartscouncil.org",
+    "discovered": {
+      "at": "2026-12-23T17:15:03.823Z",
+      "by": "discover.mjs",
+      "platform": "other",
+      "city": "Concord",
+      "evidenceQuote": "Volunteers are at the heart of the Cabarrus Arts Council. Their time, talents, and dedication make so much of our work possible, from welcoming guests and supporting performances to bringing community events, exhibitions, and arts education programs to life."
+    },
+    "verification": {
+      "score": 60,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": true,
+          "points": 30,
+          "detail": "EIN 561317473"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": true,
+          "points": 20,
+          "detail": "listing is on the org domain"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": false,
+          "points": 0,
+          "detail": "no independent domain"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": false,
+          "points": 0,
+          "detail": "not in a local directory within 1 mile"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": true,
+          "points": 10,
+          "detail": "Concord"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "Volunteers are at the heart of the Cabarrus Arts Council. Their time, talents, and dedication make so much of our work possible, from welcoming guests and supporting performances to bringing community events, exhibitions, and arts education programs to life."
+        }
+      ],
+      "checkedAt": "2026-12-23T17:20:08.227Z",
+      "ein": "561317473"
+    }
+  },
+  {
+    "id": "share-the-harvest-greensboro",
+    "orgName": "Share the Harvest",
+    "url": "https://www.sharetheharvestguilfordcounty.org/volunteer.html",
+    "orgWebsite": "https://www.sharetheharvestguilfordcounty.org",
+    "adapter": "html-llm",
+    "trusted": false,
+    "defaultType": "delivery",
+    "defaultAddress": "1806 Merritt Dr. Greensboro",
+    "defaultContactEmail": "sharetheharvestguilfordcounty@gmail.com",
+    "discovered": {
+      "at": "2026-12-23T17:15:03.823Z",
+      "by": "discover.mjs",
+      "platform": "other",
+      "city": "Greensboro",
+      "evidenceQuote": "Distribution Volunteers start at 9:00AM or earlier, each Tuesday (except the 1st Tuesday in July)"
+    },
+    "verification": {
+      "score": 60,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": true,
+          "points": 30,
+          "detail": "EIN 455467260"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": true,
+          "points": 20,
+          "detail": "listing is on the org domain"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": false,
+          "points": 0,
+          "detail": "no independent domain"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": false,
+          "points": 0,
+          "detail": "not in a local directory within 1 mile"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": true,
+          "points": 10,
+          "detail": "Greensboro"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "no food, water, or health mission"
+        }
+      ],
+      "checkedAt": "2026-12-23T17:20:08.227Z",
+      "ein": "455467260"
+    }
   }
 ]
