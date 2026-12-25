@@ -1,167 +1,11 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "note": "Manually verified volunteer opportunities. Add approved organizer submissions here after review.",
   "opportunities": [
     {
-      "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20261224-1300",
-      "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts include standing, bending and some light lifting (up to 20 pounds).",
-      "type": "packing",
-      "address": "500-B Spratt Street, Charlotte, NC 28206",
-      "lat": 35.2394,
-      "lng": -80.8379,
-      "city": "Charlotte",
-      "scheduleSummary": "Thursday, December 24 · 1:00 PM – 4:00 PM",
-      "scheduleStart": "2026-12-24T13:00:00-05:00",
-      "scheduleEnd": "2026-12-24T16:00:00-05:00",
-      "timeOfDay": "afternoon",
-      "dayType": "weekday",
-      "contactName": "Betsy Van Dyne",
-      "contactEmail": "bvandyne@secondharvestmetrolina.org",
-      "contactPhone": "704-805-1712",
-      "website": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "notes": "",
-      "seriesId": "second-harvest-food-bank-of-metrolina-volunteer-shift-tuesday-wednesday-thursday-friday-1-13-00-16-00",
-      "recurrenceSummary": "Tuesday-Friday · 1-4 PM",
-      "source": "auto",
-      "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
-      "verifiedVia": "Nonprofit registry · Org website"
-    },
-    {
-      "id": "first-presbyterian-church-good-shepherd-ministries-soup-kitchen-dinner-volunteer-wilmington-20261224-1630",
-      "name": "First Presbyterian Church - Good Shepherd Ministries: Soup Kitchen Dinner Volunteer",
-      "description": "Prepare and serve a healthy meal and greet participants as they come to dinner",
-      "type": "meal-service",
-      "address": "811 Martin St., Wilmington",
-      "lat": 34.2185,
-      "lng": -77.9371,
-      "city": "Wilmington",
-      "scheduleSummary": "Thursday, December 24 · 4:30 PM – 7:00 PM",
-      "scheduleStart": "2026-12-24T16:30:00-05:00",
-      "scheduleEnd": "2026-12-24T19:00:00-05:00",
-      "timeOfDay": "afternoon",
-      "dayType": "weekday",
-      "contactName": "George Scott",
-      "contactEmail": "ghscott2@gmail.com",
-      "contactPhone": "910.679.4338",
-      "website": "https://www.firstonthird.org/good-shepherd-ministries/",
-      "notes": "",
-      "seriesId": "first-presbyterian-church-good-shepherd-ministries-soup-kitchen-dinner-volunteer-thursday-1-16-30-19-00",
-      "recurrenceSummary": "Every Thursday · 4:30 PM-7 PM",
-      "source": "auto",
-      "sourceUrl": "https://www.firstonthird.org/good-shepherd-ministries/",
-      "verifiedAt": "2026-12-22T17:32:44.215Z",
-      "verifiedVia": "Org website"
-    },
-    {
-      "id": "samaritan-ministries-dinner-shift-winston-salem-20261224-1700",
-      "name": "Samaritan Ministries: Dinner Shift",
-      "description": "6-8 volunteers are needed to help serve dinner every day. Invite coworkers, friends, & family to experience volunteering at Samaritan during a night of service.",
-      "type": "meal-service",
-      "address": "414 E. Northwest Blvd., Winston-Salem, NC 27105",
-      "lat": 36.1106,
-      "lng": -80.2403,
-      "city": "Winston Salem",
-      "scheduleSummary": "Thursday, December 24 · 5:00 PM – 7:30 PM",
-      "scheduleStart": "2026-12-24T17:00:00-05:00",
-      "scheduleEnd": "2026-12-24T19:30:00-05:00",
-      "timeOfDay": "evening",
-      "dayType": "weekday",
-      "contactName": "",
-      "contactEmail": "volunteer@samaritanforsyth.org",
-      "contactPhone": "",
-      "website": "https://www.samaritanforsyth.org/volunteer/",
-      "notes": "",
-      "seriesId": "samaritan-ministries-dinner-shift-monday-tuesday-wednesday-thursday-friday-saturday-sunday-5-00-p-m-7-30-p-m",
-      "recurrenceSummary": "Every day · 5 PM-7:30 PM",
-      "source": "auto",
-      "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
-      "verifiedVia": "Nonprofit registry · Partner directory"
-    },
-    {
-      "id": "samaritan-ministries-grocery-store-pickup-winston-salem-20261225-0900",
-      "name": "Samaritan Ministries: Grocery Store Pickup",
-      "description": "Pick up donations from our partnered grocery stores in Winston-Salem, NC.",
-      "type": "delivery",
-      "address": "414 E. Northwest Blvd., Winston-Salem, NC 27105",
-      "lat": 36.1106,
-      "lng": -80.2403,
-      "city": "Winston Salem",
-      "scheduleSummary": "Friday, December 25 · 9:00 AM – 11:00 AM",
-      "scheduleStart": "2026-12-25T09:00:00-05:00",
-      "scheduleEnd": "2026-12-25T11:00:00-05:00",
-      "timeOfDay": "morning",
-      "dayType": "weekday",
-      "contactName": "",
-      "contactEmail": "volunteer@samaritanforsyth.org",
-      "contactPhone": "",
-      "website": "https://www.samaritanforsyth.org/volunteer/",
-      "notes": "Volunteers must be 18 and older to sign up",
-      "seriesId": "samaritan-ministries-grocery-store-pickup-monday-tuesday-wednesday-thursday-friday-9-00-a-m-11-00-a-m",
-      "recurrenceSummary": "Every weekday · 9-11 AM",
-      "source": "auto",
-      "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
-      "verifiedVia": "Nonprofit registry · Partner directory"
-    },
-    {
-      "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20261225-0900",
-      "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts include standing, bending and some light lifting (up to 20 pounds).",
-      "type": "packing",
-      "address": "500-B Spratt Street, Charlotte, NC 28206",
-      "lat": 35.2394,
-      "lng": -80.8379,
-      "city": "Charlotte",
-      "scheduleSummary": "Friday, December 25 · 9:00 AM – 12:00 PM",
-      "scheduleStart": "2026-12-25T09:00:00-05:00",
-      "scheduleEnd": "2026-12-25T12:00:00-05:00",
-      "timeOfDay": "morning",
-      "dayType": "weekday",
-      "contactName": "Betsy Van Dyne",
-      "contactEmail": "bvandyne@secondharvestmetrolina.org",
-      "contactPhone": "704-805-1712",
-      "website": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "notes": "",
-      "seriesId": "second-harvest-food-bank-of-metrolina-volunteer-shift-tuesday-wednesday-thursday-friday-1-09-00-12-00",
-      "recurrenceSummary": "Tuesday-Friday · 9 AM-12 PM",
-      "source": "auto",
-      "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
-      "verifiedVia": "Nonprofit registry · Org website"
-    },
-    {
-      "id": "meals-on-wheels-wake-county-volunteer-meal-delivery-drivers-raleigh-20261225-1000",
-      "name": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
-      "description": "Meals on Wheels volunteers deliver hot meals to homebound seniors between the hours of 10:00 a.m. and 12:30 p.m. Monday through Friday. Each route has about 8 to 12 stops and takes approximately 60 to 90 minutes to complete. Volunteers pick-up the meals in thermal bags and coolers at one of our 11 convenient pick-up locations located throughout Wake County. From there they make the deliveries. Each route comes with complete, turn by turn directions to each stop.",
-      "type": "meal-service",
-      "address": "1001 Blair Dr Suite 100, Raleigh, NC 27603",
-      "lat": 35.7703,
-      "lng": -78.6652,
-      "city": "Raleigh",
-      "scheduleSummary": "Friday, December 25 · 10:00 AM – 12:30 PM",
-      "scheduleStart": "2026-12-25T10:00:00-05:00",
-      "scheduleEnd": "2026-12-25T12:30:00-05:00",
-      "timeOfDay": "morning",
-      "dayType": "weekday",
-      "contactName": "Jill Straight",
-      "contactEmail": "volunteer@wakemow.org",
-      "contactPhone": "(919) 256-3896",
-      "website": "https://www.wakemow.org",
-      "notes": "",
-      "seriesId": "meals-on-wheels-wake-county-volunteer-meal-delivery-drivers-monday-tuesday-wednesday-thursday-friday-1-10-00-12-30",
-      "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
-      "source": "auto",
-      "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
-      "verifiedVia": "Nonprofit registry"
-    },
-    {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20261225-1300",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts include standing, bending and some light lifting (up to 20 pounds).",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -181,7 +25,7 @@
       "recurrenceSummary": "Tuesday-Friday · 1-4 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -207,7 +51,7 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
@@ -233,13 +77,13 @@
       "recurrenceSummary": "Monday-Saturday · 9 AM-1:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
       "id": "crosstrail-community-church-care-pantry-care-pantry-volunteer-shift-chapel-hill-20261226-1045",
       "name": "CrossTrail Community Church - Care Pantry: Care Pantry Volunteer Shift",
-      "description": "Volunteer to help distribute free groceries at the Care Pantry, operated in partnership with Hillside Church, Durham Food Bank, and Wegman’s grocery store. Shifts are about two hours long and training is done on the job.",
+      "description": "Volunteer to help distribute free groceries at the Care Pantry operated in partnership with Hillside Church, Durham Food Bank, and Wegman’s grocery store. Shifts are about two hours long and training is done on the job.",
       "type": "pantry",
       "address": "201 Culbreth Rd., Chapel Hill",
       "lat": 35.8924,
@@ -259,7 +103,7 @@
       "recurrenceSummary": "Every Saturday · 10:45 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.crosstrailchurch.com/care-pantry",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Org website"
     },
     {
@@ -285,7 +129,7 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
@@ -311,7 +155,7 @@
       "recurrenceSummary": "Every Sunday · 10 AM-2:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
@@ -337,7 +181,7 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
@@ -363,7 +207,7 @@
       "recurrenceSummary": "Every weekday · 9-11 AM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
@@ -371,7 +215,7 @@
       "name": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
       "description": "Meals on Wheels volunteers deliver hot meals to homebound seniors between the hours of 10:00 a.m. and 12:30 p.m. Monday through Friday. Each route has about 8 to 12 stops and takes approximately 60 to 90 minutes to complete. Volunteers pick-up the meals in thermal bags and coolers at one of our 11 convenient pick-up locations located throughout Wake County. From there they make the deliveries. Each route comes with complete, turn by turn directions to each stop.",
       "type": "meal-service",
-      "address": "1001 Blair Dr Suite 100, Raleigh, NC 27603",
+      "address": "1001 Blair Dr Suite 100 Raleigh, NC 27603",
       "lat": 35.7703,
       "lng": -78.6652,
       "city": "Raleigh",
@@ -389,7 +233,7 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry"
     },
     {
@@ -415,13 +259,13 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20261229-0830",
       "name": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "description": "Help with heavy lifting tasks in the kitchen for an hour or two on truck delivery days. Assist kitchen staff with putting food boxes into refrigerator and/or freezer.",
+      "description": "Help with heavy lifting tasks in the kitchen for an hour or two on truck delivery days.",
       "type": "pantry",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -441,7 +285,7 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
@@ -465,7 +309,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "samaritan-ministries-grocery-store-pickup-winston-salem-20261229-0900",
@@ -490,13 +334,13 @@
       "recurrenceSummary": "Every weekday · 9-11 AM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20261229-0900",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts include standing, bending and some light lifting (up to 20 pounds).",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -516,7 +360,7 @@
       "recurrenceSummary": "Tuesday-Friday · 9 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -524,7 +368,7 @@
       "name": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
       "description": "Meals on Wheels volunteers deliver hot meals to homebound seniors between the hours of 10:00 a.m. and 12:30 p.m. Monday through Friday. Each route has about 8 to 12 stops and takes approximately 60 to 90 minutes to complete. Volunteers pick-up the meals in thermal bags and coolers at one of our 11 convenient pick-up locations located throughout Wake County. From there they make the deliveries. Each route comes with complete, turn by turn directions to each stop.",
       "type": "meal-service",
-      "address": "1001 Blair Dr Suite 100, Raleigh, NC 27603",
+      "address": "1001 Blair Dr Suite 100 Raleigh, NC 27603",
       "lat": 35.7703,
       "lng": -78.6652,
       "city": "Raleigh",
@@ -542,7 +386,7 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry"
     },
     {
@@ -566,12 +410,12 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20261229-1300",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts include standing, bending and some light lifting (up to 20 pounds).",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -591,7 +435,7 @@
       "recurrenceSummary": "Tuesday-Friday · 1-4 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -617,13 +461,13 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20261230-0830",
       "name": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "description": "Help with heavy lifting tasks in the kitchen for an hour or two on truck delivery days. Assist kitchen staff with putting food boxes into refrigerator and/or freezer.",
+      "description": "Help with heavy lifting tasks in the kitchen for an hour or two on truck delivery days.",
       "type": "pantry",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -643,7 +487,7 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
@@ -667,7 +511,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "samaritan-ministries-grocery-store-pickup-winston-salem-20261230-0900",
@@ -692,13 +536,13 @@
       "recurrenceSummary": "Every weekday · 9-11 AM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20261230-0900",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts include standing, bending and some light lifting (up to 20 pounds).",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -718,7 +562,7 @@
       "recurrenceSummary": "Tuesday-Friday · 9 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -726,7 +570,7 @@
       "name": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
       "description": "Meals on Wheels volunteers deliver hot meals to homebound seniors between the hours of 10:00 a.m. and 12:30 p.m. Monday through Friday. Each route has about 8 to 12 stops and takes approximately 60 to 90 minutes to complete. Volunteers pick-up the meals in thermal bags and coolers at one of our 11 convenient pick-up locations located throughout Wake County. From there they make the deliveries. Each route comes with complete, turn by turn directions to each stop.",
       "type": "meal-service",
-      "address": "1001 Blair Dr Suite 100, Raleigh, NC 27603",
+      "address": "1001 Blair Dr Suite 100 Raleigh, NC 27603",
       "lat": 35.7703,
       "lng": -78.6652,
       "city": "Raleigh",
@@ -744,7 +588,7 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry"
     },
     {
@@ -768,12 +612,12 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20261230-1300",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts include standing, bending and some light lifting (up to 20 pounds).",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -793,7 +637,7 @@
       "recurrenceSummary": "Tuesday-Friday · 1-4 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -819,13 +663,13 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20261231-0830",
       "name": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "description": "Help with heavy lifting tasks in the kitchen for an hour or two on truck delivery days. Assist kitchen staff with putting food boxes into refrigerator and/or freezer.",
+      "description": "Help with heavy lifting tasks in the kitchen for an hour or two on truck delivery days.",
       "type": "pantry",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -845,7 +689,7 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
@@ -869,7 +713,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "samaritan-ministries-grocery-store-pickup-winston-salem-20261231-0900",
@@ -894,13 +738,13 @@
       "recurrenceSummary": "Every weekday · 9-11 AM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20261231-0900",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts include standing, bending and some light lifting (up to 20 pounds).",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -920,7 +764,7 @@
       "recurrenceSummary": "Tuesday-Friday · 9 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -928,7 +772,7 @@
       "name": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
       "description": "Meals on Wheels volunteers deliver hot meals to homebound seniors between the hours of 10:00 a.m. and 12:30 p.m. Monday through Friday. Each route has about 8 to 12 stops and takes approximately 60 to 90 minutes to complete. Volunteers pick-up the meals in thermal bags and coolers at one of our 11 convenient pick-up locations located throughout Wake County. From there they make the deliveries. Each route comes with complete, turn by turn directions to each stop.",
       "type": "meal-service",
-      "address": "1001 Blair Dr Suite 100, Raleigh, NC 27603",
+      "address": "1001 Blair Dr Suite 100 Raleigh, NC 27603",
       "lat": 35.7703,
       "lng": -78.6652,
       "city": "Raleigh",
@@ -946,7 +790,7 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry"
     },
     {
@@ -972,7 +816,7 @@
       "recurrenceSummary": "Every Thursday · 11 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.pdyfcommunitygarden.org/about",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Org website · 1 independent source"
     },
     {
@@ -996,12 +840,12 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20261231-1300",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts include standing, bending and some light lifting (up to 20 pounds).",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -1021,7 +865,7 @@
       "recurrenceSummary": "Tuesday-Friday · 1-4 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -1047,7 +891,7 @@
       "recurrenceSummary": "Every Thursday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://www.firstonthird.org/good-shepherd-ministries/",
-      "verifiedAt": "2026-12-22T17:32:44.215Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Org website"
     },
     {
@@ -1073,13 +917,13 @@
       "recurrenceSummary": "Every day · 5 PM-7:30 PM",
       "source": "auto",
       "sourceUrl": "https://www.samaritanforsyth.org/volunteer/",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Partner directory"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20270101-0900",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts include standing, bending and some light lifting (up to 20 pounds).",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -1099,7 +943,7 @@
       "recurrenceSummary": "Tuesday-Friday · 9 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -1107,7 +951,7 @@
       "name": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
       "description": "Meals on Wheels volunteers deliver hot meals to homebound seniors between the hours of 10:00 a.m. and 12:30 p.m. Monday through Friday. Each route has about 8 to 12 stops and takes approximately 60 to 90 minutes to complete. Volunteers pick-up the meals in thermal bags and coolers at one of our 11 convenient pick-up locations located throughout Wake County. From there they make the deliveries. Each route comes with complete, turn by turn directions to each stop.",
       "type": "meal-service",
-      "address": "1001 Blair Dr Suite 100, Raleigh, NC 27603",
+      "address": "1001 Blair Dr Suite 100 Raleigh, NC 27603",
       "lat": 35.7703,
       "lng": -78.6652,
       "city": "Raleigh",
@@ -1125,13 +969,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20270101-1300",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts include standing, bending and some light lifting (up to 20 pounds).",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -1151,13 +995,13 @@
       "recurrenceSummary": "Tuesday-Friday · 1-4 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
       "id": "crosstrail-community-church-care-pantry-care-pantry-volunteer-shift-chapel-hill-20270102-1045",
       "name": "CrossTrail Community Church - Care Pantry: Care Pantry Volunteer Shift",
-      "description": "Volunteer to help distribute free groceries at the Care Pantry, operated in partnership with Hillside Church, Durham Food Bank, and Wegman’s grocery store. Shifts are about two hours long and training is done on the job.",
+      "description": "Volunteer to help distribute free groceries at the Care Pantry operated in partnership with Hillside Church, Durham Food Bank, and Wegman’s grocery store. Shifts are about two hours long and training is done on the job.",
       "type": "pantry",
       "address": "201 Culbreth Rd., Chapel Hill",
       "lat": 35.8924,
@@ -1177,7 +1021,7 @@
       "recurrenceSummary": "Every Saturday · 10:45 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.crosstrailchurch.com/care-pantry",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Org website"
     },
     {
@@ -1185,7 +1029,7 @@
       "name": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
       "description": "Meals on Wheels volunteers deliver hot meals to homebound seniors between the hours of 10:00 a.m. and 12:30 p.m. Monday through Friday. Each route has about 8 to 12 stops and takes approximately 60 to 90 minutes to complete. Volunteers pick-up the meals in thermal bags and coolers at one of our 11 convenient pick-up locations located throughout Wake County. From there they make the deliveries. Each route comes with complete, turn by turn directions to each stop.",
       "type": "meal-service",
-      "address": "1001 Blair Dr Suite 100, Raleigh, NC 27603",
+      "address": "1001 Blair Dr Suite 100 Raleigh, NC 27603",
       "lat": 35.7703,
       "lng": -78.6652,
       "city": "Raleigh",
@@ -1203,13 +1047,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20270105-0830",
       "name": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "description": "Help with heavy lifting tasks in the kitchen for an hour or two on truck delivery days. Assist kitchen staff with putting food boxes into refrigerator and/or freezer.",
+      "description": "Help with heavy lifting tasks in the kitchen for an hour or two on truck delivery days.",
       "type": "pantry",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -1229,7 +1073,7 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
@@ -1237,7 +1081,7 @@
       "name": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
       "description": "Meals on Wheels volunteers deliver hot meals to homebound seniors between the hours of 10:00 a.m. and 12:30 p.m. Monday through Friday. Each route has about 8 to 12 stops and takes approximately 60 to 90 minutes to complete. Volunteers pick-up the meals in thermal bags and coolers at one of our 11 convenient pick-up locations located throughout Wake County. From there they make the deliveries. Each route comes with complete, turn by turn directions to each stop.",
       "type": "meal-service",
-      "address": "1001 Blair Dr Suite 100, Raleigh, NC 27603",
+      "address": "1001 Blair Dr Suite 100 Raleigh, NC 27603",
       "lat": 35.7703,
       "lng": -78.6652,
       "city": "Raleigh",
@@ -1255,7 +1099,7 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry"
     },
     {
@@ -1279,7 +1123,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270105-1300",
@@ -1302,12 +1146,12 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20270105-1300",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts include standing, bending and some light lifting (up to 20 pounds).",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -1327,13 +1171,13 @@
       "recurrenceSummary": "Tuesday-Friday · 1-4 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20270106-0830",
       "name": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "description": "Help with heavy lifting tasks in the kitchen for an hour or two on truck delivery days. Assist kitchen staff with putting food boxes into refrigerator and/or freezer.",
+      "description": "Help with heavy lifting tasks in the kitchen for an hour or two on truck delivery days.",
       "type": "pantry",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -1353,7 +1197,7 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
@@ -1377,7 +1221,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270106-0900",
@@ -1400,12 +1244,12 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20270106-0900",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts include standing, bending and some light lifting (up to 20 pounds).",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -1425,7 +1269,7 @@
       "recurrenceSummary": "Tuesday-Friday · 9 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -1433,7 +1277,7 @@
       "name": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
       "description": "Meals on Wheels volunteers deliver hot meals to homebound seniors between the hours of 10:00 a.m. and 12:30 p.m. Monday through Friday. Each route has about 8 to 12 stops and takes approximately 60 to 90 minutes to complete. Volunteers pick-up the meals in thermal bags and coolers at one of our 11 convenient pick-up locations located throughout Wake County. From there they make the deliveries. Each route comes with complete, turn by turn directions to each stop.",
       "type": "meal-service",
-      "address": "1001 Blair Dr Suite 100, Raleigh, NC 27603",
+      "address": "1001 Blair Dr Suite 100 Raleigh, NC 27603",
       "lat": 35.7703,
       "lng": -78.6652,
       "city": "Raleigh",
@@ -1451,7 +1295,7 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry"
     },
     {
@@ -1475,7 +1319,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270106-1300",
@@ -1498,7 +1342,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270106-1300",
@@ -1521,7 +1365,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270106-1800",
@@ -1544,12 +1388,12 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20270107-0830",
       "name": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "description": "Help with heavy lifting tasks in the kitchen for an hour or two on truck delivery days. Assist kitchen staff with putting food boxes into refrigerator and/or freezer.",
+      "description": "Help with heavy lifting tasks in the kitchen for an hour or two on truck delivery days.",
       "type": "pantry",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -1569,7 +1413,7 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
@@ -1593,7 +1437,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270107-0900",
@@ -1616,14 +1460,14 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "meals-on-wheels-wake-county-volunteer-meal-delivery-drivers-raleigh-20270107-1000",
       "name": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
       "description": "Meals on Wheels volunteers deliver hot meals to homebound seniors between the hours of 10:00 a.m. and 12:30 p.m. Monday through Friday. Each route has about 8 to 12 stops and takes approximately 60 to 90 minutes to complete. Volunteers pick-up the meals in thermal bags and coolers at one of our 11 convenient pick-up locations located throughout Wake County. From there they make the deliveries. Each route comes with complete, turn by turn directions to each stop.",
       "type": "meal-service",
-      "address": "1001 Blair Dr Suite 100, Raleigh, NC 27603",
+      "address": "1001 Blair Dr Suite 100 Raleigh, NC 27603",
       "lat": 35.7703,
       "lng": -78.6652,
       "city": "Raleigh",
@@ -1641,7 +1485,7 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry"
     },
     {
@@ -1667,7 +1511,7 @@
       "recurrenceSummary": "Every Thursday · 11 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.pdyfcommunitygarden.org/about",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Org website · 1 independent source"
     },
     {
@@ -1691,7 +1535,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "first-presbyterian-church-good-shepherd-ministries-soup-kitchen-dinner-volunteer-wilmington-20270107-1630",
@@ -1716,7 +1560,7 @@
       "recurrenceSummary": "Every Thursday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://www.firstonthird.org/good-shepherd-ministries/",
-      "verifiedAt": "2026-12-22T17:32:44.215Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Org website"
     },
     {
@@ -1740,7 +1584,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270108-0900",
@@ -1763,7 +1607,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270108-0900",
@@ -1786,14 +1630,14 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "meals-on-wheels-wake-county-volunteer-meal-delivery-drivers-raleigh-20270108-1000",
       "name": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
       "description": "Meals on Wheels volunteers deliver hot meals to homebound seniors between the hours of 10:00 a.m. and 12:30 p.m. Monday through Friday. Each route has about 8 to 12 stops and takes approximately 60 to 90 minutes to complete. Volunteers pick-up the meals in thermal bags and coolers at one of our 11 convenient pick-up locations located throughout Wake County. From there they make the deliveries. Each route comes with complete, turn by turn directions to each stop.",
       "type": "meal-service",
-      "address": "1001 Blair Dr Suite 100, Raleigh, NC 27603",
+      "address": "1001 Blair Dr Suite 100 Raleigh, NC 27603",
       "lat": 35.7703,
       "lng": -78.6652,
       "city": "Raleigh",
@@ -1811,7 +1655,7 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry"
     },
     {
@@ -1835,7 +1679,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270108-1300",
@@ -1858,7 +1702,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270108-1300",
@@ -1881,12 +1725,12 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "crosstrail-community-church-care-pantry-care-pantry-volunteer-shift-chapel-hill-20270109-1045",
       "name": "CrossTrail Community Church - Care Pantry: Care Pantry Volunteer Shift",
-      "description": "Volunteer to help distribute free groceries at the Care Pantry, operated in partnership with Hillside Church, Durham Food Bank, and Wegman’s grocery store. Shifts are about two hours long and training is done on the job.",
+      "description": "Volunteer to help distribute free groceries at the Care Pantry operated in partnership with Hillside Church, Durham Food Bank, and Wegman’s grocery store. Shifts are about two hours long and training is done on the job.",
       "type": "pantry",
       "address": "201 Culbreth Rd., Chapel Hill",
       "lat": 35.8924,
@@ -1906,7 +1750,7 @@
       "recurrenceSummary": "Every Saturday · 10:45 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.crosstrailchurch.com/care-pantry",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Org website"
     },
     {
@@ -1930,14 +1774,14 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "meals-on-wheels-wake-county-volunteer-meal-delivery-drivers-raleigh-20270111-1000",
       "name": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
       "description": "Meals on Wheels volunteers deliver hot meals to homebound seniors between the hours of 10:00 a.m. and 12:30 p.m. Monday through Friday. Each route has about 8 to 12 stops and takes approximately 60 to 90 minutes to complete. Volunteers pick-up the meals in thermal bags and coolers at one of our 11 convenient pick-up locations located throughout Wake County. From there they make the deliveries. Each route comes with complete, turn by turn directions to each stop.",
       "type": "meal-service",
-      "address": "1001 Blair Dr Suite 100, Raleigh, NC 27603",
+      "address": "1001 Blair Dr Suite 100 Raleigh, NC 27603",
       "lat": 35.7703,
       "lng": -78.6652,
       "city": "Raleigh",
@@ -1955,13 +1799,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20270112-0830",
       "name": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "description": "Help with heavy lifting tasks in the kitchen for an hour or two on truck delivery days. Assist kitchen staff with putting food boxes into refrigerator and/or freezer.",
+      "description": "Help with heavy lifting tasks in the kitchen for an hour or two on truck delivery days.",
       "type": "pantry",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -1981,7 +1825,7 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
@@ -2005,14 +1849,14 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "meals-on-wheels-wake-county-volunteer-meal-delivery-drivers-raleigh-20270112-1000",
       "name": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
       "description": "Meals on Wheels volunteers deliver hot meals to homebound seniors between the hours of 10:00 a.m. and 12:30 p.m. Monday through Friday. Each route has about 8 to 12 stops and takes approximately 60 to 90 minutes to complete. Volunteers pick-up the meals in thermal bags and coolers at one of our 11 convenient pick-up locations located throughout Wake County. From there they make the deliveries. Each route comes with complete, turn by turn directions to each stop.",
       "type": "meal-service",
-      "address": "1001 Blair Dr Suite 100, Raleigh, NC 27603",
+      "address": "1001 Blair Dr Suite 100 Raleigh, NC 27603",
       "lat": 35.7703,
       "lng": -78.6652,
       "city": "Raleigh",
@@ -2030,7 +1874,7 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry"
     },
     {
@@ -2054,7 +1898,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270112-1300",
@@ -2077,12 +1921,12 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20270113-0830",
       "name": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "description": "Help with heavy lifting tasks in the kitchen for an hour or two on truck delivery days. Assist kitchen staff with putting food boxes into refrigerator and/or freezer.",
+      "description": "Help with heavy lifting tasks in the kitchen for an hour or two on truck delivery days.",
       "type": "pantry",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -2102,7 +1946,7 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
@@ -2126,7 +1970,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270113-0900",
@@ -2149,14 +1993,14 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "meals-on-wheels-wake-county-volunteer-meal-delivery-drivers-raleigh-20270113-1000",
       "name": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
       "description": "Meals on Wheels volunteers deliver hot meals to homebound seniors between the hours of 10:00 a.m. and 12:30 p.m. Monday through Friday. Each route has about 8 to 12 stops and takes approximately 60 to 90 minutes to complete. Volunteers pick-up the meals in thermal bags and coolers at one of our 11 convenient pick-up locations located throughout Wake County. From there they make the deliveries. Each route comes with complete, turn by turn directions to each stop.",
       "type": "meal-service",
-      "address": "1001 Blair Dr Suite 100, Raleigh, NC 27603",
+      "address": "1001 Blair Dr Suite 100 Raleigh, NC 27603",
       "lat": 35.7703,
       "lng": -78.6652,
       "city": "Raleigh",
@@ -2174,13 +2018,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20270113-1300",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts include standing, bending and some light lifting (up to 20 pounds).",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -2200,13 +2044,13 @@
       "recurrenceSummary": "Tuesday-Friday · 1-4 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20270114-0830",
       "name": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "description": "Help with heavy lifting tasks in the kitchen for an hour or two on truck delivery days. Assist kitchen staff with putting food boxes into refrigerator and/or freezer.",
+      "description": "Help with heavy lifting tasks in the kitchen for an hour or two on truck delivery days.",
       "type": "pantry",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -2226,7 +2070,7 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
@@ -2250,7 +2094,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270114-0900",
@@ -2273,14 +2117,14 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "meals-on-wheels-wake-county-volunteer-meal-delivery-drivers-raleigh-20270114-1000",
       "name": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
       "description": "Meals on Wheels volunteers deliver hot meals to homebound seniors between the hours of 10:00 a.m. and 12:30 p.m. Monday through Friday. Each route has about 8 to 12 stops and takes approximately 60 to 90 minutes to complete. Volunteers pick-up the meals in thermal bags and coolers at one of our 11 convenient pick-up locations located throughout Wake County. From there they make the deliveries. Each route comes with complete, turn by turn directions to each stop.",
       "type": "meal-service",
-      "address": "1001 Blair Dr Suite 100, Raleigh, NC 27603",
+      "address": "1001 Blair Dr Suite 100 Raleigh, NC 27603",
       "lat": 35.7703,
       "lng": -78.6652,
       "city": "Raleigh",
@@ -2298,7 +2142,7 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry"
     },
     {
@@ -2324,7 +2168,7 @@
       "recurrenceSummary": "Every Thursday · 11 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.pdyfcommunitygarden.org/about",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Org website · 1 independent source"
     },
     {
@@ -2348,12 +2192,12 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20270114-1300",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts include standing, bending and some light lifting (up to 20 pounds).",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -2373,7 +2217,7 @@
       "recurrenceSummary": "Tuesday-Friday · 1-4 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -2399,13 +2243,13 @@
       "recurrenceSummary": "Every Thursday · 4:30 PM-7 PM",
       "source": "auto",
       "sourceUrl": "https://www.firstonthird.org/good-shepherd-ministries/",
-      "verifiedAt": "2026-12-22T17:32:44.215Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Org website"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20270115-0900",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts include standing, bending and some light lifting (up to 20 pounds).",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -2425,7 +2269,7 @@
       "recurrenceSummary": "Tuesday-Friday · 9 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -2433,7 +2277,7 @@
       "name": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
       "description": "Meals on Wheels volunteers deliver hot meals to homebound seniors between the hours of 10:00 a.m. and 12:30 p.m. Monday through Friday. Each route has about 8 to 12 stops and takes approximately 60 to 90 minutes to complete. Volunteers pick-up the meals in thermal bags and coolers at one of our 11 convenient pick-up locations located throughout Wake County. From there they make the deliveries. Each route comes with complete, turn by turn directions to each stop.",
       "type": "meal-service",
-      "address": "1001 Blair Dr Suite 100, Raleigh, NC 27603",
+      "address": "1001 Blair Dr Suite 100 Raleigh, NC 27603",
       "lat": 35.7703,
       "lng": -78.6652,
       "city": "Raleigh",
@@ -2451,7 +2295,7 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry"
     },
     {
@@ -2475,12 +2319,12 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "crosstrail-community-church-care-pantry-care-pantry-volunteer-shift-chapel-hill-20270116-1045",
       "name": "CrossTrail Community Church - Care Pantry: Care Pantry Volunteer Shift",
-      "description": "Volunteer to help distribute free groceries at the Care Pantry, operated in partnership with Hillside Church, Durham Food Bank, and Wegman’s grocery store. Shifts are about two hours long and training is done on the job.",
+      "description": "Volunteer to help distribute free groceries at the Care Pantry operated in partnership with Hillside Church, Durham Food Bank, and Wegman’s grocery store. Shifts are about two hours long and training is done on the job.",
       "type": "pantry",
       "address": "201 Culbreth Rd., Chapel Hill",
       "lat": 35.8924,
@@ -2500,7 +2344,7 @@
       "recurrenceSummary": "Every Saturday · 10:45 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.crosstrailchurch.com/care-pantry",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Org website"
     },
     {
@@ -2508,7 +2352,7 @@
       "name": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
       "description": "Meals on Wheels volunteers deliver hot meals to homebound seniors between the hours of 10:00 a.m. and 12:30 p.m. Monday through Friday. Each route has about 8 to 12 stops and takes approximately 60 to 90 minutes to complete. Volunteers pick-up the meals in thermal bags and coolers at one of our 11 convenient pick-up locations located throughout Wake County. From there they make the deliveries. Each route comes with complete, turn by turn directions to each stop.",
       "type": "meal-service",
-      "address": "1001 Blair Dr Suite 100, Raleigh, NC 27603",
+      "address": "1001 Blair Dr Suite 100 Raleigh, NC 27603",
       "lat": 35.7703,
       "lng": -78.6652,
       "city": "Raleigh",
@@ -2526,13 +2370,13 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry"
     },
     {
       "id": "salvation-army-wake-county-center-of-hope-kitchen-donations-helper-raleigh-20270119-0830",
       "name": "Salvation Army - Wake County Center of Hope: Kitchen Donations Helper",
-      "description": "Help with heavy lifting tasks in the kitchen for an hour or two on truck delivery days. Assist kitchen staff with putting food boxes into refrigerator and/or freezer.",
+      "description": "Help with heavy lifting tasks in the kitchen for an hour or two on truck delivery days.",
       "type": "pantry",
       "address": "1863 Capital Blvd., Raleigh",
       "lat": 35.804,
@@ -2552,13 +2396,13 @@
       "recurrenceSummary": "Tuesday-Thursday · 8:30 AM-11 AM",
       "source": "auto",
       "sourceUrl": "https://southernusa.salvationarmy.org/wake/volunteer/",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Org website · 1 independent source · Partner directory"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20270119-0900",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts include standing, bending and some light lifting (up to 20 pounds).",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -2578,7 +2422,7 @@
       "recurrenceSummary": "Tuesday-Friday · 9 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -2586,7 +2430,7 @@
       "name": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
       "description": "Meals on Wheels volunteers deliver hot meals to homebound seniors between the hours of 10:00 a.m. and 12:30 p.m. Monday through Friday. Each route has about 8 to 12 stops and takes approximately 60 to 90 minutes to complete. Volunteers pick-up the meals in thermal bags and coolers at one of our 11 convenient pick-up locations located throughout Wake County. From there they make the deliveries. Each route comes with complete, turn by turn directions to each stop.",
       "type": "meal-service",
-      "address": "1001 Blair Dr Suite 100, Raleigh, NC 27603",
+      "address": "1001 Blair Dr Suite 100 Raleigh, NC 27603",
       "lat": 35.7703,
       "lng": -78.6652,
       "city": "Raleigh",
@@ -2604,7 +2448,7 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry"
     },
     {
@@ -2628,12 +2472,12 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20270119-1300",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts include standing, bending and some light lifting (up to 20 pounds).",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -2653,7 +2497,7 @@
       "recurrenceSummary": "Tuesday-Friday · 1-4 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -2677,7 +2521,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270120-0900",
@@ -2700,12 +2544,12 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20270120-0900",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts include standing, bending and some light lifting (up to 20 pounds).",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -2725,7 +2569,7 @@
       "recurrenceSummary": "Tuesday-Friday · 9 AM-12 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -2733,7 +2577,7 @@
       "name": "Meals on Wheels Wake County: Volunteer Meal Delivery Drivers",
       "description": "Meals on Wheels volunteers deliver hot meals to homebound seniors between the hours of 10:00 a.m. and 12:30 p.m. Monday through Friday. Each route has about 8 to 12 stops and takes approximately 60 to 90 minutes to complete. Volunteers pick-up the meals in thermal bags and coolers at one of our 11 convenient pick-up locations located throughout Wake County. From there they make the deliveries. Each route comes with complete, turn by turn directions to each stop.",
       "type": "meal-service",
-      "address": "1001 Blair Dr Suite 100, Raleigh, NC 27603",
+      "address": "1001 Blair Dr Suite 100 Raleigh, NC 27603",
       "lat": 35.7703,
       "lng": -78.6652,
       "city": "Raleigh",
@@ -2751,7 +2595,7 @@
       "recurrenceSummary": "Every weekday · 10 AM-12:30 PM",
       "source": "auto",
       "sourceUrl": "https://service.dasa.ncsu.edu/agency/detail/?agency_id=102004",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry"
     },
     {
@@ -2775,7 +2619,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270120-1300",
@@ -2798,12 +2642,12 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-volunteer-shift-charlotte-20270120-1300",
       "name": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
-      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Shifts include standing, bending and some light lifting (up to 20 pounds).",
+      "description": "Volunteers help inspect and sort food or non-food products in the Charlotte warehouse that will get boxed and distributed to partner agencies. Tasks include Senior Box Packing, Senior Box Distribution, Backpack Packing, and Packing Snack Packs.",
       "type": "packing",
       "address": "500-B Spratt Street, Charlotte, NC 28206",
       "lat": 35.2394,
@@ -2823,7 +2667,7 @@
       "recurrenceSummary": "Tuesday-Friday · 1-4 PM",
       "source": "auto",
       "sourceUrl": "https://www.secondharvestmetrolina.org/ways-to-give/give-time-by-volunteering/volunteer-faqs",
-      "verifiedAt": "2026-12-24T17:15:58.061Z",
+      "verifiedAt": "2026-12-25T17:14:04.115Z",
       "verifiedVia": "Nonprofit registry · Org website"
     },
     {
@@ -2847,7 +2691,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20270121-0900",
@@ -2870,7 +2714,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270121-0900",
@@ -2893,7 +2737,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270121-0900",
@@ -2916,7 +2760,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270121-1300",
@@ -2939,7 +2783,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270121-1300",
@@ -2962,7 +2806,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20270122-0900",
@@ -2985,7 +2829,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270122-0900",
@@ -3008,7 +2852,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20270122-1300",
@@ -3031,7 +2875,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270122-1300",
@@ -3054,7 +2898,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270122-1300",
@@ -3077,7 +2921,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270126-0900",
@@ -3100,7 +2944,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20270126-1300",
@@ -3123,7 +2967,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270126-1300",
@@ -3146,7 +2990,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270126-1300",
@@ -3169,7 +3013,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270127-0900",
@@ -3192,7 +3036,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20270127-1300",
@@ -3215,7 +3059,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270127-1300",
@@ -3238,7 +3082,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270127-1300",
@@ -3261,7 +3105,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270127-1800",
@@ -3284,7 +3128,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20270128-0900",
@@ -3307,7 +3151,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270128-0900",
@@ -3330,7 +3174,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270128-0900",
@@ -3353,7 +3197,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20270128-1300",
@@ -3376,7 +3220,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270128-1300",
@@ -3399,7 +3243,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270128-1300",
@@ -3422,7 +3266,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270129-0900",
@@ -3445,7 +3289,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270129-0900",
@@ -3468,7 +3312,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270129-1300",
@@ -3491,7 +3335,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270202-1300",
@@ -3514,7 +3358,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20270203-0900",
@@ -3537,7 +3381,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270203-0900",
@@ -3560,7 +3404,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20270203-1300",
@@ -3583,7 +3427,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270203-1300",
@@ -3606,7 +3450,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20270204-0900",
@@ -3629,7 +3473,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270204-0900",
@@ -3652,7 +3496,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20270204-1300",
@@ -3675,7 +3519,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270204-1300",
@@ -3698,7 +3542,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20270205-0900",
@@ -3721,7 +3565,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270205-0900",
@@ -3744,7 +3588,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20270205-1300",
@@ -3767,7 +3611,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270205-1300",
@@ -3790,7 +3634,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20270206-1300",
@@ -3813,7 +3657,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270209-0900",
@@ -3836,7 +3680,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20270209-1300",
@@ -3859,7 +3703,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270209-1300",
@@ -3882,7 +3726,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20270210-0900",
@@ -3905,7 +3749,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270210-0900",
@@ -3928,7 +3772,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270210-0900",
@@ -3951,7 +3795,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20270210-1300",
@@ -3974,7 +3818,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270210-1300",
@@ -3997,7 +3841,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270210-1300",
@@ -4020,7 +3864,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270210-1800",
@@ -4043,7 +3887,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20270211-0900",
@@ -4066,7 +3910,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270211-0900",
@@ -4089,7 +3933,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270211-0900",
@@ -4112,7 +3956,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20270211-1300",
@@ -4135,7 +3979,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270211-1300",
@@ -4158,7 +4002,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270211-1300",
@@ -4181,7 +4025,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20270212-0900",
@@ -4204,7 +4048,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-raleigh-20270212-0900",
@@ -4227,7 +4071,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=21&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270212-0900",
@@ -4250,7 +4094,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20270212-1300",
@@ -4273,7 +4117,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270212-1300",
@@ -4296,7 +4140,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20270213-0900",
@@ -4319,7 +4163,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270216-0900",
@@ -4342,7 +4186,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20270216-1300",
@@ -4365,7 +4209,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270216-1300",
@@ -4388,7 +4232,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20270217-0900",
@@ -4411,7 +4255,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270217-0900",
@@ -4434,7 +4278,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20270217-1300",
@@ -4457,7 +4301,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270217-1300",
@@ -4480,7 +4324,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270218-0900",
@@ -4503,7 +4347,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20270218-1300",
@@ -4526,7 +4370,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270218-1300",
@@ -4549,7 +4393,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "food-bank-of-central-eastern-nc-warehouse-project-durham-20270219-0900",
@@ -4572,7 +4416,7 @@
       "notes": "",
       "source": "auto",
       "sourceUrl": "https://volunteer.foodbankcenc.org/acts/webreg/eventdetail.php?event_id=31&org_id=0225&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270219-0900",
@@ -4595,7 +4439,7 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270219-1300",
@@ -4618,7 +4462,30 @@
       "notes": "Minimum age 17.",
       "source": "auto",
       "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
-      "verifiedAt": "2026-12-24T17:15:58.061Z"
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
+    },
+    {
+      "id": "second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270223-0900",
+      "name": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "description": "Volunteers age 17 and over, will inspect, sort & pack donated products to be distributed to our partner agencies including homeless shelters, emergency pantries and soup kitchens. Complete project instructions will be given at the beginning of each shift.",
+      "type": "packing",
+      "address": "500-B Spratt Street, Charlotte, NC 28206",
+      "lat": 35.2394,
+      "lng": -80.8379,
+      "city": "Charlotte",
+      "scheduleSummary": "Tuesday, February 23 · 9:00 AM – 12:00 PM",
+      "scheduleStart": "2027-02-23T09:00:00-05:00",
+      "scheduleEnd": "2027-02-23T12:00:00-05:00",
+      "timeOfDay": "morning",
+      "dayType": "weekday",
+      "contactName": "Betsy Van Dyne",
+      "contactEmail": "bvandyne@secondharvestmetrolina.org",
+      "contactPhone": "",
+      "website": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
+      "notes": "Minimum age 17.",
+      "source": "auto",
+      "sourceUrl": "https://www.cervistech.com/acts/webreg/eventdetail.php?event_id=16&org_id=0182&console_mode=console",
+      "verifiedAt": "2026-12-25T17:14:04.115Z"
     },
     {
       "id": "neighborup-ongoing-cary-apex",
