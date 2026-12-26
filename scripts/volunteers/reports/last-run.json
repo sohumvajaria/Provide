@@ -1,7 +1,7 @@
 {
-  "ranAt": "2026-12-25T17:14:04.115Z",
-  "rawTrusted": 279,
-  "lastSuccessfulRawTrusted": 279,
+  "ranAt": "2026-12-26T16:24:05.504Z",
+  "rawTrusted": 278,
+  "lastSuccessfulRawTrusted": 278,
   "aborted": null,
   "sources": [
     {
@@ -10,11 +10,11 @@
       "stale": false,
       "error": null,
       "raw": 63,
-      "valid": 37,
-      "published": 37,
+      "valid": 39,
+      "published": 39,
       "rejections": {
         "full / no open spots": 19,
-        ">60 days": 7
+        ">60 days": 5
       }
     },
     {
@@ -48,13 +48,13 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 91,
+      "raw": 89,
       "valid": 40,
       "published": 40,
       "rejections": {
-        "full / no open spots": 33,
-        "over per-source cap": 11,
-        ">60 days": 7
+        "full / no open spots": 31,
+        "over per-source cap": 13,
+        ">60 days": 5
       }
     },
     {
@@ -72,13 +72,13 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 80,
+      "raw": 78,
       "valid": 40,
       "published": 40,
       "rejections": {
-        "full / no open spots": 30,
-        ">60 days": 8,
-        "over per-source cap": 2
+        "full / no open spots": 28,
+        ">60 days": 6,
+        "over per-source cap": 4
       }
     },
     {
@@ -145,13 +145,13 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 166,
+      "raw": 167,
       "valid": 0,
       "published": 0,
       "rejections": {
         "out of scope": 105,
         "remote": 43,
-        "no address": 15,
+        "no address": 16,
         "not NC": 2,
         "other": 1
       }
@@ -161,11 +161,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 16,
+      "raw": 21,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "not NC": 16
+        "not NC": 21
       }
     },
     {
@@ -185,12 +185,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 61,
+      "raw": 68,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "no address": 40,
-        "other": 21
+        "no address": 41,
+        "other": 27
       }
     },
     {
@@ -198,10 +198,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 16,
-      "valid": 16,
-      "published": 16,
-      "rejections": {}
+      "raw": 1,
+      "valid": 0,
+      "published": 0,
+      "rejections": {
+        "evidence quote missing": 1
+      }
     },
     {
       "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
@@ -221,9 +223,9 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 20,
-      "valid": 20,
-      "published": 20,
+      "raw": 21,
+      "valid": 21,
+      "published": 21,
       "rejections": {}
     },
     {
@@ -244,12 +246,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 14,
+      "raw": 19,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "geocode failed": 12,
-        "other": 2
+        "geocode failed": 18,
+        "other": 1
       }
     },
     {
@@ -257,9 +259,9 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 5,
-      "valid": 5,
-      "published": 5,
+      "raw": 4,
+      "valid": 4,
+      "published": 4,
       "rejections": {}
     },
     {
@@ -267,9 +269,9 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 20,
-      "valid": 19,
-      "published": 17,
+      "raw": 21,
+      "valid": 20,
+      "published": 18,
       "rejections": {
         "duplicate": 2,
         "evidence quote missing": 1
@@ -290,11 +292,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 6,
+      "raw": 4,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "other": 6
+        "other": 4
       }
     },
     {
@@ -302,12 +304,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 59,
+      "raw": 57,
       "valid": 0,
       "published": 0,
       "rejections": {
         "no address": 40,
-        "other": 17,
+        "other": 15,
         "evidence quote missing": 2
       }
     },
@@ -336,11 +338,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 4,
+      "raw": 5,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "no address": 4
+        "no address": 5
       }
     },
     {
@@ -348,12 +350,10 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 1,
+      "raw": 0,
       "valid": 0,
       "published": 0,
-      "rejections": {
-        "other": 1
-      }
+      "rejections": {}
     },
     {
       "sourceId": "second-harvest-food-bank-of-northwest-north-carolina-winston",
@@ -375,11 +375,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 10,
-      "valid": 9,
-      "published": 9,
+      "raw": 9,
+      "valid": 8,
+      "published": 8,
       "rejections": {
-        "full / no open spots": 1
+        ">60 days": 1
       }
     },
     {
@@ -409,11 +409,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 21,
+      "raw": 26,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "no address": 21
+        "no address": 26
       }
     },
     {
@@ -433,9 +433,9 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 36,
-      "valid": 34,
-      "published": 22,
+      "raw": 35,
+      "valid": 33,
+      "published": 21,
       "rejections": {
         "duplicate": 12,
         "evidence quote missing": 2
@@ -456,11 +456,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 20,
+      "raw": 21,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "no address": 20
+        "no address": 21
       }
     },
     {
@@ -493,6 +493,19 @@
       "published": 0,
       "rejections": {
         "other": 2
+      }
+    },
+    {
+      "sourceId": "st-jude-s-metropolitan-community-church-wilmington",
+      "ok": true,
+      "stale": false,
+      "error": null,
+      "raw": 7,
+      "valid": 0,
+      "published": 0,
+      "rejections": {
+        "no address": 6,
+        "other": 1
       }
     }
   ],
@@ -618,16 +631,6 @@
       "reason": "starts more than 60 days out"
     },
     {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "shfbm-weekday-inspect-sort",
-      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
-      "reason": "starts more than 60 days out"
-    },
-    {
       "sourceId": "shfbm-senior-box-packing",
       "title": "Second Harvest Food Bank of Metrolina: Senior Box Packing project",
       "reason": "no open spots (full, waitlist, or closed)"
@@ -871,26 +874,6 @@
       "sourceId": "fbcenc-warehouse-raleigh",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
       "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
-      "reason": "starts more than 60 days out"
     },
     {
       "sourceId": "fbcenc-warehouse-raleigh",
@@ -988,9 +971,14 @@
       "reason": "valid, but over the per-source limit of 40 (soonest kept): Saturday, February 20 · 1:00 PM – 3:30 PM"
     },
     {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "no open spots (full, waitlist, or closed)"
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "valid, but over the per-source limit of 40 (soonest kept): Tuesday, February 23 · 1:00 PM – 3:30 PM"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "valid, but over the per-source limit of 40 (soonest kept): Wednesday, February 24 · 9:00 AM – 11:30 AM"
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
@@ -1131,21 +1119,6 @@
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
       "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "no open spots (full, waitlist, or closed)"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
-    },
-    {
-      "sourceId": "fbcenc-warehouse-durham",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "starts more than 60 days out"
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
@@ -1186,6 +1159,16 @@
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
       "reason": "valid, but over the per-source limit of 40 (soonest kept): Saturday, February 20 · 1:00 PM – 3:30 PM"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "valid, but over the per-source limit of 40 (soonest kept): Tuesday, February 23 · 1:00 PM – 3:30 PM"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "valid, but over the per-source limit of 40 (soonest kept): Wednesday, February 24 · 9:00 AM – 11:30 AM"
     },
     {
       "sourceId": "ymca-of-greater-charlotte-food-shares-charlotte",
@@ -1674,6 +1657,11 @@
     },
     {
       "sourceId": "idealist-nc",
+      "title": "Chapter Founder",
+      "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
       "title": "Helping Elders is Awesome!",
       "reason": "not food, water, or health"
     },
@@ -1759,11 +1747,6 @@
     },
     {
       "sourceId": "idealist-nc",
-      "title": "Literacy Tutor",
-      "reason": "out of scope (tutoring)"
-    },
-    {
-      "sourceId": "idealist-nc",
       "title": "Helping Elders is Awesome!",
       "reason": "not food, water, or health"
     },
@@ -1821,16 +1804,6 @@
       "sourceId": "idealist-nc",
       "title": "Social Media/Digital Marketing Internship",
       "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "Regional Director",
-      "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "STEM Mentors needed in Durham, NC Area",
-      "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
@@ -1926,6 +1899,11 @@
       "sourceId": "idealist-nc",
       "title": "Fully Remote Volunteer for Grief Support Phone Calls -within driving distance of Bermuda Run NC",
       "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Court Monitor Volunteer - Davidson County",
+      "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
@@ -2209,6 +2187,11 @@
     },
     {
       "sourceId": "idealist-nc",
+      "title": "Literacy Tutor",
+      "reason": "out of scope (tutoring)"
+    },
+    {
+      "sourceId": "idealist-nc",
       "title": "Gimme a Break!",
       "reason": "not food, water, or health"
     },
@@ -2216,11 +2199,6 @@
       "sourceId": "idealist-nc",
       "title": "Inspired 2 Inspire Internship Opportunity",
       "reason": "remote or virtual role"
-    },
-    {
-      "sourceId": "idealist-nc",
-      "title": "NC: Catawba - Drive cancer patients to and from treatment",
-      "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
@@ -2270,6 +2248,11 @@
     {
       "sourceId": "idealist-nc",
       "title": "Court Monitor Volunteer - Iredell County",
+      "reason": "not food, water, or health"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "NC: Catawba - Drive cancer patients to and from treatment",
       "reason": "not food, water, or health"
     },
     {
@@ -2494,6 +2477,11 @@
     },
     {
       "sourceId": "idealist-nc",
+      "title": "American Red Cross- North Carolina: Help with life-saving blood drives - Washington, NC",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "idealist-nc",
       "title": "Medi Home Health and Hospice: Hospice Volunteers Needed - Watauga County",
       "reason": "no address"
     },
@@ -2504,82 +2492,107 @@
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Volunteer Delivery",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
       "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Volunteer Delivery",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
       "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Volunteer Delivery",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
       "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Volunteer Delivery",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
       "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Volunteer Delivery",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
       "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Volunteer Delivery",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
       "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Volunteer Delivery",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
       "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Volunteer Delivery",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
       "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Volunteer Delivery",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
       "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Volunteer Delivery",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
       "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Volunteer Delivery",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
       "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Volunteer Delivery",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
       "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Volunteer Delivery",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
       "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Volunteer Delivery",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
       "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Volunteer Delivery",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
       "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
       "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Volunteer Delivery",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
+    },
+    {
+      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
+    },
+    {
+      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
+    },
+    {
+      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
+    },
+    {
+      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
+      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
+    },
+    {
+      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
+      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
       "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
     },
     {
@@ -2591,6 +2604,11 @@
       "sourceId": "the-care-clinic-fayetteville",
       "title": "Dental Clinic Volunteer",
       "reason": "malformed model output: Too small: expected string to have >=1 characters"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Substitutes for Food Pantry Shifts",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-13T13:00:00-05:00"
     },
     {
       "sourceId": "table-chapel-hill",
@@ -2621,6 +2639,11 @@
       "sourceId": "table-chapel-hill",
       "title": "Substitutes for Food Pantry Shifts",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-15T13:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Neighborfood Express Volunteer Drivers",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-16T09:00:00-05:00"
     },
     {
       "sourceId": "table-chapel-hill",
@@ -2699,7 +2722,27 @@
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
+      "title": "Neighborfood Express Volunteer Drivers",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-23T09:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Substitutes for Food Pantry Shifts",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-25T09:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Meals on Wheels Drivers",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-25T10:30:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "Substitutes for Food Pantry Shifts",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-25T13:00:00-05:00"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Volunteer Shifts",
       "reason": "no address"
     },
     {
@@ -2779,17 +2822,7 @@
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Meals on Wheels Drivers",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
+      "title": "TABLE: Neighborfood Express Volunteer Drivers",
       "reason": "no address"
     },
     {
@@ -2869,6 +2902,26 @@
     },
     {
       "sourceId": "table-chapel-hill",
+      "title": "TABLE: Neighborfood Express Volunteer Drivers",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Meals on Wheels Drivers",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
       "title": "TABLE: Substitutes for Food Pantry Shifts",
       "reason": "no address"
     },
@@ -2893,13 +2946,13 @@
       "reason": "no address"
     },
     {
-      "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "no address"
+      "sourceId": "catholic-charities-of-the-diocese-of-raleigh-fayetteville-fa",
+      "title": "Food Pantry Volunteer",
+      "reason": "model evidence quote not found on page"
     },
     {
       "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Kitchen/Food Pantry Monthly Volunteer",
+      "title": "Kitchen/Food Pantry Monthly Unloading",
       "reason": "malformed model output: Too small: expected string to have >=1 characters"
     },
     {
@@ -2939,12 +2992,12 @@
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "Food Donation Driver",
-      "reason": "malformed model output: Invalid input: expected object, received array"
+      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
+      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
+      "title": "CNNC Food Pantry: Food Donation Driver",
       "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
     },
     {
@@ -2964,7 +3017,7 @@
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
+      "title": "CNNC Food Pantry: Food Donation Driver",
       "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
     },
     {
@@ -2984,7 +3037,7 @@
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
+      "title": "CNNC Food Pantry: Food Donation Driver",
       "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
     },
     {
@@ -3000,22 +3053,37 @@
     {
       "sourceId": "cnnc-food-pantry-greensboro",
       "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
+      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: Food Donation Driver",
+      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
+      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
+      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
+      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: Food Donation Driver",
       "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
       "title": "Wee Care Shoppe Volunteer",
       "reason": "model evidence quote not found on page"
-    },
-    {
-      "sourceId": "charlotte-mecklenburg-storm-water-services-charlotte",
-      "title": "Second Saturday and Last Thursday Monthly Volunteer Events",
-      "reason": "malformed model output: Too small: expected string to have >=1 characters"
-    },
-    {
-      "sourceId": "charlotte-mecklenburg-storm-water-services-charlotte",
-      "title": "Second Saturday and Last Thursday Monthly Volunteer Events",
-      "reason": "malformed model output: Too small: expected string to have >=1 characters"
     },
     {
       "sourceId": "charlotte-mecklenburg-storm-water-services-charlotte",
@@ -3049,22 +3117,7 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Pathways Food Pantry Weekly Floater",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-15T15:00:00-05:00"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Pathways Food Pantry Weekly Floater",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-16T09:00:00-05:00"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter Weekend Front Desk Volunteer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-16T17:00:00-05:00"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter Weekend Front Desk Volunteer",
+      "title": "Weaver House Shelter Weekend Front Desk and Meal Assistance",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-17T17:00:00-05:00"
     },
     {
@@ -3079,7 +3132,7 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Emergency Assistance Program Weekly Volunteer Receptionist",
+      "title": "Emergency Assistance Program Receptionist Volunteer",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-20T08:30:00-05:00"
     },
     {
@@ -3104,7 +3157,7 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Emergency Assistance Program Weekly Volunteer Receptionist",
+      "title": "Emergency Assistance Program Receptionist Volunteer",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-22T08:30:00-05:00"
     },
     {
@@ -3124,32 +3177,27 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter Weekend Front Desk Volunteer",
+      "title": "Weaver House Shelter Weekend Front Desk and Meal Assistance",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-23T17:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter Weekend Front Desk Volunteer",
+      "title": "Weaver House Shelter Weekend Front Desk and Meal Assistance",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-24T17:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
+      "title": "Weaver House Shelter Weekday Front Desk Volunteer",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-25T13:00:00-05:00"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk and Meal Assistance",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Pathways Food Pantry Weekly Floater",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Pathways Food Pantry Weekly Floater",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk and Meal Assistance",
       "reason": "no address"
     },
     {
@@ -3164,12 +3212,7 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Weekly Volunteer Receptionist",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Receptionist Volunteer",
       "reason": "no address"
     },
     {
@@ -3194,7 +3237,7 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Weekly Volunteer Receptionist",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Receptionist Volunteer",
       "reason": "no address"
     },
     {
@@ -3214,7 +3257,12 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk and Meal Assistance",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk and Meal Assistance",
       "reason": "no address"
     },
     {
@@ -3229,12 +3277,7 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Weekly Volunteer Receptionist",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Receptionist Volunteer",
       "reason": "no address"
     },
     {
@@ -3259,7 +3302,7 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Weekly Volunteer Receptionist",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Receptionist Volunteer",
       "reason": "no address"
     },
     {
@@ -3279,7 +3322,12 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk and Meal Assistance",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk and Meal Assistance",
       "reason": "no address"
     },
     {
@@ -3294,12 +3342,7 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Weekly Volunteer Receptionist",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Receptionist Volunteer",
       "reason": "no address"
     },
     {
@@ -3324,38 +3367,53 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Weekly Volunteer Receptionist",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Receptionist Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
       "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Pathways Food Pantry Weekly Floater",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Pathways Food Pantry Weekly Floater",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk and Meal Assistance",
       "reason": "no address"
     },
     {
       "sourceId": "open-door-ministries-of-high-point-free-walk-in-clinic-high",
-      "title": "Open Door Ministries of High Point - Free Walk-in Clinic: Volunteer Nurse or Nurse Practitioner at Free Walk-in Clinic",
+      "title": "Open Door Ministries of High Point - Free Walk-in Clinic: Volunteer Nurse or Nurse Practitioner",
       "reason": "no address"
     },
     {
       "sourceId": "open-door-ministries-of-high-point-free-walk-in-clinic-high",
-      "title": "Open Door Ministries of High Point - Free Walk-in Clinic: Volunteer Nurse or Nurse Practitioner at Free Walk-in Clinic",
+      "title": "Open Door Ministries of High Point - Free Walk-in Clinic: Volunteer Nurse or Nurse Practitioner",
       "reason": "no address"
     },
     {
       "sourceId": "open-door-ministries-of-high-point-free-walk-in-clinic-high",
-      "title": "Open Door Ministries of High Point - Free Walk-in Clinic: Volunteer Nurse or Nurse Practitioner at Free Walk-in Clinic",
+      "title": "Open Door Ministries of High Point - Free Walk-in Clinic: Volunteer Nurse or Nurse Practitioner",
       "reason": "no address"
     },
     {
       "sourceId": "open-door-ministries-of-high-point-free-walk-in-clinic-high",
-      "title": "Open Door Ministries of High Point - Free Walk-in Clinic: Volunteer Nurse or Nurse Practitioner at Free Walk-in Clinic",
+      "title": "Open Door Ministries of High Point - Free Walk-in Clinic: Volunteer Nurse or Nurse Practitioner",
       "reason": "no address"
     },
     {
-      "sourceId": "knollwood-baptist-church-winston-salem",
-      "title": "Meals on Wheels Delivery Volunteer",
-      "reason": "malformed model output: Too small: expected string to have >=1 characters"
+      "sourceId": "open-door-ministries-of-high-point-free-walk-in-clinic-high",
+      "title": "Open Door Ministries of High Point - Free Walk-in Clinic: Volunteer Nurse or Nurse Practitioner",
+      "reason": "no address"
     },
     {
       "sourceId": "second-harvest-food-bank-of-northwest-north-carolina-winston",
@@ -3395,7 +3453,7 @@
     {
       "sourceId": "humane-society-of-charlotte-charlotte",
       "title": "Humane Society of Charlotte: Pet Food Bank Delivery",
-      "reason": "no open spots (full, waitlist, or closed)"
+      "reason": "starts more than 60 days out"
     },
     {
       "sourceId": "crew-charlotte-charlotte",
@@ -3439,27 +3497,7 @@
     },
     {
       "sourceId": "asheville-poverty-initiative-asheville",
-      "title": "Asheville Poverty Initiative: Cafe Help",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "asheville-poverty-initiative-asheville",
-      "title": "Asheville Poverty Initiative: Cafe Help",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "asheville-poverty-initiative-asheville",
-      "title": "Asheville Poverty Initiative: Orientation for new volunteers",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "asheville-poverty-initiative-asheville",
-      "title": "Asheville Poverty Initiative: Cafe Help",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "asheville-poverty-initiative-asheville",
-      "title": "Asheville Poverty Initiative: Cafe Help",
+      "title": "Asheville Poverty Initiative: Individual Realities of Poverty Education Walk",
       "reason": "no address"
     },
     {
@@ -3489,6 +3527,11 @@
     },
     {
       "sourceId": "asheville-poverty-initiative-asheville",
+      "title": "Asheville Poverty Initiative: Individual Realities of Poverty Education Walk",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "asheville-poverty-initiative-asheville",
       "title": "Asheville Poverty Initiative: Cafe Help",
       "reason": "no address"
     },
@@ -3505,6 +3548,46 @@
     {
       "sourceId": "asheville-poverty-initiative-asheville",
       "title": "Asheville Poverty Initiative: Cafe Help",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "asheville-poverty-initiative-asheville",
+      "title": "Asheville Poverty Initiative: Cafe Help",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "asheville-poverty-initiative-asheville",
+      "title": "Asheville Poverty Initiative: Individual Realities of Poverty Education Walk",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "asheville-poverty-initiative-asheville",
+      "title": "Asheville Poverty Initiative: Cafe Help",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "asheville-poverty-initiative-asheville",
+      "title": "Asheville Poverty Initiative: Cafe Help",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "asheville-poverty-initiative-asheville",
+      "title": "Asheville Poverty Initiative: Orientation for new volunteers",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "asheville-poverty-initiative-asheville",
+      "title": "Asheville Poverty Initiative: Cafe Help",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "asheville-poverty-initiative-asheville",
+      "title": "Asheville Poverty Initiative: Cafe Help",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "asheville-poverty-initiative-asheville",
+      "title": "Asheville Poverty Initiative: Individual Realities of Poverty Education Walk",
       "reason": "no address"
     },
     {
@@ -3514,7 +3597,7 @@
     },
     {
       "sourceId": "charlotte-garden-club-charlotte",
-      "title": "Garden Clean-up Volunteer",
+      "title": "Garden Clean-up Volunteer Shift",
       "reason": "model evidence quote not found on page"
     },
     {
@@ -3526,6 +3609,11 @@
       "sourceId": "second-harvest-food-bank-of-metrolina-charlotte",
       "title": "Volunteer Shift",
       "reason": "model evidence quote not found on page"
+    },
+    {
+      "sourceId": "senior-resources-of-guilford-greensboro",
+      "title": "Senior Resources of Guilford: Meals on Wheels Delivery Volunteer",
+      "reason": "no address"
     },
     {
       "sourceId": "senior-resources-of-guilford-greensboro",
@@ -3636,6 +3724,41 @@
       "sourceId": "share-the-harvest-greensboro",
       "title": "Produce Driver Volunteers",
       "reason": "malformed model output: Too small: expected string to have >=1 characters"
+    },
+    {
+      "sourceId": "st-jude-s-metropolitan-community-church-wilmington",
+      "title": "Lunch Bags for the Homeless",
+      "reason": "malformed model output: Too small: expected string to have >=1 characters"
+    },
+    {
+      "sourceId": "st-jude-s-metropolitan-community-church-wilmington",
+      "title": "St. Jude's Metropolitan Community Church: St. Jude’s Community Food Pantry",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "st-jude-s-metropolitan-community-church-wilmington",
+      "title": "St. Jude's Metropolitan Community Church: Shower and a hot breakfast for the homeless",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "st-jude-s-metropolitan-community-church-wilmington",
+      "title": "St. Jude's Metropolitan Community Church: Shower and a hot breakfast for the homeless",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "st-jude-s-metropolitan-community-church-wilmington",
+      "title": "St. Jude's Metropolitan Community Church: St. Jude’s Community Food Pantry",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "st-jude-s-metropolitan-community-church-wilmington",
+      "title": "St. Jude's Metropolitan Community Church: Shower and a hot breakfast for the homeless",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "st-jude-s-metropolitan-community-church-wilmington",
+      "title": "St. Jude's Metropolitan Community Church: Shower and a hot breakfast for the homeless",
+      "reason": "no address"
     },
     {
       "sourceId": "samaritan-ministries-winston-salem",

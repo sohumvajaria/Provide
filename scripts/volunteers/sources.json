@@ -2133,5 +2133,72 @@
       "checkedAt": "2026-12-23T17:20:08.227Z",
       "ein": "455467260"
     }
+  },
+  {
+    "id": "st-jude-s-metropolitan-community-church-wilmington",
+    "orgName": "St. Jude's Metropolitan Community Church",
+    "url": "https://stjudesmcc.org/feeding-ministries/",
+    "orgWebsite": "https://stjudesmcc.org/feeding-ministries/",
+    "adapter": "html-llm",
+    "trusted": false,
+    "defaultType": "food-drive",
+    "defaultAddress": "",
+    "defaultContactEmail": "",
+    "discovered": {
+      "at": "2026-12-26T16:20:19.066Z",
+      "by": "discover.mjs",
+      "platform": "volunteerhub",
+      "city": "Wilmington",
+      "evidenceQuote": "Lunch Bags for the Homeless Wednesdays and Saturdays."
+    },
+    "verification": {
+      "score": 55,
+      "checks": [
+        {
+          "id": "nonprofit",
+          "label": "Registered nonprofit",
+          "passed": true,
+          "points": 30,
+          "detail": "EIN 561883831"
+        },
+        {
+          "id": "website",
+          "label": "Official website",
+          "passed": true,
+          "points": 20,
+          "detail": "listing is on the org domain"
+        },
+        {
+          "id": "mention",
+          "label": "Independent mention",
+          "passed": false,
+          "points": 0,
+          "detail": "no independent domain"
+        },
+        {
+          "id": "directory",
+          "label": "Partner directory",
+          "passed": false,
+          "points": 0,
+          "detail": "not in a local directory within 1 mile"
+        },
+        {
+          "id": "address",
+          "label": "Address sanity",
+          "passed": false,
+          "points": 0,
+          "detail": "address is not in North Carolina"
+        },
+        {
+          "id": "content",
+          "label": "Content sanity",
+          "passed": true,
+          "points": 5,
+          "detail": "Lunch Bags for the Homeless Wednesdays and Saturdays."
+        }
+      ],
+      "checkedAt": "2026-12-26T16:23:49.511Z",
+      "ein": "561883831"
+    }
   }
 ]
