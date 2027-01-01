@@ -662,7 +662,7 @@
     "url": "https://cnnc.uncg.edu/get-involved/",
     "orgWebsite": "https://cnnc.uncg.edu",
     "adapter": "html-llm",
-    "trusted": true,
+    "trusted": false,
     "defaultType": "clinic-support",
     "defaultAddress": "915 W Gate City Blvd, Greensboro, NC 27403",
     "defaultContactEmail": "hhabdelf@uncg.edu",
@@ -674,7 +674,7 @@
       "evidenceQuote": "Activities are held every Thursday from 10:30 am – 1:00 pm"
     },
     "verification": {
-      "score": 70,
+      "score": 50,
       "checks": [
         {
           "id": "nonprofit",
@@ -693,9 +693,9 @@
         {
           "id": "mention",
           "label": "Independent mention",
-          "passed": true,
-          "points": 20,
-          "detail": "greensborourbanministry.org, ncat.edu, faithaction.org, southernusa.salvationarmy.org"
+          "passed": false,
+          "points": 0,
+          "detail": "no independent domain"
         },
         {
           "id": "directory",
@@ -719,7 +719,7 @@
           "detail": "Activities are held every Thursday from 10:30 am – 1:00 pm"
         }
       ],
-      "checkedAt": "2026-11-01T16:48:35.016Z",
+      "checkedAt": "2027-01-01T18:11:17.145Z",
       "ein": null
     },
     "trustSource": "auto-verified",
@@ -946,7 +946,7 @@
     "trustSource": "auto-verified",
     "autoTrustedOn": "2026-11-08",
     "verification": {
-      "score": 70,
+      "score": 60,
       "checks": [
         {
           "id": "nonprofit",
@@ -966,8 +966,8 @@
           "id": "mention",
           "label": "Independent mention",
           "passed": true,
-          "points": 20,
-          "detail": "ncwildflower.org, spectrumlocalnews.com, stormwaterservices.mecknc.gov, charlotte.kidsoutandabout.com"
+          "points": 10,
+          "detail": "media.charlotteobserver.com"
         },
         {
           "id": "directory",
@@ -991,7 +991,7 @@
           "detail": "CMSWS hosts a volunteer event on the Second Saturday and Last Thursday of every month"
         }
       ],
-      "checkedAt": "2026-11-08T16:40:46.054Z",
+      "checkedAt": "2027-01-01T18:11:17.145Z",
       "ein": null
     }
   },
@@ -2063,7 +2063,7 @@
           "detail": "Volunteers are at the heart of the Cabarrus Arts Council. Their time, talents, and dedication make so much of our work possible, from welcoming guests and supporting performances to bringing community events, exhibitions, and arts education programs to life."
         }
       ],
-      "checkedAt": "2026-12-28T20:48:32.443Z",
+      "checkedAt": "2027-01-01T18:11:17.145Z",
       "ein": "561317473"
     },
     "trustSource": "auto-verified",

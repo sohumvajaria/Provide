@@ -1,7 +1,7 @@
 {
-  "ranAt": "2026-12-31T17:52:41.371Z",
-  "rawTrusted": 269,
-  "lastSuccessfulRawTrusted": 269,
+  "ranAt": "2027-01-01T18:13:11.659Z",
+  "rawTrusted": 356,
+  "lastSuccessfulRawTrusted": 356,
   "aborted": null,
   "sources": [
     {
@@ -9,12 +9,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 63,
+      "raw": 96,
       "valid": 40,
       "published": 40,
       "rejections": {
-        "over per-source cap": 17,
-        "full / no open spots": 6
+        "full / no open spots": 38,
+        "over per-source cap": 18
       }
     },
     {
@@ -35,11 +35,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 14,
+      "raw": 20,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "full / no open spots": 14
+        "full / no open spots": 20
       }
     },
     {
@@ -47,12 +47,13 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 82,
+      "raw": 121,
       "valid": 40,
       "published": 40,
       "rejections": {
-        "full / no open spots": 36,
-        "over per-source cap": 6
+        "full / no open spots": 41,
+        ">60 days": 33,
+        "over per-source cap": 7
       }
     },
     {
@@ -70,12 +71,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 73,
+      "raw": 106,
       "valid": 40,
       "published": 40,
       "rejections": {
-        "full / no open spots": 27,
-        "over per-source cap": 6
+        "full / no open spots": 61,
+        "over per-source cap": 5
       }
     },
     {
@@ -141,11 +142,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 164,
+      "raw": 165,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "out of scope": 108,
+        "out of scope": 109,
         "remote": 38,
         "no address": 15,
         "not NC": 2,
@@ -157,12 +158,10 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 21,
-      "valid": 0,
-      "published": 0,
-      "rejections": {
-        "not NC": 21
-      }
+      "raw": 20,
+      "valid": 20,
+      "published": 20,
+      "rejections": {}
     },
     {
       "sourceId": "the-care-clinic-fayetteville",
@@ -181,12 +180,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 64,
+      "raw": 60,
       "valid": 0,
       "published": 0,
       "rejections": {
         "no address": 40,
-        "other": 24
+        "other": 20
       }
     },
     {
@@ -204,12 +203,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 52,
+      "raw": 42,
       "valid": 40,
       "published": 40,
       "rejections": {
-        "other": 11,
-        "no date": 1
+        "other": 2
       }
     },
     {
@@ -217,9 +215,9 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 21,
-      "valid": 21,
-      "published": 21,
+      "raw": 20,
+      "valid": 20,
+      "published": 20,
       "rejections": {}
     },
     {
@@ -227,11 +225,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 7,
+      "raw": 5,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "no address": 6,
+        "no address": 4,
         "evidence quote missing": 1
       }
     },
@@ -240,11 +238,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 24,
-      "valid": 8,
-      "published": 8,
+      "raw": 17,
+      "valid": 0,
+      "published": 0,
       "rejections": {
-        "geocode failed": 16
+        "geocode failed": 16,
+        "evidence quote missing": 1
       }
     },
     {
@@ -252,9 +251,9 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 3,
-      "valid": 3,
-      "published": 3,
+      "raw": 5,
+      "valid": 5,
+      "published": 5,
       "rejections": {}
     },
     {
@@ -262,9 +261,9 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 22,
-      "valid": 21,
-      "published": 19,
+      "raw": 20,
+      "valid": 19,
+      "published": 17,
       "rejections": {
         "duplicate": 2,
         "evidence quote missing": 1
@@ -297,12 +296,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 60,
+      "raw": 58,
       "valid": 0,
       "published": 0,
       "rejections": {
         "no address": 40,
-        "other": 18,
+        "other": 16,
         "evidence quote missing": 2
       }
     },
@@ -321,9 +320,9 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 5,
-      "valid": 5,
-      "published": 5,
+      "raw": 4,
+      "valid": 4,
+      "published": 4,
       "rejections": {}
     },
     {
@@ -374,8 +373,8 @@
       "valid": 0,
       "published": 0,
       "rejections": {
-        "geocode failed": 17,
-        "full / no open spots": 1
+        "geocode failed": 16,
+        "full / no open spots": 2
       }
     },
     {
@@ -395,23 +394,21 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 8,
-      "valid": 4,
-      "published": 4,
-      "rejections": {
-        "no address": 4
-      }
+      "raw": 0,
+      "valid": 0,
+      "published": 0,
+      "rejections": {}
     },
     {
       "sourceId": "asheville-poverty-initiative-asheville",
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 22,
+      "raw": 21,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "no address": 22
+        "no address": 21
       }
     },
     {
@@ -431,12 +428,13 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 38,
-      "valid": 36,
-      "published": 10,
+      "raw": 36,
+      "valid": 33,
+      "published": 6,
       "rejections": {
-        "duplicate": 26,
-        "evidence quote missing": 2
+        "duplicate": 27,
+        "evidence quote missing": 2,
+        "other": 1
       }
     },
     {
@@ -454,11 +452,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 21,
+      "raw": 20,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "no address": 21
+        "no address": 20
       }
     },
     {
@@ -466,13 +464,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 315,
-      "valid": 40,
-      "published": 17,
+      "raw": 15,
+      "valid": 14,
+      "published": 3,
       "rejections": {
-        "other": 275,
-        "over per-location-per-day cap": 22,
-        "duplicate": 1
+        "over ongoing cap": 11,
+        "LLM low relevance": 1
       }
     },
     {
@@ -502,11 +499,11 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 8,
+      "raw": 7,
       "valid": 0,
       "published": 0,
       "rejections": {
-        "no address": 7,
+        "no address": 6,
         "other": 1
       }
     },
@@ -527,12 +524,12 @@
       "ok": true,
       "stale": false,
       "error": null,
-      "raw": 64,
+      "raw": 81,
       "valid": 0,
       "published": 0,
       "rejections": {
         "no address": 41,
-        "other": 23
+        "other": 40
       }
     }
   ],
@@ -566,6 +563,171 @@
       "sourceId": "shfbm-weekday-inspect-sort",
       "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
       "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-weekday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect/Sort Products",
+      "reason": "valid, but over the per-source limit of 40 (soonest kept): Friday, February 12 · 9:00 AM – 12:00 PM"
     },
     {
       "sourceId": "shfbm-weekday-inspect-sort",
@@ -758,8 +920,33 @@
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
-      "sourceId": "fbcenc-warehouse-raleigh",
-      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "sourceId": "shfbm-saturday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect & Sort / Age 13 and up",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-saturday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect & Sort / Age 13 and up",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-saturday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect & Sort / Age 13 and up",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-saturday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect & Sort / Age 13 and up",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-saturday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect & Sort / Age 13 and up",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "shfbm-saturday-inspect-sort",
+      "title": "Second Harvest Food Bank of Metrolina: Inspect & Sort / Age 13 and up",
       "reason": "no open spots (full, waitlist, or closed)"
     },
     {
@@ -935,7 +1122,202 @@
     {
       "sourceId": "fbcenc-warehouse-raleigh",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
       "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "starts more than 60 days out"
     },
     {
       "sourceId": "fbcenc-warehouse-raleigh",
@@ -968,6 +1350,141 @@
       "reason": "valid, but over the per-source limit of 40 (soonest kept): Thursday, February 25 · 1:00 PM – 3:30 PM"
     },
     {
+      "sourceId": "fbcenc-warehouse-raleigh",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Raleigh",
+      "reason": "valid, but over the per-source limit of 40 (soonest kept): Tuesday, March 2 · 1:00 PM – 3:30 PM"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
       "reason": "no open spots (full, waitlist, or closed)"
@@ -1105,7 +1622,42 @@
     {
       "sourceId": "fbcenc-warehouse-durham",
       "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
-      "reason": "valid, but over the per-source limit of 40 (soonest kept): Wednesday, February 24 · 1:00 PM – 3:30 PM"
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
+    },
+    {
+      "sourceId": "fbcenc-warehouse-durham",
+      "title": "Food Bank of Central & Eastern NC: Warehouse Project - Durham",
+      "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "fbcenc-warehouse-durham",
@@ -1581,6 +2133,11 @@
       "sourceId": "idealist-nc",
       "title": "StrongHER TogetHER - Grant WriteHERs Team",
       "reason": "remote or virtual role"
+    },
+    {
+      "sourceId": "idealist-nc",
+      "title": "Guardian ad Litem - Be a child's advocate in court!",
+      "reason": "not food, water, or health"
     },
     {
       "sourceId": "idealist-nc",
@@ -2233,111 +2790,6 @@
       "reason": "no address"
     },
     {
-      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
-    },
-    {
-      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
-    },
-    {
-      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
-    },
-    {
-      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
-    },
-    {
-      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
-    },
-    {
-      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
-    },
-    {
-      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
-    },
-    {
-      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
-    },
-    {
-      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
-    },
-    {
-      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
-    },
-    {
-      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
-    },
-    {
-      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
-    },
-    {
-      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
-    },
-    {
-      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
-    },
-    {
-      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
-    },
-    {
-      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
-    },
-    {
-      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
-    },
-    {
-      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
-    },
-    {
-      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
-    },
-    {
-      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
-    },
-    {
-      "sourceId": "meals-on-wheels-of-rocky-mount-rocky-mount",
-      "title": "Meals on Wheels of Rocky Mount: Meals on Wheels Delivery Volunteer",
-      "reason": "address geocodes outside North Carolina (LA): \"153 N. Church Street\""
-    },
-    {
       "sourceId": "the-care-clinic-fayetteville",
       "title": "Medical Clinic Volunteer",
       "reason": "malformed model output: Too small: expected string to have >=1 characters"
@@ -2346,26 +2798,6 @@
       "sourceId": "the-care-clinic-fayetteville",
       "title": "Dental Clinic Volunteer",
       "reason": "malformed model output: Too small: expected string to have >=1 characters"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-20T09:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Meals on Wheels Drivers",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-20T10:30:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-20T13:00:00-05:00"
-    },
-    {
-      "sourceId": "table-chapel-hill",
-      "title": "Substitutes for Food Pantry Shifts",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-21T09:00:00-05:00"
     },
     {
       "sourceId": "table-chapel-hill",
@@ -2474,11 +2906,6 @@
     },
     {
       "sourceId": "table-chapel-hill",
-      "title": "TABLE: Substitutes for Food Pantry Shifts",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "table-chapel-hill",
       "title": "TABLE: Meals on Wheels Drivers",
       "reason": "no address"
     },
@@ -2660,6 +3087,11 @@
     {
       "sourceId": "table-chapel-hill",
       "title": "TABLE: Meals on Wheels Drivers",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "table-chapel-hill",
+      "title": "TABLE: Substitutes for Food Pantry Shifts",
       "reason": "no address"
     },
     {
@@ -2669,63 +3101,13 @@
     },
     {
       "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Kitchen Donations Helper",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-26T08:30:00-05:00"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Food Pantry Prep and Packing",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-26T09:30:00-05:00"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Food Pantry Prep and Packing Distribution",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-26T13:00:00-05:00"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Community Kitchen Meal Prep and Serving",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-26T16:30:00-05:00"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Kitchen Donations Helper",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-27T08:30:00-05:00"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Community Kitchen Meal Prep and Serving",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-27T16:30:00-05:00"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Kitchen Donations Helper",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-28T08:30:00-05:00"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Food Pantry Prep and Packing",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-28T09:30:00-05:00"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Food Pantry Prep and Packing Distribution",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-28T13:00:00-05:00"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Community Kitchen Meal Prep and Serving",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-28T16:30:00-05:00"
+      "title": "Kitchen/Food Pantry Monthly Shipment Unloading",
+      "reason": "malformed model output: Too small: expected string to have >=1 characters"
     },
     {
       "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
       "title": "Community Kitchen Meal Prep and Serving",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-29T16:30:00-05:00"
-    },
-    {
-      "sourceId": "salvation-army-wake-county-center-of-hope-raleigh",
-      "title": "Salvation Army - Wake County Center of Hope: Kitchen/Food Pantry Volunteer",
-      "reason": "listing has a date but no shift time"
     },
     {
       "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
@@ -2734,16 +3116,6 @@
     },
     {
       "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
-      "title": "Hearts and Hands Food Pantry: Delivery Volunteer",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
-      "title": "Hearts and Hands Food Pantry: Group Volunteering",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "hearts-and-hands-food-pantry-heartsandhandsfoodpantry-com",
       "title": "Hearts and Hands Food Pantry: In-Facility Volunteer",
       "reason": "no address"
     },
@@ -2764,22 +3136,17 @@
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: Food Pantry Distribution Assistant",
-      "reason": "address did not geocode (US Census, no match): \"500 Banner Avenue\""
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: Food Pantry Distribution Assistant",
-      "reason": "address did not geocode (US Census, no match): \"201 N Westgate Dr\""
-    },
-    {
-      "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: Food Pantry Distribution Assistant",
-      "reason": "address did not geocode (US Census, no match): \"4100 Highway 29 N Lot 84\""
+      "title": "Food Pantry Distribution Assistant",
+      "reason": "model evidence quote not found on page"
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
       "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
+      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: Food Donation Driver",
       "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
     },
     {
@@ -2799,7 +3166,7 @@
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
+      "title": "CNNC Food Pantry: Food Donation Driver",
       "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
     },
     {
@@ -2819,7 +3186,7 @@
     },
     {
       "sourceId": "cnnc-food-pantry-greensboro",
-      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
+      "title": "CNNC Food Pantry: Food Donation Driver",
       "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
     },
     {
@@ -2830,6 +3197,16 @@
     {
       "sourceId": "cnnc-food-pantry-greensboro",
       "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
+      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: Food Pantry Pickup Assistant",
+      "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
+    },
+    {
+      "sourceId": "cnnc-food-pantry-greensboro",
+      "title": "CNNC Food Pantry: Food Donation Driver",
       "reason": "address did not geocode (US Census, no match): \"915 W Gate City Blvd, Greensboro, NC 27403\""
     },
     {
@@ -2849,12 +3226,12 @@
     },
     {
       "sourceId": "charlotte-mecklenburg-storm-water-services-charlotte",
-      "title": "Charlotte-Mecklenburg Storm Water Services: Stream Cleanup @ Stewart Creek Greenway",
+      "title": "Charlotte-Mecklenburg Storm Water Services: Stream Cleanup @ Long Creek Greenway",
       "reason": "no end time"
     },
     {
       "sourceId": "charlotte-mecklenburg-storm-water-services-charlotte",
-      "title": "Charlotte-Mecklenburg Storm Water Services: Stream Cleanup @ Long Creek Greenway",
+      "title": "Charlotte-Mecklenburg Storm Water Services: Stream Cleanup @ Stewart Creek Greenway",
       "reason": "no end time"
     },
     {
@@ -2874,47 +3251,32 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Emergency Assistance Program Receptionist Volunteer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-22T08:30:00-05:00"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter Weekday Front Desk Volunteer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-22T13:00:00-05:00"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Pathways Food Pantry Weekly Floater",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-22T15:00:00-05:00"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
       "title": "Pathways Food Pantry Weekly Floater",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-23T09:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter Weekend Front Desk Volunteer",
+      "title": "Weaver House Shelter Weekend Volunteer",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-23T17:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter Weekend Front Desk Volunteer",
+      "title": "Weaver House Shelter Weekend Volunteer",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-24T17:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter Weekday Front Desk Volunteer",
+      "title": "Weaver House Shelter Weekday Volunteer",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-25T13:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter Weekday Front Desk Volunteer",
+      "title": "Weaver House Shelter Weekday Volunteer",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-26T13:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Emergency Assistance Program Receptionist Volunteer",
+      "title": "Emergency Assistance Program Volunteer Receptionist",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-27T08:30:00-05:00"
     },
     {
@@ -2924,7 +3286,7 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter Weekday Front Desk Volunteer",
+      "title": "Weaver House Shelter Weekday Volunteer",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-27T13:00:00-05:00"
     },
     {
@@ -2934,17 +3296,17 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter Weekday Front Desk Volunteer",
+      "title": "Weaver House Shelter Weekday Volunteer",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-28T13:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Emergency Assistance Program Receptionist Volunteer",
+      "title": "Emergency Assistance Program Volunteer Receptionist",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-29T08:30:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter Weekday Front Desk Volunteer",
+      "title": "Weaver House Shelter Weekday Volunteer",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-29T13:00:00-05:00"
     },
     {
@@ -2959,22 +3321,77 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Weaver House Shelter Weekend Front Desk Volunteer",
+      "title": "Weaver House Shelter Weekend Volunteer",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-30T17:00:00-05:00"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
+      "title": "Weaver House Shelter Weekend Volunteer",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-31T17:00:00-05:00"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Pathways Food Pantry Weekly Floater",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Receptionist Volunteer",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Pathways Food Pantry Weekly Floater",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Volunteer",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Volunteer",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Volunteer",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Volunteer",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Volunteer Receptionist",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Client Choice Food Pantry Weekly Floater",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Volunteer",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Client Choice Food Pantry Weekly Floater",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Volunteer",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Volunteer Receptionist",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Volunteer",
       "reason": "no address"
     },
     {
@@ -2989,37 +3406,27 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Receptionist Volunteer",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Client Choice Food Pantry Weekly Floater",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Volunteer Receptionist",
       "reason": "no address"
     },
     {
@@ -3029,17 +3436,27 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Receptionist Volunteer",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Client Choice Food Pantry Weekly Floater",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Volunteer",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Volunteer Receptionist",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Volunteer",
       "reason": "no address"
     },
     {
@@ -3054,37 +3471,27 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Receptionist Volunteer",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Client Choice Food Pantry Weekly Floater",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Volunteer Receptionist",
       "reason": "no address"
     },
     {
@@ -3094,72 +3501,32 @@
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Receptionist Volunteer",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Client Choice Food Pantry Weekly Floater",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Volunteer",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Volunteer Receptionist",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
+      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Volunteer",
       "reason": "no address"
     },
     {
       "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
       "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Pathways Food Pantry Weekly Floater",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Pathways Food Pantry Weekly Floater",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Emergency Assistance Program Receptionist Volunteer",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Client Choice Food Pantry Weekly Floater",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Client Choice Food Pantry Weekly Floater",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "greensboro-urban-ministry-client-choice-food-pantry-greensbo",
-      "title": "Greensboro Urban Ministry - Client Choice Food Pantry: Weaver House Shelter Front Desk Volunteer",
       "reason": "no address"
     },
     {
@@ -3200,12 +3567,12 @@
     {
       "sourceId": "second-harvest-food-bank-of-northwest-north-carolina-winston",
       "title": "Second Harvest Food Bank of Northwest North Carolina: Community Meals Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"3330 Shorefair Drive, Winston-Salem, NC\""
+      "reason": "address did not geocode (US Census, no match): \"3330 Shorefair Drive, Winton-Salem, NC 27105\""
     },
     {
       "sourceId": "second-harvest-food-bank-of-northwest-north-carolina-winston",
       "title": "Second Harvest Food Bank of Northwest North Carolina: Food Sorting Volunteer",
-      "reason": "address did not geocode (US Census, no match): \"3330 Shorefair Drive, Winston-Salem, NC\""
+      "reason": "address did not geocode (US Census, no match): \"3330 Shorefair Drive, Winton-Salem, NC 27105\""
     },
     {
       "sourceId": "second-harvest-food-bank-of-northwest-north-carolina-winston",
@@ -3225,7 +3592,7 @@
     {
       "sourceId": "humane-society-of-charlotte-charlotte",
       "title": "Humane Society of Charlotte: Pet Food Bank Delivery",
-      "reason": "address did not geocode (US Census, no match): \"1348 Parker Drive\""
+      "reason": "no open spots (full, waitlist, or closed)"
     },
     {
       "sourceId": "humane-society-of-charlotte-charlotte",
@@ -3323,138 +3690,113 @@
       "reason": "malformed model output: Too small: expected string to have >=1 characters"
     },
     {
-      "sourceId": "hope-street-food-pantry-charlotte",
-      "title": "Hope Street Food Pantry: Library Distribution Volunteer",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "hope-street-food-pantry-charlotte",
-      "title": "Hope Street Food Pantry: Library Distribution Volunteer",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "hope-street-food-pantry-charlotte",
-      "title": "Hope Street Food Pantry: Library Distribution Volunteer",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "hope-street-food-pantry-charlotte",
-      "title": "Hope Street Food Pantry: Library Distribution Volunteer",
-      "reason": "no address"
-    },
-    {
       "sourceId": "asheville-poverty-initiative-asheville",
       "title": "Asheville Poverty Initiative: Food Pickups",
       "reason": "no address"
     },
     {
       "sourceId": "asheville-poverty-initiative-asheville",
-      "title": "Asheville Poverty Initiative: Volunteer at 12 Baskets Café",
+      "title": "Asheville Poverty Initiative: Cafe Help",
       "reason": "no address"
     },
     {
       "sourceId": "asheville-poverty-initiative-asheville",
-      "title": "Asheville Poverty Initiative: Volunteer at 12 Baskets Café",
+      "title": "Asheville Poverty Initiative: Cafe Help",
       "reason": "no address"
     },
     {
       "sourceId": "asheville-poverty-initiative-asheville",
-      "title": "Asheville Poverty Initiative: Volunteer at 12 Baskets Café",
+      "title": "Asheville Poverty Initiative: Orientation for new volunteers",
       "reason": "no address"
     },
     {
       "sourceId": "asheville-poverty-initiative-asheville",
-      "title": "Asheville Poverty Initiative: New Volunteer Orientation",
+      "title": "Asheville Poverty Initiative: Cafe Help",
       "reason": "no address"
     },
     {
       "sourceId": "asheville-poverty-initiative-asheville",
-      "title": "Asheville Poverty Initiative: Volunteer at 12 Baskets Café",
+      "title": "Asheville Poverty Initiative: Cafe Help",
       "reason": "no address"
     },
     {
       "sourceId": "asheville-poverty-initiative-asheville",
-      "title": "Asheville Poverty Initiative: Volunteer at 12 Baskets Café",
+      "title": "Asheville Poverty Initiative: Cafe Help",
       "reason": "no address"
     },
     {
       "sourceId": "asheville-poverty-initiative-asheville",
-      "title": "Asheville Poverty Initiative: Volunteer at 12 Baskets Café",
+      "title": "Asheville Poverty Initiative: Cafe Help",
       "reason": "no address"
     },
     {
       "sourceId": "asheville-poverty-initiative-asheville",
-      "title": "Asheville Poverty Initiative: Volunteer at 12 Baskets Café",
+      "title": "Asheville Poverty Initiative: Orientation for new volunteers",
       "reason": "no address"
     },
     {
       "sourceId": "asheville-poverty-initiative-asheville",
-      "title": "Asheville Poverty Initiative: New Volunteer Orientation",
+      "title": "Asheville Poverty Initiative: Cafe Help",
       "reason": "no address"
     },
     {
       "sourceId": "asheville-poverty-initiative-asheville",
-      "title": "Asheville Poverty Initiative: Volunteer at 12 Baskets Café",
+      "title": "Asheville Poverty Initiative: Cafe Help",
       "reason": "no address"
     },
     {
       "sourceId": "asheville-poverty-initiative-asheville",
-      "title": "Asheville Poverty Initiative: Volunteer at 12 Baskets Café",
+      "title": "Asheville Poverty Initiative: Cafe Help",
       "reason": "no address"
     },
     {
       "sourceId": "asheville-poverty-initiative-asheville",
-      "title": "Asheville Poverty Initiative: Volunteer at 12 Baskets Café",
+      "title": "Asheville Poverty Initiative: Cafe Help",
       "reason": "no address"
     },
     {
       "sourceId": "asheville-poverty-initiative-asheville",
-      "title": "Asheville Poverty Initiative: Volunteer at 12 Baskets Café",
+      "title": "Asheville Poverty Initiative: Orientation for new volunteers",
       "reason": "no address"
     },
     {
       "sourceId": "asheville-poverty-initiative-asheville",
-      "title": "Asheville Poverty Initiative: New Volunteer Orientation",
+      "title": "Asheville Poverty Initiative: Cafe Help",
       "reason": "no address"
     },
     {
       "sourceId": "asheville-poverty-initiative-asheville",
-      "title": "Asheville Poverty Initiative: Volunteer at 12 Baskets Café",
+      "title": "Asheville Poverty Initiative: Cafe Help",
       "reason": "no address"
     },
     {
       "sourceId": "asheville-poverty-initiative-asheville",
-      "title": "Asheville Poverty Initiative: Volunteer at 12 Baskets Café",
+      "title": "Asheville Poverty Initiative: Cafe Help",
       "reason": "no address"
     },
     {
       "sourceId": "asheville-poverty-initiative-asheville",
-      "title": "Asheville Poverty Initiative: Volunteer at 12 Baskets Café",
+      "title": "Asheville Poverty Initiative: Cafe Help",
       "reason": "no address"
     },
     {
       "sourceId": "asheville-poverty-initiative-asheville",
-      "title": "Asheville Poverty Initiative: Volunteer at 12 Baskets Café",
+      "title": "Asheville Poverty Initiative: Orientation for new volunteers",
       "reason": "no address"
     },
     {
       "sourceId": "asheville-poverty-initiative-asheville",
-      "title": "Asheville Poverty Initiative: New Volunteer Orientation",
+      "title": "Asheville Poverty Initiative: Cafe Help",
       "reason": "no address"
     },
     {
       "sourceId": "asheville-poverty-initiative-asheville",
-      "title": "Asheville Poverty Initiative: Volunteer at 12 Baskets Café",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "asheville-poverty-initiative-asheville",
-      "title": "Asheville Poverty Initiative: Volunteer at 12 Baskets Café",
+      "title": "Asheville Poverty Initiative: Cafe Help",
       "reason": "no address"
     },
     {
       "sourceId": "charlotte-garden-club-charlotte",
-      "title": "Garden Clean Up Volunteer Shift",
+      "title": "Garden Clean-Up Volunteer",
       "reason": "model evidence quote not found on page"
     },
     {
@@ -3468,1484 +3810,114 @@
       "reason": "model evidence quote not found on page"
     },
     {
+      "sourceId": "second-harvest-food-bank-of-metrolina-charlotte",
+      "title": "Youth Volunteer Shift - Inspecting and Sorting",
+      "reason": "malformed model output: Invalid input: expected string, received undefined"
+    },
+    {
       "sourceId": "senior-resources-of-guilford-greensboro",
-      "title": "Senior Resources of Guilford: Meals on Wheels Delivery Volunteer",
+      "title": "Senior Resources of Guilford: Meals on Wheels Volunteer Delivery",
       "reason": "no address"
     },
     {
       "sourceId": "senior-resources-of-guilford-greensboro",
-      "title": "Senior Resources of Guilford: Meals on Wheels Delivery Volunteer",
+      "title": "Senior Resources of Guilford: Meals on Wheels Volunteer Delivery",
       "reason": "no address"
     },
     {
       "sourceId": "senior-resources-of-guilford-greensboro",
-      "title": "Senior Resources of Guilford: Meals on Wheels Delivery Volunteer",
+      "title": "Senior Resources of Guilford: Meals on Wheels Volunteer Delivery",
       "reason": "no address"
     },
     {
       "sourceId": "senior-resources-of-guilford-greensboro",
-      "title": "Senior Resources of Guilford: Meals on Wheels Delivery Volunteer",
+      "title": "Senior Resources of Guilford: Meals on Wheels Volunteer Delivery",
       "reason": "no address"
     },
     {
       "sourceId": "senior-resources-of-guilford-greensboro",
-      "title": "Senior Resources of Guilford: Meals on Wheels Delivery Volunteer",
+      "title": "Senior Resources of Guilford: Meals on Wheels Volunteer Delivery",
       "reason": "no address"
     },
     {
       "sourceId": "senior-resources-of-guilford-greensboro",
-      "title": "Senior Resources of Guilford: Meals on Wheels Delivery Volunteer",
+      "title": "Senior Resources of Guilford: Meals on Wheels Volunteer Delivery",
       "reason": "no address"
     },
     {
       "sourceId": "senior-resources-of-guilford-greensboro",
-      "title": "Senior Resources of Guilford: Meals on Wheels Delivery Volunteer",
+      "title": "Senior Resources of Guilford: Meals on Wheels Volunteer Delivery",
       "reason": "no address"
     },
     {
       "sourceId": "senior-resources-of-guilford-greensboro",
-      "title": "Senior Resources of Guilford: Meals on Wheels Delivery Volunteer",
+      "title": "Senior Resources of Guilford: Meals on Wheels Volunteer Delivery",
       "reason": "no address"
     },
     {
       "sourceId": "senior-resources-of-guilford-greensboro",
-      "title": "Senior Resources of Guilford: Meals on Wheels Delivery Volunteer",
+      "title": "Senior Resources of Guilford: Meals on Wheels Volunteer Delivery",
       "reason": "no address"
     },
     {
       "sourceId": "senior-resources-of-guilford-greensboro",
-      "title": "Senior Resources of Guilford: Meals on Wheels Delivery Volunteer",
+      "title": "Senior Resources of Guilford: Meals on Wheels Volunteer Delivery",
       "reason": "no address"
     },
     {
       "sourceId": "senior-resources-of-guilford-greensboro",
-      "title": "Senior Resources of Guilford: Meals on Wheels Delivery Volunteer",
+      "title": "Senior Resources of Guilford: Meals on Wheels Volunteer Delivery",
       "reason": "no address"
     },
     {
       "sourceId": "senior-resources-of-guilford-greensboro",
-      "title": "Senior Resources of Guilford: Meals on Wheels Delivery Volunteer",
+      "title": "Senior Resources of Guilford: Meals on Wheels Volunteer Delivery",
       "reason": "no address"
     },
     {
       "sourceId": "senior-resources-of-guilford-greensboro",
-      "title": "Senior Resources of Guilford: Meals on Wheels Delivery Volunteer",
+      "title": "Senior Resources of Guilford: Meals on Wheels Volunteer Delivery",
       "reason": "no address"
     },
     {
       "sourceId": "senior-resources-of-guilford-greensboro",
-      "title": "Senior Resources of Guilford: Meals on Wheels Delivery Volunteer",
+      "title": "Senior Resources of Guilford: Meals on Wheels Volunteer Delivery",
       "reason": "no address"
     },
     {
       "sourceId": "senior-resources-of-guilford-greensboro",
-      "title": "Senior Resources of Guilford: Meals on Wheels Delivery Volunteer",
+      "title": "Senior Resources of Guilford: Meals on Wheels Volunteer Delivery",
       "reason": "no address"
     },
     {
       "sourceId": "senior-resources-of-guilford-greensboro",
-      "title": "Senior Resources of Guilford: Meals on Wheels Delivery Volunteer",
+      "title": "Senior Resources of Guilford: Meals on Wheels Volunteer Delivery",
       "reason": "no address"
     },
     {
       "sourceId": "senior-resources-of-guilford-greensboro",
-      "title": "Senior Resources of Guilford: Meals on Wheels Delivery Volunteer",
+      "title": "Senior Resources of Guilford: Meals on Wheels Volunteer Delivery",
       "reason": "no address"
     },
     {
       "sourceId": "senior-resources-of-guilford-greensboro",
-      "title": "Senior Resources of Guilford: Meals on Wheels Delivery Volunteer",
+      "title": "Senior Resources of Guilford: Meals on Wheels Volunteer Delivery",
       "reason": "no address"
     },
     {
       "sourceId": "senior-resources-of-guilford-greensboro",
-      "title": "Senior Resources of Guilford: Meals on Wheels Delivery Volunteer",
+      "title": "Senior Resources of Guilford: Meals on Wheels Volunteer Delivery",
       "reason": "no address"
     },
     {
       "sourceId": "senior-resources-of-guilford-greensboro",
-      "title": "Senior Resources of Guilford: Meals on Wheels Delivery Volunteer",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "senior-resources-of-guilford-greensboro",
-      "title": "Senior Resources of Guilford: Meals on Wheels Delivery Volunteer",
+      "title": "Senior Resources of Guilford: Meals on Wheels Volunteer Delivery",
       "reason": "no address"
     },
     {
       "sourceId": "feednc-feednc-org",
-      "title": "Donoghue’s Community Dining",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-05T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Order Taker",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-05T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Breakfast Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-05T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Lunch Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-05T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Afternoon Kitchen Breakdown Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-05T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Sort through donated food, bread, and bakery items",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-06T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Unload/ Receive Deliveries",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-06T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Donation Pick-up Driver",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-06T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Meal Sealer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-06T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Rescue/ Warehouse",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-06T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Guide",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-06T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Cart Patrol",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-06T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Mimi’s Garden (Outdoors)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-06T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Mover Deliver Driver & Shopper",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-06T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grassroots Grocery",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-06T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Donoghue’s Community Dining",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-06T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Order Taker",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-06T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Breakfast Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-06T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Lunch Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-06T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Afternoon Kitchen Breakdown Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-06T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Sort through donated food, bread, and bakery items",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Unload/ Receive Deliveries",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Donation Pick-up Driver",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Meal Sealer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Rescue/ Warehouse",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Guide",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Cart Patrol",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Mimi’s Garden (Outdoors)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Mover Deliver Driver & Shopper",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grassroots Grocery",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Donoghue’s Community Dining",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Order Taker",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Breakfast Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Lunch Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Afternoon Kitchen Breakdown Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-07T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Sort through donated food, bread, and bakery items",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-08T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Unload/ Receive Deliveries",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-08T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Donation Pick-up Driver",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-08T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Meal Sealer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-08T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Rescue/ Warehouse",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-08T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Guide",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-08T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Cart Patrol",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-08T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Mimi’s Garden (Outdoors)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-08T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Mover Deliver Driver & Shopper",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-08T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grassroots Grocery",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-08T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Donoghue’s Community Dining",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-08T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Order Taker",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-08T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Breakfast Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-08T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Lunch Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-08T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Afternoon Kitchen Breakdown Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-08T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Sort through donated food, bread, and bakery items",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-11T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Unload/ Receive Deliveries",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-11T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Donation Pick-up Driver",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-11T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Meal Sealer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-11T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Rescue/ Warehouse",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-11T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Guide",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-11T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Cart Patrol",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-11T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Mimi’s Garden (Outdoors)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-11T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Mover Deliver Driver & Shopper",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-11T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grassroots Grocery",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-11T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Donoghue’s Community Dining",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-11T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Order Taker",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-11T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Breakfast Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-11T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Lunch Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-11T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Afternoon Kitchen Breakdown Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-11T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Sort through donated food, bread, and bakery items",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-12T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Unload/ Receive Deliveries",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-12T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Donation Pick-up Driver",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-12T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Meal Sealer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-12T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Rescue/ Warehouse",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-12T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Guide",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-12T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Cart Patrol",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-12T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Mimi’s Garden (Outdoors)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-12T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Mover Deliver Driver & Shopper",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-12T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grassroots Grocery",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-12T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Donoghue’s Community Dining",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-12T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Order Taker",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-12T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Breakfast Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-12T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Lunch Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-12T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Afternoon Kitchen Breakdown Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-12T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Sort through donated food, bread, and bakery items",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-13T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Unload/ Receive Deliveries",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-13T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Donation Pick-up Driver",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-13T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Meal Sealer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-13T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Rescue/ Warehouse",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-13T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Guide",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-13T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Cart Patrol",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-13T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Mimi’s Garden (Outdoors)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-13T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Mover Deliver Driver & Shopper",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-13T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grassroots Grocery",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-13T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Donoghue’s Community Dining",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-13T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Order Taker",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-13T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Breakfast Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-13T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Lunch Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-13T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Afternoon Kitchen Breakdown Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-13T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Sort through donated food, bread, and bakery items",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-14T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Unload/ Receive Deliveries",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-14T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Donation Pick-up Driver",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-14T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Meal Sealer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-14T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Rescue/ Warehouse",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-14T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Guide",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-14T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Cart Patrol",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-14T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Mimi’s Garden (Outdoors)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-14T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Mover Deliver Driver & Shopper",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-14T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grassroots Grocery",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-14T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Donoghue’s Community Dining",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-14T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Order Taker",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-14T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Breakfast Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-14T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Lunch Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-14T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Afternoon Kitchen Breakdown Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-14T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Sort through donated food, bread, and bakery items",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-15T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Unload/ Receive Deliveries",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-15T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Donation Pick-up Driver",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-15T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Meal Sealer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-15T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Rescue/ Warehouse",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-15T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Guide",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-15T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Cart Patrol",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-15T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Mimi’s Garden (Outdoors)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-15T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Mover Deliver Driver & Shopper",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-15T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grassroots Grocery",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-15T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Donoghue’s Community Dining",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-15T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Order Taker",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-15T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Breakfast Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-15T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Lunch Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-15T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Afternoon Kitchen Breakdown Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-15T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Sort through donated food, bread, and bakery items",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-18T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Unload/ Receive Deliveries",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-18T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Donation Pick-up Driver",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-18T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Meal Sealer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-18T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Rescue/ Warehouse",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-18T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Guide",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-18T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Cart Patrol",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-18T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Mimi’s Garden (Outdoors)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-18T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Mover Deliver Driver & Shopper",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-18T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grassroots Grocery",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-18T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Donoghue’s Community Dining",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-18T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Order Taker",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-18T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Breakfast Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-18T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Lunch Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-18T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Afternoon Kitchen Breakdown Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-18T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Sort through donated food, bread, and bakery items",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-19T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Unload/ Receive Deliveries",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-19T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Donation Pick-up Driver",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-19T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Meal Sealer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-19T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Rescue/ Warehouse",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-19T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Guide",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-19T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Cart Patrol",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-19T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Mimi’s Garden (Outdoors)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-19T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Mover Deliver Driver & Shopper",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-19T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grassroots Grocery",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-19T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Donoghue’s Community Dining",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-19T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Order Taker",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-19T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Breakfast Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-19T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Lunch Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-19T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Afternoon Kitchen Breakdown Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-19T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Sort through donated food, bread, and bakery items",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-20T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Unload/ Receive Deliveries",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-20T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Donation Pick-up Driver",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-20T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Meal Sealer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-20T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Rescue/ Warehouse",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-20T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Guide",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-20T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Cart Patrol",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-20T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Mimi’s Garden (Outdoors)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-20T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Mover Deliver Driver & Shopper",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-20T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grassroots Grocery",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-20T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Donoghue’s Community Dining",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-20T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Order Taker",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-20T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Breakfast Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-20T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Lunch Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-20T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Afternoon Kitchen Breakdown Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-20T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Sort through donated food, bread, and bakery items",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-21T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Unload/ Receive Deliveries",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-21T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Donation Pick-up Driver",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-21T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Meal Sealer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-21T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Rescue/ Warehouse",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-21T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Guide",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-21T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Cart Patrol",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-21T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Mimi’s Garden (Outdoors)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-21T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Mover Deliver Driver & Shopper",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-21T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grassroots Grocery",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-21T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Donoghue’s Community Dining",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-21T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Order Taker",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-21T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Breakfast Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-21T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Lunch Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-21T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Afternoon Kitchen Breakdown Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-21T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Sort through donated food, bread, and bakery items",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-22T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Unload/ Receive Deliveries",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-22T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Donation Pick-up Driver",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-22T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Meal Sealer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-22T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Rescue/ Warehouse",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-22T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Guide",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-22T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Cart Patrol",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-22T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Mimi’s Garden (Outdoors)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-22T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Mover Deliver Driver & Shopper",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-22T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grassroots Grocery",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-22T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Donoghue’s Community Dining",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-22T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Order Taker",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-22T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Breakfast Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-22T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Lunch Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-22T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Afternoon Kitchen Breakdown Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-22T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Sort through donated food, bread, and bakery items",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-25T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Unload/ Receive Deliveries",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-25T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Donation Pick-up Driver",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-25T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Meal Sealer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-25T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Rescue/ Warehouse",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-25T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Guide",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-25T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Cart Patrol",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-25T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Mimi’s Garden (Outdoors)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-25T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Mover Deliver Driver & Shopper",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-25T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grassroots Grocery",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-25T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Donoghue’s Community Dining",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-25T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Order Taker",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-25T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Breakfast Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-25T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Lunch Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-25T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Afternoon Kitchen Breakdown Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-25T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Sort through donated food, bread, and bakery items",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-26T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Unload/ Receive Deliveries",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-26T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Donation Pick-up Driver",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-26T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Meal Sealer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-26T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Rescue/ Warehouse",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-26T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Guide",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-26T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Cart Patrol",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-26T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Mimi’s Garden (Outdoors)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-26T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Mover Deliver Driver & Shopper",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-26T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grassroots Grocery",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-26T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Donoghue’s Community Dining",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-26T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Order Taker",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-26T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Breakfast Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-26T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Lunch Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-26T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Afternoon Kitchen Breakdown Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-26T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Sort through donated food, bread, and bakery items",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-27T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Unload/ Receive Deliveries",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-27T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Donation Pick-up Driver",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-27T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Meal Sealer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-27T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Rescue/ Warehouse",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-27T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Guide",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-27T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Cart Patrol",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-27T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Mimi’s Garden (Outdoors)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-27T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Mover Deliver Driver & Shopper",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-27T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grassroots Grocery",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-27T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Donoghue’s Community Dining",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-27T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Order Taker",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-27T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Breakfast Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-27T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Lunch Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-27T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Afternoon Kitchen Breakdown Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-27T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Sort through donated food, bread, and bakery items",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-28T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Unload/ Receive Deliveries",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-28T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Donation Pick-up Driver",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-28T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Meal Sealer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-28T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Rescue/ Warehouse",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-28T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Guide",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-28T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Cart Patrol",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-28T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Mimi’s Garden (Outdoors)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-28T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Mover Deliver Driver & Shopper",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-28T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grassroots Grocery",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-28T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Donoghue’s Community Dining",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-28T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Order Taker",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-28T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Breakfast Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-28T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Lunch Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-28T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Afternoon Kitchen Breakdown Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-28T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Sort through donated food, bread, and bakery items",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-29T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Unload/ Receive Deliveries",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-29T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Donation Pick-up Driver",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-29T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Meal Sealer",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-29T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Rescue/ Warehouse",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-29T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Guide",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-29T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grocery Cart Patrol",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-29T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Mimi’s Garden (Outdoors)",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-29T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Food Mover Deliver Driver & Shopper",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-29T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Grassroots Grocery",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-29T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Donoghue’s Community Dining",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-29T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Order Taker",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-29T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Breakfast Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-29T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Lunch Cook/ Service Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-29T07:30:00-05:00"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "Afternoon Kitchen Breakdown Team",
-      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-29T07:30:00-05:00"
+      "title": "FeedNC: Mimi’s Garden Outdoors",
+      "reason": "LLM relevance 0.7 below 0.8"
     },
     {
       "sourceId": "share-the-harvest-greensboro",
@@ -4961,11 +3933,6 @@
       "sourceId": "st-jude-s-metropolitan-community-church-wilmington",
       "title": "Lunch Bags for the Homeless",
       "reason": "malformed model output: Too small: expected string to have >=1 characters"
-    },
-    {
-      "sourceId": "st-jude-s-metropolitan-community-church-wilmington",
-      "title": "St. Jude's Metropolitan Community Church: Shower and a hot breakfast for the homeless",
-      "reason": "no address"
     },
     {
       "sourceId": "st-jude-s-metropolitan-community-church-wilmington",
@@ -5004,7 +3971,57 @@
     },
     {
       "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Inside Helper (Tuesday to Friday)",
+      "title": "Unloader",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-18T07:50:00-05:00"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Inside Helper",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-18T08:00:00-05:00"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Group Volunteering",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-18T08:00:00-05:00"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Greeter",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-18T08:45:00-05:00"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Loader",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-18T08:45:00-05:00"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Meal Delivery Driver",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-18T09:00:00-05:00"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Inside Helper",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-19T08:00:00-05:00"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Group Volunteering",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-19T08:00:00-05:00"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Meal Delivery Driver",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-19T09:30:00-05:00"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Inside Helper",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-20T08:00:00-05:00"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Group Volunteering",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-20T08:00:00-05:00"
     },
     {
@@ -5014,22 +4031,32 @@
     },
     {
       "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meal Delivery Driver (Tuesday to Friday)",
+      "title": "Meal Delivery Driver",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-20T09:30:00-05:00"
     },
     {
       "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Inside Helper (Tuesday to Friday)",
+      "title": "Inside Helper",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-21T08:00:00-05:00"
     },
     {
       "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meal Delivery Driver (Tuesday to Friday)",
+      "title": "Group Volunteering",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-21T08:00:00-05:00"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Meal Delivery Driver",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-21T09:30:00-05:00"
     },
     {
       "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Inside Helper (Tuesday to Friday)",
+      "title": "Inside Helper",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-22T08:00:00-05:00"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Group Volunteering",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-22T08:00:00-05:00"
     },
     {
@@ -5039,7 +4066,7 @@
     },
     {
       "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meal Delivery Driver (Tuesday to Friday)",
+      "title": "Meal Delivery Driver",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-22T09:30:00-05:00"
     },
     {
@@ -5049,7 +4076,12 @@
     },
     {
       "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Inside Helper (Monday)",
+      "title": "Inside Helper",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-25T08:00:00-05:00"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Group Volunteering",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-25T08:00:00-05:00"
     },
     {
@@ -5064,22 +4096,32 @@
     },
     {
       "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meal Delivery Driver (Monday)",
+      "title": "Meal Delivery Driver",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-25T09:00:00-05:00"
     },
     {
       "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Inside Helper (Tuesday to Friday)",
+      "title": "Inside Helper",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-26T08:00:00-05:00"
     },
     {
       "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meal Delivery Driver (Tuesday to Friday)",
+      "title": "Group Volunteering",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-26T08:00:00-05:00"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Meal Delivery Driver",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-26T09:30:00-05:00"
     },
     {
       "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Inside Helper (Tuesday to Friday)",
+      "title": "Inside Helper",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-27T08:00:00-05:00"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Group Volunteering",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-27T08:00:00-05:00"
     },
     {
@@ -5089,22 +4131,32 @@
     },
     {
       "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meal Delivery Driver (Tuesday to Friday)",
+      "title": "Meal Delivery Driver",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-27T09:30:00-05:00"
     },
     {
       "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Inside Helper (Tuesday to Friday)",
+      "title": "Inside Helper",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-28T08:00:00-05:00"
     },
     {
       "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meal Delivery Driver (Tuesday to Friday)",
+      "title": "Group Volunteering",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-28T08:00:00-05:00"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Meal Delivery Driver",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-28T09:30:00-05:00"
     },
     {
       "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Inside Helper (Tuesday to Friday)",
+      "title": "Inside Helper",
+      "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-29T08:00:00-05:00"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Group Volunteering",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-29T08:00:00-05:00"
     },
     {
@@ -5114,7 +4166,7 @@
     },
     {
       "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meal Delivery Driver (Tuesday to Friday)",
+      "title": "Meal Delivery Driver",
       "reason": "valid, but over the recurrence limit of 40 (soonest kept): 2027-01-29T09:30:00-05:00"
     },
     {
@@ -5124,27 +4176,17 @@
     },
     {
       "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meals on Wheels Durham: Inside Helper to",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meals on Wheels Durham: Wellness Caller",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meals on Wheels Durham: Meal Delivery Driver to",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "meals-on-wheels-durham-durham",
       "title": "Meals on Wheels Durham: Unloader",
       "reason": "no address"
     },
     {
       "sourceId": "meals-on-wheels-durham-durham",
       "title": "Meals on Wheels Durham: Inside Helper",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Meals on Wheels Durham: Group Volunteering",
       "reason": "no address"
     },
     {
@@ -5164,42 +4206,27 @@
     },
     {
       "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meals on Wheels Durham: Inside Helper to",
+      "title": "Meals on Wheels Durham: Inside Helper",
       "reason": "no address"
     },
     {
       "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meals on Wheels Durham: Meal Delivery Driver to",
+      "title": "Meals on Wheels Durham: Group Volunteering",
       "reason": "no address"
     },
     {
       "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meals on Wheels Durham: Inside Helper to",
+      "title": "Meals on Wheels Durham: Meal Delivery Driver",
       "reason": "no address"
     },
     {
       "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meals on Wheels Durham: Wellness Caller",
+      "title": "Meals on Wheels Durham: Inside Helper",
       "reason": "no address"
     },
     {
       "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meals on Wheels Durham: Meal Delivery Driver to",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meals on Wheels Durham: Inside Helper to",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meals on Wheels Durham: Meal Delivery Driver to",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meals on Wheels Durham: Inside Helper to",
+      "title": "Meals on Wheels Durham: Group Volunteering",
       "reason": "no address"
     },
     {
@@ -5209,7 +4236,42 @@
     },
     {
       "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meals on Wheels Durham: Meal Delivery Driver to",
+      "title": "Meals on Wheels Durham: Meal Delivery Driver",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Meals on Wheels Durham: Inside Helper",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Meals on Wheels Durham: Group Volunteering",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Meals on Wheels Durham: Meal Delivery Driver",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Meals on Wheels Durham: Inside Helper",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Meals on Wheels Durham: Group Volunteering",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Meals on Wheels Durham: Wellness Caller",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Meals on Wheels Durham: Meal Delivery Driver",
       "reason": "no address"
     },
     {
@@ -5220,6 +4282,11 @@
     {
       "sourceId": "meals-on-wheels-durham-durham",
       "title": "Meals on Wheels Durham: Inside Helper",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Meals on Wheels Durham: Group Volunteering",
       "reason": "no address"
     },
     {
@@ -5239,72 +4306,12 @@
     },
     {
       "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meals on Wheels Durham: Inside Helper to",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meals on Wheels Durham: Meal Delivery Driver to",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meals on Wheels Durham: Inside Helper to",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meals on Wheels Durham: Wellness Caller",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meals on Wheels Durham: Meal Delivery Driver to",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meals on Wheels Durham: Inside Helper to",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meals on Wheels Durham: Meal Delivery Driver to",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meals on Wheels Durham: Inside Helper to",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meals on Wheels Durham: Wellness Caller",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meals on Wheels Durham: Meal Delivery Driver to",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meals on Wheels Durham: Unloader",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "meals-on-wheels-durham-durham",
       "title": "Meals on Wheels Durham: Inside Helper",
       "reason": "no address"
     },
     {
       "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meals on Wheels Durham: Greeter",
-      "reason": "no address"
-    },
-    {
-      "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meals on Wheels Durham: Loader",
+      "title": "Meals on Wheels Durham: Group Volunteering",
       "reason": "no address"
     },
     {
@@ -5314,143 +4321,123 @@
     },
     {
       "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meals on Wheels Durham: Inside Helper to",
+      "title": "Meals on Wheels Durham: Inside Helper",
       "reason": "no address"
     },
     {
       "sourceId": "meals-on-wheels-durham-durham",
-      "title": "Meals on Wheels Durham: Meal Delivery Driver to",
+      "title": "Meals on Wheels Durham: Group Volunteering",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Meals on Wheels Durham: Wellness Caller",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Meals on Wheels Durham: Meal Delivery Driver",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Meals on Wheels Durham: Inside Helper",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Meals on Wheels Durham: Group Volunteering",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Meals on Wheels Durham: Meal Delivery Driver",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Meals on Wheels Durham: Inside Helper",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Meals on Wheels Durham: Group Volunteering",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Meals on Wheels Durham: Wellness Caller",
+      "reason": "no address"
+    },
+    {
+      "sourceId": "meals-on-wheels-durham-durham",
+      "title": "Meals on Wheels Durham: Meal Delivery Driver",
       "reason": "no address"
     },
     {
       "sourceId": "handson-nwnc",
       "title": "Youth & Young Adults Serve on MLK Jr. Day (packing food boxes): Volunteer",
-      "reason": "org verification score 10 below 40"
+      "reason": "org verification score 20 below 40"
+    },
+    {
+      "sourceId": "feednc-feednc-org",
+      "title": "FeedNC: Food Donation Pick-up Driver",
+      "reason": "ongoing role cap of 3 per org"
+    },
+    {
+      "sourceId": "feednc-feednc-org",
+      "title": "FeedNC: Food Mover Deliver Driver & Shopper",
+      "reason": "ongoing role cap of 3 per org"
+    },
+    {
+      "sourceId": "feednc-feednc-org",
+      "title": "FeedNC: Food Rescue/ Warehouse",
+      "reason": "ongoing role cap of 3 per org"
     },
     {
       "sourceId": "feednc-feednc-org",
       "title": "FeedNC: Grassroots Grocery",
-      "reason": "max 6 shifts per location on 2027-01-01"
+      "reason": "ongoing role cap of 3 per org"
     },
     {
       "sourceId": "feednc-feednc-org",
       "title": "FeedNC: Grocery Cart Patrol",
-      "reason": "max 6 shifts per location on 2027-01-01"
+      "reason": "ongoing role cap of 3 per org"
     },
     {
       "sourceId": "feednc-feednc-org",
       "title": "FeedNC: Grocery Guide",
-      "reason": "max 6 shifts per location on 2027-01-01"
+      "reason": "ongoing role cap of 3 per org"
     },
     {
       "sourceId": "feednc-feednc-org",
       "title": "FeedNC: Lunch Cook/ Service Team",
-      "reason": "max 6 shifts per location on 2027-01-01"
+      "reason": "ongoing role cap of 3 per org"
     },
     {
       "sourceId": "feednc-feednc-org",
       "title": "FeedNC: Meal Sealer",
-      "reason": "max 6 shifts per location on 2027-01-01"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "FeedNC: Mimi’s Garden Outdoors",
-      "reason": "max 6 shifts per location on 2027-01-01"
+      "reason": "ongoing role cap of 3 per org"
     },
     {
       "sourceId": "feednc-feednc-org",
       "title": "FeedNC: Order Taker",
-      "reason": "max 6 shifts per location on 2027-01-01"
+      "reason": "ongoing role cap of 3 per org"
     },
     {
       "sourceId": "feednc-feednc-org",
       "title": "FeedNC: Sort through donated food, bread, and bakery items",
-      "reason": "max 6 shifts per location on 2027-01-01"
+      "reason": "ongoing role cap of 3 per org"
     },
     {
       "sourceId": "feednc-feednc-org",
       "title": "FeedNC: Unload/ Receive Deliveries",
-      "reason": "max 6 shifts per location on 2027-01-01"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "FeedNC: Grassroots Grocery",
-      "reason": "max 6 shifts per location on 2027-01-04"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "FeedNC: Grocery Cart Patrol",
-      "reason": "max 6 shifts per location on 2027-01-04"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "FeedNC: Grocery Guide",
-      "reason": "max 6 shifts per location on 2027-01-04"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "FeedNC: Lunch Cook/ Service Team",
-      "reason": "max 6 shifts per location on 2027-01-04"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "FeedNC: Meal Sealer",
-      "reason": "max 6 shifts per location on 2027-01-04"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "FeedNC: Mimi’s Garden Outdoors",
-      "reason": "max 6 shifts per location on 2027-01-04"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "FeedNC: Order Taker",
-      "reason": "max 6 shifts per location on 2027-01-04"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "FeedNC: Sort through donated food, bread, and bakery items",
-      "reason": "max 6 shifts per location on 2027-01-04"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "FeedNC: Unload/ Receive Deliveries",
-      "reason": "max 6 shifts per location on 2027-01-04"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "FeedNC: Meal Sealer",
-      "reason": "max 6 shifts per location on 2027-01-05"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "FeedNC: Mimi’s Garden Outdoors",
-      "reason": "max 6 shifts per location on 2027-01-05"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "FeedNC: Sort through donated food, bread, and bakery items",
-      "reason": "max 6 shifts per location on 2027-01-05"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "FeedNC: Unload/ Receive Deliveries",
-      "reason": "max 6 shifts per location on 2027-01-05"
-    },
-    {
-      "sourceId": "samaritan-ministries-winston-salem",
-      "title": "Samaritan Ministries: Lunch Shift",
-      "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20270101-0900 (same place and time at another listing)"
+      "reason": "ongoing role cap of 3 per org"
     },
     {
       "sourceId": "samaritan-ministries-winston-salem",
       "title": "Samaritan Ministries: Lunch Shift",
       "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20270104-0900 (same place and time at another listing)"
-    },
-    {
-      "sourceId": "feednc-feednc-org",
-      "title": "FeedNC: Grocery Guide",
-      "reason": "duplicate of feednc-grassroots-grocery-mooresville-20270105-0730 (same place and time at another listing)"
     },
     {
       "sourceId": "samaritan-ministries-winston-salem",
@@ -5500,12 +4487,22 @@
     {
       "sourceId": "second-harvest-food-bank-of-metrolina-charlotte",
       "title": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
+      "reason": "duplicate of second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270108-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "second-harvest-food-bank-of-metrolina-charlotte",
+      "title": "Second Harvest Food Bank of Metrolina: Volunteer Shift",
       "reason": "duplicate of second-harvest-food-bank-of-metrolina-inspect-sort-products-charlotte-20270108-1300 (same place and time at another listing)"
     },
     {
       "sourceId": "samaritan-ministries-winston-salem",
       "title": "Samaritan Ministries: Lunch Shift",
       "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20270111-0900 (same place and time at another listing)"
+    },
+    {
+      "sourceId": "samaritan-ministries-winston-salem",
+      "title": "Samaritan Ministries: Lunch Shift",
+      "reason": "duplicate of samaritan-ministries-grocery-store-pickup-winston-salem-20270112-0900 (same place and time at another listing)"
     },
     {
       "sourceId": "shfbm-senior-box-packing",
@@ -5624,13 +4621,13 @@
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Organizing the Food Pantry",
-      "reason": "duplicate of catholic-charities-diocese-of-charlotte-food-collection-volunteer-winston-salem-ongoing (same place and time at another listing)"
+      "title": "Catholic Charities Diocese of Charlotte: Organizing the food pantry",
+      "reason": "duplicate of catholic-charities-diocese-of-charlotte-food-collection-winston-salem-ongoing (same place and time at another listing)"
     },
     {
       "sourceId": "catholic-charities-diocese-of-charlotte-winston-salem",
-      "title": "Catholic Charities Diocese of Charlotte: Shopping for Food Pantry",
-      "reason": "duplicate of catholic-charities-diocese-of-charlotte-food-collection-volunteer-winston-salem-ongoing (same place and time at another listing)"
+      "title": "Catholic Charities Diocese of Charlotte: Shoppers",
+      "reason": "duplicate of catholic-charities-diocese-of-charlotte-food-collection-winston-salem-ongoing (same place and time at another listing)"
     }
   ]
 }
